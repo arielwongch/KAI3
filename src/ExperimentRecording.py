@@ -172,29 +172,48 @@ def check_compatibility(previous, current):
                     raise ValueError('Frozen-state execution requires valid code_identity')
                 result = {name: value for name, value in files.items() if name not in infrastructure}
                 # Explicit migration for audited checkpoint/scheduler/cache
-                # refactors: prompts, scoring, contexts and QA write-back policy
-                # are unchanged. Do not exempt arbitrary engine edits.
+                # refactors and the compaction-specific provider-tokenizer
+                # routing below. Do not exempt arbitrary engine edits.
                 from pathlib import Path
                 source = Path(__file__).with_name('Benchmark.py').read_bytes()
                 normalized_source = source.replace(b'\r\n', b'\n')
                 current_hash = hashlib.sha256(normalized_source).hexdigest()
                 scheduler = 'e82e08d8688df7d3eddebeffcfb79aa975335ad8ee743afc1d014f0393c3e643'
+                provider_tokenizer_route = 'b82f0a6b35248043e080bcc2e5917079c4f55f97a29a6be311d081be8b1fdc34'
+                tokenizer_reporting = '7ae0a117211ad430d77000d987d42c2c281fb304fe93b4114a7e86b8689e4348'
+                mixed_tokenizer_resume = 'd5881e12f84d008f3bec196f2571337da81c3e5a2406424b0073f82b6eda6180'
+                consistent_resume = '45ebb4cbfec1251937340748773efd9bb35e94fb0cc5911afbe303785c4b4b3f'
                 audited = {'bf6ed5c618b589a71a5f241c68a56fa8a025f3ae4524aa72a78cbe482cd8d57f',
                            '874ee199bfc82c1a7ad8487aaf6f575f81a87ee58b63b937fb32a9ba93e764ac',
                            'e39df5fed174b3af489d2f5ee1c897db713af78450ff0a2a7d4f08674026ed55',
                            '71e9236553f6da7f80c6c63ad4becbb3abf41e14a076409b12a9c23692636500',
-                           '88f77c508787ab3efd73f9749193f9c5681adeb02f24fc1ff6cd9b9508cbaa26', scheduler,
+                           '88f77c508787ab3efd73f9749193f9c5681adeb02f24fc1ff6cd9b9508cbaa26',
+                           '35336875ca20f9f80bd63fcfbc43f2cdea7da03cfa70838e8214b8acaec2b395',
+                           '0f92f94b70463c40be1066cd27ddb20d2e82d181b735d346c8cf01115fccd63e',
+                           scheduler, provider_tokenizer_route, tokenizer_reporting, mixed_tokenizer_resume, consistent_resume,
                            hashlib.sha256(normalized_source.replace(b'\n', b'\r\n')).hexdigest()}
-                if current_hash == scheduler and result.get('src/Benchmark.py') in audited:
-                    result['src/Benchmark.py'] = 'bounded-question-pool-compatible-v1'
-                # Audited compaction repair: accepted outputs still obey the
-                # same source, prompt, tokenizer and hard-budget contracts.
-                # Only rejected generations change, including outputs that
-                # cannot fit an oversized write's trigger. Durability failures
-                # stop paid work. Preserve frozen work across these exact
+                if current_hash in (provider_tokenizer_route, tokenizer_reporting, mixed_tokenizer_resume, consistent_resume) and result.get('src/Benchmark.py') in audited:
+                    result['src/Benchmark.py'] = 'compaction-provider-tokenizer-route-v1'
+                # This reporting-only repair derives labels from saved count
+                # evidence. Keep arbitrary analysis changes incompatible.
+                analysis = Path(__file__).with_name('CompactionAnalysis.py').read_bytes().replace(b'\r\n', b'\n')
+                analysis_reporting = 'c1f7e6d7801823ea5ac1e1206b89dc2536325dfe253e448c787302ff1d9a9a2c'
+                analysis_consistency = 'ff65bf8a29e61dd18b2203ffd9e4ccf2a011bf23d36c1130349338466edcc96d'
+                analysis_versions = {'ebe493910f611f48bc6874f90590024507a7b9c78b9e2950555e69f323f7c958',
+                                     analysis_reporting, analysis_consistency,
+                                     hashlib.sha256(analysis.replace(b'\n', b'\r\n')).hexdigest()}
+                if hashlib.sha256(analysis).hexdigest() in (analysis_reporting, analysis_consistency) and result.get('src/CompactionAnalysis.py') in analysis_versions:
+                    result['src/CompactionAnalysis.py'] = 'compaction-tokenizer-reporting-v1'
+                # These exact compaction migrations preserve successful frozen
+                # states; legacy tokenizer snapshots continue using their
+                # recorded tokenizer after restoration.
+                # Durability failures stop paid work. Preserve these exact
                 # migrations; arbitrary compaction edits must still fail closed.
                 compaction = Path(__file__).with_name('Compaction.py').read_bytes().replace(b'\r\n', b'\n')
-                repaired = '83392d9b0b1edf6b0e346c7b7f4e4ee899201c77c5c770505a2b390cb6907c58'
+                repaired = '59704562330ce5964a184878a79cbe9e2e092b2cdc3923821ca44649c3e0c9eb'
+                reasoning_budget_repair = 'e912777b15604cff3cd4133344ca76ba0ac9a04232850a5a7012af54d715c737'
+                independent_retry_counts = '257abc67643881ccc41871d18f07be1ded087ae459ae570529dac55bc67765e0'
+                transactional_restore = '00b856ed9357722387d9ef3191b587e29ef68539c7f4ef7778baaa5b1f2031a6'
                 compaction_versions = {
                     'a4917866f7b34aa71a46bc950e865952bb9e675f9c7da3ee5ccd6136703ec59c',
                     '45b40b2412d0514983a9364aa1f012a385029510f471adb5b83345d601debdbd',
@@ -202,8 +221,28 @@ def check_compatibility(previous, current):
                     '081b437c33667986e0287977130e1d3b07fbe5ed58fe59edb78c3b3a13f930c6',
                     'beb160157b02bbb0a8437e2b461a8669a7afb735b52ee9a2f78f7ad576dc7968',
                     'c2c68668e43e1f284ef1fba9899d5bdea869713dfb855bc4bb5082d0cef50ff4',
-                    repaired, hashlib.sha256(compaction.replace(b'\n', b'\r\n')).hexdigest()}
-                if hashlib.sha256(compaction).hexdigest() == repaired and result.get('src/Compaction.py') in compaction_versions:
+                    '3140efee0231b88cca5d29ad4422b3e02cc2ca68b768fca2075dc1305d04c29d',
+                    'b8387bfaf0c3c37e8fffe74be958f6744f91b6b007e117a29317bb385a59d95c',
+                    '83392d9b0b1edf6b0e346c7b7f4e4ee899201c77c5c770505a2b390cb6907c58',
+                    '9ef838809c8bd98c2b7c6594194b4d92da6665b4c6052675cb97d2e7f5c1f006',
+                    'ac4b04a8bc3a9a3f6662aaacb8f350d3fb538337ff0259728af3da116e2f75fc',
+                    '6735d9ad8032da582d5dc3500ed7e0887fbfc4c863bf7162e1acd32d86ec9de6',
+                    '33fd106f6b675cd7c4cf57dd457b2f8d6b32159f3b5b8225ef35a10c8691797f',
+                    '4ca452740783e47a618ff0df62ee55408ed770ce2b90c42262f37bc378e204cf',
+                    '050e65b4130330c206652b223830d6df01583bc661f6dab612b82188f599b66d',
+                    '0817afe2c052a2f15e84b853abfb01f648cbd9f839073a4b6c5f9902fa7b708b',
+                    '806b501be6a070e76b0e61305bb71a08c263de9d192a4c543217dab343e8b61b',
+                    'dcc31c2125d290ecaecd44e62d2191f876c9a372855576a917fba5d0ed552d8a',
+                    # Exact pre-budget-repair source with Windows CRLF endings.
+                    '3f506d0400fbec50b78180e5ed4f032a80ef082ecdb3d9a0708f0674e37a7e80',
+                    # Exact v4 reasoning-budget source with Windows CRLF endings.
+                    'd0a32b336185a1b568a3d5743813519dbae9ebd167eeb0a9e6693430e79953d6',
+                    '0fbee40ef6b08f09b63c713046ef6caba328f0aef8c4bc80c24f9a1150237c0c',
+                    repaired, reasoning_budget_repair, independent_retry_counts, transactional_restore,
+                    hashlib.sha256(compaction.replace(b'\n', b'\r\n')).hexdigest()}
+                # The new generation budget applies to future builds; existing
+                # frozen text, counts, and per-attempt budget policies stay intact.
+                if hashlib.sha256(compaction).hexdigest() in (repaired, reasoning_budget_repair, independent_retry_counts, transactional_restore) and result.get('src/Compaction.py') in compaction_versions:
                     result['src/Compaction.py'] = 'measured-compaction-retry-compatible-v1'
                 return result
             before, after = execution_sources(before), execution_sources(after)

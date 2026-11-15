@@ -24,7 +24,8 @@ from SlidingWindow import SlidingWindow
 from RequestPolicy import completion, fatal_provider_error, status_code, cancel_event, RequestCancelled
 from MemoryContext import build_memory_context, get_benchmark_tokenizer, positive_count, PACKING_POLICY, WINDOW_PACKING_POLICY, TOKENIZER_REVISION
 from AuditProvenance import code_identity, hardware_identity, memory_identity
-from Compaction import OPTION_KEYS as COMPACTION_KEYS, validate_options as compaction_options, POLICY as COMPACTION_POLICY, COMPACTION_PROMPT, digest as compaction_digest
+from Compaction import OPTION_KEYS as COMPACTION_KEYS, Compaction, get_provider_tokenizer, PROVIDER_TOKENIZER_REVISION, validate_options as compaction_options, POLICY as COMPACTION_POLICY, COMPACTION_PROMPT, digest as compaction_digest
+from CompactionAnalysis import compaction_tokenizers
 from ResultAnalysis import complete_sum, question_phase_seconds, context_tokens
 import ExperimentRecording as Recording
 
@@ -207,13 +208,14 @@ def direct_answer(module, question, diagnostics, conversation_text=None,
         import Reranker
         model_state = dict(embedding_loaded_before=Embeddings._load_model.cache_info().currsize > 0,
                            reranker_loaded_before=Reranker._load_model.cache_info().currsize > 0)
+        context_tokenizer = module.tokenizer if isinstance(module, Compaction) else tokenizer
         if conversation_text is not None:
             entries = []
             context = conversation_text
         elif memory_context_tokens is not None:
             token = retrieval_collector.set(diagnostics)
             try:
-                packed = build_memory_context(module, question, memory_context_tokens, tokenizer, retrieval_k)
+                packed = build_memory_context(module, question, memory_context_tokens, context_tokenizer, retrieval_k)
             finally:
                 retrieval_collector.reset(token)
             entries = packed.pop('entries')
@@ -224,7 +226,7 @@ def direct_answer(module, question, diagnostics, conversation_text=None,
             entries = module.retrieve(query=question, k=k)
             context = '\n\n'.join(e.text for e in entries)
         if 'memory_context_tokens' not in diagnostics:
-            count = tokenizer.count(context) if tokenizer is not None else context_tokens({'supplied_context': context})
+            count = context_tokenizer.count(context) if context_tokenizer is not None else context_tokens({'supplied_context': context})
             if count is not None:
                 diagnostics['memory_context_tokens'] = count
     finally:
@@ -248,7 +250,7 @@ def direct_answer(module, question, diagnostics, conversation_text=None,
     diagnostics['context_artifact'] = Recording.capture('answer-context', dict(
         memory_state_artifact=diagnostics.get('memory_state_artifact'),
         supplied_context=context, entries=diagnostics['retrieved'], messages=messages,
-        tokenizer=deepcopy(getattr(tokenizer, 'identity', None)),
+        tokenizer=deepcopy(getattr(context_tokenizer, 'identity', None)),
         token_count=diagnostics.get('memory_context_tokens'),
         packing={k: deepcopy(diagnostics[k]) for k in ('packing_policy', 'candidate_count',
             'included_count', 'omitted_count', 'context_truncated', 'components', 'candidate_artifact') if k in diagnostics}))
@@ -511,6 +513,8 @@ class BenchmarkJob:
             self.result['protocol'] = 'vector-shortlist-cross-encoder-rerank-v1; shared-token-budget; no-qa-writeback'
         self.result['judge_prompt_hash'] = hashlib.sha256(JUDGE_SYSTEM.encode()).hexdigest()
         self.result['tokenizer_revision'] = TOKENIZER_REVISION if MODULE_CAPABILITIES[mode]['memory'] else None
+        if mode == 'compaction':
+            self.result['tokenizer_revision'] = PROVIDER_TOKENIZER_REVISION
         if mode in ('fact_store', 'gamma', 'windowed_fact_store'):
             from TemporalFactStore import TEMPORAL_FACT_PROMPT, TEMPORAL_BATCH_PROMPT
             prompt = TEMPORAL_BATCH_PROMPT if mode == 'windowed_fact_store' else TEMPORAL_FACT_PROMPT
@@ -563,6 +567,19 @@ class BenchmarkJob:
         if mode in RERANKED_MODULES:
             self.result['retrieval_version'] = 'vector-shortlist-cross-encoder-rerank-v1'
 
+    def _prepare_memory_reuse(self, report):
+        """Use the same completed-state eligibility in both execution modes."""
+        self._frozen_cache, self._compaction_cache = {}, {}
+        for memory in [*report.get('previous_ingestions', []), *report.get('memories', [])]:
+            if memory.get('formation_complete') is not True or memory.get('error'):
+                continue
+            sample = str(memory['sample_id'])
+            if report.get('recording') is not None:
+                if memory.get('memory_state_artifact'):
+                    self._frozen_cache[sample] = deepcopy(memory)
+            elif self.options['modules'] == ['compaction'] and memory.get('compaction_artifact'):
+                self._compaction_cache[sample] = deepcopy(memory)
+
     @classmethod
     def resume(cls, data, previous, question_workers=None):
         config = deepcopy(previous.get('config', {}))
@@ -575,6 +592,7 @@ class BenchmarkJob:
             config['no_memory_context'] = 'full' if 'full-context' in previous.get('protocol', '') else 'question_only'
         job = cls(data, config)
         Recording.validate(previous)
+        job._prepare_memory_reuse(previous)
         if previous.get('recording') is not None:
             Recording.check_compatibility(previous, job.result)
             if Recording.get(previous['recording'], previous.get('dataset_artifact'), 'dataset') != data:
@@ -582,9 +600,6 @@ class BenchmarkJob:
             job.result['recording'] = deepcopy(previous['recording'])
             job.result['dataset_artifact'] = deepcopy(previous['dataset_artifact'])
             job.result['recording_contract'] = deepcopy(previous['recording_contract'])
-            job._frozen_cache = {str(m['sample_id']): deepcopy(m) for m in
-                                 [*previous.get('previous_ingestions', []), *previous.get('memories', [])]
-                                 if m.get('formation_complete') and not m.get('error') and m.get('memory_state_artifact')}
             for case in previous.get('cases', []):
                 if case.get('prediction') is not None and (not case.get('diagnostics', {}).get('context_artifact')
                         or not case.get('diagnostics', {}).get('memory_state_artifact')):
@@ -608,10 +623,31 @@ class BenchmarkJob:
                 (job.options['modules'][0] != 'vector_store_reranker' and
                  previous.get('retrieval_version') != job.result['retrieval_version'])):
             raise ValueError('Resume requires matching reranker model, revision, and scoring policy')
+        resume_tokenizer = deepcopy(previous.get('tokenizer'))
+        if job.options['modules'] == ['compaction']:
+            identities = compaction_tokenizers(previous)
+            legacy_label = (resume_tokenizer or {}).get('id') == MODEL_NAME and (resume_tokenizer or {}).get('revision') == TOKENIZER_REVISION
+            if identities:
+                if resume_tokenizer is not None and resume_tokenizer not in identities and not legacy_label:
+                    raise ValueError('Resume tokenizer disagrees with frozen compaction memory')
+                # Historical attempts may use another tokenizer. Frozen memories
+                # retain their own identities; rebuilds use the current provider.
+                resume_tokenizer = deepcopy(identities[0]) if len(identities) == 1 else None
+            elif legacy_label:
+                # Older reports labeled provider counts with the benchmark tokenizer.
+                # Without frozen memory, start with the current provider tokenizer.
+                resume_tokenizer = None
+            if previous.get('tokenizer_revision') not in (
+                    PROVIDER_TOKENIZER_REVISION, TOKENIZER_REVISION,
+                    (resume_tokenizer or {}).get('revision'),
+                    *((identity or {}).get('revision') for identity in identities)):
+                raise ValueError('Resume requires matching tokenizer_revision')
         for field in ('question_manifest_hash', 'packing_policy', 'answer_prompt_hash', 'judge_prompt_hash', 'memory_prompt_hash', 'tokenizer_revision', 'config_hash', 'memory_batch_settings'):
+            if field == 'tokenizer_revision' and job.options['modules'] == ['compaction']:
+                continue
             if previous.get(field) != job.result.get(field):
                 raise ValueError(f'Resume requires matching {field}')
-        job._resume_tokenizer = deepcopy(previous.get('tokenizer'))
+        job._resume_tokenizer = resume_tokenizer
         if job.result['dataset_hash'] != previous.get('dataset_hash'):
             raise ValueError('Resume requires the same dataset as the saved run.')
         if previous.get('answer_prompt_version') not in (None, ANSWER_PROMPT_VERSION):
@@ -623,9 +659,6 @@ class BenchmarkJob:
             for field in ('memory_model', 'memory_model_settings'):
                 if previous.get(field) != job.result.get(field):
                     raise ValueError('Resume requires matching ' + field)
-            if previous.get('recording') is None:
-                job._compaction_cache = {str(m['sample_id']): deepcopy(m) for m in previous.get('memories', [])
-                                         if m.get('error') is None and m.get('compaction_artifact')}
         job.result['run_id'] = previous['run_id']
         job.result['cases'] = deepcopy(previous.get('cases', []))
         job.result['resume_count'] = previous.get('resume_count', 0) + 1
@@ -796,10 +829,23 @@ class BenchmarkJob:
             if self.cancel.is_set():
                 return
             if self.options['modules'][0] in MODULES[:-1]:
-                self.tokenizer = CachedTokenizer(get_benchmark_tokenizer())
-                if getattr(self, '_resume_tokenizer', None) not in (None, self.tokenizer.identity):
+                if self.options['modules'] == ['compaction']:
+                    # New construction always uses the provider tokenizer.
+                    # Each reusable frozen memory selects its own tokenizer below.
+                    base = get_provider_tokenizer()
+                else:
+                    base = get_benchmark_tokenizer()
+                self.tokenizer = CachedTokenizer(base)
+                if self.options['modules'] != ['compaction'] and getattr(self, '_resume_tokenizer', None) not in (None, self.tokenizer.identity):
                     raise ValueError('Resume tokenizer does not match the original run')
                 self.update(tokenizer=deepcopy(self.tokenizer.identity))
+                if self.options['modules'] == ['compaction']:
+                    identities = compaction_tokenizers(self.result)
+                    if self.tokenizer.identity not in identities:
+                        identities.append(deepcopy(self.tokenizer.identity))
+                    self.update(tokenizer=identities[0] if len(identities) == 1 else None,
+                                tokenizer_revision=identities[0]['revision'] if len(identities) == 1 else None,
+                                tokenizers=identities)
             for mode in self.options['modules']:
                 for conversation_index, (sample, questions) in enumerate(question_sets, 1):
                     if self.cancel.is_set():
@@ -820,7 +866,22 @@ class BenchmarkJob:
                         factory_options['max_items'] = self.options['window_size']
                     if mode in HYBRIDS:
                         factory_options.update({key: self.options[key] for key in ('hybrid_shares', 'component_options', 'memory_context_tokens')})
-                    module = NoMemory() if mode in ('full_context', 'question_only') else MemoryFactory.create_memory_module(mode, extractor=benchmark_extractor, tokenizer=self.tokenizer, **factory_options)
+                    module_tokenizer = self.tokenizer
+                    if mode == 'compaction':
+                        frozen = getattr(self, '_frozen_cache', {}).get(str(sample['sample_id']))
+                        cached = getattr(self, '_compaction_cache', {}).get(str(sample['sample_id']))
+                        saved = frozen or cached
+                        saved_snapshot = (saved or {}).get('memory') or (saved or {}).get('compaction_artifact', {}).get('state', {})
+                        saved_identity = saved_snapshot.get('config', {}).get('tokenizer')
+                        if saved and not saved_identity:
+                            raise ValueError('Frozen compaction memory is missing its tokenizer identity')
+                        if saved_identity and saved_identity != module_tokenizer.identity:
+                            legacy = saved_identity.get('id') == MODEL_NAME and saved_identity.get('revision') == TOKENIZER_REVISION
+                            base = get_benchmark_tokenizer() if legacy else get_provider_tokenizer()
+                            module_tokenizer = CachedTokenizer(base)
+                            if saved_identity != module_tokenizer.identity:
+                                raise ValueError('Frozen compaction tokenizer does not match its recorded identity')
+                    module = NoMemory() if mode in ('full_context', 'question_only') else MemoryFactory.create_memory_module(mode, extractor=benchmark_extractor, tokenizer=module_tokenizer, **factory_options)
                     ingestion = dict(ingestion_id=str(uuid4()), memory_llm_calls=0, memory_tokens=0, memory_prompt_tokens=0, memory_completion_tokens=0, write_seconds=0.0, ingested_turns=0, api_cost_usd=None, storage_growth=[dict(session=None, ingested_turns=0, **storage_metrics(module))])
                     if mode == 'compaction':
                         ingestion['compaction_events'] = []

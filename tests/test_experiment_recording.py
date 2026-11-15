@@ -157,8 +157,9 @@ class CompactionCustodyTests(unittest.TestCase):
         memory.write(MemoryEntry('a'*70, {'dialogue_id': 'D1:1'}))
         before = memory.retrieve()
         # First compaction succeeds, combined input is still oversized, second
-        # candidate and both regenerations fail the 50% budget.
-        memory.compressor.side_effect = [('x'*20, 0, 7), ('y'*90, 0, 7), ('z'*90, 0, None), ('w'*90, 0, 7)]
+        # candidate and all retries fail the 50% budget.
+        memory.compressor.side_effect = [('x'*20, 0, 7), ('y'*90, 0, 7), ('z'*90, 0, None),
+                                         ('w'*90, 0, 7), ('q'*90, 0, 7), ('r'*90, 0, 7)]
         with self.assertRaises(ValueError):
             memory.write(MemoryEntry('b'*70, {'dialogue_id': 'D1:2'}))
         first, second = memory.events
@@ -166,7 +167,7 @@ class CompactionCustodyTests(unittest.TestCase):
         self.assertEqual(R.get(memory.audit_archive, second['source_artifact'])['rendered_text'], 'x'*20+'\n\n'+'b'*70)
         self.assertFalse(first['committed'])
         self.assertFalse(second['committed'])
-        self.assertEqual(len(second['attempts']), 3)
+        self.assertEqual(len(second['attempts']), 5)
         self.assertEqual(memory.retrieve(), before)
         for event in memory.events:
             self.assertEqual(R.get(memory.audit_archive, event['transaction_state_artifact'])['entries'][0]['text'], 'a'*70)
@@ -196,6 +197,7 @@ class BenchmarkRecordingTests(unittest.TestCase):
     def run_job(self, mode='compaction'):
         job = Benchmark.BenchmarkJob(dataset(), dict(module=mode, question_limit=0))
         with patch.object(Benchmark, 'get_benchmark_tokenizer', return_value=FakeTokenizer()), \
+             patch.object(Benchmark, 'get_provider_tokenizer', return_value=FakeTokenizer()), \
              patch.object(compaction_module, 'call_api', return_value=('Alice: Rome; Bob: tea', 0, 7)), \
              patch.object(Summarization, 'call_api', return_value=('Alice: Rome; Bob: tea', 0, 7)), \
              patch.object(Benchmark, 'client', FakeOpenAIClient('Rome')), \
@@ -370,6 +372,7 @@ class BenchmarkRecordingTests(unittest.TestCase):
             job.cancel.set()
             return 'candidate before cancellation', 0, 7
         with patch.object(Benchmark, 'get_benchmark_tokenizer', return_value=FakeTokenizer()), \
+             patch.object(Benchmark, 'get_provider_tokenizer', return_value=FakeTokenizer()), \
              patch.object(compaction_module, 'call_api', side_effect=cancel_after_response), \
              patch.object(Benchmark, 'client', side_effect=AssertionError('no QA after cancellation')):
             job.run()

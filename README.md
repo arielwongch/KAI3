@@ -255,12 +255,21 @@ configure finite capacity with oldest-record eviction.
 ### Periodic window modes
 
 Select **Compaction** for a configurable retained percentage of the complete
-active memory, either once before benchmark QA or repeatedly at a separate token
-threshold. Chat also supports manual compaction. Requested/actual percentages,
+active memory, counted with the pinned DeepSeek-V4.1-Flash tokenizer and sent
+with a matching per-request output-token cap, either once before benchmark QA or
+repeatedly at a separate token threshold. Chat also supports manual compaction. Requested/actual percentages,
 attempts, latency, and usage are recorded, and successful frozen states are reused
 on resume. See the [compaction specification](spec/memory/compaction.md) for CLI
 examples, reader-budget rules, and the sweep preparation tool. No optimal or
 adaptive percentage has been established.
+
+Compaction's priority policy uses a stable 90% text goal with measured reduction
+feedback. Repair requests include the original compaction input and the shortest
+complete draft, and may omit lower-priority details to fit. The 5% acceptance
+tolerance, bounded retries and rollback remain in force. This is a new prompt/retry
+policy: start a new run instead of resuming an older-policy experiment. Offline
+tests verify the mechanism; live formation success and QA trade-offs remain to be
+measured.
 
 Select **Windowed Summary** or **Windowed Fact Store** to retain the latest k
 entries and update long-term memory every k entries, using one shared window
@@ -403,10 +412,11 @@ Live-chat modes retain their existing behavior.
 
 Record-based modules (window/vector/facts) expose retrieval `k` and stored-record
 capacity. Summarization exposes only its summary-size limit. All eleven memory
-conditions share a configurable context-token allowance (default 8,000). These
-are fixed, pinned MiniLM tokenizer counts, not exact DeepSeek tokens. The first
-memory benchmark downloads the tokenizer if it is not cached; tokenizer failure
-stops preparation before paid calls. Actual provider token usage is separate.
+conditions share a configurable context-token allowance (default 8,000). Except
+for Compaction, these are fixed, pinned MiniLM tokenizer counts, not exact DeepSeek
+tokens. Compaction uses the pinned tokenizer for its DeepSeek provider model.
+Tokenizer loading failure stops preparation before paid calls. Actual provider
+token usage is separate.
 
 The default `k=all` considers every retained record (for the reranked mode, every shortlisted record); finite k considers only the
 first k ranked/recent records. Whole records are packed within the token allowance,

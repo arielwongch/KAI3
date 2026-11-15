@@ -176,7 +176,7 @@ class ChatSession:
         self.window_size = window_size_for(mode, {} if window_size is None else {"window_size": window_size}, 10)
         if self.window_size is not None:
             options["max_items"] = self.window_size
-        if 'max_summary_tokens' in options or mode == 'compaction':
+        if 'max_summary_tokens' in options:
             from MemoryContext import get_benchmark_tokenizer
             options['tokenizer'] = get_benchmark_tokenizer()
         self.module = MemoryFactory.create_memory_module(mode, **options)

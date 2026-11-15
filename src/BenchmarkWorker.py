@@ -8,6 +8,8 @@ class DiskCancel:
         self.path = path
     def is_set(self):
         return self.path.exists()
+    def set(self):
+        self.path.touch(exist_ok=True)
     def wait(self, seconds):
         deadline = time.monotonic() + seconds
         while not self.is_set():
@@ -30,14 +32,7 @@ def run_worker(root, run_id):
         job = BenchmarkJob(payload['dataset'], snapshot['config'])
         execution_identity = job.result
         job.result = snapshot
-        if snapshot.get('recording') is not None:
-            job._frozen_cache = {str(m['sample_id']): m for m in
-                [*snapshot.get('previous_ingestions', []), *snapshot.get('memories', [])]
-                if m.get('formation_complete') and not m.get('error') and m.get('memory_state_artifact')}
-        elif snapshot.get('config', {}).get('modules') == ['compaction']:
-            job._compaction_cache = {str(m['sample_id']): m for m in
-                [*snapshot.get('previous_ingestions', []), *snapshot.get('memories', [])]
-                if not m.get('error') and m.get('compaction_artifact')}
+        job._prepare_memory_reuse(snapshot)
         from BenchmarkHistory import cache_summary
         def persist(value):
             path = path_for(root, run_id)

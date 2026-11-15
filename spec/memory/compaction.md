@@ -25,13 +25,38 @@ or retrieval component. `retrieval_k`, summary caps, and window-size controls do
 not apply.
 
 The versioned renderer joins entries with two newlines, without hidden labels.
-Let N be the complete rendered memory count under the pinned benchmark tokenizer:
+Compaction counts use the pinned Hugging Face tokenizer for
+`deepseek-ai/DeepSeek-V4.1-Flash-1017` at revision
+`08c8657f02291e11b6f6b63e0e16014f8e748518` (the current `deepseek-flash` API
+model), not the benchmark's MiniLM tokenizer. If the provider retargets the API
+alias to a different model, update and verify the tokenizer pin before using it.
+Let N be the complete rendered memory count under this provider tokenizer:
 
 `target_tokens = floor(N * retain_percent / 100)`
 
-The complete replacement must fit this target. Actual retained percentage is
+The target is a goal with a fixed **5% relative overshoot tolerance**:
+`acceptance_limit_tokens = min(N, floor(target_tokens * 1.05))`.
+This is 5% of the target token count, not five percentage points added to
+`retain_percent`. For a 4,788-token target, 5,027 tokens are accepted, while
+5,028 or 5,497 tokens require a shorter retry. The replacement cannot grow beyond
+the original memory. Actual retained percentage is
 `100 * after_tokens / before_tokens`. This excludes the fixed system prompt and
-new question. Benchmark wordpiece counts are not provider-billed token counts.
+new question. The same pinned provider tokenizer counts source, target, output,
+reader context and write thresholds.
+Benchmark reports record this effective tokenizer and revision at the top level.
+Compaction analysis derives its tokenizer label from saved memory/event evidence,
+so older reports with a MiniLM top-level label still show the measured tokenizer.
+Missing or mixed identities produce a null single-tokenizer label; the
+`tokenizers` list exposes the identities found. Resume preserves the tokenizer
+recorded with each frozen memory. Histories may contain both legacy MiniLM and
+provider attempts; new builds always use the provider tokenizer in both local
+and detached execution. Mixed reports expose all identities in `tokenizers` and leave the
+top-level `tokenizer` and `tokenizer_revision` null.
+Only snapshots explicitly marked `formation_complete=true`, without errors,
+are eligible for reuse; cancelled and partial legacy artifacts are rebuilt.
+Rejected legacy restores preserve the current tokenizer and active state.
+Compression totals and ratios are withheld when eligible events use different
+tokenizer identities. `analysis.by_tokenizer` reports comparable groups separately.
 100% preserves memory exactly and makes no compressor call. Empty memory is also
 a no-op. An infeasible tiny target fails rather than silently raising the budget.
 
@@ -47,7 +72,7 @@ Repeated mode checks a staged append. If adding a complete turn would exceed the
 trigger, it compacts the existing state, then appends that turn. If the new turn
 still will not fit, it may compact the combined staged state once under an
 `oversized_append` event. That operation validates and retries against the smaller
-of the percentage target and trigger, recording `acceptance_limit_tokens`
+of the tolerance-adjusted allowance and trigger, recording `acceptance_limit_tokens`
 separately from the percentage's `target_tokens`. If no complete candidate fits,
 the entire write rolls back. There is no unbounded fit loop. Subsequent compactions see only the
 previous summary and newer raw turns, with no hidden raw-history retrieval.
@@ -58,19 +83,59 @@ The 100% repeated reference never frees space. It remains uncompressed and is
 subject to the reader/provider guard; it is not silently converted to a sliding
 window. Use matching source prefixes that fit, or a separate full-context arm.
 
-The prompt preserves attribution, names/numbers/dates, chronology, changes versus
-corrections, preferences/constraints, decisions, uncertainty, task progress, and
-unresolved work. Structural validation is not a semantic-fidelity guarantee.
-Generation uses a 90%-of-target requested text allowance and a 16,384 provider
-output cap, which can include reasoning. The fully rendered output is measured
-after generation. Empty/non-text/incomplete/over-budget output gets at most three
-total generation attempts (the first call plus two retries), fixed in code with
-no user override. Over-budget retries report the measured count and reduce the
-requested allowance using the observed overshoot plus a safety margin. Incomplete
-responses also reduce the requested allowance. Each attempt uses the unchanged
-original source, never a rejected summary. The hard target and configured retained
-percentage stay fixed; text is never sliced to manufacture a passing result.
-An empty response with an incomplete finish reason also reduces the allowance.
+The fixed, query-independent prompt prioritizes constraints, corrections,
+uncertainty and negation; then people, relationships, preferences, dated events
+and their exact identifiers/values; then decisions, commitments, unresolved
+questions and goals; then other distinct facts. It removes repetition and filler
+first, and explicitly permits omitting lower-priority details when needed.
+Retained facts must keep their attribution and meaning. Structural validation is
+not a semantic-fidelity guarantee; the benchmark measures the resulting loss.
+Every generation aims for `max(1, floor(min(target, allowance) * 0.90))` tokens.
+This goal stays fixed across retries. The API generation budget is
+separate from the accepted memory-text allowance: initial `max_tokens` is
+`min(allowance + 8192, 16384)`, leaving additional room for reasoning. The prompt
+specifies only the smaller memory-text goal and asks for terse factual notes,
+without introductions, repetition or decorative headings. The fully rendered
+memory text is still measured against the original acceptance allowance;
+reasoning headroom never expands that allowance. A length-limited response is
+rejected even when its partial text fits.
+Each operation allows at most five total generation attempts and stops after
+three empty/non-text/incomplete responses. Complete over-budget drafts count
+toward the five-attempt ceiling, but do not consume that separate three-failure
+allowance. A late length cutoff can therefore use a remaining attempt with the
+increased generation budget. These
+limits are fixed in code with no user override. Over-budget retries supply the
+selected draft's measured tokens and the reduction needed to reach the stable
+goal, as both a token count and a percentage. There is no multiplicative goal
+reduction. A `finish_reason=length` retry increases
+the API generation budget by 4,096 tokens, up to 16,384, while preserving the
+memory-text goal. Other incomplete or empty responses also preserve that goal.
+The first generation uses the original source. After a complete but oversized
+response, retries receive both the original source and the shortest complete
+draft already returned. The original source is authoritative; the draft is an
+editing aid. In repeated mode, "original" means this operation's active input
+(possibly a previous summary plus newer turns), not recovered raw history.
+Empty, non-text and incomplete outputs never become repair sources.
+Retries apply the same priority policy when wording changes alone cannot meet
+the goal. The configured percentage and acceptance allowance stay fixed.
+If no complete draft exists, the next attempt uses the original source.
+The nominal target, 5% tolerance and
+configured retained percentage stay fixed; text is never sliced to manufacture a
+passing result. Events record both the target and effective acceptance allowance,
+as well as `tolerance_percent=5`, `reasoning_reserve_tokens=8192`, the versioned
+retry policy and the actual measured size. Event `max_output_tokens` records the
+largest generation cap actually requested; each attempt records its own cap.
+Reader and write
+threshold safety checks remain in force.
+Repair attempts also record `input_kind=draft_repair`, the exact candidate
+artifact used, its measured tokens, the requested token count, the per-request
+output cap, and the full request input. This preserves the original source
+lineage and makes draft reuse auditable. Both original-source and repair inputs receive the provider-envelope
+check. A newer oversized draft replaces the repair source only if it is smaller.
+Including both source and draft increases request size and usage. If the combined
+request exceeds the envelope, the operation fails and rolls back without another
+provider call; neither input is silently truncated. Empty/incomplete responses
+do not change the memory-text goal or acceptance allowance.
 Nonempty incomplete candidates retain their measured token count for diagnostics
 but cannot be accepted. A failure to archive a returned candidate preserves known
 usage and stops the benchmark as a durability failure rather than sending more
@@ -83,6 +148,20 @@ Exhaustion reports the rejection reason and final measured count, preserves the
 committed state, and blocks QA for that conversation. Provider transport retries are separate
 and remain in the shared request ledger. A conservative 1,000,000-token envelope
 counts input UTF-8 bytes plus prompt/framing/output reserves before compression.
+
+The 2026-11-15 priority policy uses retry identifier
+`priority-source-grounded-stable-goal-v6-tolerance-5pct`. Events and snapshots
+record the new base-prompt hash; archived requests contain the full dynamic
+prompt, original source and selected draft. This is a new experimental policy,
+not a compatibility migration: old-policy runs remain readable but cannot resume
+under the new code. Start separate constructions for comparisons.
+Offline tests validate budgeting, provenance, rollback and policy isolation;
+they do not establish live formation success or semantic quality. Compare old
+and new policies on identical conversations with repeated constructions, reporting
+formation success, retained tokens, downstream QA, fidelity and all-attempt usage.
+Include formation failures in end-to-end success, without assigning them a
+semantic QA judgment. The strict campaign comparator currently requires identical
+code and prompts, so it does not support this cross-policy comparison directly.
 
 Failure or cancellation preserves committed active entries, counters, and depth;
 attempt events and their costs remain recorded with `committed=false`. A lock

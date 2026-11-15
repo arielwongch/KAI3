@@ -4,22 +4,44 @@ from ExperimentRecording import sha256
 from ResultAnalysis import number, percentile
 
 
+def compaction_tokenizers(report):
+    """Read count identities from compaction evidence, including older reports."""
+    identities = {}
+    for memory in [*report.get('previous_ingestions', []), *report.get('memories', [])]:
+        if memory.get('module') != 'compaction':
+            continue
+        snapshot = memory.get('memory', {})
+        tokenizer = snapshot.get('config', {}).get('tokenizer')
+        if tokenizer:
+            identities[sha256(tokenizer)] = tokenizer
+        for event in [*snapshot.get('compaction_events', []),
+                      *memory.get('ingestion', {}).get('compaction_events', [])]:
+            tokenizer = event.get('tokenizer')
+            if tokenizer:
+                identities[sha256(tokenizer)] = tokenizer
+    return list(identities.values())
+
+
 def _ratios(events):
     eligible = [e for e in events if e.get('committed') is True
                 and e.get('status') in ('completed', 'noop')]
     measured = [e for e in eligible if number(e.get('before_tokens')) and e['before_tokens'] > 0
                 and number(e.get('after_tokens'))]
+    tokenizer_consistent = len({sha256(e.get('tokenizer')) for e in eligible}) <= 1
     before = sum(e['before_tokens'] for e in measured)
     after = sum(e['after_tokens'] for e in measured)
     complete = len(measured) == len(eligible) and bool(eligible)
+    comparable = complete and tokenizer_consistent
     return dict(event_count=len(events), eligible_event_count=len(eligible), measured_event_count=len(measured),
         missing_or_empty_count=len(eligible)-len(measured), counts_complete=complete,
-        before_tokens=before if complete else None, after_tokens=after if complete else None,
-        known_before_tokens=before, known_after_tokens=after,
-        aggregate_compression_factor=before/after if complete and after > 0 else None,
-        weighted_retained_percent=100*after/before if complete and before > 0 else None,
+        tokenizer_consistent=tokenizer_consistent,
+        before_tokens=before if comparable else None, after_tokens=after if comparable else None,
+        known_before_tokens=before if tokenizer_consistent else None,
+        known_after_tokens=after if tokenizer_consistent else None,
+        aggregate_compression_factor=before/after if comparable and after > 0 else None,
+        weighted_retained_percent=100*after/before if comparable and before > 0 else None,
         mean_retained_percent=(sum(100*e['after_tokens']/e['before_tokens'] for e in measured)/len(measured)
-                               if complete else None))
+                               if comparable else None))
 
 
 def compaction_summary(report):
@@ -65,7 +87,7 @@ def compaction_summary(report):
         else:
             final_events.append(committed[0])
     final = _ratios(final_events)
-    final['cohort_complete'] = one_shot and bool(selected_samples) and not incomplete and final['counts_complete']
+    final['cohort_complete'] = one_shot and bool(selected_samples) and not incomplete and final['counts_complete'] and final['tokenizer_consistent']
     if not final['cohort_complete']:
         final.update(aggregate_compression_factor=None, weighted_retained_percent=None)
     final.update(selected_conversation_count=len(selected_samples), measured_conversation_count=len(final_events),
@@ -73,9 +95,16 @@ def compaction_summary(report):
                  scope='one final committed operation per selected conversation; only complete one-shot cohorts')
     times = [e.get('seconds') for e in history]
     attempts = [a.get('seconds') for e in history for a in e.get('attempts', [])]
+    tokenizers = compaction_tokenizers(report)
+    by_tokenizer = defaultdict(list)
+    for event in current:
+        by_tokenizer[sha256(event.get('tokenizer'))].append(event)
     return dict(version=1, definition='sum(before)/sum(after); weighted retained=100*sum(after)/sum(before)',
-        tokenizer=report.get('tokenizer'), scope='current latest snapshots; event-operation ratios, not semantic retention',
+        tokenizer=tokenizers[0] if len(tokenizers) == 1 else None, tokenizers=tokenizers,
+        scope='current latest snapshots; event-operation ratios, not semantic retention',
         operations=_ratios(current), final_one_shot_cohort=final,
+        by_tokenizer=[dict(tokenizer=events[0].get('tokenizer'), operations=_ratios(events))
+                      for events in by_tokenizer.values()],
         by_conversation=by_sample, by_depth={d: _ratios(es) for d, es in sorted(depths.items())},
         history=dict(unique_event_count=len(history),
             status_counts=dict(Counter(e.get('status', 'unknown') for e in history)),

@@ -36,6 +36,7 @@ def run_fixture(percent):
     job = Benchmark.BenchmarkJob(dataset(), dict(module='compaction', retain_percent=percent,
         question_limit=0, all_conversations=True))
     with patch.object(Benchmark, 'get_benchmark_tokenizer', return_value=FakeTokenizer()), \
+         patch.object(Benchmark, 'get_provider_tokenizer', return_value=FakeTokenizer()), \
          patch.object(Compaction, 'call_api', return_value=('Rome; tea on Sundays.', 0, 7)), \
          patch.object(Benchmark, 'client', FakeOpenAIClient('Rome')), \
          patch.object(Benchmark, 'judge_answer', return_value=(json.loads(judgment(1)), .01, 7)):
@@ -58,6 +59,32 @@ def summary_fixture(events, mode='one_shot'):
 
 
 class RatioTests(unittest.TestCase):
+    def test_tokenizer_comes_from_compaction_evidence_not_old_report_label(self):
+        provider = dict(id='deepseek-flash', revision='provider-v1')
+        report = summary_fixture([event('a', 100, 50, tokenizer=provider)])
+        report['tokenizer'] = dict(id='old-benchmark-tokenizer')
+        before = deepcopy(report)
+        self.assertEqual(compaction_summary(report)['tokenizer'], provider)
+        self.assertEqual(report, before)
+
+    def test_tokenizer_without_events_comes_from_snapshot(self):
+        report = summary_fixture([])
+        provider = dict(id='deepseek-flash', revision='provider-v1')
+        report['memories'] = [dict(module='compaction', sample_id='a',
+            memory=dict(config=dict(tokenizer=provider), compaction_events=[]))]
+        self.assertEqual(compaction_summary(report)['tokenizer'], provider)
+
+    def test_missing_or_mixed_tokenizer_is_not_given_a_single_label(self):
+        report = summary_fixture([event('a', 100, 50)])
+        report['tokenizer'] = dict(id='unverified-top-level-label')
+        self.assertIsNone(compaction_summary(report)['tokenizer'])
+        identities = [dict(id='one'), dict(id='two')]
+        report = summary_fixture([event(str(i), 100, 50, tokenizer=t)
+                                  for i, t in enumerate(identities)])
+        result = compaction_summary(report)
+        self.assertIsNone(result['tokenizer'])
+        self.assertEqual(result['tokenizers'], identities)
+
     def test_ratio_of_sums_differs_from_inverse_mean(self):
         result = compaction_summary(summary_fixture([event('a', 100, 50), event('b', 900, 90)]))
         cohort = result['final_one_shot_cohort']
@@ -66,6 +93,19 @@ class RatioTests(unittest.TestCase):
         self.assertEqual(cohort['weighted_retained_percent'], 14)
         self.assertEqual(cohort['mean_retained_percent'], 30)
         self.assertEqual(result['history']['unique_event_count'], 2)
+
+    def test_mixed_token_units_are_reported_separately_without_aggregate_ratios(self):
+        legacy, provider = dict(id='minilm'), dict(id='deepseek')
+        report = summary_fixture([event('a', 100, 50, tokenizer=legacy),
+                                  event('b', 900, 90, tokenizer=provider)])
+        result = compaction_summary(report)
+        self.assertTrue(result['operations']['counts_complete'])
+        self.assertFalse(result['operations']['tokenizer_consistent'])
+        self.assertIsNone(result['operations']['before_tokens'])
+        self.assertIsNone(result['operations']['aggregate_compression_factor'])
+        self.assertIsNone(result['operations']['weighted_retained_percent'])
+        self.assertFalse(result['final_one_shot_cohort']['cohort_complete'])
+        self.assertEqual([g['operations']['aggregate_compression_factor'] for g in result['by_tokenizer']], [2, 10])
 
     def test_noop_failure_and_repeated_scope(self):
         result = compaction_summary(summary_fixture([event('n', 100, 100, status='noop')]))
@@ -118,6 +158,7 @@ class FidelityTests(FixtureTests):
         data[0]['conversation']['session_1'].insert(0, dict(speaker='A', dia_id='old', text='Earlier source.'))
         job = Benchmark.BenchmarkJob(data, dict(module='compaction', compaction_source_entries=1, retain_percent=100))
         with patch.object(Benchmark, 'get_benchmark_tokenizer', return_value=FakeTokenizer()), \
+             patch.object(Benchmark, 'get_provider_tokenizer', return_value=FakeTokenizer()), \
              patch.object(Benchmark, 'client', FakeOpenAIClient('Rome')), \
              patch.object(Benchmark, 'judge_answer', return_value=(json.loads(judgment(1)), .01, 7)):
             job.run()
