@@ -1,0 +1,8 @@
+{
+  "module": "compaction",
+  "retain_percent": 50,
+  "compaction_mode": "repeated",
+  "compaction_trigger_tokens": 10000,
+  "memory_context_tokens": 10000,
+  "max_output_tokens": 8192
+}

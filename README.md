@@ -25,6 +25,15 @@ introduced by this update.
 
 ## Documentation
 
+LongMemEval is available at `/longmemeval` in the local website and through
+`tools/longmemeval.py` for comparing the existing
+memory modules on timestamped user-assistant histories. It includes isolated
+ingestion, a common reader-budget tokenizer, archived requests and frozen states,
+resume, official prediction export/label import, and paired comparisons. Run
+`python tools/longmemeval.py --help`; preparation makes no provider calls.
+See the [LongMemEval guide](spec/benchmark/longmemeval.md) for execution and scoring.
+This CLI uses its own report schema; the LoCoMo comparison page does not read it.
+
 [Component and feature specifications](spec/README.md) describe current memory,
 benchmark, and frontend behavior. [Development plans and history](plans/README.md)
 record phase status, dates, remaining acceptance work, and future proposals.

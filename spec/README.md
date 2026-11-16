@@ -11,6 +11,7 @@ human calibration and unperformed visual acceptance remain separate.
 
 - [Experiment recording and portable archives](benchmark/experiment_recording.md)
 - [Compaction metrics, fidelity annotations and paired statistics](benchmark/compaction_evaluation.md)
+- [LongMemEval memory-module comparison](benchmark/longmemeval.md)
 
 This directory describes implemented behavior, organized by ownership. Last
 source review: 2026-10-08. Check dates are not implementation/release dates.

@@ -19,8 +19,10 @@ from ExperimentRecording import validate as validate_recording, polling_view, ge
 import ExperimentRecording as Recording
 
 app = Flask(__name__, template_folder='.', static_folder=None)
+from LongMemEvalWeb import web as longmemeval_web
+app.register_blueprint(longmemeval_web)
 # Keep the existing asset URLs without exposing the source/configuration directory.
-PUBLIC_ASSETS = frozenset(('style.css', 'workspace.js', 'workspace-shell.js', 'loading.js', 'compare.js', 'compare.css', 'assets/favicon.png'))
+PUBLIC_ASSETS = frozenset(('style.css', 'workspace.js', 'workspace-shell.js', 'loading.js', 'compare.js', 'compare.css', 'longmemeval.js', 'longmemeval.css', 'assets/favicon.png'))
 
 @app.get('/<path:filename>', endpoint='static')
 def public_asset(filename):

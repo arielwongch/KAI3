@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory() as root:
     Flask.__init__ = init
     def ready(self, *args, **kwargs):
         with self.test_client() as client:
-            for route in ('/', '/chat', '/benchmark', '/compare'):
+            for route in ('/', '/chat', '/benchmark', '/compare', '/longmemeval'):
                 assert client.get(route).status_code == 200, route
         assert not blocked.intersection(sys.modules)
     Flask.run = ready

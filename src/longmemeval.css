@@ -1,0 +1,19 @@
+/* Reuse the LoCoMo benchmark components; only LongMemEval-specific adjustments. */
+.longmem-page #notice[data-error=true]{color:#ffb5b5}
+.longmem-page .dataset-summary{margin-top:16px!important;cursor:default}
+.longmem-page .dataset-summary:hover{border-color:#4a4e48}
+.longmem-page .dataset-summary strong,.longmem-page #runDescription{overflow-wrap:anywhere}
+.longmem-page fieldset.setup-section{margin:0;min-width:0}
+.longmem-page .longmem-wide{grid-column:1/-1}
+.longmem-page .evaluation-settings{flex-wrap:wrap}
+.longmem-page .evaluation-settings>div{flex:1;min-width:220px}
+.longmem-page #runs{flex:1;min-height:0;overflow-y:auto;align-content:start}
+.longmem-page #savedRunStatus{margin:0 8px;color:var(--muted);font-size:12px}
+.longmem-page .saved-run-open strong{overflow-wrap:anywhere}
+.longmem-page .longmem-table{overflow:auto}
+.longmem-page .longmem-note{color:var(--muted);font-size:12px;line-height:1.6}
+.longmem-page .question-item summary{grid-template-columns:minmax(130px,1fr) minmax(0,1fr) auto}
+.longmem-page .setup-actions p{max-width:440px}
+.longmem-page :is(input,button,a,select,summary):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.longmem-page .architecture-option:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:650px){.longmem-page .question-item summary{grid-template-columns:1fr auto}.longmem-page .question-item summary small{grid-column:1/-1}}
