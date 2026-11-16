@@ -18,7 +18,7 @@ class Element {
 }
 const elements = new Map();
 const get = id => { if (!elements.has(id)) elements.set(id, new Element('div')); return elements.get(id); };
-for (const [id, value] of Object.entries({module:'compaction', scope:'all', mode:'repeated', retain:'50', trigger:'10000', budget:'10000', outputTokens:'8192', contextLimit:'1000000', repeat:'1', evaluate:'yes', window:'100'})) get(id).value = value;
+for (const [id, value] of Object.entries({module:'compaction', scope:'baseline100', mode:'repeated', retain:'50', trigger:'10000', budget:'10000', outputTokens:'8192', contextLimit:'1000000', repeat:'1', evaluate:'yes', window:'100'})) get(id).value = value;
 const requests = [], storage = new Map();
 const radios = ['compaction','sliding_window','full_context','question_only'].map(value => Object.assign(new Element('input'), {value, checked:value === 'compaction'}));
 let runs = [], rejectStart = false, rejectDelete = false, scheduled;
@@ -64,7 +64,7 @@ const submit = () => get('runForm').onsubmit({preventDefault(){}});
   assert.equal(requests.some(r => r.method === 'POST'), false, 'Opening the page never starts paid execution');
   await submit();
   const payload = JSON.parse(requests.find(r => r.method === 'POST').body);
-  assert.equal(payload.scope, 'all');
+  assert.equal(payload.scope, 'baseline100');
   assert.equal(payload.evaluate, true);
   assert.deepEqual(payload.condition, {module:'compaction',memory_context_tokens:10000,max_output_tokens:8192,context_limit:1000000,retain_percent:50,compaction_mode:'repeated',compaction_trigger_tokens:10000});
   assert.equal(get('start').disabled, true, 'No concurrent run from the form');

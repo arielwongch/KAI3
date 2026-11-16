@@ -1,6 +1,6 @@
 import time
 from RequestPolicy import completion
-from Diagnostics import collector, memory_request_options, memory_response
+from Diagnostics import collector, memory_request_options, memory_response, memory_reasoning_effort
 from ProviderClient import client
 
 
@@ -17,7 +17,7 @@ def call_api(system_prompt: str, user_input: str):
         model="deepseek-flash",
         messages=messages,
         stream=False,
-        reasoning_effort="high",
+        reasoning_effort=memory_reasoning_effort.get(),
         extra_body={"thinking": {"type": "enabled"}},
         **memory_request_options.get()
     )

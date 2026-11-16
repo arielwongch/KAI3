@@ -20,6 +20,19 @@ DEFAULT_REVISION = '98d7416c24c778c2fee6e6f3006e7a073259d48f'
 ACTIVE = {'starting', 'preparing', 'prepared', 'running', 'cancelling'}
 
 
+def baseline_selection():
+    from LongMemEval import sha
+    folder = Path(__file__).resolve().parents[1] / 'data' / 'longmemeval'
+    manifest = json.loads((folder / 'baseline100-manifest.json').read_text(encoding='utf-8'))
+    ids = json.loads((folder / 'baseline100-ids.json').read_text(encoding='utf-8'))
+    if (not isinstance(ids, list) or len(ids) != 100
+            or any(not isinstance(i, str) or not i for i in ids)
+            or len(set(ids)) != 100 or ids != manifest.get('selected_ids')
+            or sha(ids) != manifest.get('selected_ids_sha256')):
+        raise ValueError('The fixed baseline selection is invalid.')
+    return manifest
+
+
 def roots():
     project = Path(__file__).resolve().parents[1]
     return (Path(current_app.config.get('LONGMEMEVAL_DATA', project / 'data' / 'longmemeval')),
@@ -155,9 +168,15 @@ def create():
     if not isinstance(revision, str) or not revision.strip():
         raise ValueError('Enter the dataset revision.')
     scope = payload.get('scope', 'all')
-    if scope not in ('smoke', 'all', 'custom'):
+    if scope not in ('smoke', 'all', 'custom', 'baseline100'):
         raise ValueError('Choose a valid question selection.')
     ids = payload.get('question_ids')
+    baseline = None
+    if scope == 'baseline100':
+        baseline = baseline_selection()
+        if variant != baseline['variant'] or revision.strip() != baseline['dataset_revision']:
+            raise ValueError('The fixed baseline requires the pinned S dataset revision.')
+        ids = baseline['selected_ids']
     if scope == 'custom' and (not isinstance(ids, list) or not ids or
             any(not isinstance(i, str) or not i.strip() for i in ids) or len(set(ids)) != len(ids)):
         raise ValueError('Custom selection requires unique question IDs.')
@@ -174,8 +193,10 @@ def create():
     condition = dict(normalized)
     condition['module'] = condition.pop('modules')[0]
     config = dict(variant=variant, dataset_revision=revision.strip(), scope=scope,
-                  question_ids=ids if scope == 'custom' else None, repeat=repeat,
+                  question_ids=ids if scope in ('custom', 'baseline100') else None, repeat=repeat,
                   evaluate=evaluate, condition=condition)
+    if baseline is not None:
+        config['selection_source_sha256'] = baseline['source_file_sha256']
     root.mkdir(parents=True, exist_ok=True)
     with_lease = Lease(root / 'web-launch.lease')
     try:

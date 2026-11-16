@@ -119,7 +119,7 @@ def judge_answer(case, prediction, diagnostics):
     from RequestPolicy import completion
     response = completion(client, diagnostics, phase='judge', model='deepseek-flash',
         messages=[dict(role='user', content=judge_prompt(case, prediction))],
-        temperature=0, max_tokens=32, stream=False,
+        temperature=0, max_tokens=32, stream=False, reasoning_effort='low',
         extra_body={'thinking': {'type': 'disabled'}})
     choice = response.choices[0]
     text = (choice.message.content or '').strip().lower()
@@ -186,7 +186,7 @@ def direct_answer(module, question, diagnostics, *, conversation_text=None,
         raise ContextLimitExceeded('Full request exceeds context guard; no truncation applied.')
     response = completion(client, diagnostics, phase='answer', model='deepseek-flash',
         messages=messages, max_tokens=max_output_tokens, stream=False,
-        reasoning_effort='high', extra_body={'thinking': {'type': 'enabled'}})
+        reasoning_effort='low', extra_body={'thinking': {'type': 'enabled'}})
     choice = response.choices[0]
     diagnostics['finish_reason'] = choice.finish_reason
     if choice.finish_reason != 'stop' or not (choice.message.content or '').strip():
@@ -434,11 +434,12 @@ class LongMemEvalRun:
             question_visible_during_ingestion=False, qa_writeback=False,
             retrieval_query_policy='question text only; question date supplied separately to reader',
             answer_prompt_sha256=sha(ANSWER_SYSTEM), memory_assertions_sha256=sha(MEMORY_ASSERTIONS),
-            reader_model='deepseek-flash', reader_settings=dict(thinking='enabled', reasoning_effort='high',
+            reader_model='deepseek-flash', reader_settings=dict(thinking='enabled', reasoning_effort='low',
                 max_tokens=self.options['max_output_tokens'], max_transport_attempts=5),
             memory_settings_policy='effective final module inspection and per-request settings are authoritative',
+            memory_reasoning_effort='low',
             judge_version=JUDGE_VERSION, judge_model='deepseek-flash',
-            judge_settings=dict(thinking='disabled', temperature=0, max_tokens=32, max_transport_attempts=5),
+            judge_settings=dict(thinking='disabled', reasoning_effort='low', temperature=0, max_tokens=32, max_transport_attempts=5),
             judge_compatibility='adapted rubrics; export predictions for official evaluation',
             full_context_policy='unpacked baseline; subject to full-request limit',
             budget_policy='same pinned provider tokenizer for every module; internal limits recorded',
@@ -477,7 +478,7 @@ class LongMemEvalRun:
         import ExperimentRecording as R
         from Benchmark import storage_metrics, ContextLimitExceeded
         from Compaction import get_provider_tokenizer
-        from Diagnostics import collector
+        from Diagnostics import collector, memory_reasoning_effort
         from RequestPolicy import fatal_provider_error, cancel_event, RequestCancelled
         from MemoryConfig import PERIODIC_MODULES
         def check_cancel():
@@ -497,6 +498,7 @@ class LongMemEvalRun:
         archive_token = R.active_archive.set(self.report['recording'])
         checkpoint_token = R.checkpoint.set(self.persist)
         mode = self.options['modules'][0]
+        reasoning_token = memory_reasoning_effort.set('low')
         try:
             self.persist()
             for source, result in zip(self.selected, self.report['cases']):
@@ -602,6 +604,7 @@ class LongMemEvalRun:
             try:
                 self.persist()
             finally:
+                memory_reasoning_effort.reset(reasoning_token)
                 R.checkpoint.reset(checkpoint_token)
                 R.active_archive.reset(archive_token)
         return self.report

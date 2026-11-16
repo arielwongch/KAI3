@@ -53,6 +53,8 @@ def run_worker(root, data_root, run_id):
         previous = read_json(report_path) if report_path.exists() else None
         with dataset_path.open('rb') as source:
             digest = hashlib.file_digest(source, 'sha256').hexdigest()
+        if config.get('selection_source_sha256') not in (None, digest):
+            raise ValueError('Dataset file does not match the frozen baseline selection.')
         run = LongMemEvalRun(data, config['condition'], variant=config['variant'],
             dataset_revision=config['dataset_revision'], source_file_sha256=digest,
             repeat=config['repeat'], question_ids=ids, report=previous)

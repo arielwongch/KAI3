@@ -208,6 +208,8 @@ class LongMemEvalTests(unittest.TestCase):
         with patch('ProviderClient.client', fake):
             report = run.run(evaluate=False)
         request = fake.calls[0]
+        self.assertEqual(request['reasoning_effort'], 'low')
+        self.assertEqual(report['manifest']['reader_settings']['reasoning_effort'], 'low')
         text = str(request['messages'])
         self.assertIn('Question date: 2025-02-01', text)
         self.assertIn('assistant:', text)
@@ -215,6 +217,47 @@ class LongMemEvalTests(unittest.TestCase):
         self.assertIn('Apply corrections', request['messages'][0]['content'])
         validate_report(report)
         self.assertEqual(report['summary']['provider_usage']['answer']['request_count'], 1)
+
+    def test_all_deepseek_phases_use_low_and_memory_default_is_restored(self):
+        from Diagnostics import memory_reasoning_effort
+        from test_memory_integration import FakeOpenAIClient
+        fake = FakeOpenAIClient(['short', 'Hong Kong', 'yes'])
+        create = fake.chat.completions.create
+        def complete(**kwargs):
+            response = create(**kwargs)
+            response.choices[0].finish_reason = 'stop'
+            return response
+        fake.chat.completions.create = complete
+        outer = memory_reasoning_effort.set('high')
+        try:
+            run = self.make(options=dict(module='compaction', retain_percent=50))
+            with patch('API.client', fake), patch('ProviderClient.client', fake):
+                report = run.run()
+            self.assertEqual(report['cases'][0]['status'], 'judged')
+            self.assertEqual(len(fake.calls), 3)
+            self.assertEqual([c['reasoning_effort'] for c in fake.calls], ['low'] * 3)
+            self.assertEqual(fake.calls[-1]['extra_body']['thinking']['type'], 'disabled')
+            self.assertEqual(report['manifest']['memory_reasoning_effort'], 'low')
+            self.assertEqual(report['manifest']['judge_settings']['reasoning_effort'], 'low')
+            build = report['cases'][0]['builds'][0]
+            self.assertEqual(build['final_memory']['config']['model_settings']['reasoning_effort'], 'low')
+            records = build['provider_requests'] + report['cases'][0]['diagnostics']['provider_requests']
+            self.assertEqual({r['phase'] for r in records}, {'memory', 'answer', 'judge'})
+            self.assertTrue(all(r['settings']['reasoning_effort'] == 'low' for r in records))
+            self.assertEqual(memory_reasoning_effort.get(), 'high')
+            with patch('API.client', fake):
+                from API import call_api
+                fake.response_text = 'outside run'
+                call_api('system', 'input')
+            self.assertEqual(fake.calls[-1]['reasoning_effort'], 'high')
+            # Persistence failure must also unwind the run-scoped override.
+            failed = self.make()
+            failed.save = lambda report: (_ for _ in ()).throw(OSError('disk failure'))
+            with self.assertRaises(Exception):
+                failed.run()
+            self.assertEqual(memory_reasoning_effort.get(), 'high')
+        finally:
+            memory_reasoning_effort.reset(outer)
 
     def test_prediction_tampering_rejected_even_when_archive_objects_are_valid(self):
         run = self.make()

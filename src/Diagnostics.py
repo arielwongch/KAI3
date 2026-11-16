@@ -8,6 +8,8 @@ retrieval_collector = ContextVar('retrieval_metrics', default=None)
 retrieval_component = ContextVar('retrieval_component', default=None)
 memory_request_options = ContextVar('memory_request_options', default={})
 memory_response = ContextVar('memory_response', default=None)
+# Scoped by LongMemEval; other callers retain the shared memory API default.
+memory_reasoning_effort = ContextVar('memory_reasoning_effort', default='high')
 
 
 def record_retrieval(stage, entries, **details):

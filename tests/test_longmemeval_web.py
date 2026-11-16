@@ -58,6 +58,32 @@ class LongMemEvalWebTests(unittest.TestCase):
         values = self.client.get('/api/longmemeval/datasets').json['datasets']
         self.assertEqual([v['available'] for v in values], [True, False, False])
 
+    def test_fixed_baseline_freezes_ids_and_rejects_changed_dataset(self):
+        from LongMemEvalWeb import baseline_selection
+        baseline = baseline_selection()
+        self.assertEqual(len(baseline['selected_ids']), 100)
+        self.assertEqual(len(set(baseline['selected_ids'])), 100)
+        self.assertEqual(baseline['abstention_count'], 12)
+        self.assertEqual(len(baseline['by_question_type']), 6)
+        fixture = dict(baseline, selected_ids=['q1'], dataset_revision='fixture',
+                       source_file_sha256='different-source-file')
+        with patch('LongMemEvalWeb.baseline_selection', return_value=fixture):
+            run_id = self.create(scope='baseline100', question_ids=['ignored'])
+        config = read_json(path_for(self.store, run_id, '.web.json'))
+        self.assertEqual(config['question_ids'], ['q1'])
+        self.assertEqual(config['selection_source_sha256'], 'different-source-file')
+        with patch('Compaction.get_provider_tokenizer') as tokenizer:
+            run_worker(self.store, self.data_root, run_id)
+        tokenizer.assert_not_called()
+        value = state(self.store, run_id)
+        self.assertEqual(value['status'], 'failed')
+        self.assertIn('frozen baseline', value['error'])
+        with patch('LongMemEvalWeb.launch') as launch:
+            response = self.client.post('/api/longmemeval/runs', json=dict(
+                variant='s_cleaned', dataset_revision='wrong-revision', scope='baseline100'))
+        self.assertEqual(response.status_code, 400)
+        launch.assert_not_called()
+
     def test_rejects_invalid_configuration_before_spawning(self):
         for payload in ({'variant':'../private'}, {'variant':[]}, {'dataset_revision':''},
                         {'dataset_revision':'v1','condition':{'module':[]}},

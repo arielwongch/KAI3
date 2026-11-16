@@ -33,7 +33,8 @@ LoCoMo comparison page.
 
 The page detects S, M and Oracle files in `data/longmemeval`. Select a dataset,
 question scope, memory architecture and scoring mode, then choose **Run benchmark**.
-The default selection includes all questions. The optional smoke selection
+The browser defaults to the fixed 100-question S development baseline. The CLI
+still selects all questions unless `--question-ids` is supplied. The optional smoke selection
 freezes the first question of each available task type. The page exposes compaction, sliding window, full context and question only;
 the CLI supports the remaining architectures. Starting or resuming makes paid
 provider calls using the same `src/.env` credentials as chat.
@@ -274,3 +275,44 @@ repeat aggregation and semantic fidelity integration remain future work.
 
 These Python source changes alter execution identity. Existing reports remain
 readable/exportable; strict resume and cross-source comparison checks still apply.
+
+## Reader reasoning effort
+
+LongMemEval reader requests use `reasoning_effort=low` with thinking enabled.
+The saved manifest records the same setting. All LongMemEval DeepSeek requests explicitly use low reasoning effort, including
+memory formation, compaction and judging. Memory/reader thinking stays enabled;
+the adapted judge keeps thinking disabled. Its effort setting is supplied for
+consistent request provenance and has no active reasoning while thinking is off.
+The memory override is scoped to the run and reset on success, failure or
+cancellation; chat and LoCoMo retain their existing defaults.
+Runs prepared under the earlier high-effort reader cannot resume under this
+configuration because reader settings and execution identities must match.
+
+## Fixed 100-question development baseline
+
+Use `data/longmemeval/baseline100-ids.json` for every baseline condition. Its
+companion `baseline100-manifest.json` freezes the dataset hashes, revision,
+selection rules and IDs. There are 17 questions each for user, assistant,
+multi-session and temporal reasoning, and 16 each for preference and knowledge
+update. Twelve questions are abstentions, three from each type that contains
+abstention cases in this dataset. Selection spans history-character-length ranks
+within each type/abstention group, without using answers or model outcomes.
+Character length is a selection proxy, not a token count. This balanced subset is
+a development cohort; its aggregate score does not estimate the original
+500-question distribution. Keep a separate final evaluation cohort.
+
+The browser's **Fixed baseline** option uses the pinned S revision, saves the
+actual selected IDs, and verifies the dataset-file hash before execution. Existing
+saved runs keep their original selections. No run is started by selecting it.
+
+For CLI preparation, add this argument to the documented `run` command:
+
+```powershell
+--question-ids data/longmemeval/baseline100-ids.json
+```
+
+To reproduce the files into a new directory without provider/tokenizer calls:
+
+```powershell
+python tools/prepare_longmemeval_baseline.py --dataset data/longmemeval/longmemeval_s_cleaned.json --dataset-revision 98d7416c24c778c2fee6e6f3006e7a073259d48f --output-dir instance/baseline100-reproduced
+```

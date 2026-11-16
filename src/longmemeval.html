@@ -37,8 +37,8 @@
             </div>
           </section>
           <section class="setup-section">
-            <div class="section-title"><div><h3>Question range</h3><p>Select a smoke test, all questions, or a fixed set of question IDs. Each question builds fresh memory from its history.</p></div></div>
-            <div class="filter-grid"><label>Questions<select id="scope"><option value="all" selected>All questions</option><option value="smoke">Smoke test &middot; one per task type</option><option value="custom">Choose question IDs</option></select><small>The smoke test covers all six task types in the official dataset.</small></label><label id="customField" hidden>Question IDs<textarea id="questionIds" rows="3" placeholder="e47becba, 7161e7e2"></textarea><small>Separate IDs with commas or new lines.</small></label></div>
+            <div class="section-title"><div><h3>Question range</h3><p>Select the fixed 100-question baseline, a smoke test, all questions, or custom IDs. Each question builds fresh memory from its history.</p></div></div>
+            <div class="filter-grid"><label>Questions<select id="scope"><option value="baseline100" selected>Fixed baseline &middot; 100 varied questions (S)</option><option value="all">All questions</option><option value="smoke">Smoke test &middot; one per task type</option><option value="custom">Choose question IDs</option></select><small>The fixed S baseline covers all six task types and includes 12 abstention questions.</small></label><label id="customField" hidden>Question IDs<textarea id="questionIds" rows="3" placeholder="e47becba, 7161e7e2"></textarea><small>Separate IDs with commas or new lines.</small></label></div>
           </section>
           <section class="setup-section" id="memorySettings">
             <div class="section-title"><div><h3>Memory settings</h3><p>Record count and token allowance are independent limits.</p></div></div>

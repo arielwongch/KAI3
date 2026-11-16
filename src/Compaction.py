@@ -10,7 +10,7 @@ import time
 from uuid import uuid4
 
 from API import call_api
-from Diagnostics import collector, memory_request_options, memory_response, record_memory_call
+from Diagnostics import collector, memory_request_options, memory_response, record_memory_call, memory_reasoning_effort
 from MemoryEntry import MemoryEntry
 from MemoryModule import MemoryModule
 from RequestPolicy import cancel_event, RequestCancelled, CheckpointError
@@ -463,7 +463,7 @@ class Compaction(MemoryModule):
         with self._lock:
             return dict(config=dict(architecture='compaction', **self.options,
                 memory_context_tokens=self.memory_context_tokens, policy=POLICY, renderer=RENDERER,
-                model='deepseek-flash', model_settings=dict(thinking='enabled', reasoning_effort='high', max_tokens=16384),
+                model='deepseek-flash', model_settings=dict(thinking='enabled', reasoning_effort=memory_reasoning_effort.get(), max_tokens=16384),
                 tokenizer=deepcopy(self.tokenizer.identity), prompt_sha256=digest(COMPACTION_PROMPT),
                 depth=self.depth, ingested_entries=self.ingested_entries,
                 peak_active_tokens=self.peak_active_tokens,
