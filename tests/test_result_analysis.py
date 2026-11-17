@@ -92,6 +92,35 @@ class AnalysisTests(unittest.TestCase):
             self.assertEqual(asset.status_code, 200)
             asset.close()
 
+    def test_saved_run_copy_bypasses_upload_limit(self):
+        import app
+        from types import SimpleNamespace
+        report = self.fixture()
+        report['recorded_text'] = 'x' * 4096
+        job = SimpleNamespace(snapshot=lambda: report)
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(app, 'RESULT_LIBRARY', Path(directory)), \
+                patch.object(app, 'jobs', {'saved-run': job}), \
+                patch.object(app, 'refresh_jobs'), \
+                patch.dict(app.app.config, {'MAX_CONTENT_LENGTH': 1024}):
+            client = app.app.test_client()
+            payload = dict(run_id='saved-run', name='compaction.json')
+            copied = client.post('/api/results/import', json=payload)
+            self.assertEqual(copied.status_code, 201)
+            self.assertNotIn('report', copied.json, 'Do not return the large archive to the browser')
+            saved = json.loads((Path(directory)/copied.json['path']).read_text(encoding='utf-8'))
+            self.assertEqual(saved['recorded_text'], report['recorded_text'])
+            self.assertTrue(saved['comparison']['rows'])
+            self.assertEqual(client.post('/api/results/import', json=payload).status_code, 409)
+            duplicate = client.post('/api/results/import', json={**payload, 'action': 'duplicate'})
+            self.assertEqual(duplicate.status_code, 201)
+            self.assertNotEqual(duplicate.json['path'], copied.json['path'])
+            replaced = client.post('/api/results/import', json={**payload, 'action': 'replace', 'replace_path': copied.json['path']})
+            self.assertEqual(replaced.status_code, 200)
+            self.assertTrue(replaced.json['replaced'])
+            self.assertEqual(client.post('/api/results/import', json={**payload, 'name': '../escape.json'}).status_code, 400)
+            self.assertEqual(client.post('/api/results/import', json={'name': 'x.json'}).status_code, 400)
+
     def test_original_names_individual_downloads_and_deletion(self):
         import app
         with tempfile.TemporaryDirectory() as directory, patch.object(app, 'RESULT_LIBRARY', Path(directory)):

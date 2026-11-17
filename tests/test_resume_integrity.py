@@ -1,7 +1,9 @@
 """Offline restart-to-completion checks for paid answers and frozen compaction."""
 from copy import deepcopy
+import hashlib
 import json
 import os
+from pathlib import Path
 import sys
 import tempfile
 import unittest
@@ -14,7 +16,7 @@ import Benchmark
 import BenchmarkWorker
 import Compaction
 import ExperimentRecording as recording
-from AuditProvenance import digest
+from AuditProvenance import code_identity, digest
 from BenchmarkStore import Lease, atomic_json, path_for, read_json
 from benchmark_helpers import FakeTokenizer
 from test_benchmark_recovery import ProviderError
@@ -97,6 +99,10 @@ class ResumeIntegrityTests(unittest.TestCase):
                  patch.object(app, 'RUN_STORE', directory), patch.object(app, 'jobs', {}), \
                  patch.object(app, '_history_index', None):
                 previous = self.failed_run(background)
+                # This run predates the unrelated LongMemEval runner.
+                for source in ('src/LongMemEval.py', 'tools/longmemeval.py'):
+                    previous['code_identity']['source_files'].pop(source, None)
+                previous['code_identity']['source_sha256'] = digest(previous['code_identity']['source_files'])
                 run_id = previous['run_id']
                 atomic_json(path_for(directory, run_id), previous)
                 atomic_json(path_for(directory, run_id, '.input.json'), dict(dataset=dataset(), snapshot=previous))
@@ -290,6 +296,107 @@ class ResumeIntegrityTests(unittest.TestCase):
                 else:
                     with self.assertRaisesRegex(ValueError, 'code_identity'):
                         Benchmark.BenchmarkJob.resume(dataset(), previous)
+
+    def test_unrelated_sources_are_excluded_only_for_locomo(self):
+        current = dict(protocol_version=Benchmark.PROTOCOL_VERSION, code_identity=code_identity())
+        for protocol in (Benchmark.PROTOCOL_VERSION, 'longmemeval-kai3-v1', None):
+            for source in ('src/LongMemEval.py', 'tools/longmemeval.py',
+                           'src/UnknownRunner.py', 'tools/new_analysis.py',
+                           'src/CampaignAnalysis.py', 'requirements-test.txt'):
+                for change in ('added', 'edited', 'removed'):
+                    previous, target = deepcopy(current), deepcopy(current)
+                    previous['protocol_version'] = target['protocol_version'] = protocol
+                    old_files = previous['code_identity']['source_files']
+                    new_files = target['code_identity']['source_files']
+                    old_files[source], new_files[source] = 'older-version', 'newer-version'
+                    if change == 'added':
+                        del old_files[source]
+                    elif change == 'removed':
+                        del new_files[source]
+                    for report in (previous, target):
+                        report['code_identity']['source_sha256'] = digest(report['code_identity']['source_files'])
+                    before = deepcopy(previous)
+                    with self.subTest(protocol=protocol, source=source, change=change):
+                        if protocol == Benchmark.PROTOCOL_VERSION:
+                            recording.check_compatibility(previous, target)
+                        else:
+                            with self.assertRaises(ValueError) as raised:
+                                recording.check_compatibility(previous, target)
+                            self.assertIn(source, str(raised.exception))
+                        self.assertEqual(previous, before)
+
+    def test_source_mismatch_names_files_and_keeps_shared_code_strict(self):
+        current = dict(protocol_version=Benchmark.PROTOCOL_VERSION, code_identity=code_identity())
+        for source in ('src/Compaction.py', 'src/Benchmark.py', 'src/API.py',
+                       'src/MemoryFactory.py', 'src/RequestPolicy.py', 'src/ProviderClient.py',
+                       'src/ResultAnalysis.py', 'src/AuditProvenance.py', 'requirements.txt'):
+            previous = deepcopy(current)
+            previous['code_identity']['source_files'][source] = 'changed-source'
+            previous['code_identity']['source_sha256'] = digest(previous['code_identity']['source_files'])
+            with self.subTest(source=source), self.assertRaises(ValueError) as raised:
+                recording.check_compatibility(previous, current)
+            self.assertIn('matching code_identity', str(raised.exception))
+            self.assertIn(source, str(raised.exception))
+
+    def test_line_endings_do_not_change_execution_but_provenance_is_preserved(self):
+        current = dict(protocol_version=Benchmark.PROTOCOL_VERSION, code_identity=code_identity())
+        previous = deepcopy(current)
+        for source in ('src/Benchmark.py', 'src/Compaction.py', 'src/API.py',
+                       'src/MemoryFactory.py', 'src/ProviderClient.py', 'requirements.txt'):
+            normalized = Path(source).read_bytes().replace(b'\r\n', b'\n')
+            previous['code_identity']['source_files'][source] = hashlib.sha256(normalized).hexdigest()
+            current['code_identity']['source_files'][source] = hashlib.sha256(normalized.replace(b'\n', b'\r\n')).hexdigest()
+        for report in (previous, current):
+            report['code_identity']['source_sha256'] = digest(report['code_identity']['source_files'])
+        before = deepcopy(previous), deepcopy(current)
+        recording.check_compatibility(previous, current)
+        self.assertEqual((previous, current), before)
+
+    def test_scoped_comparison_rejects_missing_dependencies_and_corrupt_inventory(self):
+        current = dict(protocol_version=Benchmark.PROTOCOL_VERSION, code_identity=code_identity())
+        for side in ('previous', 'current', 'both'):
+            previous, target = deepcopy(current), deepcopy(current)
+            for name, report in (('previous', previous), ('current', target)):
+                if side in (name, 'both'):
+                    del report['code_identity']['source_files']['src/API.py']
+                    report['code_identity']['source_sha256'] = digest(report['code_identity']['source_files'])
+            with self.subTest(side=side), self.assertRaisesRegex(ValueError, 'src/API.py'):
+                recording.check_compatibility(previous, target)
+        previous = deepcopy(current)
+        previous['code_identity']['source_files']['tools/unrelated.py'] = 'unverified'
+        with self.assertRaisesRegex(ValueError, 'valid code_identity'):
+            recording.check_compatibility(previous, current)
+
+    def test_scope_follows_new_transitive_lazy_imports_and_runtime_requirements(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'src').mkdir()
+            files = {
+                'src/Benchmark.py': 'def run():\n    from NewHelper import run\n',
+                'src/NewHelper.py': 'import API\n',
+                'src/API.py': 'from NewHelper import run\n',  # Cycle is safe.
+                'src/Unrelated.py': 'raise AssertionError("never execute imports")\n',
+                'requirements.txt': '-r requirements-runtime.txt\n',
+                'requirements-runtime.txt': 'openai\n',
+                'requirements-test.txt': 'pytest\n',
+            }
+            for name, source in files.items():
+                (root / name).write_text(source, encoding='utf-8')
+            expected = set(files) - {'src/Unrelated.py', 'requirements-test.txt'}
+            self.assertEqual(set(recording._locomo_execution_sources(set(files), root)), expected)
+            (root / 'src/API.py').unlink()
+            with self.assertRaisesRegex(ValueError, 'src/API.py'):
+                recording._locomo_execution_sources(set(files), root)
+
+    def test_dynamic_imports_fall_back_to_full_inventory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'src').mkdir()
+            files = {'src/Benchmark.py': '__import__(selected_module)\n',
+                     'src/Plugin.py': '', 'requirements.txt': ''}
+            for name, source in files.items():
+                (root / name).write_text(source, encoding='utf-8')
+            self.assertEqual(set(recording._locomo_execution_sources(set(files), root)), set(files))
 
     def test_old_retry_policies_cannot_resume_under_new_priority_policy(self):
         original = self.failed_run()

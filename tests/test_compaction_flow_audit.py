@@ -14,22 +14,23 @@ from benchmark_helpers import FakeTokenizer
 
 class CompactionFlowAuditTests(unittest.TestCase):
     def test_retry_sequences_preserve_transaction_invariants_in_all_write_paths(self):
-        # Cover every rejection sequence up to the five-request ceiling. A
+        # Cover every rejection sequence up to the three-request ceiling. A
         # success after each prefix tests both recovery and premature stopping.
         checked = 0
-        for size in range(6):
+        for size in range(4):
             for prefix in product(('oversize', 'length', 'empty'), repeat=size):
                 outcomes = prefix + ('success',)
-                expected_calls = non_budget = 0
+                expected_calls = non_budget = oversized = 0
                 accepted = False
                 for outcome in outcomes:
-                    if expected_calls == 5 or non_budget == 3:
+                    if expected_calls == 3 or non_budget == 3 or oversized == 2:
                         break
                     expected_calls += 1
                     if outcome == 'success':
                         accepted = True
                         break
                     non_budget += outcome != 'oversize'
+                    oversized += outcome == 'oversize'
                 for mode in ('manual', 'threshold', 'oversized_append'):
                     with self.subTest(prefix=prefix, mode=mode):
                         iterator = iter(outcomes)
@@ -75,7 +76,7 @@ class CompactionFlowAuditTests(unittest.TestCase):
                             self.assertEqual(module.inspect()['entries'], before['entries'])
                             self.assertEqual(module.inspect()['config'], before['config'])
                         checked += 1
-        self.assertEqual(checked, 1092)
+        self.assertEqual(checked, 120)
 
     def test_failed_legacy_restore_does_not_change_tokenizer_or_active_state(self):
         provider, legacy = FakeTokenizer(), FakeTokenizer()

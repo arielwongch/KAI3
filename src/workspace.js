@@ -180,7 +180,14 @@ function requestIndicators(url) {
 }
 async function jsonRequest(url, options, indicators=requestIndicators(url)) {
     return KAI3Loading.during(indicators,async()=>{
-        const response = await fetch(url, options); const data = await response.json();
+        const response = await fetch(url, options); let data;
+        try { data = await response.json(); }
+        catch (_) {
+            const error = new Error(response.status === 413
+                ? 'This report exceeds the server upload limit. Export the saved run directly to Compare Runs.'
+                : `The server returned an empty or invalid JSON response (HTTP ${response.status}). Retry the request and check the server log if it continues.`);
+            error.status = response.status; throw error;
+        }
         if (!response.ok) { const error = new Error(data.error || 'Request failed'); error.status = response.status; error.code = data.code; error.details = data; throw error; }
         return data;
     });
@@ -447,14 +454,20 @@ async function saveBenchmarkToCompare(action='ask'){
     const controls=['compareExportName','compareExportSubmit','compareExportCancel','compareExportSkip','compareExportDuplicate','compareExportReplace','compareExportTarget'];
     controls.forEach(id=>$(id).disabled=true);$('compareExportStatus').textContent='Saving comparison result…';
     try{
-        // Fetch the full saved snapshot once; retries keep that same export.
-        if(!compareExportSource.report){
-            if(!compareExportSource.runId)throw new Error('Open a saved benchmark report before exporting.');
-            compareExportSource.report=await jsonRequest(`/api/benchmarks/${encodeURIComponent(compareExportSource.runId)}/export`);
+        let options;
+        if(compareExportSource.runId){
+            // Copy saved recordings on the server; do not download and re-upload them.
+            options={method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+                run_id:compareExportSource.runId,name:$('compareExportName').value,action,
+                replace_path:action==='replace'?$('compareExportTarget').value:undefined
+            })};
+        }else{
+            if(!compareExportSource.report)throw new Error('Open a saved benchmark report before exporting.');
+            const form=new FormData();form.append('file',new Blob([JSON.stringify(compareExportSource.report)],{type:'application/json'}),$('compareExportName').value);form.append('action',action);
+            if(action==='replace')form.append('replace_path',$('compareExportTarget').value);
+            options={method:'POST',body:form};
         }
-        const form=new FormData();form.append('file',new Blob([JSON.stringify(compareExportSource.report)],{type:'application/json'}),$('compareExportName').value);form.append('action',action);
-        if(action==='replace')form.append('replace_path',$('compareExportTarget').value);
-        const result=await jsonRequest('/api/results/import',{method:'POST',body:form});
+        const result=await jsonRequest('/api/results/import',options);
         $('compareExportFields').hidden=true;$('compareExportConflict').hidden=true;$('compareExportSubmit').hidden=true;$('compareExportOpen').hidden=false;$('compareExportCancel').textContent='Done';
         $('compareExportStatus').textContent=`Saved ${result.path.split('/').pop()} to Compare Runs with computed metrics.`;
         await loadResultLibrary();

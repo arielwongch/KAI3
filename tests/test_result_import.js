@@ -285,17 +285,22 @@ assert.doesNotMatch(text(nodes.benchmarkResults),/Filename window 100 differs/,'
   assert.equal(nodes.compareExportDialog.open,true);assert.equal(nodes.compareExportName.disabled,false);close();
   run("importedBenchmark=false;runId='saved-run';benchmark={status:'completed',config:{modules:['vector_store']},cases:[]};$('exportToCompare').onclick();runId='another-run'");
   assert.match(nodes.compareExportName.value,/vector store.*saved-ru.*\.json/i);
-  const fresh={...fixture,run_id:'saved-run',status:'fresh-snapshot'};
-  responses.push({status:200,data:fresh},conflict);await save();
+  responses.push(conflict);await save();
   responses.push({status:201,data:{path:'old (1).json'}});await run("$('compareExportDuplicate').onclick()");
-  assert.equal(exports.filter(r=>r.url==='/api/benchmarks/saved-run/export').length,1,'Fresh snapshot is read once and retained for duplicate retries');
-  assert.equal(exports.some(r=>r.url==='/api/benchmarks/another-run/export'),false);
+  assert.equal(exports.some(r=>r.url.includes('/api/benchmarks/')),false,'Saved exports must not download the full archive');
   last=exports.filter(r=>r.url==='/api/results/import').at(-1);
-  assert.equal(JSON.parse(last.body.get('file').parts.join('')).status,'fresh-snapshot');close();
+  assert.equal(JSON.parse(last.body).run_id,'saved-run','Export retains the selected run when navigation changes');
+  assert.equal(JSON.parse(last.body).action,'duplicate');close();
   run("$('exportToCompare').onclick()");responses.push({status:404,data:{error:'Benchmark run is unavailable.'}});
-  const beforeMissing=exports.filter(r=>r.url==='/api/results/import').length;await save();
-  assert.equal(exports.filter(r=>r.url==='/api/results/import').length,beforeMissing);
-  assert.match(nodes.compareExportStatus.textContent,/unavailable/);close();
+  await save();assert.match(nodes.compareExportStatus.textContent,/unavailable/);close();
+  const normalFetch=context.fetch;
+  for(const status of [413,502,200]){
+    context.fetch=async()=>({ok:status===200,status,json:async()=>{throw new SyntaxError('Unexpected end of JSON input');}});
+    run("$('exportToCompare').onclick()");await save();
+    assert.match(nodes.compareExportStatus.textContent,status===413?/upload limit/:/empty or invalid JSON/);
+    assert.equal(nodes.compareExportName.disabled,false);close();
+  }
+  context.fetch=normalFetch;
   assert.equal(JSON.stringify(fixture),before);assert.equal(responses.length,0);
   context.fetch=async url=>({ok:true,status:200,json:async()=>url==='/api/benchmarks'?{runs:[]}:({...context.liveReport,config:{modules:['no_memory']},cases:[],review:{token:'token'}})});
   run("importedBenchmark=false;runId='test-run';");

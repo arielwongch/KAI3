@@ -33,7 +33,7 @@ LoCoMo comparison page.
 
 The page detects S, M and Oracle files in `data/longmemeval`. Select a dataset,
 question scope, memory architecture and scoring mode, then choose **Run benchmark**.
-The browser defaults to the fixed 100-question S development baseline. The CLI
+The browser defaults to the fixed 50-question S development baseline. The CLI
 still selects all questions unless `--question-ids` is supplied. The optional smoke selection
 freezes the first question of each available task type. The page exposes compaction, sliding window, full context and question only;
 the CLI supports the remaining architectures. Starting or resuming makes paid
@@ -316,3 +316,40 @@ To reproduce the files into a new directory without provider/tokenizer calls:
 ```powershell
 python tools/prepare_longmemeval_baseline.py --dataset data/longmemeval/longmemeval_s_cleaned.json --dataset-revision 98d7416c24c778c2fee6e6f3006e7a073259d48f --output-dir instance/baseline100-reproduced
 ```
+
+## Reduced baseline and diagnostic pilot (2026-11-16)
+
+The default **Fixed baseline - 50** uses `baseline50-ids.json` and its manifest.
+It is a subset of the frozen 100: 9 user, 9 assistant, and 8 each preference,
+multi-session, temporal and update questions. Eight are abstention cases. It
+retains the six question IDs attempted in the stopped run; this is an explicitly
+development-oriented choice informed by observed failures, not an untouched
+final evaluation cohort. Failed results and partial memory are not imported.
+
+**Diagnostic pilot - same first 5** uses `pilot5-ids.json` and its manifest. These
+are the same first five questions that exhausted ingestion retries. All five are
+single-session-user questions, so this pilot can test formation reliability but
+cannot measure performance across question types. New runs build fresh memory.
+The old 100-question selection remains available; existing saved runs are unchanged.
+
+For CLI use, pass `--question-ids data/longmemeval/baseline50-ids.json` or
+`--question-ids data/longmemeval/pilot5-ids.json`. Selection does not start requests.
+Reproduce the 50-question files into a new directory with:
+
+```powershell
+python tools/prepare_longmemeval_baseline.py --dataset data/longmemeval/longmemeval_s_cleaned.json --dataset-revision 98d7416c24c778c2fee6e6f3006e7a073259d48f --size 50 --candidate-ids data/longmemeval/baseline100-ids.json --include-ids data/longmemeval/baseline50-required-ids.json --output-dir instance/baseline50-reproduced
+```
+
+## Bounded adaptive compaction retries (2026-11-16)
+
+New compaction runs use the v7 source-grounded adaptive-goal policy: three
+maximum generation attempts and a 2% minimum size reduction for oversized repair
+outputs. A fitting complete output is always accepted before checking progress.
+The retained-percentage target and 5% relative tolerance are unchanged. Saved
+summaries expose `compaction.stop_reason_counts`; exact requests, candidate
+outputs, per-attempt goals, progress measurements and paid usage remain archived.
+This policy affects the shared compaction module in chat and LoCoMo as well as
+LongMemEval; their reader and reasoning settings are unchanged. Old-policy runs
+remain readable, but use fresh constructions for the new policy. Neither the
+stopped run nor its failed memory states are migrated. Offline tests establish
+control behavior only; no paid pilot has been launched or success rate claimed.

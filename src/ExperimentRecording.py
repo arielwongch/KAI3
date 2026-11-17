@@ -6,6 +6,9 @@ from copy import deepcopy
 from dataclasses import asdict
 import hashlib
 import json
+import ast
+from pathlib import Path
+import shlex
 
 from MemoryEntry import MemoryEntry
 
@@ -153,6 +156,76 @@ def capture(kind, value):
     return put(archive, kind, value) if archive is not None else None
 
 
+def _locomo_execution_sources(known_files, root=None):
+    """Read the static dependency closure, including lazy memory-factory imports.
+
+    Full repository hashes remain provenance. Only imports reachable from the
+    runner and runtime requirements determine frozen-state compatibility. Use
+    both inventories so a removed dependency cannot silently become external.
+    Dynamic imports conservatively fall back to the full recorded inventory.
+    """
+    root = Path(root) if root is not None else Path(__file__).resolve().parents[1]
+    pending = {'src/Benchmark.py', 'requirements.txt'}
+    sources = {}
+    while pending:
+        name = pending.pop()
+        if name in sources:
+            continue
+        path = (root / name).resolve()
+        if not path.is_relative_to(root.resolve()):
+            raise ValueError('Execution dependency is outside the repository: ' + name)
+        try:
+            source = path.read_bytes()
+        except OSError as error:
+            raise ValueError('Missing execution source for code_identity: ' + name) from error
+        sources[name] = source
+        if path.suffix != '.py':
+            # Include runtime pip requirement/constraint files, not unrelated
+            # development requirements found by the provenance glob.
+            for line in source.decode('utf-8-sig').splitlines():
+                parts = shlex.split(line, comments=True)
+                if not parts:
+                    continue
+                option = parts[0]
+                dependency = None
+                if option in ('-r', '--requirement', '-c', '--constraint') and len(parts) == 2:
+                    dependency = parts[1]
+                elif option.startswith(('--requirement=', '--constraint=')):
+                    dependency = option.split('=', 1)[1]
+                elif option.startswith(('-r', '-c')) and len(option) > 2:
+                    dependency = option[2:]
+                if dependency:
+                    target = (path.parent / dependency).resolve()
+                    if not target.is_relative_to(root.resolve()):
+                        raise ValueError('Runtime requirements must stay in the repository.')
+                    pending.add(target.relative_to(root.resolve()).as_posix())
+            continue
+        tree = ast.parse(source, filename=name)
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Call) and (
+                    isinstance(node.func, ast.Name) and node.func.id in ('__import__', 'import_module')
+                    or isinstance(node.func, ast.Attribute) and node.func.attr in ('__import__', 'import_module')):
+                pending.update(known_files)
+            if isinstance(node, ast.Import):
+                modules = [alias.name for alias in node.names]
+            elif isinstance(node, ast.ImportFrom):
+                if node.level:
+                    raise ValueError('Relative execution imports require an explicit code_identity scope: ' + name)
+                modules = [node.module] if node.module else []
+            else:
+                continue
+            for module in modules:
+                # This repository uses flat src modules. Package imports are
+                # included conservatively if the code layout later grows one.
+                base = 'src/' + module.split('.')[0]
+                candidate = base + '.py'
+                if candidate in known_files or (root / candidate).is_file():
+                    pending.add(candidate)
+                if (root / base).is_dir():
+                    pending.update(p.relative_to(root).as_posix() for p in (root / base).rglob('*.py'))
+    return sources
+
+
 def check_compatibility(previous, current):
     for field in ('code_identity', 'dependency_versions', 'embedding_identity',
                   'answer_settings', 'judge_settings', 'memory_model_settings'):
@@ -165,16 +238,37 @@ def check_compatibility(previous, current):
             from AuditProvenance import digest
             infrastructure = {'src/BenchmarkStore.py', 'src/BenchmarkHistory.py', 'src/BenchmarkWorker.py',
                               'src/ExperimentRecording.py', 'src/app.py', 'tools/inspect_recording.py'}
-            def execution_sources(identity):
-                identity = identity or {}
-                files = identity.get('source_files')
-                if not isinstance(files, dict) or identity.get('source_sha256') != digest(files):
+            def validated_files(identity):
+                if not isinstance(identity, dict):
                     raise ValueError('Frozen-state execution requires valid code_identity')
-                result = {name: value for name, value in files.items() if name not in infrastructure}
+                files = identity.get('source_files')
+                if (not isinstance(files, dict) or not files
+                        or any(not isinstance(name, str) or not isinstance(value, str) for name, value in files.items())
+                        or identity.get('source_sha256') != digest(files)):
+                    raise ValueError('Frozen-state execution requires valid code_identity')
+                return files
+            before, after = validated_files(before), validated_files(after)
+            sources = None
+            if previous.get('protocol_version') == current.get('protocol_version') == 'locomo-controlled-v3':
+                sources = _locomo_execution_sources(before.keys() | after.keys())
+                missing = sorted(set(sources) - after.keys())
+                if missing:
+                    raise ValueError('Current code_identity is missing execution sources: ' + ', '.join(missing))
+
+            def execution_sources(files):
+                scope = sources if sources is not None else files
+                result = {name: files[name] for name in scope if name in files and name not in infrastructure}
+                # Python treats LF and CRLF identically. Prove equivalence from
+                # the current bytes; never accept an arbitrary historical hash.
+                for name, raw in (sources or {}).items():
+                    normalized = raw.replace(b'\r\n', b'\n')
+                    variants = {hashlib.sha256(value).hexdigest()
+                                for value in (raw, normalized, normalized.replace(b'\n', b'\r\n'))}
+                    if result.get(name) in variants:
+                        result[name] = hashlib.sha256(normalized).hexdigest()
                 # Explicit migration for audited checkpoint/scheduler/cache
                 # refactors and the compaction-specific provider-tokenizer
                 # routing below. Do not exempt arbitrary engine edits.
-                from pathlib import Path
                 source = Path(__file__).with_name('Benchmark.py').read_bytes()
                 normalized_source = source.replace(b'\r\n', b'\n')
                 current_hash = hashlib.sha256(normalized_source).hexdigest()
@@ -183,6 +277,7 @@ def check_compatibility(previous, current):
                 tokenizer_reporting = '7ae0a117211ad430d77000d987d42c2c281fb304fe93b4114a7e86b8689e4348'
                 mixed_tokenizer_resume = 'd5881e12f84d008f3bec196f2571337da81c3e5a2406424b0073f82b6eda6180'
                 consistent_resume = '45ebb4cbfec1251937340748773efd9bb35e94fb0cc5911afbe303785c4b4b3f'
+                policy_history_resume = 'd20f78b08641c5cc5d81d1da9f4ead9ccb7152fad9e1a98bd68f3caa83922100'
                 audited = {'bf6ed5c618b589a71a5f241c68a56fa8a025f3ae4524aa72a78cbe482cd8d57f',
                            '874ee199bfc82c1a7ad8487aaf6f575f81a87ee58b63b937fb32a9ba93e764ac',
                            'e39df5fed174b3af489d2f5ee1c897db713af78450ff0a2a7d4f08674026ed55',
@@ -190,10 +285,18 @@ def check_compatibility(previous, current):
                            '88f77c508787ab3efd73f9749193f9c5681adeb02f24fc1ff6cd9b9508cbaa26',
                            '35336875ca20f9f80bd63fcfbc43f2cdea7da03cfa70838e8214b8acaec2b395',
                            '0f92f94b70463c40be1066cd27ddb20d2e82d181b735d346c8cf01115fccd63e',
-                           scheduler, provider_tokenizer_route, tokenizer_reporting, mixed_tokenizer_resume, consistent_resume,
+                           scheduler, provider_tokenizer_route, tokenizer_reporting, mixed_tokenizer_resume, consistent_resume, policy_history_resume,
                            hashlib.sha256(normalized_source.replace(b'\n', b'\r\n')).hexdigest()}
-                if current_hash in (provider_tokenizer_route, tokenizer_reporting, mixed_tokenizer_resume, consistent_resume) and result.get('src/Benchmark.py') in audited:
+                if current_hash in (provider_tokenizer_route, tokenizer_reporting, mixed_tokenizer_resume, consistent_resume, policy_history_resume) and result.get('src/Benchmark.py') in audited:
                     result['src/Benchmark.py'] = 'compaction-provider-tokenizer-route-v1'
+                # Rejecting explicitly mixed-policy campaigns changes analysis
+                # eligibility only; it does not change memory or answer execution.
+                campaign = Path(__file__).with_name('CampaignAnalysis.py').read_bytes().replace(b'\r\n', b'\n')
+                campaign_guard = '6f00d183fe9849e3e618e3c2e6fcb10fb5d468506fce826699a5629a12d7abbb'
+                campaign_versions = {'526bc56a6da4cc550356aa850bd7d1e2131e2db9c54ab783f32aa69533d9c370',
+                                     campaign_guard, hashlib.sha256(campaign.replace(b'\n', b'\r\n')).hexdigest()}
+                if hashlib.sha256(campaign).hexdigest() == campaign_guard and result.get('src/CampaignAnalysis.py') in campaign_versions:
+                    result['src/CampaignAnalysis.py'] = 'mixed-policy-campaign-guard-v1'
                 # This reporting-only repair derives labels from saved count
                 # evidence. Keep arbitrary analysis changes incompatible.
                 analysis = Path(__file__).with_name('CompactionAnalysis.py').read_bytes().replace(b'\r\n', b'\n')
@@ -247,6 +350,11 @@ def check_compatibility(previous, current):
                 return result
             before, after = execution_sources(before), execution_sources(after)
         if before != after:
+            if field == 'code_identity':
+                changed = sorted(name for name in before.keys() | after.keys()
+                                 if before.get(name) != after.get(name))
+                raise ValueError('Frozen-state execution requires matching code_identity; '
+                                 'incompatible source files: ' + ', '.join(changed))
             raise ValueError('Frozen-state execution requires matching ' + field)
 
 

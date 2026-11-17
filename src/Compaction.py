@@ -18,13 +18,14 @@ from ExperimentRecording import new_archive, put, validate, capture, checkpoint,
 
 POLICY = 'whole-window-compaction-v1'
 RENDERER = 'compaction-blank-line-v1'
-MAX_COMPACTION_ATTEMPTS = 5
+MAX_COMPACTION_ATTEMPTS = 3
 MAX_NON_BUDGET_ATTEMPTS = 3
+COMPACTION_MIN_PROGRESS_PERCENT = 2
 COMPACTION_TOLERANCE_PERCENT = 5
 MAX_COMPACTION_OUTPUT_TOKENS = 16384
 COMPACTION_REASONING_RESERVE_TOKENS = 8192
 COMPACTION_GENERATION_RETRY_STEP = 4096
-COMPACTION_RETRY_POLICY = 'priority-source-grounded-stable-goal-v6-tolerance-5pct'
+COMPACTION_RETRY_POLICY = 'priority-source-grounded-adaptive-goal-v7-3attempts-2pct-progress'
 PROVIDER_TOKENIZER_MODEL = 'deepseek-ai/DeepSeek-V4.1-Flash-1017'
 PROVIDER_TOKENIZER_REVISION = '08c8657f02291e11b6f6b63e0e16014f8e748518'
 COMPACTION_PROMPT = """
@@ -49,14 +50,17 @@ Never invent facts, convert uncertainty into certainty, or reverse
 a correction or negation.
 
 Use compact factual notes with minimal headings.
+Use the budget for the highest-priority facts; do not try to preserve every detail.
 Return only the memory. Finish every statement.
 """.strip()
 from MemoryConfig import COMPACTION_OPTION_KEYS as OPTION_KEYS
 
 
-def build_compaction_request(source, *, target_tokens, acceptance_limit, best_draft=None):
-    """Build a query-independent request with a stable goal and measured feedback."""
-    requested_tokens = max(1, min(target_tokens, acceptance_limit) * 90 // 100)
+def build_compaction_request(source, *, target_tokens, acceptance_limit, best_draft=None,
+                             requested_tokens=None):
+    """Build a source-grounded request with a bounded, optionally tightened goal."""
+    initial_goal = max(1, min(target_tokens, acceptance_limit) * 90 // 100)
+    requested_tokens = initial_goal if requested_tokens is None else max(1, min(initial_goal, requested_tokens))
     prompt = COMPACTION_PROMPT + (
         f'\nAim for at most {requested_tokens} DeepSeek tokens.'
         '\nThe application will measure the output with its tokenizer.')
@@ -70,7 +74,8 @@ def build_compaction_request(source, *, target_tokens, acceptance_limit, best_dr
             '\nThe original conversation is authoritative.'
             f'\nThe draft measures {draft_tokens} tokens.'
             f'\nReduce it by approximately {reduction_needed} tokens ({reduction_percent:.1f}%).'
-            '\nApply the priority policy when wording changes alone cannot achieve the reduction.'
+            '\nRemove lower-priority facts and entire redundant examples until the draft fits.'
+            '\nKeep the highest-priority constraints, corrections, attribution and negation accurate.'
             '\nDo not reproduce both the draft and a revised version.')
         user_input += '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + best_draft['text']
     return prompt, user_input, requested_tokens
@@ -241,14 +246,16 @@ class Compaction(MemoryModule):
             feedback = None
             best_draft = None
             non_budget_failures = 0
+            text_goal = max(1, min(target, allowance) * 90 // 100)
             event['max_attempts'] = MAX_COMPACTION_ATTEMPTS
             event['max_non_budget_failures'] = MAX_NON_BUDGET_ATTEMPTS
             event['retry_policy'] = COMPACTION_RETRY_POLICY
+            event['min_progress_percent'] = COMPACTION_MIN_PROGRESS_PERCENT
             for attempt_number in range(MAX_COMPACTION_ATTEMPTS):
                 self._check_cancel()
                 prompt, user_input, requested_tokens = build_compaction_request(
                     source, target_tokens=target, acceptance_limit=allowance,
-                    best_draft=best_draft)
+                    best_draft=best_draft, requested_tokens=text_goal)
                 attempt = dict(attempt=attempt_number + 1, status='started',
                                requested_tokens=requested_tokens)
                 event['attempts'].append(attempt)
@@ -301,12 +308,13 @@ class Compaction(MemoryModule):
                 count = self.tokenizer.count(text.strip()) if has_text else None
                 attempt.update(after_tokens=count, status='accepted' if valid and count <= allowance else 'invalid')
                 if valid and count <= allowance:
-                    event.update(status='completed', after_tokens=count, depth_after=self.depth + 1,
+                    event.update(status='completed', stop_reason='accepted', after_tokens=count, depth_after=self.depth + 1,
                         replacement_artifact=self._archive('compaction-replacement',
                             [dict(text=e.text, metadata=deepcopy(e.metadata)) for e in replacement]),
                         actual_retain_percent=100 * count / event['before_tokens'],
                         after_bytes=len(self.render(replacement).encode('utf-8')), output_sha256=self._state_hash(replacement))
                     return replacement, event
+                previous_best_tokens = best_draft['tokens'] if best_draft is not None else None
                 if valid and count > 0 and (best_draft is None or count < best_draft['tokens']):
                     best_draft = dict(text=text.strip(), tokens=count,
                                       artifact=deepcopy(attempt['candidate_artifact']))
@@ -320,7 +328,21 @@ class Compaction(MemoryModule):
                     rejection = 'over_budget'
                     feedback = 'The previous response was too long. Follow the requested token goal and priority policy.'
                 attempt['validation_error'] = rejection
-                # Incomplete generation recovery is independent of the stable
+                if rejection == 'over_budget':
+                    # Compare complete outputs only; success above was checked first.
+                    if previous_best_tokens is not None:
+                        improvement = previous_best_tokens - count
+                        attempt.update(previous_best_tokens=previous_best_tokens,
+                            improvement_tokens=improvement,
+                            improvement_percent=100 * improvement / previous_best_tokens)
+                        if improvement * 100 < previous_best_tokens * COMPACTION_MIN_PROGRESS_PERCENT:
+                            attempt['stop_reason'] = event['stop_reason'] = 'insufficient_progress'
+                            break
+                    # Correct the goal using measured output/request overshoot.
+                    # Acceptance stays fixed; this only changes generation guidance.
+                    text_goal = max(1, min(text_goal - 1, text_goal * text_goal // count))
+                    attempt['next_requested_tokens'] = text_goal
+                # Incomplete generation recovery preserves the current
                 # memory-text goal and measured complete-draft feedback.
                 if metadata.get('finish_reason') == 'length':
                     generation_limit = min(MAX_COMPACTION_OUTPUT_TOKENS,
@@ -328,11 +350,13 @@ class Compaction(MemoryModule):
                 if rejection != 'over_budget':
                     non_budget_failures += 1
                     if non_budget_failures >= MAX_NON_BUDGET_ATTEMPTS:
+                        event['stop_reason'] = 'non_budget_limit'
                         break
+            event.setdefault('stop_reason', 'attempt_limit')
             last = event['attempts'][-1]
             raise ValueError(
                 f"Compaction failed validation after {len(event['attempts'])} attempts "
-                f"({last['validation_error']}; measured tokens={last['after_tokens']}, target={target}, "
+                f"({last['validation_error']}; stop={event['stop_reason']}; measured tokens={last['after_tokens']}, target={target}, "
                 f"acceptance limit={allowance}, tolerance={COMPACTION_TOLERANCE_PERCENT}%); "
                 'original memory preserved.')
         except Exception as error:
@@ -463,6 +487,7 @@ class Compaction(MemoryModule):
         with self._lock:
             return dict(config=dict(architecture='compaction', **self.options,
                 memory_context_tokens=self.memory_context_tokens, policy=POLICY, renderer=RENDERER,
+                retry_policy=COMPACTION_RETRY_POLICY,
                 model='deepseek-flash', model_settings=dict(thinking='enabled', reasoning_effort=memory_reasoning_effort.get(), max_tokens=16384),
                 tokenizer=deepcopy(self.tokenizer.identity), prompt_sha256=digest(COMPACTION_PROMPT),
                 depth=self.depth, ingested_entries=self.ingested_entries,
@@ -497,7 +522,7 @@ class Compaction(MemoryModule):
                         tokenizer = legacy_tokenizer
             expected = self.inspect()['config']
             expected['tokenizer'] = tokenizer.identity
-            for key in (*OPTION_KEYS, 'memory_context_tokens', 'policy', 'renderer', 'tokenizer', 'prompt_sha256', 'model', 'model_settings'):
+            for key in (*OPTION_KEYS, 'memory_context_tokens', 'policy', 'renderer', 'retry_policy', 'tokenizer', 'prompt_sha256', 'model', 'model_settings'):
                 if config.get(key) != expected[key]:
                     raise ValueError('Compaction artifact settings mismatch: ' + key)
             for key in ('depth', 'ingested_entries', 'omitted_source_entries', 'active_tokens', 'peak_active_tokens'):

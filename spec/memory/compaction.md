@@ -90,26 +90,29 @@ questions and goals; then other distinct facts. It removes repetition and filler
 first, and explicitly permits omitting lower-priority details when needed.
 Retained facts must keep their attribution and meaning. Structural validation is
 not a semantic-fidelity guarantee; the benchmark measures the resulting loss.
-Every generation aims for `max(1, floor(min(target, allowance) * 0.90))` tokens.
-This goal stays fixed across retries. The API generation budget is
-separate from the accepted memory-text allowance: initial `max_tokens` is
-`min(allowance + 8192, 16384)`, leaving additional room for reasoning. The prompt
-specifies only the smaller memory-text goal and asks for terse factual notes,
-without introductions, repetition or decorative headings. The fully rendered
-memory text is still measured against the original acceptance allowance;
-reasoning headroom never expands that allowance. A length-limited response is
-rejected even when its partial text fits.
-Each operation allows at most five total generation attempts and stops after
-three empty/non-text/incomplete responses. Complete over-budget drafts count
-toward the five-attempt ceiling, but do not consume that separate three-failure
-allowance. A late length cutoff can therefore use a remaining attempt with the
-increased generation budget. These
-limits are fixed in code with no user override. Over-budget retries supply the
-selected draft's measured tokens and the reduction needed to reach the stable
-goal, as both a token count and a percentage. There is no multiplicative goal
-reduction. A `finish_reason=length` retry increases
-the API generation budget by 4,096 tokens, up to 16,384, while preserving the
-memory-text goal. Other incomplete or empty responses also preserve that goal.
+The first generation aims for `max(1, floor(min(target, allowance) * 0.90))`
+tokens. After a complete oversized output of C tokens with current goal G, the
+next goal is `max(1, min(G - 1, floor(G * G / C)))`. This measured correction
+reduces the requested goal; it never changes the configured retention target,
+acceptance ceiling, tokenizer or source. Repair prompts explicitly ask to omit
+lower-priority facts and redundant examples while preserving the meaning and
+attribution of retained facts. Achieved output can be smaller than the target.
+
+Each operation permits at most **three total generation attempts**. After the
+first complete oversized draft, a later complete oversized repair must reduce
+the best prior complete draft by at least **2%** to justify another attempt.
+Exactly 2% permits continuation. A fitting complete output is accepted before
+this progress test, including a near miss repaired by less than 2%. Stagnant or
+growing outputs stop with `stop_reason=insufficient_progress`. Empty/incomplete
+responses never establish a draft or a progress comparison. They preserve the
+current text goal and remain subject to the same three-attempt ceiling.
+
+The API generation budget remains separate from accepted memory text: initial
+`max_tokens=min(allowance + 8192, 16384)`. A `finish_reason=length` retry increases
+this cap by 4,096, up to 16,384, if an attempt remains. A length-limited response
+is rejected even when its partial text fits. Reasoning headroom never expands
+the acceptance allowance. Limits are fixed in code with no user override.
+
 The first generation uses the original source. After a complete but oversized
 response, retries receive both the original source and the shortest complete
 draft already returned. The original source is authoritative; the draft is an
@@ -123,7 +126,10 @@ The nominal target, 5% tolerance and
 configured retained percentage stay fixed; text is never sliced to manufacture a
 passing result. Events record both the target and effective acceptance allowance,
 as well as `tolerance_percent=5`, `reasoning_reserve_tokens=8192`, the versioned
-retry policy and the actual measured size. Event `max_output_tokens` records the
+retry policy and the actual measured size. Attempts additionally record the
+next requested goal, previous best size and repair improvement where applicable.
+Events record `min_progress_percent=2` and the stopping reason (`accepted`,
+`insufficient_progress`, `attempt_limit`, or `non_budget_limit`). Event `max_output_tokens` records the
 largest generation cap actually requested; each attempt records its own cap.
 Reader and write
 threshold safety checks remain in force.
@@ -135,7 +141,7 @@ check. A newer oversized draft replaces the repair source only if it is smaller.
 Including both source and draft increases request size and usage. If the combined
 request exceeds the envelope, the operation fails and rolls back without another
 provider call; neither input is silently truncated. Empty/incomplete responses
-do not change the memory-text goal or acceptance allowance.
+do not change the current memory-text goal or acceptance allowance.
 Nonempty incomplete candidates retain their measured token count for diagnostics
 but cannot be accepted. A failure to archive a returned candidate preserves known
 usage and stops the benchmark as a durability failure rather than sending more
@@ -149,8 +155,8 @@ committed state, and blocks QA for that conversation. Provider transport retries
 and remain in the shared request ledger. A conservative 1,000,000-token envelope
 counts input UTF-8 bytes plus prompt/framing/output reserves before compression.
 
-The 2026-11-15 priority policy uses retry identifier
-`priority-source-grounded-stable-goal-v6-tolerance-5pct`. Events and snapshots
+The 2026-11-16 bounded adaptive policy uses retry identifier
+`priority-source-grounded-adaptive-goal-v7-3attempts-2pct-progress`. Events and snapshots
 record the new base-prompt hash; archived requests contain the full dynamic
 prompt, original source and selected draft. This is a new experimental policy,
 not a compatibility migration: old-policy runs remain readable but cannot resume
@@ -162,6 +168,20 @@ formation success, retained tokens, downstream QA, fidelity and all-attempt usag
 Include formation failures in end-to-end success, without assigning them a
 semantic QA judgment. The strict campaign comparator currently requires identical
 code and prompts, so it does not support this cross-policy comparison directly.
+
+An explicitly authorized recovery for run
+`50b659b0-bb2b-40ce-a6ed-8b2fd052f9d0` is available through
+`python tools/recover_compaction_policy.py` (validation only) and `--apply`.
+It checks the exact old/new execution hashes and unchanged reader/judge controls,
+requires unanswered formation failures, preserves all cases, frozen memories,
+original archives and costs, and backs up the original checkpoint beside its
+artifact database before publication. `policy_migrations` records the original
+report hash, old/new code and prompt identities, and pending samples. Only failed
+formations are rebuilt on the next normal resume. The ordinary compatibility
+guard is unchanged for prompt-policy mismatches; this tool is not a general
+override. Migration history survives subsequent resumes, and the paired campaign
+comparator rejects these mixed-policy recovery reports. The tool never launches
+a worker or makes provider calls.
 
 Failure or cancellation preserves committed active entries, counters, and depth;
 attempt events and their costs remain recorded with `committed=false`. A lock

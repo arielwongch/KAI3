@@ -302,16 +302,31 @@ def numbered_result_name(name, files):
 
 @app.post('/api/results/import')
 def import_result():
-    upload = request.files.get('file')
-    if upload is None or not upload.filename or not upload.filename.lower().endswith('.json'):
+    payload = request.get_json(silent=True) if request.is_json else None
+    source = payload if isinstance(payload, dict) else request.form
+    saved_run = isinstance(payload, dict)
+    upload = None if saved_run else request.files.get('file')
+    if not saved_run and (upload is None or not upload.filename or not upload.filename.lower().endswith('.json')):
         return jsonify(error='Choose a benchmark .json file.'), 400
-    action = request.form.get('action', 'ask')
+    action = source.get('action', 'ask')
     if action not in ('ask', 'duplicate', 'replace'):
         return jsonify(error='Choose how to handle the duplicate upload.'), 400
     try:
-        report = enrich_report(json.loads(upload.read().decode('utf-8-sig'),
-                                          parse_constant=lambda _: (_ for _ in ()).throw(ValueError('Invalid JSON number.'))))
-        name = upload.filename
+        if saved_run:
+            run_id = payload.get('run_id')
+            if not isinstance(run_id, str) or not run_id:
+                return jsonify(error='Choose a saved benchmark run.'), 400
+            with registry_lock:
+                refresh_jobs(run_id=run_id)
+                job = jobs.get(run_id)
+            if job is None:
+                return benchmark_lookup_error(run_id)
+            report = enrich_report(job.snapshot())
+            name = payload.get('name')
+        else:
+            report = enrich_report(json.loads(upload.read().decode('utf-8-sig'),
+                                              parse_constant=lambda _: (_ for _ in ()).throw(ValueError('Invalid JSON number.'))))
+            name = upload.filename
         if not valid_result_filename(name):
             return jsonify(error='Use a .json filename without folders or reserved characters (maximum 200 UTF-8 bytes).'), 400
         # Decide names and write under one lock so simultaneous uploads cannot
@@ -319,7 +334,7 @@ def import_result():
         with result_library_lock:
             files = result_library_paths()
             matches = [path for path in files if result_display_name(path).casefold() == name.casefold()]
-            target = request.form.get('replace_path')
+            target = source.get('replace_path')
             if (action == 'ask' and matches) or (action == 'replace' and target not in matches):
                 return jsonify(error='A file with this name already exists. Choose what to do.'
                                if action == 'ask' else 'The replacement target changed. Choose again.',
@@ -330,7 +345,7 @@ def import_result():
                     return jsonify(error='The replacement file is unavailable. Refresh the library.'), 404
                 report = enrich_report(report, source_name=target)
                 atomic_json(candidate, report)
-                return jsonify(path=target, report=report, replaced=True), 200
+                return jsonify(path=target, replaced=True, **({} if saved_run else {'report': report})), 200
             if action == 'duplicate':
                 name = numbered_result_name(name, files)
                 if not valid_result_filename(name):
@@ -342,7 +357,7 @@ def import_result():
                 return jsonify(error='The result filename is already in use.'), 409
             report = enrich_report(report, source_name=name)
             atomic_json(candidate, report)
-            return jsonify(path=name, report=report), 201
+            return jsonify(path=name, **({} if saved_run else {'report': report})), 201
     except (ValueError, TypeError, UnicodeError) as error:
         return jsonify(error=str(error)), 400
     except OSError:

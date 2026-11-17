@@ -291,6 +291,7 @@ def compaction_metrics(report):
         uncommitted_event_count=sum(e.get('committed') is False for e in history),
         unknown_commit_count=sum(type(e.get('committed')) is not bool for e in history),
         noop_event_count=sum(e.get('status') == 'noop' for e in history),
+        stop_reason_counts=dict(Counter(e.get('stop_reason', 'unrecorded') for e in history)),
         generation_attempt_count=len(attempts),
         rejection_counts=dict(Counter(a['validation_error'] for a in attempts if a.get('validation_error'))),
         retry_operation_count=len(retried), recovered_operation_count=len(recovered),

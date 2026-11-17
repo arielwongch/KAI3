@@ -131,6 +131,24 @@ frozen state is reused for every architecture, including detached workers. Resto
 checks architecture, field tree, controls, capacities and counters before applying
 state; it never deserializes arbitrary classes or pickle. Missing/corrupt,
 incompatible or stripped recordings fail explicitly, preserving original files.
+Full repository `code_identity` remains byte-exact provenance, not the execution
+scope. LoCoMo resume follows local imports from `src/Benchmark.py`, including
+transitive and lazy imports, plus `requirements.txt` and its requirement/constraint
+includes. Unreachable tools, separate benchmark runners, and development-only
+requirements cannot invalidate a frozen run. The existing infrastructure
+exemptions and exact audited migrations still apply. Shared memory, provider,
+packing, reader, judge, and dependency sources remain checked. Dynamic imports
+fall back conservatively to the full inventory. Missing execution dependencies
+and invalid inventory digests fail closed.
+
+LF/CRLF variants of the same current source are equivalent for execution; raw
+hashes remain unchanged in provenance. Historical hashes are never rewritten or
+accepted without matching current bytes or an existing audited migration.
+Source mismatch errors name the incompatible files. The same check runs during
+resume preparation and again in the detached worker before execution. Older
+recordings use their original inventories with this execution scope; no checkpoint
+rewrite or new provider call is needed to validate them. Changes to actual
+execution code still require the original code or an explicitly audited migration.
 
 Successful predictions retain original memory/context identities and request
 ledgers. Judge-only resume reuses the prediction and original evidence, while

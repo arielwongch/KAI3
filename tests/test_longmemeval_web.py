@@ -84,6 +84,26 @@ class LongMemEvalWebTests(unittest.TestCase):
         self.assertEqual(response.status_code, 400)
         launch.assert_not_called()
 
+    def test_reduced_baseline_and_pilot_use_fixed_ids_without_importing_old_results(self):
+        from LongMemEvalWeb import baseline_selection
+        baseline = baseline_selection(50)
+        pilot = baseline_selection(5)
+        self.assertEqual(len(baseline['selected_ids']), 50)
+        self.assertEqual(baseline['abstention_count'], 8)
+        self.assertEqual(len(baseline['by_question_type']), 6)
+        self.assertEqual(len(pilot['selected_ids']), 5)
+        self.assertTrue(set(pilot['selected_ids']) <= set(baseline['selected_ids']))
+        self.assertTrue(set(baseline['selected_ids']) <= set(baseline_selection(100)['selected_ids']))
+        for scope, manifest in (('baseline50', baseline), ('pilot5', pilot)):
+            with self.subTest(scope=scope):
+                run_id = self.create(scope=scope, dataset_revision=manifest['dataset_revision'])
+                config = read_json(path_for(self.store, run_id, '.web.json'))
+                self.assertEqual(config['question_ids'], manifest['selected_ids'])
+                self.assertEqual(config['scope'], scope)
+                self.assertFalse(path_for(self.store, run_id).exists())
+                atomic_json(path_for(self.store, run_id, '.status.json'),
+                            dict(id=run_id, status='failed', updated_at=0, config=config))
+
     def test_rejects_invalid_configuration_before_spawning(self):
         for payload in ({'variant':'../private'}, {'variant':[]}, {'dataset_revision':''},
                         {'dataset_revision':'v1','condition':{'module':[]}},

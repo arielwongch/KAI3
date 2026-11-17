@@ -21,6 +21,8 @@ def _condition(reports, vary):
     condition = None
     for report in reports:
         validate(report)
+        if report.get('policy_migrations'):
+            raise ValueError('Policy-migrated recovery runs are not a fixed experimental condition. Start independent constructions for campaign comparison.')
         if (not report.get('recording') or not isinstance(report.get('run_id'), str)
                 or report.get('status') not in ('completed', 'failed', 'cancelled', 'interrupted')):
             raise ValueError('Campaign comparisons require stopped, fully archived reports.')

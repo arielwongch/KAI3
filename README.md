@@ -272,9 +272,10 @@ on resume. See the [compaction specification](spec/memory/compaction.md) for CLI
 examples, reader-budget rules, and the sweep preparation tool. No optimal or
 adaptive percentage has been established.
 
-Compaction's priority policy uses a stable 90% text goal with measured reduction
-feedback. Repair requests include the original compaction input and the shortest
-complete draft, and may omit lower-priority details to fit. The 5% acceptance
+Compaction starts with a 90% text goal, then tightens oversized repairs using
+measured output size. It allows at most three generations and stops oversized
+repairs that reduce the best prior draft by less than 2%. Repair requests include
+the original compaction input and the shortest complete draft, and may omit lower-priority details to fit. The 5% acceptance
 tolerance, bounded retries and rollback remain in force. This is a new prompt/retry
 policy: start a new run instead of resuming an older-policy experiment. Offline
 tests verify the mechanism; live formation success and QA trade-offs remain to be

@@ -353,7 +353,7 @@ class LongMemEvalTests(unittest.TestCase):
             before_tokens=100, after_tokens=40, tokenizer=tokenizer,
             attempts=[dict(validation_error='over_budget'), dict(status='accepted')])
         rolled_back = dict(deepcopy(event), event_id='e2', committed=False)
-        failed = dict(event_id='e3', status='failed', committed=False,
+        failed = dict(event_id='e3', status='failed', committed=False, stop_reason='insufficient_progress',
             attempts=[dict(validation_error='incomplete_response')])
         other_units = dict(deepcopy(event), event_id='e4', tokenizer=dict(id='other'),
                            before_tokens=20, after_tokens=10, attempts=[dict(status='accepted')])
@@ -367,6 +367,7 @@ class LongMemEvalTests(unittest.TestCase):
         self.assertEqual(report, original)
         self.assertEqual(metrics['event_count'], 4)
         self.assertEqual(metrics['generation_attempt_count'], 6)
+        self.assertEqual(metrics['stop_reason_counts']['insufficient_progress'], 1)
         self.assertEqual(metrics['retry_operation_count'], 3)
         self.assertEqual(metrics['recovered_operation_count'], 2)
         self.assertEqual(metrics['recovered_committed_operation_count'], 1)

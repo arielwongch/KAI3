@@ -665,7 +665,7 @@ class BenchmarkJob:
         job.result['previous_ingestions'] = deepcopy(previous.get('previous_ingestions', [])) + deepcopy(previous.get('memories', []))
         job.result['previous_code_identities'] = deepcopy(previous.get('previous_code_identities', [])) + [deepcopy(previous.get('code_identity'))]
         job.result['resumed_from_status'] = previous.get('status')
-        for field in ('compaction_campaign',):
+        for field in ('compaction_campaign', 'policy_migrations'):
             if field in previous:
                 job.result[field] = deepcopy(previous[field])
         return job

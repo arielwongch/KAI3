@@ -109,7 +109,7 @@ class CompactionTests(unittest.TestCase):
     def test_terminal_failure_preserves_active_state_and_unknown_usage(self):
         cases = (
             ([response(''), response(None), response('')], 3),
-            ([response('x'*90)]*5, 5),
+            ([response('x'*90)]*5, 2),
             ([RuntimeError('network')], 1),
         )
         for outputs, expected_calls in cases:
@@ -141,10 +141,10 @@ class CompactionTests(unittest.TestCase):
         finally:
             collector.reset(token)
         self.assertEqual(event['target_tokens'], 4767)
-        self.assertEqual(event['max_attempts'], 5)
+        self.assertEqual(event['max_attempts'], 3)
         self.assertEqual([a['status'] for a in event['attempts']], ['invalid', 'invalid', 'accepted'])
         budgets = [a['requested_tokens'] for a in event['attempts']]
-        self.assertEqual(budgets, [4290, 4290, 4290])
+        self.assertEqual(budgets, [4290, 3447, 2329])
         calls = module.compressor.call_args_list
         for call, attempt in zip(calls, event['attempts']):
             self.assertIn(f"at most {attempt['requested_tokens']} DeepSeek tokens", call.args[0])
@@ -157,23 +157,82 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(calls[1].args[1], original + '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'x'*5338)
         self.assertEqual(calls[2].args[1], original + '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'y'*5100)
         self.assertIn('The draft measures 5338 tokens.', calls[1].args[0])
-        self.assertIn('1048 tokens (19.6%)', calls[1].args[0])
-        self.assertIn('810 tokens (15.9%)', calls[2].args[0])
+        self.assertIn('1891 tokens (35.4%)', calls[1].args[0])
+        self.assertIn('2771 tokens (54.3%)', calls[2].args[0])
         self.assertEqual(event['attempts'][1]['input_candidate_artifact'], event['attempts'][0]['candidate_artifact'])
         self.assertEqual(metrics['memory_llm_calls'], 3)
         self.assertEqual(metrics['memory_tokens'], 21)
         self.assertEqual(module.depth, 1)
         self.assertTrue(event['committed'])
 
-    def test_retry_uses_shortest_complete_draft_when_next_output_grows(self):
+    def test_growing_repair_stops_without_spending_on_third_attempt(self):
         module = self.make('a'*200)
         module.compressor.side_effect = [response('x'*110), response('y'*130), response('good')]
+        before = module.inspect()
+        with self.assertRaisesRegex(ValueError, 'insufficient_progress'):
+            module.compact()
+        event = module.events[-1]
+        self.assertEqual(module.compressor.call_count, 2)
+        self.assertEqual(event['attempts'][1]['input_candidate_artifact'], event['attempts'][0]['candidate_artifact'])
+        self.assertEqual(event['attempts'][1]['improvement_tokens'], -20)
+        self.assertEqual(event['stop_reason'], 'insufficient_progress')
+        self.assertEqual(module.inspect()['entries'], before['entries'])
+        self.assertFalse(event['committed'])
+
+    def test_recorded_stalled_repairs_stop_after_two_calls_and_preserve_usage(self):
+        # Measured token sizes from the five stopped LongMemEval formations.
+        for source, first, repair in ((9957, 8259, 8241), (9365, 7780, 7774),
+                                     (9690, 7818, 7816), (9455, 8231, 8230), (9997, 8130, 8132)):
+            with self.subTest(source=source):
+                module = self.make('a'*source, retain_percent=75)
+                module.compressor.side_effect = [response('x'*first), response('y'*repair), response('unused')]
+                metrics = dict(memory_llm_calls=0, memory_tokens=0)
+                token = collector.set(metrics)
+                try:
+                    with self.assertRaisesRegex(ValueError, 'insufficient_progress'):
+                        module.compact()
+                finally:
+                    collector.reset(token)
+                event = module.events[-1]
+                self.assertEqual(module.compressor.call_count, 2)
+                self.assertLess(event['attempts'][1]['requested_tokens'], event['attempts'][0]['requested_tokens'])
+                self.assertEqual(event['attempts'][1]['previous_best_tokens'], first)
+                self.assertEqual(event['attempts'][1]['improvement_tokens'], first - repair)
+                self.assertEqual(event['acceptance_limit_tokens'], (source * 75 // 100) * 105 // 100)
+                self.assertEqual(metrics['memory_llm_calls'], 2)
+                self.assertEqual(metrics['memory_tokens'], 14)
+                self.assertEqual(module.retrieve()[0].text, 'a'*source)
+                self.assertEqual(module.depth, 0)
+                self.assertFalse(event['committed'])
+
+    def test_two_percent_progress_boundary_and_acceptance_precedes_stagnation(self):
+        for repair, expected_calls, success in ((196, 3, True), (197, 2, False)):
+            with self.subTest(repair=repair):
+                module = self.make('a'*400, retain_percent=25)
+                # Both repair candidates remain oversized.
+                module.compressor.side_effect = [response('x'*200), response('y'*repair), response('good')]
+                if success:
+                    event = module.compact()
+                    self.assertTrue(event['committed'])
+                else:
+                    with self.assertRaisesRegex(ValueError, 'insufficient_progress'):
+                        module.compact()
+                self.assertEqual(module.compressor.call_count, expected_calls)
+        module = self.make('a'*200)
+        module.compressor.side_effect = [response('x'*106), response('y'*105)]
         event = module.compact()
-        calls = module.compressor.call_args_list
-        self.assertEqual(calls[1].args[1], calls[2].args[1])
-        self.assertEqual(event['attempts'][2]['input_candidate_artifact'], event['attempts'][0]['candidate_artifact'])
-        self.assertEqual(event['attempts'][2]['requested_tokens'], event['attempts'][1]['requested_tokens'])
-        self.assertIn('The draft measures 110 tokens.', calls[2].args[0])
+        self.assertEqual(event['after_tokens'], 105)
+        self.assertEqual(event['stop_reason'], 'accepted')
+
+    def test_old_retry_policy_snapshot_cannot_be_restored_as_current(self):
+        module = self.make()
+        artifact = module.export_state()
+        artifact['state']['config']['retry_policy'] = 'priority-source-grounded-stable-goal-v6-tolerance-5pct'
+        artifact['sha256'] = compact_module.digest(artifact['state'])
+        before = module.inspect()
+        with self.assertRaisesRegex(ValueError, 'retry_policy'):
+            module.restore_state(artifact)
+        self.assertEqual(module.inspect(), before)
 
     def test_incomplete_candidate_is_never_used_as_a_repair_source(self):
         module = self.make('a'*200)
@@ -212,19 +271,19 @@ class CompactionTests(unittest.TestCase):
         module = self.make()
         module.compressor.return_value = response('x'*60)
         before = module.export_state()['state']['entries']
-        with self.assertRaisesRegex(ValueError, 'after 5 attempts.*over_budget.*60.*50'):
+        with self.assertRaisesRegex(ValueError, 'after 2 attempts.*over_budget.*insufficient_progress.*60.*50'):
             module.compact()
-        self.assertEqual(module.compressor.call_count, 5)
+        self.assertEqual(module.compressor.call_count, 2)
         self.assertEqual(module.export_state()['state']['entries'], before)
         self.assertEqual(module.depth, 0)
         self.assertTrue(all(a['validation_error'] == 'over_budget' for a in module.events[-1]['attempts']))
         self.assertFalse(module.events[-1]['committed'])
-        self.assertEqual([a['requested_tokens'] for a in module.events[-1]['attempts']], [45]*5)
+        self.assertEqual([a['requested_tokens'] for a in module.events[-1]['attempts']], [45, 33])
 
     def test_source_grounded_policy_feedback_and_request_archive(self):
         from ExperimentRecording import get
-        for target, draft_tokens, goal, reduction in ((4782, 5301, 4303, 998),
-                                                     (4788, 5359, 4309, 1050)):
+        for target, draft_tokens, goal, repair_goal, reduction in ((4782, 5301, 4303, 3492, 1809),
+                                                                  (4788, 5359, 4309, 3464, 1895)):
             with self.subTest(target=target):
                 source = 'Artifact release-7f91 requires approval. '.ljust(target*2, '.')
                 module = self.make(source)
@@ -232,7 +291,7 @@ class CompactionTests(unittest.TestCase):
                 event = module.compact()
                 self.assertEqual(event['retry_policy'], compact_module.COMPACTION_RETRY_POLICY)
                 self.assertEqual(event['prompt_sha256'], compact_module.digest(compact_module.COMPACTION_PROMPT))
-                self.assertEqual([a['requested_tokens'] for a in event['attempts']], [goal, goal])
+                self.assertEqual([a['requested_tokens'] for a in event['attempts']], [goal, repair_goal])
                 request = get(module.audit_archive, event['attempts'][1]['request_artifact'], 'compaction-input')
                 self.assertEqual(request['user_input'], 'ORIGINAL CONVERSATION:\n' + source +
                                  '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'x'*draft_tokens)
@@ -254,7 +313,7 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(module.events[-1]['attempts'][0]['tokens'], 7)
         self.assertFalse(module.events[-1]['committed'])
 
-    def test_stable_goal_respects_trigger_and_nonzero_rounding(self):
+    def test_initial_goal_respects_trigger_and_nonzero_rounding(self):
         for target, allowance, expected in ((500, 50, 45), (1, 1, 1), (4788, 5027, 4309)):
             with self.subTest(target=target, allowance=allowance):
                 _, _, goal = compact_module.build_compaction_request(
@@ -283,24 +342,25 @@ class CompactionTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         module.compact()
                     event = module.events[-1]
-                    self.assertEqual(len(event['attempts']), 5)
+                    self.assertEqual(len(event['attempts']), 2)
                     self.assertEqual(module.retrieve()[0].text, 'a'*(target*2))
                 self.assertEqual(event['target_tokens'], target)
                 self.assertEqual(event['acceptance_limit_tokens'], target*105//100)
                 self.assertEqual(event['tolerance_percent'], 5)
 
-    def test_reported_overbudget_compaction_can_recover_after_three_attempts(self):
-                module = self.make('a'*9578, retain_percent=50)
-                module.compressor.side_effect = [
-                    response('x'*5515), response('y'*5062), response('z'*5100), response('short')]
-                event = module.compact()
-                self.assertEqual(event['target_tokens'], 4789)
-                self.assertEqual(event['acceptance_limit_tokens'], 5028)
-                self.assertEqual(len(event['attempts']), 4)
-                self.assertEqual([attempt['status'] for attempt in event['attempts']],
-                                 ['invalid', 'invalid', 'invalid', 'accepted'])
-                self.assertEqual(event['after_tokens'], len('short'))
-                self.assertTrue(event['committed'])
+    def test_progressing_repairs_still_stop_at_three_attempts(self):
+        module = self.make('a'*9578, retain_percent=50)
+        module.compressor.side_effect = [response('x'*6000), response('y'*5500),
+                                        response('z'*5100), response('short')]
+        with self.assertRaisesRegex(ValueError, 'after 3 attempts.*attempt_limit'):
+            module.compact()
+        event = module.events[-1]
+        self.assertEqual(module.compressor.call_count, 3)
+        self.assertEqual(event['target_tokens'], 4789)
+        self.assertEqual(event['acceptance_limit_tokens'], 5028)
+        self.assertEqual(event['stop_reason'], 'attempt_limit')
+        self.assertFalse(event['committed'])
+        self.assertEqual(module.retrieve()[0].text, 'a'*9578)
 
     def test_historical_conv41_near_miss_now_succeeds_without_third_call(self):
         module = self.make('a'*6357, retain_percent=75)
@@ -323,10 +383,9 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(module.events[-1]['acceptance_limit_tokens'], 50)
         self.assertEqual([a['status'] for a in module.events[-1]['attempts']], ['invalid', 'accepted'])
 
-    def test_late_length_cutoff_after_oversized_drafts_can_use_fifth_attempt(self):
+    def test_length_cutoff_after_oversized_draft_can_use_remaining_third_attempt(self):
         module = self.make('a'*9526)
-        outputs = iter([('x'*5453, 'stop'), ('y'*5309, 'stop'),
-                        ('z'*5233, 'stop'), ('partial'*470, 'length'), ('good'*1200, 'stop')])
+        outputs = iter([('x'*5453, 'stop'), ('partial'*470, 'length'), ('good'*1200, 'stop')])
         def generate(*args):
             text, finish = next(outputs)
             memory_response.set(dict(finish_reason=finish))
@@ -336,14 +395,14 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(event['target_tokens'], 4763)
         self.assertEqual(event['acceptance_limit_tokens'], 5001)
         self.assertEqual(event['after_tokens'], 4800)
-        self.assertEqual(len(event['attempts']), 5)
+        self.assertEqual(len(event['attempts']), 3)
         self.assertEqual([a.get('validation_error') for a in event['attempts']],
-                         ['over_budget', 'over_budget', 'over_budget', 'incomplete_response', None])
-        self.assertEqual(event['attempts'][3]['max_output_tokens'], 13193)
-        self.assertEqual(event['attempts'][4]['max_output_tokens'], 16384)
-        self.assertEqual(event['attempts'][4]['requested_tokens'], event['attempts'][3]['requested_tokens'])
-        self.assertEqual(event['attempts'][4]['input_candidate_artifact'],
-                         event['attempts'][2]['candidate_artifact'])
+                         ['over_budget', 'incomplete_response', None])
+        self.assertEqual(event['attempts'][1]['max_output_tokens'], 13193)
+        self.assertEqual(event['attempts'][2]['max_output_tokens'], 16384)
+        self.assertEqual(event['attempts'][2]['requested_tokens'], event['attempts'][1]['requested_tokens'])
+        self.assertEqual(event['attempts'][2]['input_candidate_artifact'],
+                         event['attempts'][0]['candidate_artifact'])
         self.assertTrue(event['committed'])
 
     def test_length_stop_is_not_accepted_as_complete_summary(self):
@@ -418,7 +477,7 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(module.retrieve()[0].text, 'a'*100)
         self.assertFalse(module.events[-1]['committed'])
 
-    def test_measured_feedback_can_guide_revision_without_tightening_goal(self):
+    def test_measured_feedback_tightens_goal_and_guides_revision(self):
         import re
         module = self.make('a'*1000)
         def approximate(system, source):
@@ -433,7 +492,7 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(len(event['attempts']), 2)
         self.assertEqual(event['attempts'][0]['status'], 'invalid')
         self.assertLessEqual(event['after_tokens'], event['target_tokens'])
-        self.assertEqual([a['requested_tokens'] for a in event['attempts']], [450, 450])
+        self.assertEqual([a['requested_tokens'] for a in event['attempts']], [450, 300])
 
     def test_exact_token_goal_and_output_cap_use_provider_tokenizer(self):
         class TwoCharactersPerToken(FakeTokenizer):
@@ -808,7 +867,7 @@ class CompactionIntegrationTests(unittest.TestCase):
         job = Benchmark.BenchmarkJob(dataset(2), dict(module='compaction'))
         with patch.object(Benchmark, 'get_benchmark_tokenizer', return_value=FakeTokenizer()), \
              patch.object(Benchmark, 'get_provider_tokenizer', return_value=FakeTokenizer()), \
-             patch.object(compact_module, 'call_api', side_effect=[response('x'*100), response('y'*100), response('Google')]) as compressor, \
+             patch.object(compact_module, 'call_api', side_effect=[response('x'*200), response('y'*150), response('Google')]) as compressor, \
              patch.object(Benchmark, 'client', FakeOpenAIClient()), \
              patch.object(Benchmark, 'judge_answer', return_value=(json.loads(judgment(1)), .01, 7)):
             job.run()

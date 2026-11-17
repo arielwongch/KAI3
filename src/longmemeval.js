@@ -82,7 +82,7 @@
     const dataset = datasets.find(d => d.variant === $('dataset').value);
     $('datasetFileName').textContent = dataset?.filename || 'No dataset selected';
     $('datasetHint').textContent = dataset?.available ? `${(dataset.bytes / 1e6).toFixed(1)} MB · Ready on this computer` : 'Place a dataset in data/longmemeval, then reload this page.';
-    const scope = $('scope').value === 'baseline100' ? 'Fixed baseline - 100 varied questions' : $('scope').value === 'smoke' ? 'One question per task type' : $('scope').value === 'all' ? 'All questions in the dataset' : `${$('questionIds').value.split(/[,\n]+/).map(s => s.trim()).filter(Boolean).length} selected question IDs`;
+    const scope = $('scope').value === 'baseline50' ? 'Fixed baseline - 50 varied questions' : $('scope').value === 'pilot5' ? 'Diagnostic pilot - same first 5 questions' : $('scope').value === 'baseline100' ? 'Fixed baseline - 100 varied questions' : $('scope').value === 'smoke' ? 'One question per task type' : $('scope').value === 'all' ? 'All questions in the dataset' : `${$('questionIds').value.split(/[,\n]+/).map(s => s.trim()).filter(Boolean).length} selected question IDs`;
     const memory = compaction ? `${$('retain').value}% retained · ${$('mode').value === 'repeated' ? `Repeated at ${$('trigger').value} tokens` : 'One time before QA'}` : baseline ? 'No persistent memory' : `${$('window').value} recent messages`;
     $('runSummary').replaceChildren(node('strong', `${names[module]} · ${scope}`), node('p', memory), node('small', activeRun ? 'Another run is active. Open it from Saved runs or wait for completion.' : `${$('evaluate').value === 'yes' ? 'DeepSeek answers and adapted judging' : 'Answers only; export for official scoring'} · Runs in background`));
   }

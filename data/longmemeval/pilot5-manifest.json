@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "longmemeval-s-failure-reproduction-pilot5-v1",
+  "variant": "s_cleaned",
+  "purpose": "development baseline; separate held-out evaluation required",
+  "dataset_revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+  "source_file_sha256": "0a2383ab4ba1e6578fddc00e37c51bd5f46310389c4b1f6511a10cfe1ba73c28",
+  "dataset_sha256": "43dcbcf638321beaf480365fea94c7c81ce9545ef0c2ef5ae4b250978b5c4fda",
+  "selected_ids": [
+    "e47becba",
+    "f8c5f88b",
+    "5d3d2817",
+    "726462e0",
+    "b86304ba"
+  ],
+  "selected_ids_sha256": "35bc2e6457febd7f5f87650125b71fec7d3a8c8ce8101891c2adb756039015e2",
+  "selection_policy": "Exact first five questions of the stopped baseline run; diagnostic pilot, not a representative quality sample",
+  "length_measure": "sum of message-content Unicode characters; proxy, not provider tokens",
+  "selected_count": 5,
+  "by_question_type": {
+    "single-session-user": 5
+  },
+  "abstention_count": 0,
+  "abstention_by_question_type": {},
+  "candidate_ids_sha256": "e5b476b03266ebbb463bb3f3e2db7c27d3f648686b9014735fae51ee5898147a",
+  "required_ids": [
+    "e47becba",
+    "f8c5f88b",
+    "5d3d2817",
+    "726462e0",
+    "b86304ba"
+  ]
+}
