@@ -11,7 +11,7 @@
     <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
     <script src="/workspace-shell.js" defer></script>
 </head>
-<body>
+<body{% if request.args.get('embedded') == '1' %} class="embedded-report"{% endif %}>
 <div class="app-shell">
     {% from 'workspace_sidebar.html' import workspace_sidebar %}
     {{ workspace_sidebar('benchmark' if request.path == '/benchmark' else 'chat') }}
@@ -51,7 +51,7 @@
     </main>
 
     <main id="testing" class="benchmark-workspace" hidden>
-        <header class="benchmark-topbar"><button class="icon-button mobile-menu" id="openSidebarBenchmark" data-open-sidebar type="button" aria-label="Open sidebar">☰</button><div><p class="eyebrow">EVALUATION WORKSPACE</p><h1>LoCoMo benchmark</h1></div><div class="result-library-picker"><label for="resultLibrary">View saved results</label><select id="resultLibrary"><option value="">Select a report from data/result</option></select><button id="refreshResultLibrary" class="icon-button" type="button" aria-label="Refresh result files">&#8635;</button></div><label class="secondary-action import-review">Import results JSON<input id="resultsFile" type="file" accept="application/json,.json"></label><a class="subtle-button" href="/">← <span>Home</span></a></header>
+        <header class="benchmark-topbar"><button class="icon-button mobile-menu" id="openSidebarBenchmark" data-open-sidebar type="button" aria-label="Open sidebar">☰</button><div><p class="eyebrow">EVALUATION WORKSPACE</p><h1>LOCOMO</h1></div><div class="result-library-picker"><label for="resultLibrary">View saved results</label><select id="resultLibrary"><option value="">Select a report from data/result</option></select><button id="refreshResultLibrary" class="icon-button" type="button" aria-label="Refresh result files">&#8635;</button></div><label class="secondary-action import-review">Import results JSON<input id="resultsFile" type="file" accept="application/json,.json"></label><a class="subtle-button" href="/">← <span>Home</span></a></header>
         <div class="benchmark-scroll">
             <p id="benchmarkLoadStatus" class="benchmark-load-status" role="status" aria-live="polite" hidden>Loading saved run…</p>
             <section id="benchmarkSetup" class="benchmark-view">
@@ -68,7 +68,7 @@
                         <label>One-time source entries<input id="compactSourceEntries" type="text" value="all"><small>all or the last N entries; repeated mode always uses its active state.</small></label>
                     </div><p>Each percentage must start from the same source window. Set the reader allowance high enough to fit the complete result; compaction contexts are never silently shortened.</p></section>
                     <section class="evaluation-settings"><div><span class="settings-icon">✳</span><div><strong>Evaluation protocol</strong><p>DeepSeek Flash answers and judges each question. Scores: LoCoMo category score, normalized exact match, token F1, and judge rubric.</p></div></div><button type="button" id="toggleAdvanced" aria-controls="advancedDetails" aria-expanded="false">Advanced details <span>＋</span></button><div id="advancedDetails" hidden>Configurable retrieval and storage limits, shared context-token allowance · direct conversational API · no answer write-back · judge rubric: correctness, completeness, support, abstention. Fact and summary architectures may make additional memory calls.</div></section>
-                    <section class="benchmark-options"><p>Up to 8 questions run in parallel. Each conversation finishes before the next begins.</p><label class="check-row"><input id="reviewMemory" type="checkbox"> Review memory before answering</label><small>Pause after each conversation is ingested. Memory extraction may already use API calls.</small><label class="check-row"><input id="backgroundRun" type="checkbox" checked> Run in background</label><small>Continue after closing this page or the server terminal. Reopen Test Benchmark to track saved runs.</small></section><div class="run-summary" id="runSummary" aria-live="polite"></div>
+                    <section class="benchmark-options"><p>Up to 8 questions run in parallel. Each conversation finishes before the next begins.</p><label class="check-row"><input id="reviewMemory" type="checkbox"> Review memory before answering</label><small>Pause after each conversation is ingested. Memory extraction may already use API calls.</small><label class="check-row"><input id="backgroundRun" type="checkbox" checked> Run in background</label><small>Continue after closing this page or the server terminal. Reopen LOCOMO to track saved runs.</small></section><div class="run-summary" id="runSummary" aria-live="polite"></div>
                     <div class="setup-actions"><p id="benchmarkStatus" role="status"></p><button class="primary-action" id="runBenchmark" type="submit" disabled>Run benchmark <span>→</span></button></div>
                 </form>
             </section>
@@ -107,6 +107,9 @@
         <p id="compareExportStatus" class="compare-export-status" role="status" aria-live="polite"></p>
         <div class="compare-export-actions"><button id="compareExportCancel" class="secondary-action" type="button">Cancel</button><button id="compareExportSubmit" class="primary-action" type="submit">Save to Compare Runs</button><a id="compareExportOpen" class="primary-action" href="/compare" hidden>Open Compare Runs</a></div>
     </form>
+</dialog>
+<dialog id="sameSetupDialog" aria-labelledby="sameSetupTitle">
+    <form method="dialog"><h2 id="sameSetupTitle">Saved runs use this setup</h2><p>These runs match the dataset, selected questions, models, and settings. You can open one or start another repeat.</p><div id="sameSetupRuns"></div><div class="dialog-actions"><button value="cancel" class="secondary-action" autofocus>Cancel</button><button value="repeat" class="primary-action">Run anyway</button></div></form>
 </dialog>
 <script>globalThis.KAI3_MEMORY_CAPABILITIES = {{ module_capabilities|tojson }};</script>
 <script src="/workspace.js"></script>

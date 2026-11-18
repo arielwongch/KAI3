@@ -1,5 +1,45 @@
 # Compare Runs workspace
 
+## Saved report viewer and run identity (2026-11-18)
+
+The sidebar lists saved result-library files with filename search. It uses the
+LOCOMO saved-run row styles, selection highlight, identity metadata, and expandable
+run configuration, with a refresh button beside the heading. The former
+"On this page" links are removed. Clicking a
+file opens its full benchmark report in an embedded read-only viewer on Compare
+Runs. Opening/closing reports preserves chart selections and the saved benchmark
+ID in browser storage. **Open full report** opens `/benchmark?result=<path>` in
+a new tab; embedded viewers skip saved-job restoration and dataset loading.
+The existing report renderer supplies scores, configuration, question results,
+and memory inspection. Read errors remain visible in the viewer.
+
+Library cards, sidebar items, report headers, chart labels/tooltips, and table
+notes identify source runs using recorded IDs, dates, and configuration where
+available. Chart labels retain their local numbering and also show source run
+IDs. Report headers expose the full ID. A link to the original benchmark is
+available when that job is indexed locally. Portable reports remain viewable
+without the original job.
+
+`GET /api/results/identities` returns small source metadata and setup fingerprints
+for allowed library files, plus indexed saved-job IDs. Optional `path` restricts
+the request to one allowed file. The UI reads identities incrementally, smallest
+files first using the `sizes` map from `GET /api/results`, while viewing/comparison
+controls remain available. Metadata is cached by
+absolute path, modification/creation timestamps, and file size; full report
+payloads are not retained by this cache. The first metadata request scans library
+JSON through a read-only memory map, extracting bounded top-level metadata while
+skipping case/archive payloads, without enrichment or artifact materialization.
+This is advisory extraction; full report/archive validation occurs when opening
+the report. A status line reports background identity-reading progress.
+The filename list renders before metadata finishes. Unreadable files are
+labelled individually. Refresh invalidates changed metadata and reloads the
+viewed report; rename and deletion update the viewer and sidebar.
+
+Matching result files show **Same setup** counts and links from the report viewer.
+This uses the same conservative setup identity as LOCOMO. Missing legacy
+metadata shows **Match unknown**. Same setup means a repeated experimental
+configuration; it does not assert identical predictions or results.
+
 Refresh behavior reviewed 2026-11-12: explicit Refresh reloads selected reports
 and invalidates unselected cached reports even when filenames are unchanged.
 Per-file reload errors remain visible and the failed file's old metrics are
@@ -437,3 +477,11 @@ tick text and matching panel headings, exercised missing/coincident-run tooltips
 and verified bounded points without horizontal overflow. Screenshots were
 visually reviewed. This revision used temporary fixtures and no provider calls;
 the earlier 156-test full-suite evidence predates this chart-only revision.
+
+Cross-workspace matching: saved results and LOCOMO saved runs are now searched
+together. Matching setup fingerprints link repeated runs across both collections;
+an export with the same source run ID also links to its original saved run even
+when legacy setup metadata is incomplete. LOCOMO reads result identities
+incrementally in the background and shows a checking state until complete.
+Both sidebars provide links to matching items in the other workspace. Result
+links use `/compare?result=<path>` to open the report directly.

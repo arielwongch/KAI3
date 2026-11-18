@@ -1353,7 +1353,7 @@ def main():
     if target.exists() and (not args.resume or target.resolve() != Path(args.resume).resolve()):
         parser.error('Output already exists. Choose a new path, or explicitly resume that same report.')
     if args.review_memory:
-        parser.error('Use Test Benchmark for interactive memory review.')
+        parser.error('Use LOCOMO for interactive memory review.')
     with open(args.dataset, encoding='utf-8-sig') as f:
         data = json.load(f)
     if args.resume:

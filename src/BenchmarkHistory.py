@@ -4,6 +4,7 @@ from pathlib import Path
 from threading import Event, RLock, Thread
 
 from BenchmarkConfig import PROTOCOL_VERSION
+from RunIdentity import setup_fingerprint
 from BenchmarkStore import ACTIVE, atomic_json, path_for, read_json, worker_active, lease_held
 
 
@@ -26,6 +27,7 @@ def summarize(snapshot):
     if not isinstance(modules, list):
         raise ValueError('Benchmark modules must be a list.')
     return dict(run_id=snapshot['run_id'], status=snapshot['status'],
+                setup_fingerprint=setup_fingerprint(snapshot),
                 progress=deepcopy(snapshot.get('progress', {})),
                 module=modules[0], config=deepcopy(config), condition=snapshot.get('condition'),
                 no_memory_context=snapshot.get('config', {}).get('no_memory_context'),
@@ -42,7 +44,7 @@ def cache_summary(path, snapshot, signature=None):
     path = Path(path)
     try:
         atomic_json(path_for(path.parent, snapshot['run_id'], '.summary.json'),
-                    dict(version=2, fingerprint=signature or fingerprint(path), summary=summarize(snapshot)))
+                    dict(version=3, fingerprint=signature or fingerprint(path), summary=summarize(snapshot)))
     except (OSError, ValueError, KeyError, TypeError):
         pass
 
@@ -203,7 +205,7 @@ class HistoryIndex:
                     try:
                         cache = read_json(path_for(self.root, run_id, '.summary.json'))
                         summary = cache['summary']
-                        if (cache['version'] == 2 and cache['fingerprint'] == signature
+                        if (cache['version'] == 3 and cache['fingerprint'] == signature
                                 and summary['run_id'] == run_id
                                 and isinstance(summary.get('status'), str)
                                 and isinstance(summary.get('background'), bool)):

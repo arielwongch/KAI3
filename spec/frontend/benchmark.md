@@ -1,5 +1,33 @@
 # Benchmark workspace
 
+## Setup duplicate checking and source links (2026-11-18)
+
+Saved-run rows show source run IDs/dates and **Same setup** badges with buttons
+to matching runs. Matching includes the recorded dataset and question-manifest
+hashes, architecture/effective configuration, answer/judge/memory models and
+settings, prompt hashes, protocol/packing/tokenizer identities, and recorded
+reranker/hybrid retrieval settings. Background execution, review pauses, worker
+count, run ID/date, and predictions are excluded. Selection controls are covered
+by the actual selected-question manifest rather than their UI representation.
+Missing required metadata shows **Match unknown**. Setup equality describes
+recorded settings, not identical model outputs or immutable remote model versions.
+
+Before starting, the UI calls `POST /api/benchmarks/check-duplicates` with the
+dataset/options. This validates and constructs candidate metadata without
+registering or starting a worker. Matching runs appear in a dialog with
+**View existing**, **Cancel**, and **Run anyway** behavior. Creation requests from
+the UI recheck under the registry lock (`check_duplicates: true`); an explicit
+repeat sets `allow_duplicate_setup: true`. A new conflicting setup returns
+409/`duplicate_setup` with matching rows rather than silently starting a repeat.
+Direct API callers retain their existing behavior unless they request this check.
+Saved history summaries now use cache version 3; older caches rebuild from source
+snapshots to include the setup fingerprint.
+
+`/benchmark?run=<id>` opens the selected saved job. `/benchmark?result=<path>`
+opens a portable library report; `embedded=1` supplies the Compare Runs viewer
+without restoring/clearing the user's saved job, loading setup data, or exposing
+the New benchmark action. Exports and source files are unchanged by viewing.
+
 Status: implemented behavior. Last checked against repository source: 2026-10-08.
 Focused result-export and shared-shell update: 2026-11-02. These check dates are
 not implementation or release dates.
@@ -252,3 +280,11 @@ retry at 2/4/8/10-second intervals while preserving loaded progress or the loadi
 panel. Explicit nonretryable missing/corrupt responses stop automatic polling
 and leave the error in the current view. New benchmark and confirmed local
 deletion remain explicit reset actions; late callbacks cannot undo them.
+
+Cross-workspace matching: saved results and LOCOMO saved runs are now searched
+together. Matching setup fingerprints link repeated runs across both collections;
+an export with the same source run ID also links to its original saved run even
+when legacy setup metadata is incomplete. LOCOMO reads result identities
+incrementally in the background and shows a checking state until complete.
+Both sidebars provide links to matching items in the other workspace. Result
+links use `/compare?result=<path>` to open the report directly.

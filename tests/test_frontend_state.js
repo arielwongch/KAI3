@@ -39,14 +39,101 @@ function text(node){return [node.textContent??'',...node.children.map(text)].joi
 function byClass(root,name){return descendants(root).filter(n=>(n.className||'').split(' ').includes(name));}
 `;
 
-async function harness(seed={},pathname='/chat'){
-    const context=vm.createContext({location:{pathname}});
+async function harness(seed={},pathname='/chat',search=''){
+    const context=vm.createContext({location:{pathname,search},URLSearchParams});
     const run=code=>vm.runInContext(code,context);
     run(stub.replace('SEED',JSON.stringify(seed)));
     run(source);
     await new Promise(setImmediate);
     return {run,async act(code){await run(code);await new Promise(setImmediate);}};
 }
+
+test('embedded result viewing preserves the saved benchmark and skips restoration',async()=>{
+    const {run,act}=await harness({'kai3-benchmark-run':'keep-me'},'/benchmark','?result=one.json&embedded=1');
+    assert.equal(run("storage['kai3-benchmark-run']"),'keep-me');
+    assert.equal(run("requests.some(r=>r.url==='/api/benchmarks'||r.url.includes('/dataset')||r.url.includes('/keep-me'))"),false);
+    run(`responseHandler=()=>({status:200,data:{report:{run_id:'source-id',status:'completed',config:{modules:['no_memory']},cases:[]}}})`);
+    await act("openLinkedResult('two.json')");
+    assert.equal(run("storage['kai3-benchmark-run']"),'keep-me');
+    assert.equal(run("$('benchmarkReport').hidden"),false);
+    assert.match(run("$('reportSubtitle').textContent"),/two.json.*source-id/);
+    run(`responseHandler=()=>({status:404,data:{error:'Result file is unavailable.'}})`);
+    await act("openLinkedResult('missing.json')");
+    assert.match(run("$('benchmarkLoadStatus').textContent"),/unavailable/);
+});
+
+test('same-setup dialog lists existing runs and requires an explicit repeat',async()=>{
+    const {run,act}=await harness({},'/benchmark');
+    run("let choice=confirmSameSetup([{run_id:'existing-id',status:'completed',updated_at:100}])");
+    assert.equal(run("$('sameSetupDialog').open"),true);
+    assert.match(run("text($('sameSetupRuns'))"),/View existing-id.*completed/);
+    run("$('sameSetupDialog').returnValue='cancel';$('sameSetupDialog').close()");
+    assert.equal(await run('choice'),false);
+    run("choice=confirmSameSetup([]);$('sameSetupDialog').returnValue='repeat';$('sameSetupDialog').close()");
+    assert.equal(await run('choice'),true);
+    run("let opened=null;openSavedRun=async id=>{opened=id};choice=confirmSameSetup([{run_id:'existing-id',status:'failed'}]);$('sameSetupRuns').children[0].children[0].onclick()");
+    assert.equal(await run('choice'),false);
+    assert.equal(run('opened'),'existing-id');
+});
+
+test('opening the full linked report also preserves the saved benchmark marker',async()=>{
+    const {run,act}=await harness({'kai3-benchmark-run':'keep-me'},'/benchmark','?result=one.json');
+    run(`responseHandler=()=>({status:200,data:{report:{status:'completed',config:{modules:['no_memory']},cases:[]}}})`);
+    await act("openLinkedResult('one.json')");
+    assert.equal(run("storage['kai3-benchmark-run']"),'keep-me');
+    assert.equal(run("requests.some(r=>r.url==='/api/benchmarks/dataset')"),true);
+    assert.equal(run("requests.some(r=>r.url.includes('/keep-me'))"),false);
+});
+
+test('duplicate preflight cannot start work after navigating away',async()=>{
+    const {run,act}=await harness({},'/benchmark');
+    run(`previewDataset=[{sample_id:'one',qa:[{category:4}]}];$('allConversations').checked=true;$('questionLimit').value='0';document.querySelector=()=>({value:'full_context'});document.querySelectorAll=selector=>selector==='[name=category]:checked'?[{value:'4'}]:[];
+        let finishCheck;requests=[];responseHandler=()=>new Promise(resolve=>finishCheck=resolve);
+        let submitting=$('benchmarkForm').onsubmit({preventDefault(){}})`);
+    assert.equal(run('requests.length'),1);
+    assert.equal(run('requests[0].url'),'/api/benchmarks/check-duplicates');
+    await act("$('benchmarkForm').onsubmit({preventDefault(){}})");
+    assert.equal(run('requests.length'),1,'Double submission cannot create a second preflight');
+    run("$('newBenchmarkRun').onclick();finishCheck({status:200,data:{runs:[]}})");
+    await act('submitting');
+    assert.equal(run('requests.length'),1,'Stale preflight cannot launch a benchmark');
+    assert.equal(run('benchmarkSubmitBusy'),false);
+    assert.equal(run("$('benchmarkSetup').hidden"),false);
+});
+
+test('late linked-report responses cannot replace a newer report',async()=>{
+    const {run,act}=await harness({},'/benchmark','?result=start.json&embedded=1');
+    run("let replies=[];responseHandler=()=>new Promise(resolve=>replies.push(resolve));let first=openLinkedResult('first.json');let second=openLinkedResult('second.json')");
+    run("replies[1]({status:200,data:{report:{status:'completed',config:{modules:['no_memory']},cases:[]}}})");
+    await act('second');
+    run("replies[0]({status:200,data:{report:{status:'completed',config:{modules:['no_memory']},cases:[]}}})");
+    await act('first');
+    assert.match(run("$('reportSubtitle').textContent"),/^second.json/);
+});
+
+test('saved-run setup badges link to matching runs and label unknown metadata',async()=>{
+    const {run,act}=await harness({},'/benchmark');
+    run(`responseHandler=()=>({status:200,data:{runs:[{run_id:'first',status:'completed',setup_fingerprint:'same',same_setup_run_ids:['second']},{run_id:'second',status:'failed',setup_fingerprint:'same',same_setup_run_ids:['first']},{run_id:'legacy',status:'completed'}]}})`);
+    await act('refreshSavedRuns()');
+    assert.match(run("text($('savedRuns'))"),/Same setup · 2 runs/);
+    assert.match(run("text($('savedRuns'))"),/Match unknown/);
+    run("let opened=null;openSavedRun=async id=>{opened=id};byClass($('savedRuns'),'saved-run-matches')[0].children[1].onclick()");
+    assert.equal(run('opened'),'second');
+});
+
+test('saved-run matches include result exports and repeated setups across workspaces',async()=>{
+    const {run,act}=await harness({},'/benchmark');
+    run(`responseHandler=url=>({status:200,data:url==='/api/benchmarks'?{runs:[{run_id:'legacy',status:'completed'},{run_id:'repeat',status:'completed',setup_fingerprint:'same'},{run_id:'different',status:'completed',setup_fingerprint:'other'}]}:url==='/api/results'?{files:['export.json']}:{identities:{'export.json':{run_id:'legacy',setup_fingerprint:'same'}}}})`);
+    await act('refreshSavedRuns()');
+    await act('refreshSavedResultMatches()');
+    assert.match(run("text(byClass($('savedRuns'),'saved-run-matches')[0])"),/1 matching result/);
+    assert.match(run("text(byClass($('savedRuns'),'saved-run-matches')[1])"),/1 matching result/);
+    assert.match(run("text(byClass($('savedRuns'),'saved-run-matches')[2])"),/No matching setup/);
+    assert.equal(run("byClass($('savedRuns'),'saved-run-matches')[0].children[1].href"),'/compare?result=export.json');
+    run(`responseHandler=url=>({status:200,data:url==='/api/results'?{files:[]}: {}})`);
+    await act('refreshSavedResultMatches()');
+    assert.doesNotMatch(run("text(byClass($('savedRuns'),'saved-run-matches')[0])"),/matching result/);
+});
 
 test('saved-run sidebar identifies configurations without opening reports',async()=>{
     const {run,act}=await harness({},'/benchmark');
@@ -520,7 +607,7 @@ const savedRunSetup = `
 const savedList=[{run_id:'run-a',module:'vector_store',status:'running',deletable:false},{run_id:'run-b',module:'fact_store',status:'completed',deletable:true,resumable:true}];
 let replies=[];
 const snapshot=(id,phase='answer')=>({run_id:id,status:'running',config:{modules:['vector_store']},progress:{phase,completed:0,total:10},cases:[]});
-responseHandler=url=>url==='/api/benchmarks'?{status:200,data:{runs:savedList}}:new Promise(resolve=>replies.push(resolve));
+responseHandler=url=>url==='/api/benchmarks'?{status:200,data:{runs:savedList}}:url==='/api/results'?{status:200,data:{files:[]}}:new Promise(resolve=>replies.push(resolve));
 `;
 
 test('saved run shows immediate loading then a persistent sidebar selection without poll flicker',async()=>{

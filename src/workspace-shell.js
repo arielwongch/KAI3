@@ -1,4 +1,4 @@
-/* Shared sidebar behavior for Chat, Test Benchmark, and Compare Runs. */
+/* Shared sidebar behavior for Chat, LOCOMO, and Compare Runs. */
 (()=>{
     const sidebar=document.getElementById('sidebar'),collapse=document.getElementById('collapseSidebar');
     if(!sidebar||!collapse)return;

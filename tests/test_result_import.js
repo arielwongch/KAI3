@@ -17,6 +17,7 @@ class Node {
 }
 const nodes={};let requests=0;const downloaded=[];const storage={};
 const context=vm.createContext({
+  URLSearchParams,
   location:{pathname:'/benchmark'},
   document:{getElementById:id=>nodes[id]??=new Node(),createElement:tag=>new Node(tag),querySelectorAll:()=>[],body:new Node()},
   localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>storage[k]=v,removeItem:k=>delete storage[k]},

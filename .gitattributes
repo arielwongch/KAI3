@@ -1,2 +1,6 @@
 /data/longmemeval/longmemeval_s_cleaned.json filter=lfs diff=lfs merge=lfs -text
 /data/result/locomo-results(Compaction_50%_one_shot).json filter=lfs diff=lfs merge=lfs -text
+/data/result/locomo-results(Compaction_25%_one_shot).json filter=lfs diff=lfs merge=lfs -text
+/data/result/locomo-results(Compaction_50%_repeated).json filter=lfs diff=lfs merge=lfs -text
+/data/result/locomo-results(Compaction_75%_one_shot).json filter=lfs diff=lfs merge=lfs -text
+/data/result/locomo-results(Compaction_75%_repeated).json filter=lfs diff=lfs merge=lfs -text

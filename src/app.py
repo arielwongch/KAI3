@@ -15,6 +15,7 @@ from BenchmarkConfig import BENCHMARK_MODULES, MODULE_CAPABILITIES, PROTOCOL_VER
 from BenchmarkStore import ACTIVE, atomic_json, write_snapshot, path_for, read_json, launch, worker_active, delete_run_files, lease_held
 from ResultAnalysis import enrich_report
 from BenchmarkHistory import HistoryIndex, cache_summary
+from RunIdentity import setup_fingerprint, result_identity, matching_runs, read_metadata
 from ExperimentRecording import validate as validate_recording, polling_view, get as get_artifact
 import ExperimentRecording as Recording
 
@@ -385,7 +386,56 @@ def enrich_result():
 
 @app.get('/api/results')
 def result_library():
-    return jsonify(files=result_library_paths())
+    files = result_library_paths()
+    sizes = {}
+    for name in files:
+        candidate = result_path(name)
+        try:
+            if candidate is not None:
+                sizes[name] = candidate.stat().st_size
+        except OSError:
+            pass
+    return jsonify(files=files, sizes=sizes)
+
+
+result_identity_cache = {}
+
+
+@app.get('/api/results/identities')
+def result_identities():
+    # Cache only small metadata; never retain full exports or materialize artifacts.
+    identities = {}
+    with result_library_lock:
+        files = result_library_paths()
+        requested = request.args.get('path')
+        if requested is not None and requested not in files:
+            return jsonify(error='Result file is unavailable.'), 404
+        for name in ([requested] if requested is not None else files):
+            candidate = result_path(name)
+            if candidate is None:
+                continue
+            try:
+                stat = candidate.stat()
+                signature = (str(candidate), stat.st_mtime_ns, stat.st_ctime_ns, stat.st_size)
+                cached = result_identity_cache.get(str(candidate))
+                if cached is None or cached[0] != signature:
+                    report = read_metadata(candidate)
+                    cached = (signature, result_identity(report))
+                    result_identity_cache[str(candidate)] = cached
+                identities[name] = cached[1]
+            except (OSError, ValueError, TypeError):
+                identities[name] = dict(error='Could not read report metadata.', setup_fingerprint=None)
+        current = {str(result_path(name)) for name in files}
+        for key in list(result_identity_cache):
+            if key not in current:
+                del result_identity_cache[key]
+    with registry_lock:
+        refresh_jobs(background=True)
+        saved_runs = [{key: row.get(key) for key in ('run_id', 'setup_fingerprint', 'status', 'updated_at')}
+                      for row in history_index().rows()]
+        saved_runs_loading = bool(history_index().pending)
+    return jsonify(identities=identities, saved_run_ids=[row['run_id'] for row in saved_runs],
+                   saved_runs=saved_runs, saved_runs_loading=saved_runs_loading)
 
 @app.get('/api/results/file')
 def result_library_file():
@@ -653,6 +703,7 @@ def compact_chat(chat_id):
             collector.reset(token)
             Recording.active_archive.reset(archive_token)
 
+@app.post('/api/benchmarks/check-duplicates')
 @app.post('/api/benchmarks')
 def create_benchmark():
     payload = request.get_json(silent=True)
@@ -667,6 +718,11 @@ def create_benchmark():
         return jsonify(error=str(error)), 400
     with registry_lock:
         refresh_jobs()
+        matches = matching_runs(history_index().rows(), setup_fingerprint(job.result))
+        if request.path.endswith('/check-duplicates'):
+            return jsonify(runs=matches, setup_fingerprint=setup_fingerprint(job.result))
+        if matches and payload.get('check_duplicates') is True and payload.get('allow_duplicate_setup') is not True:
+            return jsonify(code='duplicate_setup', error='Saved runs use this setup.', runs=matches), 409
         if history_index().has_active():
             return jsonify(error='A benchmark is running or still finishing. Cancel it or wait for completion.'), 409
         jobs[job.result['run_id']] = job
@@ -682,6 +738,9 @@ def list_benchmarks():
         refresh_jobs(background=True, force=request.args.get('refresh') == '1')
         index = history_index()
         runs, loading = index.rows(), bool(index.pending)
+    for row in runs:
+        row['same_setup_run_ids'] = [other['run_id'] for other in matching_runs(runs, row.get('setup_fingerprint'))
+                                     if other['run_id'] != row['run_id']]
     return jsonify(runs=runs, loading=loading)
 
 

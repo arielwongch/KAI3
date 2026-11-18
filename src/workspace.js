@@ -78,6 +78,8 @@ let benchmark = null, runId = null, pollTimer = null, pollFailures = 0, inspecti
 let savedRunsRequest=0, savedRunsTimer=null, benchmarkDeleteTarget=null, benchmarkDeleteBusy=false;
 let benchmarkRequest=0, selectedRunId=null, loadingRunId=null, resultFileRequest=0;
 const page = typeof location !== 'undefined' && location.pathname === '/benchmark' ? 'benchmark' : 'chat';
+const resultViewParams = new URLSearchParams(typeof location !== 'undefined' ? location.search || '' : '');
+const embeddedResultView = page==='benchmark' && resultViewParams.get('embedded')==='1';
 $('chatWorkspace').hidden = page !== 'chat';
 $('testing').hidden = page !== 'benchmark';
 $('newChat').hidden=page==='benchmark';$('chatHistory').hidden=page==='benchmark';$('chatHistoryHeading').hidden=page==='benchmark';$('benchmarkSidebar').hidden=page!=='benchmark';
@@ -396,10 +398,10 @@ function showImportedBenchmark(value,filename){
     benchmarkRequest++;loadingRunId=null;selectedRunId=null;$('benchmarkLoadStatus').hidden=true;updateSavedRunSelection();
     $('resumeDatasetControl').hidden=true;
     importedOriginal=value;importedFilename=String(filename||'imported-results.json').replaceAll('\\','/').split('/').pop();importedBenchmark=true;benchmark=report;clearTimeout(pollTimer);runId=null;
-    localStorage.removeItem('kai3-benchmark-run');
+    if(!embeddedResultView&&!resultViewParams.has('result'))localStorage.removeItem('kai3-benchmark-run');
     $('benchmarkSetup').hidden=true;$('benchmarkRunning').hidden=true;$('benchmarkReport').hidden=false;
     $('reportMoreActions').hidden=true;$('reportMoreActions').open=false;$('reportTitle').textContent='Benchmark results';$('reportMode').hidden=false;$('reviewLabelsControl').hidden=true;
-    $('reportSubtitle').textContent=`${filename} ? ${benchmarkStatusLabel(report)} ? ${report.cases.length} question results`;
+    $('reportSubtitle').textContent=`${filename} · ${report.run_id||'Run ID unavailable'} · ${runDate(report.updated_at)} · ${benchmarkStatusLabel(report)} · ${report.cases.length} question results`;
     $('reportStatus').textContent=report.error?displayFailure(report.error):'';
     $('resumeBenchmark').hidden=true;$('exportReview').hidden=true;$('reviewFile').disabled=true;
     drawBenchmark();
@@ -630,7 +632,7 @@ function updateRunSummary(){
     const heading=document.createElement('strong');heading.textContent='Run estimate';
     const text=document.createElement('p');text.textContent=`${mode.replaceAll('_',' ')} · ${count} questions · ${count} answer calls + ${count} judge calls. Memory extraction may add calls.`;
     const metrics=document.createElement('small');metrics.textContent='LoCoMo score · normalized exact match · token F1 · correctness, completeness, support, abstention';
-    $('runSummary').append(heading,text,metrics); $('runBenchmark').disabled=!loaded||!count||count<1;
+    $('runSummary').append(heading,text,metrics); $('runBenchmark').disabled=benchmarkSubmitBusy||!loaded||!count||count<1;
 }
 function updateConversationChoices(){
     const select=$('sampleIds'), previous=new Set(selectedSamples());select.replaceChildren();
@@ -652,16 +654,45 @@ $('compactMode').onchange=updateRunSummary;
 $('allConversations').onchange=()=>{updateConversationChoices();updateRunSummary();};
 $('sampleIds').onchange=updateRunSummary;$('questionLimit').oninput=updateRunSummary;
 document.querySelectorAll('[name=category],[name=benchmarkModule]').forEach(input=>input.onchange=updateRunSummary);
+function runDate(value){
+    if(value==null)return 'Date unavailable';
+    const date=new Date(typeof value==='number'?value*1000:value);
+    return Number.isNaN(date.getTime())?'Date unavailable':date.toLocaleString();
+}
+function confirmSameSetup(runs){
+    const dialog=$('sameSetupDialog'),list=$('sameSetupRuns');list.replaceChildren();
+    return new Promise(resolve=>{
+        let chosen=null;
+        for(const saved of runs){
+            const row=document.createElement('div'),open=document.createElement('button');open.type='button';open.className='secondary-action';
+            open.textContent=`View ${saved.run_id} · ${saved.status} · ${runDate(saved.updated_at)}`;
+            open.onclick=()=>{chosen=saved.run_id;dialog.returnValue='view';dialog.close();};row.append(open);list.append(row);
+        }
+        dialog.onclose=()=>{if(chosen)openSavedRun(chosen);resolve(dialog.returnValue==='repeat');};
+        dialog.returnValue='cancel';dialog.showModal();
+    });
+}
+let benchmarkSubmitBusy=false;
 $('benchmarkForm').onsubmit=async event=>{
-    event.preventDefault();if(!previewDataset)return;$('reportMode').hidden=true;$('reviewLabelsControl').hidden=false;$('reportMoreActions').hidden=false;$('reportMoreActions').open=false;importedBenchmark=false;importedOriginal=null;$('exportReview').hidden=false;
-    benchmarkRequest++;resultFileRequest++;selectedRunId=null;loadingRunId=null;updateSavedRunSelection();
-    $('resultsFile').disabled=true;$('resultLibrary').disabled=true;$('benchmarkSetup').hidden=true;$('benchmarkRunning').hidden=false;$('benchmarkReport').hidden=true;$('progressTitle').textContent='Starting benchmark';$('progressDetail').textContent='Preparing the selected memory architecture.';
+    event.preventDefault();if(!previewDataset||benchmarkSubmitBusy)return;
+    benchmarkSubmitBusy=true;$('runBenchmark').disabled=true;
+    const submissionRequest=benchmarkRequest;
+    let options,allowDuplicate=false,creationRequest=null;
     try{
-        const options={background:$('backgroundRun').checked,review_memory:$('reviewMemory').checked,module:document.querySelector('[name=benchmarkModule]:checked').value,sample_ids:$('allConversations').checked?previewDataset.map(s=>String(s.sample_id)):selectedSamples(),categories:selectedCategories(),question_limit:Number($('questionLimit').value)};
+        options={background:$('backgroundRun').checked,review_memory:$('reviewMemory').checked,module:document.querySelector('[name=benchmarkModule]:checked').value,sample_ids:$('allConversations').checked?previewDataset.map(s=>String(s.sample_id)):selectedSamples(),categories:selectedCategories(),question_limit:Number($('questionLimit').value)};
         Object.assign(options,benchmarkMemoryOptions(options.module));
-        const result=await jsonRequest('/api/benchmarks',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({dataset:previewDataset,options})});
+        const checked=await jsonRequest('/api/benchmarks/check-duplicates',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({dataset:previewDataset,options})},[$('runBenchmark')]);
+        if(submissionRequest!==benchmarkRequest)return;
+        if(checked.runs.length){allowDuplicate=await confirmSameSetup(checked.runs);if(!allowDuplicate)return;}
+        if(submissionRequest!==benchmarkRequest)return;
+        $('reportMode').hidden=true;$('reviewLabelsControl').hidden=false;$('reportMoreActions').hidden=false;$('reportMoreActions').open=false;importedBenchmark=false;importedOriginal=null;$('exportReview').hidden=false;
+        creationRequest=++benchmarkRequest;resultFileRequest++;selectedRunId=null;loadingRunId=null;updateSavedRunSelection();
+        $('resultsFile').disabled=true;$('resultLibrary').disabled=true;$('benchmarkSetup').hidden=true;$('benchmarkRunning').hidden=false;$('benchmarkReport').hidden=true;$('progressTitle').textContent='Starting benchmark';$('progressDetail').textContent='Preparing the selected memory architecture.';
+        const result=await jsonRequest('/api/benchmarks',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({dataset:previewDataset,options,check_duplicates:true,allow_duplicate_setup:allowDuplicate})});
+        if(creationRequest!==benchmarkRequest)return;
         runId=result.run_id;localStorage.setItem('kai3-benchmark-run',runId);pollBenchmark();
-    }catch(error){$('resultsFile').disabled=false;$('resultLibrary').disabled=false;$('benchmarkSetup').hidden=false;$('benchmarkRunning').hidden=true;$('benchmarkStatus').textContent=error.message;}
+    }catch(error){if(benchmarkRequest!==(creationRequest??submissionRequest))return;$('resultsFile').disabled=false;$('resultLibrary').disabled=false;$('benchmarkSetup').hidden=false;$('benchmarkRunning').hidden=true;$('benchmarkStatus').textContent=error.message;}
+    finally{benchmarkSubmitBusy=false;updateRunSummary();}
 };
 function renderRunProgress(report){
     const p=report.progress||{},waiting=report.status==='waiting_review';
@@ -687,12 +718,45 @@ function updateSavedRunSelection(){
         if(state){state.hidden=!loading;state.textContent=loading?'Loading…':'';if(loading)state.setAttribute('data-loading','true');else state.removeAttribute('data-loading');}
     }
 }
+let savedResultIdentities = {}, savedMatchRuns = [], savedResultScan = null, savedResultScanState = 'pending';
+function drawSavedRunMatches(container,saved,runs){
+    container.replaceChildren();
+    const sameRuns=saved.same_setup_run_ids||[];
+    const files=Object.entries(savedResultIdentities).filter(([,identity])=>(identity.run_id&&identity.run_id===saved.run_id)||(saved.setup_fingerprint&&identity.setup_fingerprint===saved.setup_fingerprint));
+    if(sameRuns.length||files.length){
+        const badge=document.createElement('strong');badge.textContent='Same setup · '+[sameRuns.length?`${sameRuns.length+1} runs`:'',files.length?`${files.length} matching result${files.length===1?'':'s'}`:''].filter(Boolean).join(' · ');container.append(badge);
+        for(const id of sameRuns){const other=runs.find(run=>run.run_id===id);const view=document.createElement('button');view.type='button';view.textContent=`View ${id.slice(0,8)} · ${other?.status||'Saved'} · ${runDate(other?.updated_at)}`;view.onclick=()=>openSavedRun(id);container.append(view);}
+        for(const [file] of files){const link=document.createElement('a');link.textContent=`View result ${file.split('/').pop()}`;link.href='/compare?result='+encodeURIComponent(file);container.append(link);}
+    }else container.textContent=savedResultScanState==='pending'?'Checking matching results…':savedResultScanState==='error'?'Result matches unavailable; refresh to retry':!saved.setup_fingerprint?'Match unknown · incomplete setup metadata':'No matching setup across LOCOMO or results';
+}
+function redrawSavedResultMatches(){
+    for(const row of $('savedRuns').children){const saved=savedMatchRuns.find(run=>run.run_id===row.dataset?.runId);const container=row.querySelector?.('.saved-run-matches');if(saved&&container)drawSavedRunMatches(container,saved,savedMatchRuns);}
+}
+async function refreshSavedResultMatches(){
+    if(savedResultScan)return savedResultScan;
+    savedResultScanState='pending';
+    savedResultScan=(async()=>{
+        let failed=false;
+        try{
+            const {files=[]}=await jsonRequest('/api/results');
+            const current=new Set(files);for(const file of Object.keys(savedResultIdentities))if(!current.has(file))delete savedResultIdentities[file];
+            for(const file of files){
+                try{const result=await jsonRequest('/api/results/identities?path='+encodeURIComponent(file));savedResultIdentities[file]=result.identities?.[file]||{};if(savedResultIdentities[file].error)failed=true;}
+                catch(error){delete savedResultIdentities[file];failed=true;}
+                redrawSavedResultMatches();
+            }
+        }catch(error){failed=true;}
+        finally{savedResultScanState=failed?'error':'ready';savedResultScan=null;redrawSavedResultMatches();}
+    })();
+    return savedResultScan;
+}
 async function refreshSavedRuns(showLoading=true){
     if(page!=='benchmark')return;
     clearTimeout(savedRunsTimer);
     const requested=++savedRunsRequest;
     try{
         const {runs,loading}=await jsonRequest('/api/benchmarks',undefined,showLoading?[$('refreshRuns')]:[]);if(requested!==savedRunsRequest)return;
+        savedMatchRuns=runs;
         const list=$('savedRuns');
         const expanded=new Set([...list.children].filter(row=>row.querySelector('.saved-run-config')?.open).map(row=>row.dataset.runId));
         list.replaceChildren();
@@ -704,6 +768,10 @@ async function refreshSavedRuns(showLoading=true){
             const state=document.createElement('span');state.className='saved-run-state';state.hidden=true;
             const configSummary=document.createElement('small');configSummary.className='saved-run-config-summary';configSummary.textContent=savedRunConfigSummary(saved.config||{});configSummary.hidden=!configSummary.textContent;
             open.append(name,detail,configSummary,state);open.onclick=()=>openSavedRun(saved.run_id);row.append(open);
+            const identity=document.createElement('small');identity.className='saved-run-identity';identity.textContent=`${saved.run_id} · ${runDate(saved.updated_at)}`;row.append(identity);
+            const matches=document.createElement('div');matches.className='saved-run-matches';
+            drawSavedRunMatches(matches,saved,runs);
+            row.append(matches);
             appendSavedRunConfig(row,saved.config);
             row.querySelector('.saved-run-config').open=expanded.has(saved.run_id);
             const actions=document.createElement('div');actions.className='saved-run-actions';
@@ -728,6 +796,7 @@ async function refreshSavedRuns(showLoading=true){
             $('savedRunStatus').textContent='';
         }
         updateSavedRunSelection();
+        if(showLoading||savedResultScanState==='pending')refreshSavedResultMatches();
     }catch(error){if(requested===savedRunsRequest)$('savedRuns').textContent=error.message;}
 }
 $('benchmarkDeleteCancel').onclick=()=>{if(!benchmarkDeleteBusy){benchmarkDeleteTarget=null;$('benchmarkDeleteDialog').close();}};
@@ -773,7 +842,7 @@ async function pollBenchmark(){
         const progress=benchmark.progress||{completed:0,total:0};
         renderRunProgress(benchmark);
         $('reportTitle').textContent=benchmark.status==='completed'?(ingestionFailureCount(benchmark)?'Run complete with ingestion errors':'Run complete'):benchmark.status==='cancelled'?'Run cancelled · partial results':'Run report';
-        $('reportSubtitle').textContent=`${benchmark.status} · ${progress.completed} of ${progress.total} questions processed`;
+        $('reportSubtitle').textContent=`${benchmark.run_id} · ${runDate(benchmark.updated_at)} · ${benchmark.status} · ${progress.completed} of ${progress.total} questions processed`;
         $('reportStatus').textContent=benchmark.error?displayFailure(benchmark.error):'';
         $('resumeBenchmark').disabled=running;
         $('resumeBenchmark').hidden=benchmark.protocol_version!=='locomo-controlled-v3'||(benchmark.status==='completed'&&benchmark.cases.length===(benchmark.question_manifest||[]).length&&benchmark.cases.every(c=>c.correct!=null||c.diagnostics?.status==='context_limit_exceeded'));
@@ -1074,5 +1143,14 @@ for(const [id,event,target] of [
     ['reviewFile','onchange','reportStatus'],['resumeDatasetFile','onchange','reportStatus'],
     ['benchmarkDeleteForm','onsubmit','benchmarkDeleteConfirm'],['compareExportForm','onsubmit','compareExportSubmit']
 ])KAI3Loading.bind($(id),event,$(target));
+async function openLinkedResult(name){
+    const requested=++resultFileRequest;benchmarkRequest++;
+    $('benchmarkSetup').hidden=true;$('benchmarkRunning').hidden=true;$('benchmarkReport').hidden=true;$('benchmarkLoadStatus').hidden=false;$('benchmarkLoadStatus').textContent='Loading saved result…';
+    try{const {report}=await jsonRequest('/api/results/file?analysis=1&path='+encodeURIComponent(name));if(requested===resultFileRequest)showImportedBenchmark(report,name);}
+    catch(error){if(requested===resultFileRequest)$('benchmarkLoadStatus').textContent=error.message;}
+}
 if(page==='chat'){save();render();refreshInspection();}
-else{runId=localStorage.getItem('kai3-benchmark-run');refreshSavedRuns();loadResultLibrary();loadDefaultDataset();if(runId)openSavedRun(runId);}
+else if(resultViewParams.has('result')){
+    if(!embeddedResultView){refreshSavedRuns();loadResultLibrary();loadDefaultDataset();}
+    openLinkedResult(resultViewParams.get('result'));
+}else{runId=localStorage.getItem('kai3-benchmark-run');refreshSavedRuns();loadResultLibrary();loadDefaultDataset();const linkedRun=resultViewParams.get('run');if(linkedRun||runId)openSavedRun(linkedRun||runId);}

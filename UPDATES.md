@@ -1,5 +1,22 @@
 # Updates
 
+## Saved report viewing and setup duplicate checks — 2026-11-18
+
+Compare Runs now lists saved result files in its sidebar and opens their full
+reports without changing comparison selections. Source IDs, recorded dates, and
+configuration summaries identify runs, with links to matching result files and
+available original benchmark jobs. Test Benchmark identifies matching saved
+setups and offers existing reports or an intentional repeat before starting.
+Legacy reports lacking identity metadata show Match unknown. See the
+[Compare Runs](spec/frontend/compare_runs.md) and
+[benchmark](spec/frontend/benchmark.md) specifications for matching and API details.
+
+Verification uses offline identity/metadata tests, existing benchmark and result
+regressions, frontend state checks, and isolated Chromium at desktop/phone sizes.
+Large archive payloads are skipped during metadata extraction, and identities
+populate in the background while result viewing and comparison stay available.
+No provider-backed benchmark was started during this feature verification.
+
 ## Repair workflow failure boundaries and benchmark recovery — 2026-11-12
 
 Implemented the ten findings in the
