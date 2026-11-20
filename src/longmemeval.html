@@ -1,8 +1,9 @@
+{% from 'ui_catalog.html' import architectures %}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111214"><title>KAI3 &middot; LongMemEval benchmark</title>
+  <meta name="theme-color" content="#111214"><title>KAI3 &middot; LongMemEval</title>
   <link rel="icon" href="/assets/favicon.png?v=2">
   <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/longmemeval.css">
   <script src="/workspace-shell.js" defer></script><script src="/longmemeval.js" defer></script>
@@ -14,39 +15,39 @@
   <main class="benchmark-workspace">
     <header class="benchmark-topbar">
       <button class="icon-button mobile-menu" type="button" data-open-sidebar aria-label="Open sidebar">&#9776;</button>
-      <div><p class="eyebrow">EVALUATION WORKSPACE</p><h1>LongMemEval benchmark</h1></div>
+      <div><p class="eyebrow">EVALUATION WORKSPACE</p><h1>LongMemEval</h1></div>
       <a class="subtle-button" href="/">&#8592; <span>Home</span></a>
     </header>
     <div class="benchmark-scroll" id="benchmarkScroll">
       <p id="notice" class="benchmark-load-status" role="status" aria-live="polite">Loading local datasets and saved runs&hellip;</p>
       <section id="setup" class="benchmark-view" aria-labelledby="setupTitle">
-        <div class="view-intro"><h2 id="setupTitle" tabindex="-1">Configure a run</h2><p>Choose one memory architecture, set the LongMemEval question range, then review the expected evaluation workload.</p></div>
+        <div class="view-intro"><h2 id="setupTitle" tabindex="-1">Configure a run</h2><p>Choose a memory architecture and questions, then review the workload before starting.</p></div>
         <form id="runForm" class="benchmark-form">
           <section class="setup-section">
-            <div class="section-title"><div><h3>Dataset</h3><p>Local LongMemEval files load automatically from data/longmemeval. Select a downloaded variant.</p></div></div>
+            <div class="section-title"><div><h3>1. Dataset</h3><p>Local LongMemEval files load automatically from data/longmemeval. Select a downloaded variant.</p></div></div>
             <div class="filter-grid"><label>Dataset<select id="dataset" required><option value="">Loading&hellip;</option></select></label><label>Repeat ID<input id="repeat" type="number" min="1" value="1" required><small>Use matching repeat IDs when comparing separate configurations.</small></label></div>
             <div class="dataset-drop dataset-summary"><span class="upload-symbol" aria-hidden="true">&#9638;</span><div><strong id="datasetFileName">Loading local dataset&hellip;</strong><small id="datasetHint">Checking downloaded files.</small></div></div>
           </section>
           <section class="setup-section">
-            <div class="section-title"><div><h3>Memory architecture</h3><p>Each run tests one architecture. Start separate runs to compare them.</p></div></div>
+            <div class="section-title"><div><h3>2. Memory architecture</h3><p>Each run tests one architecture. Start separate runs to compare them.</p></div></div>
             <input id="module" type="hidden" value="compaction">
             <div class="architecture-grid" role="group" aria-label="Benchmark memory architecture">
-              {% for key, label, description in [('compaction', 'Compaction', 'Replace active memory at a chosen retained percentage.'), ('sliding_window', 'Sliding Window', 'Keep recent conversation messages.'), ('full_context', 'Full Context', 'Supply the entire history for each question; exempt from memory budget.'), ('question_only', 'Question Only', 'Supply only the question, with no conversation context.')] %}
-              <label class="architecture-option"><input type="radio" name="longmemModule" value="{{ key }}" {% if loop.first %}checked{% endif %}><span class="architecture-radio"></span><span><strong>{{ label }}</strong><small>{{ description }}</small></span></label>
+              {% for key in ['compaction', 'sliding_window', 'full_context', 'question_only'] %}
+              <label class="architecture-option"><input type="radio" name="longmemModule" value="{{ key }}" {% if loop.first %}checked{% endif %}><span class="architecture-radio"></span><span><strong>{{ architectures[key].label }}</strong><small>{{ architectures[key].description }}</small></span></label>
               {% endfor %}
             </div>
           </section>
           <section class="setup-section">
-            <div class="section-title"><div><h3>Question range</h3><p>Select the fixed 50-question baseline, a diagnostic pilot, or a larger question set. Each question builds fresh memory from its history.</p></div></div>
+            <div class="section-title"><div><h3>3. Question selection</h3><p>Select the fixed 50-question baseline, a diagnostic pilot, or a larger question set. Each question builds fresh memory from its history.</p></div></div>
             <div class="filter-grid"><label>Questions<select id="scope"><option value="baseline50" selected>Fixed baseline &middot; 50 varied questions (S)</option><option value="pilot5">Diagnostic pilot &middot; same first 5 questions (S)</option><option value="baseline100">Fixed baseline &middot; 100 varied questions (S)</option><option value="all">All questions</option><option value="smoke">Smoke test &middot; one per task type</option><option value="custom">Choose question IDs</option></select><small>The 50-question S baseline covers all six types and 8 abstentions. The first-five pilot is for diagnosing ingestion failures; it is not representative.</small></label><label id="customField" hidden>Question IDs<textarea id="questionIds" rows="3" placeholder="e47becba, 7161e7e2"></textarea><small>Separate IDs with commas or new lines.</small></label></div>
           </section>
           <section class="setup-section" id="memorySettings">
             <div class="section-title"><div><h3>Memory settings</h3><p>Record count and token allowance are independent limits.</p></div></div>
-            <div class="filter-grid"><label id="windowField" hidden>Stored-record capacity<input id="window" type="number" min="1" value="100"><small>Keep this many recent messages.</small></label><label>Context token allowance<input id="budget" type="number" min="1" value="10000" required><small>All LongMemEval memory modules use the same pinned DeepSeek tokenizer.</small></label></div>
+            <div class="filter-grid"><label id="windowField" hidden>Recent window (messages)<input id="window" type="number" min="1" value="100"><small>Keep this many recent messages.</small></label><label>Memory context budget (tokens)<input id="budget" type="number" min="1" value="10000" required><small>All LongMemEval memory modules use the same pinned DeepSeek tokenizer.</small></label></div>
           </section>
           <fieldset id="compactionFields" class="setup-section" aria-labelledby="compactionTitle">
             <div class="section-title"><div><h3 id="compactionTitle">Compaction</h3><p>Set the reader allowance high enough to fit the complete result. Compaction contexts are never silently shortened.</p></div></div>
-            <div class="filter-grid"><label>Retain (%)<input id="retain" type="number" min="0.01" max="100" step="any" value="50" required><small>Percentage of current memory tokens retained. 100% is the uncompressed reference.</small></label><label>Mode<select id="mode"><option value="repeated">Repeated at threshold</option><option value="one_shot">One time before QA</option></select></label><label id="triggerField">Trigger tokens<input id="trigger" type="number" min="1" value="10000" required></label></div>
+            <div class="filter-grid"><label>Retain limit (%)<input id="retain" type="number" min="0.01" max="100" step="any" value="50" required><small>Upper limit on retained tokens; actual output may be smaller. 100% keeps memory unchanged.</small></label><label>Mode<select id="mode"><option value="repeated">Repeated at threshold</option><option value="one_shot">Once before answering</option></select></label><label id="triggerField">Compaction threshold (tokens)<input id="trigger" type="number" min="1" value="10000" required></label></div>
           </fieldset>
           <section class="setup-section">
             <div class="section-title"><div><h3>Scoring</h3><p>Use the adapted judge, or export answers for the official LongMemEval evaluator.</p></div></div>
@@ -59,7 +60,7 @@
           </section>
           <section class="benchmark-options"><label class="check-row"><input type="checkbox" checked disabled> Run in background</label><small>Continue after closing this page or the server terminal. Reopen LongMemEval to track saved runs. Keep your computer awake.</small></section>
           <div class="run-summary" id="runSummary" aria-live="polite"></div>
-          <div class="setup-actions"><p>Starting a run makes paid DeepSeek API requests.</p><button id="start" type="submit" class="primary-action" disabled>Run benchmark <span>&#8594;</span></button></div>
+          <div class="setup-actions"><p>Starting a run makes paid DeepSeek API requests.</p><button id="start" type="submit" class="primary-action" disabled>Start run <span>&#8594;</span></button></div>
         </form>
       </section>
       <section id="running" class="benchmark-view run-progress-view" hidden aria-labelledby="progressTitle">
@@ -69,7 +70,7 @@
         <div class="progress-actions"><button id="viewResults" class="secondary-action" type="button">View partial results</button><button id="stop" class="secondary-action" type="button">Cancel run</button></div>
       </section>
       <section id="runDetail" class="benchmark-view" hidden aria-labelledby="detailTitle">
-        <div class="report-header"><div><p id="runState" class="eyebrow">RUN REPORT</p><h2 id="detailTitle" tabindex="-1">Benchmark results</h2><p id="runDescription"></p></div><div class="report-actions"><button id="exportReport" class="secondary-action" type="button" disabled>Export JSON</button><a id="predictions" class="secondary-action" hidden>Export answers</a><button id="stopReport" class="secondary-action" type="button" hidden>Cancel run</button><button id="resume" type="button" class="secondary-action" hidden>Resume unfinished work</button><button id="newReportRun" class="primary-action" type="button">New benchmark</button></div></div>
+        <div class="report-header"><div><p id="runState" class="eyebrow">RUN REPORT</p><h2 id="detailTitle" tabindex="-1">Run report</h2><p id="runDescription"></p></div><div class="report-actions"><button id="exportReport" class="secondary-action" type="button" disabled>Download JSON</button><a id="predictions" class="secondary-action" hidden>Export answers</a><button id="stopReport" class="secondary-action" type="button" hidden>Cancel run</button><button id="resume" type="button" class="secondary-action" hidden>Resume unfinished work</button><button id="newReportRun" class="primary-action" type="button">New run</button></div></div>
         <p id="runError" class="case-error" role="alert" hidden></p><div id="metrics" class="metric-grid"></div>
         <section class="report-section"><h3>Run configuration</h3><div id="runConfig" class="config-grid"></div></section>
         <section class="report-section"><h3>Question results</h3><p class="longmem-note">Accuracy counts valid judgments. Coverage shows judged / selected questions. Saved answers can be exported for official evaluation.</p><div class="longmem-table"><table class="report-table"><thead><tr><th>Question</th><th>Task type</th><th>Status</th><th>Messages ingested</th><th>Judgment</th></tr></thead><tbody id="cases"></tbody></table></div></section>

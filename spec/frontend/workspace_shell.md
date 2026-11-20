@@ -1,19 +1,35 @@
 # Shared workspace shell
 
-Status: implemented behavior. Focused source and browser verification: 2026-11-02.
-This is not a release date or a comprehensive accessibility acceptance result.
+Status: organization updated and browser-verified on 2026-11-18.
 
 ## Ownership and navigation
 
-Chat (`/chat`), Test Benchmark (`/benchmark`), and Compare Runs (`/compare`) render
-the same `workspace_sidebar` Jinja macro. It supplies KAI3/Home branding, the
-three workspace links in one navigation group, active-page/`aria-current` state,
-collapse control, page-specific sidebar content, and the local-workspace footer.
-Workspace links are separated from actions such as New chat/New benchmark.
+Chat (`/chat`), LOCOMO (`/benchmark`), LongMemEval (`/longmemeval`), and Compare
+Runs (`/compare`) render the same sidebar. Navigation groups are Conversation,
+Benchmarks, and Analysis. Home uses the same names and order. Active links keep
+`aria-current`, collapsed links keep visible icons and accessible titles, and the
+mobile drawer retains its existing keyboard/focus behavior.
 
-Chat retains recent chats; Benchmark retains New benchmark and saved runs;
-Compare has Result library/Run comparison anchors. Sidebar content is distinct
-from the full-height [memory inspector](memory_inspector.md).
+The sidebar distinguishes recent chats, saved benchmark runs, and exported result
+files. Benchmark actions are **New run** and **Start run**. Downloading a complete
+report is **Download JSON**; creating a comparison copy is **Save to Compare Runs**.
+Matching counts are visible while matching links are under **View matches**.
+
+Architecture names, descriptions, groups, workspace labels, common configuration
+labels, and status labels come from `src/ui_labels.json`. Regenerate the shared
+Jinja catalog and bundled browser labels with `python tools/bundle_ui_labels.py`.
+The generated files are committed alongside the source catalog; no new browser
+request or backend API contract is required.
+
+Benchmark setup groups Dataset, Memory architecture, and Question selection in
+that order. Architecture choices have purpose-based family headings. LOCOMO's
+result-file selector/upload live under **Open a result file**, outside the page
+header and separate from the resumable sidebar jobs. Embedded reports hide this
+disclosure. Retain controls say **Retain limit (%)** and explain the upper bound.
+
+The [organization plan](../../plans/ui_organization_2026-11-18.md) records the
+vocabulary, scope, maintenance rule, and verification. Existing run/data audit
+recommendations are separate from these presentation changes.
 
 ## Layout and design
 

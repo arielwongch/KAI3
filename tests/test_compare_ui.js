@@ -35,7 +35,7 @@ overall.runtime={mean_total_seconds:8,mean_formation_seconds:6,mean_retrieval_se
 const temporal = {...overall,accuracy_percent:100,mean_question_tokens:100,mean_question_seconds:null,runtime:{...overall.runtime,mean_total_seconds:null,mean_formation_seconds:null,mean_retrieval_seconds:null,mean_answer_seconds:null,count:0},judged_count:1,selected_count:2,completion_percent:50};
 const report = {comparison:{rows:[{module:'vector_store',overall,categories:{2:temporal}}]}};
 const upload='uploads/0123456789abcdef0123456789abcdef/Trial (vector_k=10) 測試.json';
-let library=['run.json',upload],failDelete=false,failDownload=false,failLoad=false,failRename=false;
+let library=['run.json',upload],reportOverrides={},failDelete=false,failDownload=false,failLoad=false,failRename=false;
 const uploadResponses=[];
 class FormData { constructor(){this.data=new Map();}append(key,value){this.data.set(key,value);}get(key){return this.data.get(key);} }
 const resizeObservers=[];
@@ -47,12 +47,14 @@ const context = vm.createContext({ResizeObserver,document:{getElementById:get,cr
     }},
     window:{innerWidth:1024,innerHeight:768,addEventListener:(name,handler)=>windowEvents[name]=handler},
     URL:{createObjectURL:()=> 'blob:selected',revokeObjectURL:()=>{}},setTimeout:fn=>fn(),FormData,
-    fetch:async (url,options={})=>{requests.push({url,...options});if(url==='/api/results/import'){const response=uploadResponses.shift();assert(response,'Unexpected upload request');if(response.path&&!library.includes(response.path))library.push(response.path);return {ok:!response.error,status:response.error?409:response.replaced?200:201,json:async()=>response};}if(url==='/api/results/rename'){if(failRename)return {ok:false,status:409,json:async()=>({error:'Name already exists'})};const payload=JSON.parse(options.body),path=payload.path.slice(0,payload.path.lastIndexOf('/')+1)+payload.name;library=library.map(name=>name===payload.path?path:name);return {ok:true,json:async()=>({path})};}const failed=(options.method==='DELETE'&&failDelete)||(url.includes('&download=1')&&failDownload)||(url.includes('analysis=1')&&failLoad);return {ok:!failed,blob:async()=>({}),json:async()=>failed?{error:'Test failure'}:url==='/api/results'?{files:library}:{report}};}});
+    fetch:async (url,options={})=>{requests.push({url,...options});if(url==='/api/results/import?compact=1'){const response=uploadResponses.shift();assert(response,'Unexpected upload request');if(response.path&&!library.includes(response.path))library.push(response.path);if(response.path)reportOverrides[response.path]=response.report;return {ok:!response.error,status:response.error?409:response.replaced?200:201,json:async()=>response};}if(url==='/api/results/rename'){if(failRename)return {ok:false,status:409,json:async()=>({error:'Name already exists'})};const payload=JSON.parse(options.body),path=payload.path.slice(0,payload.path.lastIndexOf('/')+1)+payload.name;library=library.map(name=>name===payload.path?path:name);if(reportOverrides[payload.path]){reportOverrides[path]=reportOverrides[payload.path];delete reportOverrides[payload.path];}return {ok:true,json:async()=>({path})};}const failed=(options.method==='DELETE'&&failDelete)||(url.includes('&download=1')&&failDownload)||(url.includes('/comparison?path=')&&failLoad);return {ok:!failed,blob:async()=>({}),json:async()=>failed?{error:'Test failure'}:url==='/api/results/comparison'?{files:library,reports:Object.fromEntries(library.map(name=>[name,reportOverrides[name]||report]))}:{report}};}});
 vm.runInContext(fs.readFileSync('src/compare.js','utf8'),context);
 const evaluate = code => vm.runInContext(code,context);
 (async()=>{
     await new Promise(setImmediate);
     assert.equal(get('library').children.length,2);
+    evaluate('ensureRecordedAxisOptions()');
+    for(const id of ['chartX','chartY'])assert.equal(get(id).children.filter(option=>option.value==='recordedTokens').length,1,'Cached templates get the missing axis option once');
     assert.equal(get('downloadSelected').disabled,true);
     assert.equal(get('comparisonEmpty').hidden,false);
     assert.equal(get('accuracyCopy').children[0].children[1].disabled,true,'Empty tables cannot be copied');
@@ -62,6 +64,9 @@ const evaluate = code => vm.runInContext(code,context);
     assert.equal(evaluate("displayName('uploads/0123456789abcdef0123456789abcdef-old.json')"),'old.json');
     evaluate(`resultIdentities={'run.json':{run_id:'source-first',setup_fingerprint:'same',updated_at:100},[${JSON.stringify(upload)}]:{run_id:'source-second',setup_fingerprint:'same'}};savedSourceRuns=new Set(['source-first']);renderLibrary()`);
     assert.equal(get('sidebarResults').children.length,2);
+    const matchDisclosure=get('sidebarResults').querySelectorAll('details').find(item=>item.className==='matching-links');
+    matchDisclosure.open=true;matchDisclosure.ontoggle();evaluate('renderLibrary()');
+    assert.equal(get('sidebarResults').querySelectorAll('details').find(item=>item.className==='matching-links').open,true,'Matching links stay expanded during metadata refresh');
     const beforeViewing=evaluate('selected.size');
     get('sidebarResults').children[0].children[0].onclick();
     assert.equal(get('resultReportSection').hidden,false);
@@ -165,7 +170,7 @@ const evaluate = code => vm.runInContext(code,context);
     assert.equal(dots(current).length,1);
     point(current).onpointerenter({clientX:1000,clientY:750});
     assert.equal(get('chartTooltip').hidden,false);
-    assert.match(textContent(get('chartTooltip')),/Run 1.*run.json.*vector_store.*X · Memory \+ answering tokens\/question.*200 tokens.*Y · Judged accuracy.*80 %/);
+    assert.match(textContent(get('chartTooltip')),/Run 1.*run.json.*Vector Store.*X · Memory \+ answering tokens\/question.*200 tokens.*Y · Judged accuracy.*80 %/);
     assert.match(textContent(get('chartTooltip')),/Cases with token usage.*4 \/ 5.*Total memory \+ answering tokens.*Unavailable.*Judged \/ selected.*4 \/ 5/);
     assert(Number.parseFloat(get('chartTooltip').style.left)+330<=1012);
     assert(Number.parseFloat(get('chartTooltip').style.top)+280<=756);
@@ -200,6 +205,27 @@ const evaluate = code => vm.runInContext(code,context);
     const savedRuntime=overall.runtime;delete overall.runtime;
     current=chooseAxes('runtime','accuracy');assert.equal(dots(current).length,0,'Legacy question time is never silently used as formation-inclusive runtime');
     overall.runtime=savedRuntime;
+    const originalUsage=overall.token_usage,originalMean=overall.mean_question_tokens;
+    overall.mean_question_tokens=null;overall.token_usage={known_recorded_tokens:716531,question_count:100,missing_request_count:12,missing_failed_request_count:12,usage_complete:false};
+    current=chooseAxes('tokens','accuracy');
+    assert.equal(dots(current).length,0,'Missing failed-request usage keeps complete totals unavailable');
+    assert.match(textContent(current),/12 requests have no recorded token usage.*12 failed requests/);
+    const recordedAction=current.querySelectorAll('button').find(button=>button.className==='plot-recorded-tokens');
+    assert(recordedAction,'A recorded lower-bound view is available without changing the original measurement');recordedAction.onclick();
+    assert.equal(get('chartX').value,'recordedTokens');current=get('charts').children[0];
+    assert.equal(dots(current).length,1);assert.equal(point(current).getAttribute('data-token-coverage'),'lower-bound');
+    assert.equal(dots(current)[0].attrs.fill,'none','Incomplete usage is drawn as a hollow point');
+    point(current).onfocus();assert(textContent(get('chartTooltip')).includes(String.fromCodePoint(0x2265)+' 7,165.31 tokens'));
+    assert.match(textContent(get('chartTooltip')),/Incomplete: recorded lower bound.*Recorded questions.*100/);
+    assert.equal(overall.mean_question_tokens,null,'The lower-bound chart never rewrites the unknown complete total');
+    get('category').value='2';get('category').onchange();
+    assert.equal(evaluate("chartMetrics.recordedTokens.value(rows()[0])"),7165.31,'Run-level recorded usage does not get divided by category question counts');
+    assert.match(textContent(get('charts')),/all question types/);
+    overall.token_usage={known_recorded_tokens:null,question_count:100};current=chooseAxes('recordedTokens','accuracy');
+    assert.equal(dots(current).length,0,'Missing recorded subtotals never become zero');
+    overall.token_usage={known_recorded_tokens:1,question_count:0};current=chooseAxes('recordedTokens','accuracy');
+    assert.equal(dots(current).length,0,'An empty workload cannot produce an average');
+    overall.token_usage=originalUsage;overall.mean_question_tokens=originalMean;get('category').value='overall';
     current=chooseAxes('tokens','accuracy');
     get('headroom').value='30';get('headroom').onchange();
     assert.equal(get('chartTooltip').hidden,true);
@@ -268,7 +294,7 @@ const evaluate = code => vm.runInContext(code,context);
     assert.equal(get('resultReportSection').hidden,true,'Deleting the viewed file closes its report');
     get('clearSelection').onclick();
     assert.equal(get('downloadSelected').disabled,true);
-    library=['missing.json'];await get('refresh').onclick();failLoad=true;
+    library=['missing.json'];await get('refresh').onclick();evaluate('comparisonReports={};comparisonErrors={}');failLoad=true;
     await get('selectVisible').onclick();
     assert.equal(evaluate('selected.size'),0);
     assert.equal(get('status').attrs['data-tone'],'error');
@@ -277,7 +303,7 @@ const evaluate = code => vm.runInContext(code,context);
     const conflict={error:'Duplicate filename',conflicts:[upload],duplicate_name:'Trial (vector_k=10) 測試 (1).json'};
     const numbered='uploads/new/Trial (vector_k=10) 測試 (1).json';
     const tick=()=>new Promise(setImmediate);
-    const imports=()=>requests.filter(r=>r.url==='/api/results/import');
+    const imports=()=>requests.filter(r=>r.url==='/api/results/import?compact=1');
     // Each duplicate in one batch must receive its own prompt; skipping never
     // sends a second write request, and new imports continue after a conflict.
     uploadResponses.push(conflict,conflict,{path:numbered,report},{path:'uploads/new/fresh.json',report});
@@ -397,7 +423,7 @@ const evaluate = code => vm.runInContext(code,context);
     let fresh={comparison:{rows:[{module:'vector_store',overall:{...overall,accuracy_percent:11},categories:{}}]}};
     let refreshFail=false,delayOld=false,finishOld;
     context.fetch=async url=>{
-        if(url==='/api/results')return {ok:true,json:async()=>({files:['refresh.json','unselected.json']})};
+        if(url==='/api/results/comparison')return {ok:true,json:async()=>({files:['refresh.json','unselected.json'],reports:refreshFail?{}:{'refresh.json':fresh,'unselected.json':fresh},errors:refreshFail?{'refresh.json':'locked'}:{}})};
         if(delayOld){delayOld=false;return new Promise(resolve=>finishOld=resolve);}
         return {ok:!refreshFail,status:refreshFail?503:200,json:async()=>refreshFail?{error:'locked'}:{report:fresh}};
     };
@@ -405,7 +431,7 @@ const evaluate = code => vm.runInContext(code,context);
     await evaluate('refresh()');
     assert.equal(evaluate("loaded.get('refresh.json').comparison.rows[0].overall.accuracy_percent"),11);
     assert.equal(evaluate("loaded.has('unselected.json')"),false);
-    evaluate("loaded.delete('refresh.json')");delayOld=true;
+    evaluate("loaded.delete('refresh.json');delete comparisonReports['refresh.json']");delayOld=true;
     const old=evaluate("loadRun('refresh.json')");await tick();
     fresh={comparison:{rows:[{module:'vector_store',overall:{...overall,accuracy_percent:22},categories:{}}]}};
     await evaluate('refresh()');

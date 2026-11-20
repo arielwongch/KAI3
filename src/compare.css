@@ -50,3 +50,11 @@
 #sidebarResults .saved-run-open { overflow-wrap:anywhere; }
 #sidebarResults > p { color:var(--muted); font-size:12px; padding:6px; }
 .sidebar-collapsed #compareSidebar { display:none; }
+
+.compare-content .chart-unavailable { display:grid; grid-template-columns:minmax(0,1fr); margin-top:12px; }
+.compare-content .chart-missing { width:100%; }
+.compare-content .chart-missing strong,.compare-content .chart-missing span { display:block; }
+.compare-content .chart-missing span { margin-top:6px; color:var(--muted); line-height:1.6; }
+.compare-content .chart-excluded-details { margin-top:16px; }
+.compare-content .chart-data-notice { border-left:2px solid var(--accent); padding-left:12px; }
+.compare-content .chart .chart-dot[stroke-dasharray] { stroke:var(--point-color); stroke-width:2; }

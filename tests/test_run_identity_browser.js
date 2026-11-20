@@ -36,9 +36,59 @@ function call(method,params={},sessionId){return new Promise((resolve,reject)=>{
     const navigate=async route=>{await call('Page.navigate',{url:`http://127.0.0.1:${port}${route}`},sessionId);await until("document.readyState==='complete'");};
     for(const [width,height]of [[1440,950],[390,844]]){
         await call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false},sessionId);
+        const inspectPage=async name=>{
+            assert.equal(await evaluate('document.scrollingElement.scrollWidth<=innerWidth'),true,name+': no page overflow');
+            if(name!=='home')assert.deepEqual(await evaluate("[...document.querySelectorAll('.workspace-nav-item')].map(link=>link.querySelector('span:not([aria-hidden])').textContent.trim())"),['Chat','LOCOMO','LongMemEval','Compare Runs']);
+            if(artifacts){await delay(600);const shot=await call('Page.captureScreenshot',{format:'png'},sessionId);fs.writeFileSync(path.join(artifacts,`site-${name}-${width}.png`),Buffer.from(shot.data,'base64'));}
+        };
+        await navigate('/');
+        assert.deepEqual(await evaluate("[...document.querySelectorAll('.workspace-card')].map(link=>link.getAttribute('href'))"),['/chat','/benchmark','/longmemeval','/compare']);
+        await inspectPage('home');
+        await navigate('/chat');await until("document.querySelectorAll('#memoryChoices button').length===15");
+        assert.equal(await evaluate("document.querySelectorAll('#memoryChoices .architecture-family').length"),4);
+        await inspectPage('chat');
+        await evaluate("document.querySelector('#memoryChoices [data-module=beta]').click()");
+        assert.equal(await evaluate("document.getElementById('userInput').disabled"),false);
+        assert.equal(await evaluate("document.getElementById('chatWindowSize').value"),'10');
+        if(width>720){
+            await evaluate("document.getElementById('collapseSidebar').click()");
+            assert.equal(await evaluate("getComputedStyle(document.querySelector('.workspace-nav-item > span[aria-hidden]')).display==='none'"),false,'Collapsed links keep their icons');
+            await evaluate("document.getElementById('collapseSidebar').click()");
+        }
+        await navigate('/longmemeval');await until("document.getElementById('dataset').value==='s_cleaned'&&!document.getElementById('start').disabled");
+        await inspectPage('longmemeval');
+        assert.equal(await evaluate("document.getElementById('scope').value"),'baseline50');
+        await evaluate("document.querySelector('[name=longmemModule][value=full_context]').click()");
+        assert.equal(await evaluate("document.getElementById('memorySettings').hidden"),true);
+        await evaluate("document.getElementById('toggleAdvanced').click()");
+        assert.equal(await evaluate("document.getElementById('advancedSettings').hidden"),false);
+        await navigate('/benchmark');await until('previewDataset?.length===1');
+        assert.equal(await evaluate("document.querySelectorAll('[name=benchmarkModule]:checked').length"),1);
+        assert.equal(await evaluate("document.querySelector('[name=benchmarkModule]:checked').value"),'sliding_window');
+        await inspectPage('locomo');
+        assert.equal(await evaluate("document.querySelector('.result-tools').open"),false);
+        await evaluate("document.querySelector('.result-tools summary').click()");
+        assert.equal(await evaluate("document.querySelector('.result-tools').open"),true);
+        assert.equal(await evaluate("document.getElementById('resultsFile').type"),'file');
         await navigate('/compare');await until("document.querySelectorAll('#sidebarResults button').length===2&&Object.keys(resultIdentities).length===2&&!busy");
+        await evaluate("document.getElementById('selectVisible').click()");
+        await until('selected.size===2&&!busy');
+        assert.equal(await evaluate("[...loaded.values()].every(report=>!('cases' in report)&&!('recording' in report)&&!('memories' in report))"),true,'Charts keep only compact summaries');
+        assert.equal(await evaluate("performance.getEntriesByType('resource').some(item=>item.name.includes('/api/results/file')||item.name.includes('/benchmark?result='))"),false,'No full report requests before opening the sidebar report');
+        await evaluate("(()=>{const row=loaded.get(filenames[0]).comparison.rows[0];row.overall.mean_question_tokens=null;row.overall.token_usage={known_recorded_tokens:716531,question_count:100,missing_request_count:12,missing_failed_request_count:12};document.getElementById('chartX').value='tokens';document.getElementById('chartY').value='accuracy';render();})()");
+        assert.match(await evaluate("document.querySelector('.chart-unavailable').textContent"),/12 requests have no recorded token usage/);
+        await evaluate("document.getElementById('plotRecordedTokens').click()");
+        assert.equal(await evaluate("document.getElementById('chartX').value"),'recordedTokens');
+        assert.equal(await evaluate("document.querySelectorAll('.chart-point[data-token-coverage=lower-bound]').length"),1);
+        assert.equal(await evaluate("document.querySelectorAll('.chart .chart-dot').length"),2,'Both complete and partial runs can be plotted');
+        await evaluate("document.querySelector('.chart-point[data-token-coverage=lower-bound]').focus()");
+        assert.match(await evaluate("document.getElementById('chartTooltip').textContent"),/Incomplete: recorded lower bound/);
+        assert.equal(await evaluate('document.scrollingElement.scrollWidth<=innerWidth'),true,'Recorded token axis has no horizontal overflow');
+        await evaluate("refresh().then(()=>{document.getElementById('chartX').value='tokens';render();})");
+        await evaluate("document.getElementById('clearSelection').click()");
         assert.equal(await evaluate("matchingSavedRuns(filenames[0]).length>=1"),true,'Compare results match saved LOCOMO runs');
         assert.equal(await evaluate("document.querySelectorAll('#sidebarResults .saved-run-matches a').length>=2"),true,'Cross-workspace links appear in the sidebar');
+        await inspectPage('compare');
         await evaluate("localStorage.setItem('kai3-benchmark-run','preserve-me')");
         if(width<720)await evaluate("document.getElementById('openSidebarCompare').click()");
         await evaluate("document.querySelector('#sidebarResults button').click()");

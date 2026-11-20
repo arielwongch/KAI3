@@ -601,3 +601,29 @@ Use `python tools/inspect_recording.py path/to/results.json` for offline verific
 See the [contract and portability instructions](spec/benchmark/experiment_recording.md)
 and [research/gap audit](plans/experiment_recording_2026-11-10.md). All 301 offline
 tests passed; no paid experiments or existing-result changes, commits or pushes.
+
+## 2026-11-18: Compact Compare Runs index
+
+Compare Runs now reads one persistent comparison index containing run identity,
+configuration, warnings, and aggregate/category metrics. Charts and table selections
+reuse those projections without downloading cases, memories, or recording archives.
+The sidebar opens full reports on demand; downloads preserve complete originals.
+The index rebuilds changed entries by source signature and analysis revision, prunes
+renamed/deleted entries, and labels invalid exports without retaining stale metrics.
+Compact upload/save responses preserve the full exports on disk.
+
+## 2026-11-18: Shared UI organization
+
+Grouped navigation and home destinations into Conversation, Benchmarks, and
+Analysis. Centralized public names/configuration labels in ui_labels.json,
+organized architecture cards by purpose, standardized run/download actions, and
+clarified budget units and retain limits. LOCOMO result-file tools now use a
+separate disclosure; matching links are collapsed behind visible counts.
+Existing URLs, form IDs, defaults, API payloads, and saved data are preserved.
+
+## 2026-11-18: Explain unavailable chart measurements
+
+Chart exclusions now name the missing measurement and its cause. An explicit
+recorded-token lower-bound view plots incomplete usage with hollow points,
+coverage tooltips, and distinct values, while preserving unknown complete totals.
+Run-level token subtotals remain independent of question-type filtering.

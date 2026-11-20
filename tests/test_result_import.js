@@ -57,7 +57,7 @@ const folds=nodes.benchmarkResults.children.filter(n=>n.tag==='details');
 assert.equal(folds.length,6);
 assert.ok(folds.every(n=>!n.open));
 assert.equal(nodes.reportMoreActions.hidden,true);
-assert.match(text(nodes.benchmarkResults.children[0]),/LoCoMo score/);
+assert.match(text(nodes.benchmarkResults.children[0]),/LOCOMO score/);
 assert.match(text(nodes.benchmarkResults),/Single-hop/);
 assert.match(text(nodes.benchmarkResults),/binary accuracy unavailable/);
 assert.match(text(nodes.benchmarkResults),/Judge rubric/);

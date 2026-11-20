@@ -1,4 +1,5 @@
 import os
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -14,6 +15,7 @@ from Diagnostics import totals
 from BenchmarkConfig import BENCHMARK_MODULES, MODULE_CAPABILITIES, PROTOCOL_VERSION
 from BenchmarkStore import ACTIVE, atomic_json, write_snapshot, path_for, read_json, launch, worker_active, delete_run_files, lease_held
 from ResultAnalysis import enrich_report
+from ComparisonIndex import comparison_index, compact_report
 from BenchmarkHistory import HistoryIndex, cache_summary
 from RunIdentity import setup_fingerprint, result_identity, matching_runs, read_metadata
 from ExperimentRecording import validate as validate_recording, polling_view, get as get_artifact
@@ -209,6 +211,7 @@ def benchmark_page():
 
 RESULT_LIBRARY = Path(__file__).resolve().parents[1] / 'data' / 'result'
 result_library_lock = RLock()
+COMPARISON_CACHE_DIR = Path(__file__).resolve().parents[1] / 'instance' / 'comparison'
 
 @app.get('/compare')
 def compare_page():
@@ -346,7 +349,7 @@ def import_result():
                     return jsonify(error='The replacement file is unavailable. Refresh the library.'), 404
                 report = enrich_report(report, source_name=target)
                 atomic_json(candidate, report)
-                return jsonify(path=target, replaced=True, **({} if saved_run else {'report': report})), 200
+                return jsonify(path=target, replaced=True, **({} if saved_run else {'report': compact_report(report) if request.args.get('compact') == '1' else report})), 200
             if action == 'duplicate':
                 name = numbered_result_name(name, files)
                 if not valid_result_filename(name):
@@ -358,7 +361,7 @@ def import_result():
                 return jsonify(error='The result filename is already in use.'), 409
             report = enrich_report(report, source_name=name)
             atomic_json(candidate, report)
-            return jsonify(path=name, **({} if saved_run else {'report': report})), 201
+            return jsonify(path=name, **({} if saved_run else {'report': compact_report(report) if request.args.get('compact') == '1' else report})), 201
     except (ValueError, TypeError, UnicodeError) as error:
         return jsonify(error=str(error)), 400
     except OSError:
@@ -378,7 +381,7 @@ def enrich_result():
         try:
             report = enrich_report(json.loads(candidate.read_text(encoding='utf-8-sig')), source_name=name)
             atomic_json(candidate, report)
-            return jsonify(path=name, report=report)
+            return jsonify(path=name, report=compact_report(report) if request.args.get('compact') == '1' else report)
         except (ValueError, TypeError) as error:
             return jsonify(error=str(error)), 400
         except OSError:
@@ -399,6 +402,38 @@ def result_library():
 
 
 result_identity_cache = {}
+
+
+def comparison_cache_path():
+    library_key = hashlib.sha256(str(RESULT_LIBRARY.resolve()).encode()).hexdigest()[:16]
+    return COMPARISON_CACHE_DIR / library_key / 'index.json'
+
+
+def saved_comparison_runs():
+    with registry_lock:
+        refresh_jobs(background=True)
+        return ([{key: row.get(key) for key in ('run_id', 'setup_fingerprint', 'status', 'updated_at')}
+                 for row in history_index().rows()], bool(history_index().pending))
+
+
+@app.get('/api/results/comparison')
+def result_comparison_index():
+    requested = request.args.get('path')
+    with result_library_lock:
+        files = result_library_paths()
+        if requested is not None and requested not in files:
+            return jsonify(error='Result file is unavailable.'), 404
+        try:
+            index = comparison_index(comparison_cache_path(), RESULT_LIBRARY, files, result_path, requested)
+        except (OSError, ValueError):
+            return jsonify(error='Could not update the comparison index.'), 503
+    saved_runs, loading = saved_comparison_runs()
+    if requested is not None:
+        if requested in index['errors']:
+            return jsonify(error=index['errors'][requested]), 400
+        return jsonify(report=index['reports'].get(requested), identity=index['identities'].get(requested))
+    return jsonify(**index, saved_runs=saved_runs, saved_run_ids=[row['run_id'] for row in saved_runs],
+                   saved_runs_loading=loading)
 
 
 @app.get('/api/results/identities')

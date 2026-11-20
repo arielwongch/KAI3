@@ -22,26 +22,35 @@ without the original job.
 
 `GET /api/results/identities` returns small source metadata and setup fingerprints
 for allowed library files, plus indexed saved-job IDs. Optional `path` restricts
-the request to one allowed file. The UI reads identities incrementally, smallest
-files first using the `sizes` map from `GET /api/results`, while viewing/comparison
-controls remain available. Metadata is cached by
-absolute path, modification/creation timestamps, and file size; full report
-payloads are not retained by this cache. The first metadata request scans library
-JSON through a read-only memory map, extracting bounded top-level metadata while
-skipping case/archive payloads, without enrichment or artifact materialization.
-This is advisory extraction; full report/archive validation occurs when opening
-the report. A status line reports background identity-reading progress.
-The filename list renders before metadata finishes. Unreadable files are
-labelled individually. Refresh invalidates changed metadata and reloads the
-viewed report; rename and deletion update the viewer and sidebar.
+the request to one allowed file. Compare Runs loads `GET /api/results/comparison`, a compact catalog containing
+run identities/configuration, aggregate and question-type metrics, warnings,
+filename sizes, and saved-run matching metadata. It never loads case arrays,
+conversation/memory text, request logs, or recording archives for chart selections.
+The sidebar report viewer is the explicit full-report loading path. Downloads
+still deliver the original complete exports.
+
+The server maintains one atomic JSON index at
+`instance/comparison/<library-key>/index.json`. Source path/time/size signatures
+and an analysis-code revision invalidate changed entries. The first build reads
+and validates originals once; subsequent requests read the compact index and
+rebuild only changed exports. Rename/delete remove obsolete entries. Invalid
+sources get per-file errors instead of stale metrics. The index is derived data
+and can be deleted/rebuilt without affecting exports. It is outside the result
+library and is never listed as an importable run.
+
+Comparison upload and metric-save requests use `?compact=1` to receive only the
+projection even though the persisted export remains complete. Other clients
+retain the original full-response contract. The metadata-only identities API
+continues to support LOCOMO's background matching scans.
 
 Matching result files show **Same setup** counts and links from the report viewer.
 This uses the same conservative setup identity as LOCOMO. Missing legacy
 metadata shows **Match unknown**. Same setup means a repeated experimental
 configuration; it does not assert identical predictions or results.
 
-Refresh behavior reviewed 2026-11-12: explicit Refresh reloads selected reports
-and invalidates unselected cached reports even when filenames are unchanged.
+Explicit Refresh reloads the compact catalog and selected summaries, removing
+unselected browser caches even when filenames are unchanged. The server reuses
+validated summaries when their source signatures and analysis revision match.
 Per-file reload errors remain visible and the failed file's old metrics are
 removed; its selection is preserved for retry. A generation counter prevents
 older requests from replacing refreshed content. Successful upload responses
@@ -56,7 +65,7 @@ headless Chrome previews at desktop and phone widths cover the library refresh.
 Chat/Benchmark sidebar link to **Compare Runs**. All three pages share the sidebar
 template and navigation behavior, including active-page styling, desktop collapse,
 and a mobile drawer with backdrop/Escape dismissal and focus restoration. Compare
-also offers in-page library/comparison links and a Home link. It does not launch
+also offers a Home link. It does not launch
 jobs, invoke models, or resume uploaded results. Common shell behavior is owned
 by the [shared workspace specification](workspace_shell.md).
 
@@ -485,3 +494,20 @@ when legacy setup metadata is incomplete. LOCOMO reads result identities
 incrementally in the background and shows a checking state until complete.
 Both sidebars provide links to matching items in the other workspace. Result
 links use `/compare?result=<path>` to open the report directly.
+
+## Incomplete measurement explanations and recorded-usage plotting (2026-11-18)
+
+Complete token totals remain unavailable when required request usage is missing.
+Excluded points now explain which axis is missing and why, including the number
+of requests without token usage. Details are grouped under an exclusion disclosure.
+When a recorded subtotal exists, **Plot recorded lower bounds** switches only the
+complete-token axis to **Recorded tokens/question (all types)**. Hollow dashed
+points and a greater-than-or-equal value distinguish partial usage; complete
+points remain filled. Tooltips show recorded question counts and missing usage.
+
+This metric divides the run-wide known recorded memory + answering token subtotal
+by all recorded questions. Judging is excluded. It is independent of the question-
+type filter and says so in its label and notes, rather than pretending a run-wide
+subtotal is category-specific. Missing subtotals and empty denominators stay
+unavailable. No original measurement is changed or inferred as zero. The axis
+option is also initialized in JavaScript for cached templates.

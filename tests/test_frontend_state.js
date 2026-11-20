@@ -66,7 +66,7 @@ test('same-setup dialog lists existing runs and requires an explicit repeat',asy
     const {run,act}=await harness({},'/benchmark');
     run("let choice=confirmSameSetup([{run_id:'existing-id',status:'completed',updated_at:100}])");
     assert.equal(run("$('sameSetupDialog').open"),true);
-    assert.match(run("text($('sameSetupRuns'))"),/View existing-id.*completed/);
+    assert.match(run("text($('sameSetupRuns'))"),/View existing-id.*Completed/);
     run("$('sameSetupDialog').returnValue='cancel';$('sameSetupDialog').close()");
     assert.equal(await run('choice'),false);
     run("choice=confirmSameSetup([]);$('sameSetupDialog').returnValue='repeat';$('sameSetupDialog').close()");
@@ -117,8 +117,11 @@ test('saved-run setup badges link to matching runs and label unknown metadata',a
     await act('refreshSavedRuns()');
     assert.match(run("text($('savedRuns'))"),/Same setup · 2 runs/);
     assert.match(run("text($('savedRuns'))"),/Match unknown/);
-    run("let opened=null;openSavedRun=async id=>{opened=id};byClass($('savedRuns'),'saved-run-matches')[0].children[1].onclick()");
+    run("let opened=null;openSavedRun=async id=>{opened=id};byClass($('savedRuns'),'matching-links')[0].children[1].onclick()");
     assert.equal(run('opened'),'second');
+    run("let disclosure=byClass($('savedRuns'),'matching-links')[0];disclosure.open=true;disclosure.ontoggle()");
+    await act('refreshSavedRuns(false)');
+    assert.equal(run("byClass($('savedRuns'),'matching-links')[0].open"),true,'Matching links stay expanded across history refreshes');
 });
 
 test('saved-run matches include result exports and repeated setups across workspaces',async()=>{
@@ -129,7 +132,7 @@ test('saved-run matches include result exports and repeated setups across worksp
     assert.match(run("text(byClass($('savedRuns'),'saved-run-matches')[0])"),/1 matching result/);
     assert.match(run("text(byClass($('savedRuns'),'saved-run-matches')[1])"),/1 matching result/);
     assert.match(run("text(byClass($('savedRuns'),'saved-run-matches')[2])"),/No matching setup/);
-    assert.equal(run("byClass($('savedRuns'),'saved-run-matches')[0].children[1].href"),'/compare?result=export.json');
+    assert.equal(run("byClass($('savedRuns'),'matching-links')[0].children[1].href"),'/compare?result=export.json');
     run(`responseHandler=url=>({status:200,data:url==='/api/results'?{files:[]}: {}})`);
     await act('refreshSavedResultMatches()');
     assert.doesNotMatch(run("text(byClass($('savedRuns'),'saved-run-matches')[0])"),/matching result/);
@@ -145,9 +148,9 @@ test('saved-run sidebar identifies configurations without opening reports',async
     ]}})`);
     await act('refreshSavedRuns()');
     assert.match(run("text(byClass($('savedRuns'),'saved-run-open')[0])"),/k: 20 · Candidates: All · Context: 4096/);
-    assert.match(run("text(byClass($('savedRuns'),'saved-run-config')[0])"),/question limit 0/);
+    assert.match(run("text(byClass($('savedRuns'),'saved-run-config')[0])"),/Questions per conversation 0/);
     assert.match(run("text(byClass($('savedRuns'),'saved-run-config')[0])"),/"retrieval_k":7/);
-    assert.match(run("text(byClass($('savedRuns'),'saved-run-open')[1])"),/Compaction \| 33.3% \| one_shot/);
+    assert.match(run("text(byClass($('savedRuns'),'saved-run-open')[1])"),/Compaction \| 33.3% \| One-shot/);
     assert.match(run("text(byClass($('savedRuns'),'saved-run-config')[2])"),/Configuration unavailable/);
     assert.equal(run("requests.filter(r=>r.url.startsWith('/api/benchmarks/')).length"),0);
     run("byClass($('savedRuns'),'saved-run-config')[0].open=true");
@@ -165,7 +168,7 @@ test('legacy history indexing shows loading and clears it when summaries arrive'
     run("responseHandler=()=>({status:200,data:{runs:[],loading:false}})");
     await act('refreshSavedRuns(false)');
     assert.equal(run("$('savedRunStatus').textContent"),'');
-    assert.match(run("text($('savedRuns'))"),/Your benchmark runs will appear here/);
+    assert.match(run("text($('savedRuns'))"),/Your saved runs will appear here/);
 });
 
 test('compaction benchmark accepts variable ratios and separates source, trigger and reader budgets',async()=>{
@@ -758,7 +761,7 @@ test('completed reports distinguish failed ingestion including older saved runs'
     const {run}=await harness({},'/benchmark');
     assert.equal(run("benchmarkStatusLabel({status:'completed',ingestion_outcome:{failed_conversations:2}})"),'Completed with ingestion errors');
     assert.equal(run("ingestionFailureCount({memories:[{module:'windowed_fact_store',sample_id:'conv-1',error:'bad batch'},{module:'windowed_fact_store',sample_id:'conv-1',error:'bad batch'}]})"),1);
-    assert.equal(run("benchmarkStatusLabel({status:'completed',memories:[]})"),'completed');
+    assert.equal(run("benchmarkStatusLabel({status:'completed',memories:[]})"),'Completed');
 });
 
 

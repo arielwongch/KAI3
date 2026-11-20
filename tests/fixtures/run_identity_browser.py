@@ -17,6 +17,7 @@ from werkzeug.serving import make_server
 temporary = tempfile.TemporaryDirectory()
 app.RUN_STORE = Path(temporary.name)/'runs'
 app.RESULT_LIBRARY = Path(temporary.name)/'results'
+app.COMPARISON_CACHE_DIR = Path(temporary.name)/'comparison'
 app.RUN_STORE.mkdir()
 app.RESULT_LIBRARY.mkdir()
 data = [dict(sample_id='fixture', conversation={'session_1': [
@@ -55,6 +56,16 @@ app.start_benchmark = fake_start
 @app.app.get('/fixture-state')
 def fixture_state():
     return jsonify(starts=starts)
+
+
+@app.app.before_request
+def offline_longmemeval():
+    from flask import request
+    if request.path == '/api/longmemeval/datasets':
+        return jsonify(revision='fixture', datasets=[dict(variant='s_cleaned', available=True,
+            bytes=1000, filename='fixture-longmemeval.json')])
+    if request.path == '/api/longmemeval/runs' and request.method == 'GET':
+        return jsonify(runs=[])
 
 
 @app.app.after_request
