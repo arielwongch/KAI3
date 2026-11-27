@@ -34,11 +34,10 @@ Let N be the complete rendered memory count under this provider tokenizer:
 
 `target_tokens = floor(N * retain_percent / 100)`
 
-The target is a goal with a fixed **5% relative overshoot tolerance**:
-`acceptance_limit_tokens = min(N, floor(target_tokens * 1.05))`.
-This is 5% of the target token count, not five percentage points added to
-`retain_percent`. For a 4,788-token target, 5,027 tokens are accepted, while
-5,028 or 5,497 tokens require a shorter retry. The replacement cannot grow beyond
+The target is a goal with a fixed **10% relative overshoot tolerance**:
+`acceptance_limit_tokens = min(N, floor(target_tokens * 1.10))`.
+For a 4,788-token target the upper bound is 5,266 tokens. An output of
+5,267 tokens requires a shorter retry. The replacement cannot grow beyond
 the original memory. Actual retained percentage is
 `100 * after_tokens / before_tokens`. This excludes the fixed system prompt and
 new question. The same pinned provider tokenizer counts source, target, output,
@@ -83,20 +82,15 @@ The 100% repeated reference never frees space. It remains uncompressed and is
 subject to the reader/provider guard; it is not silently converted to a sliding
 window. Use matching source prefixes that fit, or a separate full-context arm.
 
-The fixed, query-independent prompt prioritizes constraints, corrections,
-uncertainty and negation; then people, relationships, preferences, dated events
-and their exact identifiers/values; then decisions, commitments, unresolved
-questions and goals; then other distinct facts. It removes repetition and filler
-first, and explicitly permits omitting lower-priority details when needed.
-Retained facts must keep their attribution and meaning. Structural validation is
-not a semantic-fidelity guarantee; the benchmark measures the resulting loss.
-The first generation aims for `max(1, floor(min(target, allowance) * 0.90))`
-tokens. After a complete oversized output of C tokens with current goal G, the
-next goal is `max(1, min(G - 1, floor(G * G / C)))`. This measured correction
-reduces the requested goal; it never changes the configured retention target,
-acceptance ceiling, tokenizer or source. Repair prompts explicitly ask to omit
-lower-priority facts and redundant examples while preserving the meaning and
-attribution of retained facts. Achieved output can be smaller than the target.
+The production prompt uses the tested `limit_recent_changes` policy. It keeps
+outstanding commitments, current preferences and corrections, records the latest
+supported state once, and drops resolved tasks and routine exchanges. The controller
+starts at 90% of the smaller of the target and allowance. The prompt asks for half
+that controller value, rounded down with a minimum of one token. For a 5,000-token
+target it requests 2,250 tokens. After a complete oversized response of C tokens,
+the controller tightens its value G to `max(1, min(G - 1, floor(G * G / C)))`.
+The next prompt again requests half the controller value. The policy identifier is
+`recent-changes-adaptive-goal-v8-3attempts-2pct-progress`.
 
 Each operation permits at most **three total generation attempts**. After the
 first complete oversized draft, a later complete oversized repair must reduce
@@ -122,10 +116,10 @@ Empty, non-text and incomplete outputs never become repair sources.
 Retries apply the same priority policy when wording changes alone cannot meet
 the goal. The configured percentage and acceptance allowance stay fixed.
 If no complete draft exists, the next attempt uses the original source.
-The nominal target, 5% tolerance and
+The nominal target, 10% tolerance and
 configured retained percentage stay fixed; text is never sliced to manufacture a
 passing result. Events record both the target and effective acceptance allowance,
-as well as `tolerance_percent=5`, `reasoning_reserve_tokens=8192`, the versioned
+as well as `tolerance_percent=10`, `reasoning_reserve_tokens=8192`, the versioned
 retry policy and the actual measured size. Attempts additionally record the
 next requested goal, previous best size and repair improvement where applicable.
 Events record `min_progress_percent=2` and the stopping reason (`accepted`,
@@ -262,3 +256,111 @@ Implementation: [Compaction.py](../../src/Compaction.py). Offline coverage:
 [test_compaction.py](../../tests/test_compaction.py), frontend state tests, and
 comparison UI tests. Real-provider fidelity, quality/cost curves, and optimal or
 adaptive settings require the separately planned matched experiments.
+
+## First-attempt prompt trial
+
+The [prompt trial](../../tools/compaction_prompt_trial.py) runs the current
+production prompt and 20 research candidates on matched LoCoMo inputs. Each
+candidate receives the same source, model settings and API generation cap.
+The 85% and 80% candidates intentionally change the working token goal from
+4,500 to 4,250 and 4,000 for a 5,000-token target. The application tokenizer
+measures the exact returned text after stripping surrounding whitespace.
+
+```powershell
+# Read all 21 rendered system prompts.
+python tools/compaction_prompt_trial.py --variants all --show-prompts
+# Preview the experiment and call count.
+python tools/compaction_prompt_trial.py --variants all --target 5000
+# Run one matched screening sample. This sends the sample to DeepSeek and incurs API charges.
+python tools/compaction_prompt_trial.py --variants all --samples conv-43 --execute --output instance/prompt-screen.jsonl
+```
+
+If a provider call fails, reuse the same options and output path with
+`--resume`. Omit `--execute` to check the saved and pending counts without
+making provider calls.
+
+```powershell
+python tools/compaction_prompt_trial.py --variants all --samples conv-43 --resume --output instance/prompt-screen.jsonl
+python tools/compaction_prompt_trial.py --variants all --samples conv-43 --resume --execute --output instance/prompt-screen.jsonl
+```
+
+Without `--samples`, the runner uses the shortest and longest eligible LoCoMo
+sources, for 42 logical calls with `--variants all` and one repeat. Run
+finalists and the baseline on fresh sample IDs with `--repeats` and a new
+output path. Compare complete responses at or below 5,000 using
+`within_target`. The report also tracks the current 5,500-token allowance,
+latency, usage, and the exact prompt and response for each call. For candidates
+that consistently fit, check the same source-verified claims across outputs
+for retention, attribution, corrections, uncertainty and contradictory claims.
+The trial measures first attempts. Validate the finalists in the compactor's
+normal retry and QA flow before adopting one.
+
+Use `--retain-percentages` to compare the same prompts at multiple fractions
+of each source. The trial floors each source's token count times the chosen
+percentage. This preview covers four prompts at three percentages on one
+conversation, for 12 logical calls.
+
+```powershell
+python tools/compaction_prompt_trial.py --samples conv-43 --variants baseline section_checkpoints goal_80_percent weighted_sections --retain-percentages 5 10 20
+```
+
+Add `--execute --output instance/prompt-retention.jsonl` to run the sweep.
+The report groups `within_target` and `within_current_allowance` by percentage.
+
+Use the LongMemEval renderer to compare the same prompts on one question's
+history. The trial sends the timestamped history during execution and leaves
+the future question, reference answer, and evidence labels out of the request.
+
+```powershell
+python tools/compaction_prompt_trial.py --dataset-kind longmemeval --samples 4f54b7c9 --variants baseline section_checkpoints goal_80_percent weighted_sections --retain-percentages 75 25 50
+```
+
+LongMemEval histories can make all three targets exceed the 16,384-token
+generation cap. The API cap includes reasoning. In that case `within_target`
+can distinguish incomplete responses, but successful responses will all be
+shorter than the requested ceilings. Compare actual output lengths to see how
+much of the source each prompt retained.
+
+For repeated compaction, use the [repeated trial](../../tools/compaction_repeated_trial.py).
+It feeds the full history to the production repeated writer using the
+LongMemEval 10,000-token trigger. Each prompt starts with fresh memory at
+75%, then 50%, then 25%. The repeated trial accepts complete outputs up to
+10% above each target, subject to the source size and any tighter trigger limit.
+Failed compaction stops that prompt's remaining conditions. The next prompt
+then starts at 75%. Comparisons cover memory formation.
+
+```powershell
+python tools/compaction_repeated_trial.py
+python tools/compaction_repeated_trial.py --execute --output instance/prompt-repeated.jsonl
+```
+
+The first command previews the plan. The second sends source history to
+DeepSeek as needed and incurs charges. Each percentage may make multiple
+provider calls as the history is ingested. Add `--resume` with the same
+options to reuse saved conditions. If interrupted during a condition, resume
+restarts that condition from empty memory.
+
+The limit-first screen uses the same 10% tolerance with four prompts designed
+to leave working headroom or drop whole notes as memory grows. An eligible
+prompt must ingest the full history within the measured allowance at 75%, 50%,
+and 25%. Measure answer accuracy after a prompt passes that gate.
+
+```powershell
+python tools/compaction_repeated_trial.py --variants limit_rebuild_55 limit_rebuild_35 limit_note_quota limit_replace_notes
+python tools/compaction_repeated_trial.py --variants limit_rebuild_55 limit_rebuild_35 limit_note_quota limit_replace_notes --execute --output instance/prompt-limit-first.jsonl
+```
+
+The section budgets and private planning adapt published plan-and-write
+strategies. The checkpoint prompt uses private section-level estimates, inspired
+by research on explicit countdowns that counted English words or Chinese
+characters. Those studies do not establish 5,000-token DeepSeek performance.
+[Plan-and-write](https://www.amazon.science/publications/plan-and-write-structure-guided-length-control-for-llms-without-model-retraining)
+[Countdown-aided prompting](https://arxiv.org/abs/2508.13805)
+
+The densification prompt adapts the idea of adding specific facts while holding
+length steady. Atomic claims and selective source IDs support finer-grained
+review of faithfulness. The prompt trial leaves the production implementation
+and its retry policy alone.
+[Chain of Density](https://arxiv.org/abs/2309.04269)
+[LongEval](https://aclanthology.org/2023.eacl-main.121/)
+[Dialogue summarization faithfulness](https://aclanthology.org/2022.emnlp-main.325/)

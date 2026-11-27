@@ -272,14 +272,13 @@ on resume. See the [compaction specification](spec/memory/compaction.md) for CLI
 examples, reader-budget rules, and the sweep preparation tool. No optimal or
 adaptive percentage has been established.
 
-Compaction starts with a 90% text goal, then tightens oversized repairs using
-measured output size. It allows at most three generations and stops oversized
-repairs that reduce the best prior draft by less than 2%. Repair requests include
-the original compaction input and the shortest complete draft, and may omit lower-priority details to fit. The 5% acceptance
-tolerance, bounded retries and rollback remain in force. This is a new prompt/retry
-policy: start a new run instead of resuming an older-policy experiment. Offline
-tests verify the mechanism; live formation success and QA trade-offs remain to be
-measured.
+Compaction uses the `limit_recent_changes` prompt with an initial working budget
+of 45% of the target and 10% acceptance tolerance. It keeps outstanding
+commitments, current preferences and corrections, records the latest supported
+state once, and drops resolved tasks and routine exchanges. Oversized repairs
+use the original input and shortest complete draft. Start a new run for this
+policy. In a repeated-compaction trial on one LongMemEval history, it completed
+all 491 messages at 75%, 50% and 25% retention. QA accuracy remains unmeasured.
 
 Select **Windowed Summary** or **Windowed Fact Store** to retain the latest k
 entries and update long-term memory every k entries, using one shared window

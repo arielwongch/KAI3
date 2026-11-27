@@ -133,7 +133,7 @@ class CompactionTests(unittest.TestCase):
     def test_measured_overshoot_recovery_on_third_attempt_repairs_complete_drafts(self):
         # Keep third-attempt recovery covered with two outputs beyond tolerance.
         module = self.make('a'*6357, retain_percent=75)
-        module.compressor.side_effect = [response('x'*5338), response('y'*5100), response('z'*4000)]
+        module.compressor.side_effect = [response('x'*5500), response('y'*5250), response('z'*4000)]
         metrics = dict(memory_llm_calls=0, memory_tokens=0)
         token = collector.set(metrics)
         try:
@@ -144,21 +144,21 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(event['max_attempts'], 3)
         self.assertEqual([a['status'] for a in event['attempts']], ['invalid', 'invalid', 'accepted'])
         budgets = [a['requested_tokens'] for a in event['attempts']]
-        self.assertEqual(budgets, [4290, 3447, 2329])
+        self.assertEqual(budgets, [2145, 1673, 1066])
         calls = module.compressor.call_args_list
         for call, attempt in zip(calls, event['attempts']):
-            self.assertIn(f"at most {attempt['requested_tokens']} DeepSeek tokens", call.args[0])
+            self.assertIn(f"at most {attempt['requested_tokens']:,} tokens", call.args[0])
             self.assertNotIn('benchmark tokens', call.args[0])
             self.assertEqual(attempt['max_output_tokens'], min(
                 compact_module.MAX_COMPACTION_OUTPUT_TOKENS,
                 event['acceptance_limit_tokens'] + compact_module.COMPACTION_REASONING_RESERVE_TOKENS))
         original = 'ORIGINAL CONVERSATION:\n' + 'a'*6357
         self.assertEqual(calls[0].args[1], original)
-        self.assertEqual(calls[1].args[1], original + '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'x'*5338)
-        self.assertEqual(calls[2].args[1], original + '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'y'*5100)
-        self.assertIn('The draft measures 5338 tokens.', calls[1].args[0])
-        self.assertIn('1891 tokens (35.4%)', calls[1].args[0])
-        self.assertIn('2771 tokens (54.3%)', calls[2].args[0])
+        self.assertEqual(calls[1].args[1], original + '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'x'*5500)
+        self.assertEqual(calls[2].args[1], original + '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'y'*5250)
+        self.assertIn('The draft measures 5500 tokens.', calls[1].args[0])
+        self.assertIn('3827 tokens (69.6%)', calls[1].args[0])
+        self.assertIn('4184 tokens (79.7%)', calls[2].args[0])
         self.assertEqual(event['attempts'][1]['input_candidate_artifact'], event['attempts'][0]['candidate_artifact'])
         self.assertEqual(metrics['memory_llm_calls'], 3)
         self.assertEqual(metrics['memory_tokens'], 21)
@@ -167,23 +167,25 @@ class CompactionTests(unittest.TestCase):
 
     def test_growing_repair_stops_without_spending_on_third_attempt(self):
         module = self.make('a'*200)
-        module.compressor.side_effect = [response('x'*110), response('y'*130), response('good')]
+        module.compressor.side_effect = [response('x'*111), response('y'*130), response('good')]
         before = module.inspect()
         with self.assertRaisesRegex(ValueError, 'insufficient_progress'):
             module.compact()
         event = module.events[-1]
         self.assertEqual(module.compressor.call_count, 2)
         self.assertEqual(event['attempts'][1]['input_candidate_artifact'], event['attempts'][0]['candidate_artifact'])
-        self.assertEqual(event['attempts'][1]['improvement_tokens'], -20)
+        self.assertEqual(event['attempts'][1]['improvement_tokens'], -19)
         self.assertEqual(event['stop_reason'], 'insufficient_progress')
         self.assertEqual(module.inspect()['entries'], before['entries'])
         self.assertFalse(event['committed'])
 
     def test_recorded_stalled_repairs_stop_after_two_calls_and_preserve_usage(self):
-        # Measured token sizes from the five stopped LongMemEval formations.
+        # Exercise stalled repairs above the current allowance across five source sizes.
         for source, first, repair in ((9957, 8259, 8241), (9365, 7780, 7774),
                                      (9690, 7818, 7816), (9455, 8231, 8230), (9997, 8130, 8132)):
             with self.subTest(source=source):
+                first += 500
+                repair += 500
                 module = self.make('a'*source, retain_percent=75)
                 module.compressor.side_effect = [response('x'*first), response('y'*repair), response('unused')]
                 metrics = dict(memory_llm_calls=0, memory_tokens=0)
@@ -198,7 +200,7 @@ class CompactionTests(unittest.TestCase):
                 self.assertLess(event['attempts'][1]['requested_tokens'], event['attempts'][0]['requested_tokens'])
                 self.assertEqual(event['attempts'][1]['previous_best_tokens'], first)
                 self.assertEqual(event['attempts'][1]['improvement_tokens'], first - repair)
-                self.assertEqual(event['acceptance_limit_tokens'], (source * 75 // 100) * 105 // 100)
+                self.assertEqual(event['acceptance_limit_tokens'], (source * 75 // 100) * 110 // 100)
                 self.assertEqual(metrics['memory_llm_calls'], 2)
                 self.assertEqual(metrics['memory_tokens'], 14)
                 self.assertEqual(module.retrieve()[0].text, 'a'*source)
@@ -219,9 +221,9 @@ class CompactionTests(unittest.TestCase):
                         module.compact()
                 self.assertEqual(module.compressor.call_count, expected_calls)
         module = self.make('a'*200)
-        module.compressor.side_effect = [response('x'*106), response('y'*105)]
+        module.compressor.side_effect = [response('x'*111), response('y'*110)]
         event = module.compact()
-        self.assertEqual(event['after_tokens'], 105)
+        self.assertEqual(event['after_tokens'], 110)
         self.assertEqual(event['stop_reason'], 'accepted')
 
     def test_old_retry_policy_snapshot_cannot_be_restored_as_current(self):
@@ -236,7 +238,7 @@ class CompactionTests(unittest.TestCase):
 
     def test_incomplete_candidate_is_never_used_as_a_repair_source(self):
         module = self.make('a'*200)
-        outputs = iter([('partial'*30, 'length'), ('x'*110, 'stop'), ('good', 'stop')])
+        outputs = iter([('partial'*30, 'length'), ('x'*111, 'stop'), ('good', 'stop')])
         def generate(*args):
             text, finish = next(outputs)
             memory_response.set({'finish_reason': finish})
@@ -246,7 +248,7 @@ class CompactionTests(unittest.TestCase):
         calls = module.compressor.call_args_list
         self.assertEqual(calls[0].args[1], calls[1].args[1])
         self.assertEqual(calls[2].args[1], 'ORIGINAL CONVERSATION:\n' + 'a'*200 +
-                         '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'x'*110)
+                         '\n\nPREVIOUS COMPLETE DRAFT TO REVISE:\n' + 'x'*111)
         self.assertEqual(event['attempts'][2]['input_candidate_artifact'], event['attempts'][1]['candidate_artifact'])
         self.assertEqual(event['attempts'][1]['requested_tokens'], event['attempts'][0]['requested_tokens'])
         self.assertGreater(event['attempts'][1]['max_output_tokens'], event['attempts'][0]['max_output_tokens'])
@@ -257,7 +259,7 @@ class CompactionTests(unittest.TestCase):
         def generate(system, user):
             if 'PREVIOUS COMPLETE DRAFT TO REVISE:' not in user:
                 return response('x'*5954)
-            tokens = int(re.search(r'at most (\d+) DeepSeek tokens', system).group(1))
+            tokens = int(re.search(r'at most ([0-9,]+) tokens', system).group(1).replace(',', ''))
             self.assertNotIn('retention target is', system)
             self.assertNotIn('active-memory allowance', system)
             return response('x'*tokens)
@@ -278,12 +280,12 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(module.depth, 0)
         self.assertTrue(all(a['validation_error'] == 'over_budget' for a in module.events[-1]['attempts']))
         self.assertFalse(module.events[-1]['committed'])
-        self.assertEqual([a['requested_tokens'] for a in module.events[-1]['attempts']], [45, 33])
+        self.assertEqual([a['requested_tokens'] for a in module.events[-1]['attempts']], [22, 16])
 
     def test_source_grounded_policy_feedback_and_request_archive(self):
         from ExperimentRecording import get
-        for target, draft_tokens, goal, repair_goal, reduction in ((4782, 5301, 4303, 3492, 1809),
-                                                                  (4788, 5359, 4309, 3464, 1895)):
+        for target, draft_tokens, goal, repair_goal, reduction in ((4782, 5301, 2151, 1746, 3555),
+                                                                  (4788, 5359, 2154, 1732, 3627)):
             with self.subTest(target=target):
                 source = 'Artifact release-7f91 requires approval. '.ljust(target*2, '.')
                 module = self.make(source)
@@ -299,7 +301,7 @@ class CompactionTests(unittest.TestCase):
                 self.assertIn(f'The draft measures {draft_tokens} tokens.', prompt)
                 self.assertIn(f'approximately {reduction} tokens ({100*reduction/draft_tokens:.1f}%)', prompt)
                 self.assertIn('The original conversation is authoritative.', prompt)
-                self.assertIn('omit lower-priority details', prompt)
+                self.assertIn('Drop resolved tasks and routine exchanges', prompt)
                 self.assertNotIn('drop facts simply to fit', prompt)
 
     def test_source_plus_draft_guard_rolls_back_without_another_request(self):
@@ -314,7 +316,7 @@ class CompactionTests(unittest.TestCase):
         self.assertFalse(module.events[-1]['committed'])
 
     def test_initial_goal_respects_trigger_and_nonzero_rounding(self):
-        for target, allowance, expected in ((500, 50, 45), (1, 1, 1), (4788, 5027, 4309)):
+        for target, allowance, expected in ((500, 50, 22), (1, 1, 1), (4788, 5027, 2154)):
             with self.subTest(target=target, allowance=allowance):
                 _, _, goal = compact_module.build_compaction_request(
                     'source', target_tokens=target, acceptance_limit=allowance)
@@ -326,9 +328,9 @@ class CompactionTests(unittest.TestCase):
         options = Benchmark.options_for(dataset(), {'module': 'compaction', 'max_attempts': 10})
         self.assertNotIn('max_attempts', options)
 
-    def test_five_percent_tolerance_boundary_and_rounding(self):
-        for target, output, accepted in ((100, 105, True), (100, 106, False),
-                                         (4788, 5027, True), (4788, 5028, False),
+    def test_ten_percent_tolerance_boundary_and_rounding(self):
+        for target, output, accepted in ((100, 110, True), (100, 111, False),
+                                         (4788, 5266, True), (4788, 5267, False),
                                          (4788, 5497, False)):
             with self.subTest(target=target, output=output):
                 module = self.make('a'*(target*2))
@@ -345,19 +347,19 @@ class CompactionTests(unittest.TestCase):
                     self.assertEqual(len(event['attempts']), 2)
                     self.assertEqual(module.retrieve()[0].text, 'a'*(target*2))
                 self.assertEqual(event['target_tokens'], target)
-                self.assertEqual(event['acceptance_limit_tokens'], target*105//100)
-                self.assertEqual(event['tolerance_percent'], 5)
+                self.assertEqual(event['acceptance_limit_tokens'], target*110//100)
+                self.assertEqual(event['tolerance_percent'], 10)
 
     def test_progressing_repairs_still_stop_at_three_attempts(self):
         module = self.make('a'*9578, retain_percent=50)
         module.compressor.side_effect = [response('x'*6000), response('y'*5500),
-                                        response('z'*5100), response('short')]
+                                        response('z'*5300), response('short')]
         with self.assertRaisesRegex(ValueError, 'after 3 attempts.*attempt_limit'):
             module.compact()
         event = module.events[-1]
         self.assertEqual(module.compressor.call_count, 3)
         self.assertEqual(event['target_tokens'], 4789)
-        self.assertEqual(event['acceptance_limit_tokens'], 5028)
+        self.assertEqual(event['acceptance_limit_tokens'], 5267)
         self.assertEqual(event['stop_reason'], 'attempt_limit')
         self.assertFalse(event['committed'])
         self.assertEqual(module.retrieve()[0].text, 'a'*9578)
@@ -393,12 +395,12 @@ class CompactionTests(unittest.TestCase):
         module.compressor.side_effect = generate
         event = module.compact()
         self.assertEqual(event['target_tokens'], 4763)
-        self.assertEqual(event['acceptance_limit_tokens'], 5001)
+        self.assertEqual(event['acceptance_limit_tokens'], 5239)
         self.assertEqual(event['after_tokens'], 4800)
         self.assertEqual(len(event['attempts']), 3)
         self.assertEqual([a.get('validation_error') for a in event['attempts']],
                          ['over_budget', 'incomplete_response', None])
-        self.assertEqual(event['attempts'][1]['max_output_tokens'], 13193)
+        self.assertEqual(event['attempts'][1]['max_output_tokens'], 13431)
         self.assertEqual(event['attempts'][2]['max_output_tokens'], 16384)
         self.assertEqual(event['attempts'][2]['requested_tokens'], event['attempts'][1]['requested_tokens'])
         self.assertEqual(event['attempts'][2]['input_candidate_artifact'],
@@ -481,18 +483,18 @@ class CompactionTests(unittest.TestCase):
         import re
         module = self.make('a'*1000)
         def approximate(system, source):
-            requested = int(re.search(r'at most (\d+) DeepSeek tokens', system).group(1))
+            requested = int(re.search(r'at most ([0-9,]+) tokens', system).group(1).replace(',', ''))
             if 'The draft measures' in system:
                 measured = int(re.search(r'The draft measures (\d+) tokens', system).group(1))
                 reduction = int(re.search(r'approximately (\d+) tokens', system).group(1))
                 return response('x' * (measured - reduction))
-            return response('x' * int(requested * 1.5))
+            return response('x' * int(requested * 3))
         module.compressor.side_effect = approximate
         event = module.compact()
         self.assertEqual(len(event['attempts']), 2)
         self.assertEqual(event['attempts'][0]['status'], 'invalid')
         self.assertLessEqual(event['after_tokens'], event['target_tokens'])
-        self.assertEqual([a['requested_tokens'] for a in event['attempts']], [450, 300])
+        self.assertEqual([a['requested_tokens'] for a in event['attempts']], [225, 150])
 
     def test_exact_token_goal_and_output_cap_use_provider_tokenizer(self):
         class TwoCharactersPerToken(FakeTokenizer):
@@ -503,13 +505,13 @@ class CompactionTests(unittest.TestCase):
         module.compressor.return_value = response('b'*100)
         event = module.compact()
         self.assertEqual(event['target_tokens'], 50)
-        self.assertEqual(event['acceptance_limit_tokens'], 52)
-        self.assertEqual(event['attempts'][0]['requested_tokens'], 45)
-        self.assertEqual(event['attempts'][0]['max_output_tokens'], 52 + 8192)
+        self.assertEqual(event['acceptance_limit_tokens'], 55)
+        self.assertEqual(event['attempts'][0]['requested_tokens'], 22)
+        self.assertEqual(event['attempts'][0]['max_output_tokens'], 55 + 8192)
         prompt = module.compressor.call_args.args[0]
-        self.assertIn('at most 45 DeepSeek tokens', prompt)
+        self.assertIn('at most 22 tokens', prompt)
         self.assertNotIn('hard output limit', prompt)
-        self.assertIn('Use compact factual notes', prompt)
+        self.assertIn('Keep outstanding commitments', prompt)
 
     def test_api_cap_reserves_reasoning_without_expanding_memory_allowance(self):
         from Diagnostics import memory_request_options
@@ -521,7 +523,7 @@ class CompactionTests(unittest.TestCase):
         module.compressor.side_effect = generate
         event = module.compact()
         self.assertEqual(observed, [event['acceptance_limit_tokens'] + 8192])
-        self.assertEqual(event['acceptance_limit_tokens'], 52)
+        self.assertEqual(event['acceptance_limit_tokens'], 55)
 
     def test_reasoning_tokens_do_not_crowd_out_complete_memory(self):
         from Diagnostics import memory_request_options
@@ -539,7 +541,7 @@ class CompactionTests(unittest.TestCase):
         self.assertEqual(len(event['attempts']), 1)
         self.assertEqual(event['target_tokens'], 5000)
         self.assertEqual(event['after_tokens'], 4000)
-        self.assertEqual(event['acceptance_limit_tokens'], 5250)
+        self.assertEqual(event['acceptance_limit_tokens'], 5500)
         self.assertEqual(event['attempts'][0]['response']['completion_tokens'], 10000)
 
     def test_length_retry_gets_more_generation_room_without_squeezing_text_goal(self):
@@ -554,8 +556,8 @@ class CompactionTests(unittest.TestCase):
             return response('short' if complete else 'partial')
         module.compressor.side_effect = generate
         event = module.compact()
-        self.assertEqual(caps, [8244, 12340])
-        self.assertEqual([a['requested_tokens'] for a in event['attempts']], [45, 45])
+        self.assertEqual(caps, [8247, 12343])
+        self.assertEqual([a['requested_tokens'] for a in event['attempts']], [22, 22])
         self.assertEqual([a['input_kind'] for a in event['attempts']], ['conversation', 'conversation'])
         self.assertEqual(event['max_output_tokens'], caps[-1])
 
