@@ -38,6 +38,8 @@ COMPACTION_PROMPT = (
     'Keep outstanding commitments, current preferences and corrections. For each changed '
     'item write the latest supported state once. Drop resolved tasks and routine exchanges.'
     '\nReturn only complete notes. Omit introductions, conclusions and explanations.'
+    '\nWhen space is tight, preserve active constraints, corrections, and unresolved '
+    'commitments before routine updates.'
 )
 
 

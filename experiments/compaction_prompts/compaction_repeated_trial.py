@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 from unittest.mock import patch
 
-from compaction_prompt_trial import ROOT, VARIANTS, candidate_prompt
+from compaction_prompt_trial import ROOT, VARIANTS, candidate_prompt, recent_changes_prompt
 
 
 PERCENTAGES = (75, 50, 25)
@@ -14,10 +14,12 @@ DEFAULT_VARIANTS = ('baseline', 'limit_recent_changes', 'limit_merge_topics', 'l
 TRIAL_TOLERANCE_PERCENT = 10
 
 
-def run_condition(entries, tokenizer, variant, percent, trigger):
+def run_condition(entries, tokenizer, variant, percent, trigger, *, replay=False,
+                  capture_cycles=(), checkpoints=False):
     import Compaction as compaction
     from API import call_api
     from LongMemEval import MEMORY_ASSERTIONS
+    from ExperimentRecording import get
     from openai import APIError
     from RequestPolicy import fatal_provider_error
 
@@ -25,7 +27,7 @@ def run_condition(entries, tokenizer, variant, percent, trigger):
 
     def build_variant(source, *, target_tokens, acceptance_limit, best_draft=None, requested_tokens=None):
         def render(target, control_goal):
-            baseline, working_goal = compaction.recent_changes_prompt(target, control_goal)
+            baseline, working_goal = recent_changes_prompt(target, control_goal)
             if variant in ('baseline', 'limit_recent_changes'):
                 return baseline, working_goal
             return candidate_prompt(variant, baseline, control_goal, target)
@@ -36,25 +38,40 @@ def run_condition(entries, tokenizer, variant, percent, trigger):
         return prompt + MEMORY_ASSERTIONS, user_input, goal
 
     memory = compaction.Compaction(tokenizer=tokenizer, compressor=call_api, retain_percent=percent,
-                                   compaction_mode='repeated', compaction_trigger_tokens=trigger,
+                                   compaction_mode='one_shot' if replay else 'repeated', compaction_trigger_tokens=trigger,
                                    memory_context_tokens=trigger)
     status, reason = 'passed', None
     seen = 0
+    snapshots = {}
+    frozen = []
     with patch.object(compaction, 'build_compaction_request', build_variant), patch.object(
             compaction, 'COMPACTION_TOLERANCE_PERCENT', TRIAL_TOLERANCE_PERCENT):
-        for entry in entries:
+        for index, entry in enumerate(entries, 1):
             try:
                 memory.write(entry)
+                if replay and index == len(entries):
+                    memory.compact()
             except (ValueError, APIError) as error:
                 if len(memory.events) == seen or fatal_provider_error(error):
                     raise
                 status, reason = 'failed', str(error) if isinstance(error, ValueError) else type(error).__name__
-                break
+            if checkpoints and status == 'passed' and index in (len(entries) // 2, len(entries)):
+                snapshots['final' if index == len(entries) else 'middle'] = memory.render(memory.retrieve())
+            for number in capture_cycles:
+                if seen < number <= len(memory.events):
+                    event = memory.events[number - 1]
+                    source = get(memory.audit_archive, event['source_artifact'], 'compaction-source')
+                    frozen.append(dict(cycle=number, source=source['rendered_text'],
+                                       target=event['target_tokens'], allowance=event['acceptance_limit_tokens']))
             seen = len(memory.events)
+            if status == 'failed' or (capture_cycles and seen >= max(capture_cycles)):
+                break
 
     if not memory.events:
         status, reason = 'failed', 'This history never reached the compaction trigger.'
     return dict(
+        **({'snapshots': snapshots} if checkpoints else {}),
+        **({'frozen': frozen} if capture_cycles else {}),
         status=status, reason=reason, ingested_messages=memory.ingested_entries,
         compactions=memory.depth, attempts=sum(len(event['attempts']) for event in memory.events),
         final_tokens=tokenizer.count(memory.render(memory.retrieve())),
