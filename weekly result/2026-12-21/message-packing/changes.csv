@@ -1,0 +1,17 @@
+dataset,key,required,whole,fixed_single,single,adaptive,a15,a15_trim
+LoCoMo,conv-42-2,2,1,1,1,1,0,0
+LoCoMo,conv-44-0,3,1,0,0,0,1,0
+LoCoMo,conv-47-13,1,0,1,1,1,0,1
+LoCoMo,conv-48-1,2,0,0,0,0,1,1
+LoCoMo,conv-48-5,4,2,2,2,2,1,2
+LoCoMo,conv-49-10,1,1,1,1,1,0,1
+LongMemEval,long-03,1,0,0,1,1,0,0
+LongMemEval,long-12,1,1,1,1,1,0,1
+LongMemEval,long-18,2,1,2,1,1,1,2
+LongMemEval,long-21,2,1,1,2,2,1,1
+LongMemEval,long-22,2,0,1,2,2,0,1
+LongMemEval,long-26,1,0,0,1,1,0,0
+LongMemEval,long-28,2,1,1,2,2,1,1
+LongMemEval,long-30,2,1,2,2,2,1,2
+LongMemEval,long-34,3,2,2,3,3,2,2
+LongMemEval,long-37,2,1,2,2,2,1,2

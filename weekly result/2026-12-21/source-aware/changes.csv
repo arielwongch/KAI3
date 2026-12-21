@@ -1,0 +1,9 @@
+dataset,key,required,mixed,agreement,source_only,clue_only,diverse,combined
+LoCoMo,conv-42-2,2,1,1,1,1,1,0
+LoCoMo,conv-44-0,3,1,1,2,1,1,1
+LoCoMo,conv-48-1,2,0,0,0,1,1,1
+LoCoMo,conv-48-5,4,2,2,2,3,3,1
+LoCoMo,conv-49-4,4,1,1,0,0,0,1
+LoCoMo,conv-49-10,1,1,1,1,0,0,0
+LoCoMo,conv-50-3,3,2,2,1,1,1,2
+LongMemEval,long-12,1,1,0,1,1,1,0

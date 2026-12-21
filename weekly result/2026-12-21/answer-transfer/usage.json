@@ -1,0 +1,1 @@
+{"fresh_histories": 50, "excluded_dataset_cases": 115, "repeated_question_text": 0, "distinct_prompts": 275, "returned_models": ["deepseek-flash"], "answer": {"attempts": 275, "completed": 275, "tokens": 996330, "unknown_usage": 0}, "judge": {"attempts": 275, "completed": 275, "tokens": 42640, "unknown_usage": 0}}

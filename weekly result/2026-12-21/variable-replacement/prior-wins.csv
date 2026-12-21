@@ -1,0 +1,7 @@
+key,mode,cost,rank,eligibility,chosen_rank,complete,protected_only
+conv-47-15,neighbors,177,1,name,1,1,1
+conv-48-0,neighbors,72,1,no_linked_gain,3,0,1
+long-19,lexical,678,1,no_linked_gain,2,0,1
+long-23,lexical,527,1,name,1,1,1
+long-28,lexical,584,1,name,1,1,1
+long-29,lexical,632,1,no_linked_gain,2,0,1

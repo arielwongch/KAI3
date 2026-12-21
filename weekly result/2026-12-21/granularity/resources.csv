@@ -1,0 +1,3 @@
+dataset,histories,questions,turns,sessions,truncated,turn_bytes,session_bytes,text_bytes,build_s,mean_lookup_ms,extra_pairs,extra_scoring_s
+LoCoMo,10,200,5882,272,79,9034752,417792,1013007,73.75,27.44,8260,377.51
+LongMemEval,50,50,24733,2382,13083,37989888,3658752,25211696,544.58,37.5,1368,333.4

@@ -1,0 +1,8 @@
+dataset,key,needed,rank_before_penalty,eligible,complement,locked,one,unpenalized,joint,joint_complete
+LoCoMo,conv-26-0,3 7,247,741,10,1 10,10,1 10,1 10,0
+LoCoMo,conv-30-7,8 30,76,595,3 1,1 3,3,1 3,1 3,0
+LoCoMo,conv-50-3,2 5,758,820,13 1,3 13,1,3 13,3 13,0
+LongMemEval,long-19,1,2,47,1,1,1,5,1,1
+LongMemEval,long-23,4,4,78,4 17,4 17,4,4 17,4 17,1
+LongMemEval,long-28,4,7,54,4 8,4 8,4,4 8,4 8,1
+LongMemEval,long-29,5,1,32,5,5,5,5,5,1

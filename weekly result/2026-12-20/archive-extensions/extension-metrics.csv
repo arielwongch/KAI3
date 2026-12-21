@@ -1,0 +1,6 @@
+arm,mean_reader_tokens,mean_jaccard_vs_pairs,reused,extra_ranking_ms,answer_tokens_including_reuse,complete_evidence,correct_with_complete_evidence
+fusion,3176.8,0.346,0,0,689423,97,70
+pairs,3200.3,1.0,0,0,689769,96,73
+window,3182.5,0.399,0,0.97,685392,93,72
+mmr,3201.5,0.882,49,4.1,691052,95,70
+graph,3199.4,0.744,19,5.38,689282,95,70
