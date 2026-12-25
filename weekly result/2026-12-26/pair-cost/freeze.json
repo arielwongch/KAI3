@@ -1,0 +1,1 @@
+{"policy": "cff301c130f708af4d30ec342a7f3cd6cd4faae8f7c101d0327839198cdc5751", "modes": {"message": [false, 1], "message_cost": [false, 2], "parent": [true, 1], "parent_cost": [true, 2]}, "min_complete": 35, "max_evicted": 2, "min_recovered": 16, "min_each_wording": 5}

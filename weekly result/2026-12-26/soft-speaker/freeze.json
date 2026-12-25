@@ -1,0 +1,1 @@
+{"policy": "c1bc2fd633665a982f18e707b42b8098acceae615a222d79bf86616949466e10", "router": "4bce8c160b3496ee6704c58f9dd08d37ef40a0a99ada6fe3fbef450ee4fcfe49", "bonus": 0.5, "primary": "soft", "controls": ["neutral", "constant_user", "pair_keyword", "user_first", "enhanced"], "min_complete": 35, "max_evicted": 2, "min_recovered": 16, "min_each_wording": 5}
