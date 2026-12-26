@@ -1,0 +1,1 @@
+{"policy": "0b685b78518e410e62df88c374085663bb63939222741f10077c83fab1cad7df", "modes": ["sibling", "pool_reply"], "min_complete": 35, "max_evicted": 2, "min_recovered": 16, "min_each_wording": 5, "min_multi": 12, "max_displaced": 0, "min_targeted": 20, "min_linked": 24}

@@ -1,0 +1,16 @@
+group,mode,n,required,found,complete,retained,gained,lost,added,dropped,recovered,evicted,incoming,reader
+temporal-reasoning,original4,20,39,37,18,13,5,0,56,20,7,0,279.85,2750.2
+temporal-reasoning,neighbor8,20,39,37,18,13,5,0,57,20,7,0,278.2,2749.6
+temporal-reasoning,session,20,39,36,17,13,4,0,57,20,6,0,279,2733.4
+temporal-reasoning,nearby,20,39,36,17,13,4,0,57,20,6,0,281.1,2735.5
+temporal-reasoning,joint,20,39,37,18,12,6,1,58,20,8,1,288.65,2734.3
+knowledge-update,original4,20,40,40,20,15,5,0,53,19,6,0,270.75,2780.1
+knowledge-update,neighbor8,20,40,40,20,15,5,0,56,20,6,0,284.65,2783.85
+knowledge-update,session,20,40,39,19,15,4,0,56,20,5,0,281.25,2782.15
+knowledge-update,nearby,20,40,39,19,15,4,0,56,20,5,0,279.05,2779.95
+knowledge-update,joint,20,40,40,20,15,5,0,56,20,6,0,280.7,2779.7
+multi-session,gain,64,173,137,45,18,27,1,163,63,46,1,341.94,2778.19
+multi-session,neighbor8,64,173,141,47,18,29,1,175,61,51,2,290.62,2750.77
+multi-session,session,64,173,137,44,18,26,1,177,62,47,2,300.83,2735.7
+multi-session,nearby,64,173,136,44,18,26,1,177,62,46,2,300.88,2735.75
+multi-session,joint,64,173,139,45,18,27,1,177,62,49,2,293.94,2740.08

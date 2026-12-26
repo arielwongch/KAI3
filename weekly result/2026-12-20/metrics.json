@@ -1,0 +1,42 @@
+{
+  "full_context": {
+    "correct": 153,
+    "reader_tokens": 32966,
+    "writes": 0,
+    "retries": 0,
+    "write_tokens": 0,
+    "rewrite_seconds": 0,
+    "answer_seconds": 6.37,
+    "retained_percent": null
+  },
+  "one_shot": {
+    "correct": 85,
+    "reader_tokens": 1472,
+    "writes": 10,
+    "retries": 0,
+    "write_tokens": 413216,
+    "rewrite_seconds": 512,
+    "answer_seconds": 5.58,
+    "retained_percent": 4.33
+  },
+  "repeated": {
+    "correct": 81,
+    "reader_tokens": 3232,
+    "writes": 55,
+    "retries": 0,
+    "write_tokens": 532287,
+    "rewrite_seconds": 1110,
+    "answer_seconds": 10.05,
+    "retained_percent": 12.08
+  },
+  "dated": {
+    "correct": 78,
+    "reader_tokens": 3226,
+    "writes": 57,
+    "retries": 0,
+    "write_tokens": 717668,
+    "rewrite_seconds": 1628,
+    "answer_seconds": 10.44,
+    "retained_percent": 15.16
+  }
+}

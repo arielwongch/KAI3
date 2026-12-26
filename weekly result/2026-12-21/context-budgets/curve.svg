@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="440" viewBox="0 0 980 440" role="img">
+<title>Paired retrieval on LoCoMo by context limit</title>
+<rect width="100%" height="100%" rx="16" fill="#f7f9fc"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="15" fill="#173048">
+<text x="30" y="40" font-size="23" font-weight="700">What more context buys</text>
+<text x="30" y="67">Same 200 questions and frozen retrieval rankings at each limit</text>
+<path d="M84 344.0 H604" stroke="#d9e1e9"/><text x="73" y="349.0" text-anchor="end">0%</text>
+<path d="M84 296.0 H604" stroke="#d9e1e9"/><text x="73" y="301.0" text-anchor="end">20%</text>
+<path d="M84 248.0 H604" stroke="#d9e1e9"/><text x="73" y="253.0" text-anchor="end">40%</text>
+<path d="M84 200.0 H604" stroke="#d9e1e9"/><text x="73" y="205.0" text-anchor="end">60%</text>
+<path d="M84 152.0 H604" stroke="#d9e1e9"/><text x="73" y="157.0" text-anchor="end">80%</text>
+<path d="M84 104.0 H604" stroke="#d9e1e9"/><text x="73" y="109.0" text-anchor="end">100%</text>
+<text x="84.0" y="370" text-anchor="middle">1,200</text>
+<text x="300.66666666666663" y="370" text-anchor="middle">3,200</text>
+<text x="604.0" y="370" text-anchor="middle">6,000</text>
+<text x="344" y="406" text-anchor="middle">Reader context limit (tokens)</text>
+<polyline fill="none" stroke="#155fa0" stroke-width="3" points="84.0,218.0 300.66666666666663,186.8 604.0,173.6"/>
+<circle cx="84.0" cy="218.0" r="5" fill="#155fa0" stroke="#fff"/>
+<circle cx="300.66666666666663" cy="186.8" r="5" fill="#155fa0" stroke="#fff"/>
+<circle cx="604.0" cy="173.6" r="5" fill="#155fa0" stroke="#fff"/>
+<text x="672" y="123" font-weight="700" fill="#155fa0">Answer accuracy (n=200)</text>
+<text x="672" y="150" font-size="18">52.5%  /  65.5%  /  71.0%</text>
+<polyline fill="none" stroke="#01765d" stroke-width="3" points="84.0,230.15384615384613 300.66666666666663,185.53846153846155 604.0,168.6153846153846"/>
+<circle cx="84.0" cy="230.15384615384613" r="5" fill="#01765d" stroke="#fff"/>
+<circle cx="300.66666666666663" cy="185.53846153846155" r="5" fill="#01765d" stroke="#fff"/>
+<circle cx="604.0" cy="168.6153846153846" r="5" fill="#01765d" stroke="#fff"/>
+<text x="672" y="204" font-weight="700" fill="#01765d">All cited turns found (n=156)</text>
+<text x="672" y="231" font-size="18">47.4%  /  66.0%  /  73.1%</text>
+<polyline fill="none" stroke="#ad4c19" stroke-width="3" points="84.0,313.5238095238095 300.66666666666663,275.42857142857144 604.0,248.76190476190476"/>
+<circle cx="84.0" cy="313.5238095238095" r="5" fill="#ad4c19" stroke="#fff"/>
+<circle cx="300.66666666666663" cy="275.42857142857144" r="5" fill="#ad4c19" stroke="#fff"/>
+<circle cx="604.0" cy="248.76190476190476" r="5" fill="#ad4c19" stroke="#fff"/>
+<text x="672" y="285" font-weight="700" fill="#ad4c19">Multi-source coverage (n=63)</text>
+<text x="672" y="312" font-size="18">12.7%  /  28.6%  /  39.7%</text>
+<text x="672" y="368" font-size="13">Values follow increasing token limits.</text></g></svg>

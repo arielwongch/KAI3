@@ -1,0 +1,9 @@
+dataset,diagnosis,n,single,next,complement
+LoCoMo,fits_2,3,0,0,0
+LoCoMo,absent,24,0,0,0
+LoCoMo,partial,15,0,0,0
+LoCoMo,fits_1,11,2,3,4
+LongMemEval,oversize,4,0,0,0
+LongMemEval,fits_1,8,4,4,4
+LongMemEval,absent,1,0,0,0
+LongMemEval,eviction,3,0,0,0

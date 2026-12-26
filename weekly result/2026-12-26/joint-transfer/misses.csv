@@ -1,0 +1,4 @@
+key,position,role,in_pool,proposed,message_rank,user_rank,needed_tokens,fits_relaxed,dropped_pairs
+gpt4_f420262d,364,user,1,1,2,2,197,1,1
+gpt4_f420262d,368,user,1,0,20,7,197,1,1
+gpt4_ec93e27f,125,user,0,0,,,108,1,1

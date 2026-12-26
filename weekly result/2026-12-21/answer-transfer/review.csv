@@ -1,0 +1,20 @@
+key,question,reference,single,whole,single_correct,whole_correct,single_complete,whole_complete
+06f04340,What should I serve for dinner this weekend with my homegrown ingredients?,"The user would prefer dinner suggestions that incorporate their homegrown cherry tomatoes and herbs like basil and mint, highlighting recipes that showcase their garden produce. They might not prefer suggestions that do not utilize these specific ingredients or do not emphasize the use of homegrown elements.","It cannot be determined from the history what homegrown ingredients you have or what dinner you should serve this weekend. The conversation does not state which ingredients are homegrown, nor does it include a weekend dinner request. The history only includes assistant-suggested basil/mint recipes and family-birthday meal ideas; it does not confirm those are your homegrown ingredients.","The history does not specify which ingredients are homegrown. The only fresh herbs the user mentioned are **fresh basil and mint** (session 17).
+
+If those are the homegrown ingredients, the assistant’s suggested dinner options using both include:
+
+- **Thai-style basil and mint stir-fry** with chicken or tofu, chilies, and lemongrass, served with steamed rice or noodles
+- **Middle Eastern-style salad** with chopped basil and mint, bulgur, cherry tomatoes, cucumbers, feta, and lemon-tahini dressing
+- **Basil and mint chimichurri** as a sauce for grilled meats or vegetables
+- **Herby lemonade** as a drink
+
+So a reasonable dinner would be the Thai-style basil-mint stir-fry with rice or noodles, plus the Middle Eastern-style salad, with basil-mint chimichurri as an optional sauce. But the exact homegrown ingredients cannot be determined from the history.",0,1,0,0
+a3332713,What is the total amount I spent on gifts for my coworker and brother?,$200,You spent **$200 total**: **$100** on your brother’s graduation gift and **$100** on your coworker’s baby shower gift.,You spent **$200 total** on gifts for your coworker and brother: **$100** for your coworker’s baby shower gift and **$100** for your brother’s graduation gift card.,1,1,1,0
+gpt4_9a159967,Which airline did I fly with the most in March and April?,United Airlines,"You flew with **United Airlines** the most in March and April.
+
+- **United:** 4 flights in March (two flights each way for your Chicago trip on the 10th and 12th).
+- **Southwest:** at least 1 direct flight in March to Las Vegas (return details not specified).
+- **American Airlines:** April Hawaii trip included a flight from your hometown to Honolulu and a connecting flight to Maui, but the connecting carrier and return details are not fully specified.
+
+Based on the explicitly stated flights, **United** is the airline you flew with most.","Based on the conversation history, **American Airlines** appears to be the airline you flew with the most in March and April: you mention one Southwest direct flight in March (Las Vegas, March 15–18), but for your April Hawaii trip (April 20–27) you flew American Airlines from your hometown to Honolulu and then took a connecting flight to Maui—at least two American Airlines flight segments. Exact totals cannot be determined from the history.",1,0,1,0
+18bc8abd,What brand of BBQ sauce am I currently obsessed with?,Kansas City Masterpiece,You said you’re currently obsessed with **Kansas City Masterpiece BBQ sauce** (on your ribs).,You said your current favourite BBQ sauce is **Kansas City Masterpiece BBQ sauce**. The history does not specifically say you are “obsessed” with a brand.,1,1,1,0

@@ -1,0 +1,9 @@
+group,key,pair,position,speaker,tokens,fits,recovered,forced_prior_loss,forced_loss_vs_message,forced_complete
+stress,89527b6b,89,179,assistant,735,1,1,0,0,1
+stress,1903aded,159,317,assistant,220,1,0,0,0,1
+stress,fea54f57,132,261,assistant,381,1,1,0,0,1
+stress,18dcd5a5,210,415,assistant,958,0,0,,,
+stress,58470ed2,173,342,assistant,886,0,0,,,
+stress,8cf51dda,192,382,assistant,446,1,1,0,0,1
+stress,5809eb10,300,594,user,1149,0,0,,,
+rewrite_stress,8cf51dda,192,382,assistant,446,1,1,0,0,1

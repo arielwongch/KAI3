@@ -1,0 +1,14 @@
+cohort,method,correct,n,judged,accuracy_pct,success_pct,answerable_pct,reader_tokens,answer_api_tokens,answer_seconds,text_bytes_per_history,vector_bytes_per_history,extra_matrix_bytes_per_history,build_api_tokens,reused,notes,source
+LoCoMo diagnostic,full_context,153,200,200,76.5,76.5,71.069,32966.4,34344.92,6.367,0,,,0,0,Unbounded reference. No stored module state.,instance\locomo_diagnostic\full_context.json
+LoCoMo diagnostic,pairs,130,200,200,65.0,65.0,55.975,3200.295,3448.845,2.037,115357.1,462489.6,0,0,0,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,mmr,125,200,200,62.5,62.5,52.83,3201.495,3455.26,1.947,115357.1,462489.6,375926.8,0,49,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,graph,124,200,200,62.0,62.0,52.201,3199.39,3446.41,1.879,115357.1,462489.6,751853.6,0,19,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,window,124,200,200,62.0,62.0,52.201,3182.53,3426.96,1.774,114782.9,903475.2,0,0,0,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,tiered,122,200,200,61.0,61.0,51.572,3189.515,3452.55,1.903,118654.3,903475.2,0,532287,0,Includes reused repeated summary cost.,instance\archive_memory\cases
+LoCoMo diagnostic,fusion,120,200,200,60.0,60.0,50.314,3176.79,3447.115,1.891,114782.9,903475.2,0,0,0,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,episodes,88,200,200,44.0,44.0,29.56,3075.8,3321.645,1.833,11415.9,0,0,1517476,0,Shared extraction across three arms. Packed notes only.,instance\archive_memory\cases
+LoCoMo diagnostic,mixed,88,200,200,44.0,44.0,29.56,3127.6,3345.47,1.714,11692.6,0,0,1517476,0,Shared extraction across three arms. Packed notes only.,instance\archive_memory\cases
+LoCoMo diagnostic,one_shot,85,200,200,42.5,42.5,28.302,1471.7,1708.01,5.582,6892,,,413216,0,,instance\locomo_diagnostic\one_shot.json
+LoCoMo diagnostic,repeated,81,200,200,40.5,40.5,26.415,3232.5,3446.74,10.045,11916.9,,,532287,0,,instance\locomo_diagnostic\repeated.json
+LoCoMo diagnostic,dated,78,200,200,39.0,39.0,23.27,3226.2,3446.12,10.436,11767.4,,,717668,0,,instance\locomo_diagnostic\dated.json
+LoCoMo diagnostic,profiles,74,200,200,37.0,37.0,20.755,3087.7,3293.74,1.668,11513.9,0,0,1517476,0,Shared extraction across three arms. Packed notes only.,instance\archive_memory\cases

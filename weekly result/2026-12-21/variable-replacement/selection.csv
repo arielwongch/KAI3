@@ -1,0 +1,9 @@
+dataset,mode,misses,any_missing_pair,fits,eligible,chosen,complete
+LoCoMo,lexical,53,8,8,2,1,1
+LoCoMo,neighbors,53,11,11,4,3,1
+LoCoMo,feedback,53,10,10,1,0,0
+LoCoMo,deeper,53,9,9,2,1,1
+LongMemEval,lexical,16,13,10,8,4,2
+LongMemEval,neighbors,16,5,5,3,1,0
+LongMemEval,feedback,16,13,10,8,3,1
+LongMemEval,deeper,16,10,9,7,3,0

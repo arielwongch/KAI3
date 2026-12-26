@@ -1,0 +1,7 @@
+dataset,mode,initial_misses,any_new,all_missing_retrieved,rescued,spoiled_by_swap,rescued_beyond_6000,wins_vs_6000,losses_vs_6000,broken
+LoCoMo,lexical,53,7,3,3,0,0,0,18,10
+LoCoMo,neighbors,53,10,5,5,0,3,3,17,8
+LoCoMo,feedback,53,9,3,3,0,1,1,20,11
+LongMemEval,lexical,16,6,6,4,2,1,1,8,1
+LongMemEval,neighbors,16,0,0,0,0,0,0,11,1
+LongMemEval,feedback,16,3,3,1,2,0,0,10,1

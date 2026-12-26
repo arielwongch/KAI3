@@ -1,0 +1,8 @@
+mode,pool,extra,new_marks,reachable,reachable_complete,found,complete
+frozen,1161,0,0,66,39,64,38
+lexical,1161,325,1,67,39,65,38
+neighbors,1161,121,0,66,39,64,38
+combined,1161,440,1,67,39,65,38
+deeper,1161,440,0,66,39,64,38
+lexical_depth,1161,422,2,68,40,66,39
+pool_neighbors,1161,440,0,66,39,64,38

@@ -1,0 +1,17 @@
+group,ranking,member,n,required,missing,offered,recovered,evicted,found,complete,won,lost,member_win,member_loss,user_found,assistant_found,user_added,assistant_added,mean_incoming,mean_reader
+all,pair,keyword,42,70,22,14,8,2,54,31,0,0,0,0,46,8,64,20,399.38,2735.79
+all,pair,user,42,70,22,18,8,2,54,31,0,0,0,0,46,8,84,0,215.17,2698.76
+all,user,keyword,42,70,22,14,9,2,55,31,1,1,0,0,47,8,72,11,274.62,2709.36
+all,user,user,42,70,22,18,9,2,55,32,2,1,1,0,47,8,84,0,189.55,2712.62
+preference,pair,keyword,8,11,8,3,1,0,4,2,0,0,0,0,4,0,13,3,371.38,2733.25
+preference,pair,user,8,11,8,5,1,0,4,2,0,0,0,0,4,0,16,0,207.5,2697.38
+preference,user,keyword,8,11,8,3,2,0,5,3,1,0,0,0,5,0,15,1,248.12,2731.62
+preference,user,user,8,11,8,5,3,0,6,4,2,0,1,0,6,0,16,0,186.25,2736
+temporal,pair,keyword,6,16,7,4,3,1,11,3,0,0,0,0,11,0,11,1,314.83,2815
+temporal,pair,user,6,16,7,6,3,1,11,3,0,0,0,0,11,0,12,0,229.17,2729
+temporal,user,keyword,6,16,7,4,3,1,11,3,0,0,0,0,11,0,12,0,230.83,2728.17
+temporal,user,user,6,16,7,6,3,1,11,3,0,0,0,0,11,0,12,0,230.83,2728.17
+other,pair,keyword,28,43,7,7,4,1,39,26,0,0,0,0,31,8,40,16,425.5,2719.54
+other,pair,user,28,43,7,7,4,1,39,26,0,0,0,0,31,8,56,0,214.36,2692.68
+other,user,keyword,28,43,7,7,4,1,39,25,0,1,0,0,31,8,45,10,291.57,2698.96
+other,user,user,28,43,7,7,3,1,38,25,0,1,0,0,30,8,56,0,181.64,2702.61

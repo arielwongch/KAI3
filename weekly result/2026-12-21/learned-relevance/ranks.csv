@@ -1,0 +1,9 @@
+dataset,arm,misses,eligible,median_target_rank,top_1,top_10,any_mark_selected,complete
+LoCoMo,lexical,53,14,192.5,0,0,8,3
+LoCoMo,encoder,53,14,34.0,2,5,5,3
+LoCoMo,hybrid,53,14,98.0,1,3,6,3
+LoCoMo,rank,53,14,45.0,0,3,11,6
+LongMemEval,lexical,16,11,4,3,8,7,4
+LongMemEval,encoder,16,11,2,5,8,4,2
+LongMemEval,hybrid,16,11,2,4,8,6,3
+LongMemEval,rank,16,11,1,7,11,8,5

@@ -1,0 +1,4 @@
+group,policy,n,pair_routes,required,found,complete,recovered,evicted,assistant_missing,assistant_recovered,mean_reader,mean_incoming
+primary,routed,42,7,72,60,35,10,2,0,0,2696.1,231.29
+reserve,routed,21,20,21,21,21,0,0,0,0,2667.19,526.43
+stress,routed,30,27,30,24,24,16,0,21,16,2760.2,409.4

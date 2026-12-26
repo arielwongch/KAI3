@@ -1,0 +1,7 @@
+cap,outcome,unit,value
+8192,accepted,calls,6
+8192,accepted,tokens,78260
+8192,Incomplete response,calls,38
+8192,Incomplete response,tokens,523735
+32768,accepted,calls,57
+32768,accepted,tokens,915481

@@ -1,0 +1,1 @@
+{"policy": "6d52bfa2ab02d8fde53cad8289cd116e551ad4ec9536b483884f906e8c572755", "modes": ["restore", "three", "four"], "min_complete": 35, "max_evicted": 2, "min_recovered": 16, "min_each_wording": 5, "min_multi": 12, "max_displaced": 0, "min_targeted": 20, "min_linked": 24}

@@ -1,0 +1,5 @@
+group,mode,n,required,found,complete,evicted,displaced,assistant_missing,assistant_recovered,changed,optional,gained,lost,linked,incoming,reader
+multi,three,64,173,132,41,7,2,0,0,0,42,0,0,,359.67,2771.27
+multi,blend,64,173,132,41,7,2,0,0,4,42,0,0,,360.83,2772.33
+multi,pair,64,173,131,41,7,2,0,0,13,42,1,2,,359.69,2771.47
+multi,guarded_blend,64,173,132,41,7,2,0,0,0,42,0,0,,359.67,2771.27
