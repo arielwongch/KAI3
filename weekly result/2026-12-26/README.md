@@ -147,3 +147,39 @@ All 127 offline tests passed, including [four new checks](../../tests/test_evide
 ## A38 completed
 
 [Fresh pair-ranking validation](pair-transfer/README.md) tied A35 at 41/64 complete and 132/173 marks. The fixed third-message ceiling was 41 complete. Reconsidering earlier choices with labels allowed 52. A39 should test whether to evict prior evidence.
+
+## A39 completed
+
+[Replacement decisions](replacement/README.md) preserved all 19 initial completions and reached 42/64, but recovered 130 marks versus A35’s 132. The score threshold did not improve evidence coverage. A40 should choose incoming messages and the outgoing pair together.
+
+## A40 completed
+
+[Joint selection and eviction](joint-replacement/README.md) reached 45/64 complete and 137/173 marks with one prior mark lost. It fixed four of A39’s five feasible misses. A41 should validate the frozen net relevance policy on unused question families.
+
+## A41 completed
+
+[Joint selection transfer](joint-transfer/README.md) matched A39 at 18/20 temporal and 20/20 knowledge-update completions. A40 retained one additional partial mark at about half a second more packing time. A42 should test wider user proposals and session neighbors.
+
+## A42 completed
+
+[Wider proposals and neighbors](wider-proposals/README.md) raised feasible temporal coverage to 20/20. Selection stayed at 18/20 temporal and 20/20 updates. A43 should test scoring nearby messages together.
+
+## A43 completed
+
+[Contextual scoring](contextual-pairs/README.md) tied independent scoring on temporal and update evidence but lost two multi-session completions. The eight-user control reached 47/64 multi-session completions. A44 should test mixed-speaker shortlists to restore assistant recall.
+
+## A44 completed
+
+[Speaker shortlists](speaker-shortlists/README.md) recovered 18/21 displaced replies using the original mixed pool, but multi-session coverage fell from 48/64 with users alone to 45/64. A45 should test conditional admission of replies.
+
+## A45 completed
+
+[Conditional reply admission](conditional-reply/README.md) reached 48/64 multi-session completions and 18/21 displaced replies. The same rule fell from 6/6 to 5/6 under paraphrasing and preserved 29/30 ordinary assistant contexts. A46 should test robustness to indirect wording.
+
+## A46 completed
+
+[Indirect wording](indirect-wording/README.md) dropped conditional recovery from 7/9 to 2/9 matched missing replies. Mixed retained 7/9. Both fixed controls lost two personal completions after retrieval was rebuilt. A47 should test soft speaker preferences with both speakers eligible.
+
+## A47 completed
+
+[Soft speaker preferences](soft-shortlist/README.md) left multi-session coverage at 45/64 with a score bonus. Rank preference gained one completion but lost five displaced replies during packing. A48 should check feasibility, then test incoming user coverage and prior evidence protection separately.

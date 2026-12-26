@@ -1,0 +1,10 @@
+mode,pool,shortlist,packing,recovered
+original_user,0,21,0,0
+original_mixed,0,1,2,18
+original_reserved,0,1,2,18
+neighbor_user,20,1,0,0
+neighbor_mixed,20,0,0,1
+neighbor_reserved,20,0,0,1
+late_user,0,21,0,0
+late_mixed,0,1,2,18
+late_reserved,0,1,2,18
