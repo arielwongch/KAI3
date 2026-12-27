@@ -183,3 +183,24 @@ All 127 offline tests passed, including [four new checks](../../tests/test_evide
 ## A47 completed
 
 [Soft speaker preferences](soft-shortlist/README.md) left multi-session coverage at 45/64 with a score bonus. Rank preference gained one completion but lost five displaced replies during packing. A48 should check feasibility, then test incoming user coverage and prior evidence protection separately.
+
+## A48 completed
+
+[Packing feasibility](packing-ceiling/README.md) put the fixed mixed shortlist ceiling at 49/64 multi-session completions, up from 45/64. Two repairs can keep the original eviction. Two require changing the incoming messages and the eviction together. B1 is next.
+
+## Experiment rotation
+
+Continue A after each experiment on another track. Alternate B and C in those intervening slots. Keep the existing A numbering. The sequence below supersedes the earlier proposal to run all the B experiments together.
+
+| Order | Track | Question |
+|---|---|---|
+| 1 | [A48 · Packing feasibility](packing-ceiling/README.md) | How many mixed-ranking misses can be repaired under the existing limits? |
+| 2 | **B1 · Fact updates** | On histories with explicit changes, corrections and retractions, when does a Mem0-inspired current view give stale answers? Compare paired retrieval and versioned facts with the same questions. |
+| 3 | A49 · Incoming evidence | Which feasible A48 misses can we repair without losing assistant evidence? |
+| 4 | C1 · Linked memory | Do one-hop links between fixed notes improve multi-session recall over independent notes at equal candidate and reader budgets? Keep source links in both conditions. |
+| 5 | A50 · Eviction | Can we keep useful prior messages while adding new evidence? |
+| 6 | B2 · Personal wiki | Does replaying fact changes preserve the same current view as rebuilding it? Measure write cost, stored bytes and historical accuracy. |
+| 7 | A51 · Combined packing | Do the changes in A49 and A50 work together on unseen wording? |
+| 8 | C2 · Active lookup | Does one reader-requested lookup beat an automatic second pass at the same total token budget? |
+
+B covers fact formation and change history. C covers associations and agent-directed access. These labels organize the [paper directions](paper-directions.md). All entries after A48 are proposals. Revise each design using the preceding results and keep the rotation. Use separate metrics for evidence coverage, answer accuracy and systems cost.
