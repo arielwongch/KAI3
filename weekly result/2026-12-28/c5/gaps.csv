@@ -1,0 +1,8 @@
+key,group,pair,split,lexical,left,right,proposed,cost,remaining,weak,both,reserve
+8c18457d,temporal-reasoning,53,1,2,,1,2,595,1068,0,0,1
+gpt4_4fc4f797,temporal-reasoning,189,1,2,4,2,2,758,1110,0,0,1
+gpt4_468eb064,temporal-reasoning,63,0,3,,,3,522,1016,0,0,0
+gpt4_8c8961ae,temporal-reasoning,104,1,12,,5,12,604,1001,0,0,0
+9bbe84a2,knowledge-update,70,1,5,3,,6,808,1371,0,0,0
+25e5aa4f,single-session-user,195,0,9,,,9,739,997,0,0,0
+c7dc5443,knowledge-update,222,0,1,,,1,833,800,0,0,0

@@ -1,0 +1,47 @@
+code,grade,note
+a4c0c58c1a8c,wrong,Wrong month
+4e6acf921dc4,wrong,Names the reporting day instead of the preceding weekend
+f941c74c1316,partial,Includes pottery but omits the other three
+3139c57b06f7,wrong,No listed reference activity is explicit
+eaefa94d91e0,partial,Includes painting but omits the other three
+26d283251aed,full,Affirms participation by both
+6fc126e4fbe2,full,Affirms participation by both
+a3c0836c4bce,full,Affirms participation by both
+7f5e29215f82,wrong,Misses the comparison to mutual support
+72657882fdd0,wrong,Wrong analogy
+585422ac7e67,wrong,Misses the analogy
+1d0e35d1d845,partial,Domestic abuse only among reference causes
+a72e2415da83,partial,Veterans only
+a3ee553e6e70,partial,Two of four causes
+c9ab4adab084,wrong,Repeats the question without identifying the disaster
+c9459fd30b54,full,Correct flood
+c9b0e5751438,full,Correct tournament
+ef6c74fadfbf,partial,Recognizes gaming but omits the specific title
+9dc0e6aa4ffd,wrong,Abstention on answerable question
+3d3643ec3220,wrong,Incorrect state
+bda956b95e59,ambiguous,Right month and year but specific day cannot be verified from reference
+28c4c0b52dbd,wrong,Wrong month
+fc9d1d208971,wrong,Repeats the prior activity
+031f07d73885,wrong,Repeats the prior activity
+f08a1222ff1d,wrong,Incorrect source
+43124580a5de,wrong,Incorrect source
+79add3ace09c,full,Correct breeder
+b00e06983850,full,Correct duration
+35c2dab6d2ce,full,Correct duration
+cda605f6ba16,full,Correct duration
+9e265134b2f6,wrong,No matching time given
+29cc1702ee2d,wrong,Wrong day and month
+70fa2ebbb692,wrong,Does not provide the stated motivation
+28fa227653f4,wrong,Abstention on answerable question
+dea7ae34bf7a,partial,Conveys reward but omits excitement
+fbfee6a3b2a1,full,Correct class
+49788db4532d,full,Correct class
+d8ba0d021774,full,Correct class
+b13bd890abe7,full,Both observations and painting what is seen
+c24a68df286a,full,Both observations and painting what is seen
+f17e1c935e03,partial,Identifies neck jewelry but misses guitar and adds an unsupported gift
+f981c2269253,partial,Identifies neck jewelry but omits guitar
+26a02f9fae06,wrong,Neither target gift
+32da0a50d3f3,wrong,Wrong hobby
+193c347547f8,wrong,Wrong hobby
+e7da64423e8a,wrong,Wrong hobby

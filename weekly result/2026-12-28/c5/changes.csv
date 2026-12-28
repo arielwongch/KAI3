@@ -1,0 +1,7 @@
+key,group,required,prefix_marks,gained,lost,left_score,right_score,added,removed,changed_evidence
+8c18457d,temporal-reasoning,3,2,1,0,0.6,0.8,53 167,7 11 41,53
+gpt4_4fc4f797,temporal-reasoning,2,1,1,0,0.75,0.75,113 189,10 115,189
+b9cfe692,temporal-reasoning,2,1,0,1,1.0,0.5,49 182,45,45
+50635ada,knowledge-update,2,1,0,1,0.8333,1.0,77 147,43 231,231
+gpt4_1916e0ea,temporal-reasoning,2,1,0,1,1.0,0.5,38,81,81
+2a1811e2,temporal-reasoning,2,1,0,1,1.0,0.75,94,140,140
