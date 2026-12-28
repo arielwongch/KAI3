@@ -1,0 +1,5 @@
+mode,now,historical,stale,abstain,false_claim,wrong_source,supported_correct,wordpieces,build_ms,read_ms,bytes
+pairs,25,33,15,16,8,0,42,31.05,71.67,99.74,1650.95
+current,40,16,0,24,0,0,32,18.88,109.46,68.27,792.2
+versions,40,28,0,24,0,0,44,19.93,110.49,108.56,3114.9
+view,40,40,0,24,0,0,56,17.59,110.49,105.28,3114.9

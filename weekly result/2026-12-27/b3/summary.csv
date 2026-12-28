@@ -1,0 +1,7 @@
+family,mode,set_n,writes,exact,set_hit,extras,negative_n,false_turns,multi_n,multi_hit,probes,supported,value,correction_n,withdrawal_n,withdrawn,stale,reversal_n,reversal_hit,correction_hit,withdrawal_hit,b2_n,b2_hit
+new,b2,96,180,40,32,48,176,32,36,0,640,184,184,32,36,36,36,16,8,0,0,0,0
+new,wide,96,180,156,88,112,176,112,36,32,640,464,472,32,36,36,4,16,12,28,28,0,0
+new,guarded,96,180,148,84,0,176,0,36,32,640,536,540,32,36,36,8,16,12,24,28,0,0
+regression,b2,0,472,384,0,0,168,0,0,0,1280,1136,1136,0,0,16,8,0,0,0,0,472,384
+regression,wide,0,472,472,0,8,168,8,0,0,1280,1256,1256,0,0,16,0,0,0,0,0,472,472
+regression,guarded,0,472,472,0,0,168,0,0,0,1280,1280,1280,0,0,16,0,0,0,0,0,472,472

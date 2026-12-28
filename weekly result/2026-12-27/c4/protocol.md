@@ -1,0 +1,8 @@
+# C4 | Calendar-aware second search
+
+Frozen comparison on C3's 36 reused LongMemEval histories. D3's four temporal gains over single-pass retrieval are already known. This is a development replay. The selector receives the question, question date, indexed session dates and lexical ranking only. Labels, group and question IDs are reserved for evaluation.
+
+- Reconstruct C3 single pass and D3 unconditional lexical lookup. Protect the same first page of at most 2,400 tokens for all lookup modes. Pack whole pairs in chronological order at a final cap of 3,200.
+- Index session days. Reorder unseen lexical candidates in consecutive blocks of six so weak far-tail matches cannot leapfrog the strongest hits. On explicit ISO date, named month, today/yesterday or last week/month, prefer sessions inside the requested calendar window. On recency cues, prefer newer days. On date, duration and ordering cues, prefer days missing from the first page and avoid duplicate days within each block. Fall back to lexical order otherwise.
+- Compare window/recency alone, day diversity alone, their cue-conditioned combination (primary) and unconditional day diversity. Keep D3's original lexical scores and omit the first-page pairs before reranking. Scope is the report date of the conversation, with no inference of event dates inside messages.
+- Require more temporal completions than D3 and zero losses relative to D3 in any group. Count activations, changed contexts, lost and gained marks and paired completions. After scoring, test whether missing turns could fit by placing their original pair first after the protected page. This is a label-assisted diagnostic only. No parameter tuning on outcomes.

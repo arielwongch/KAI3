@@ -1,0 +1,5 @@
+dataset,mode,n,annotated,complete,calls,found,required,mean_tokens,prompt,output,median_reader_ms,mean_reader_ms,mean_search_ms,wins,losses,ties,exact_two_sided_p
+LoCoMo-new,single,200,163,122,0,172,235,3168.3,0,0,0.0,0,0.0,0,0,163,1.0
+LoCoMo-new,always,200,163,123,200,171,235,3165.0,0,0,0.0,0,18.45,2,1,160,1.0
+LoCoMo-new,selective,200,163,122,102,173,235,3166.7,0,0,0.0,0,9.6,1,1,161,1.0
+LoCoMo-new,reader,200,163,122,126,171,235,3165.7,524147,1988,269.38,277.52,11.99,1,1,161,1.0

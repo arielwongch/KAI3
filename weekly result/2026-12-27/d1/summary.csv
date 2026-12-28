@@ -1,0 +1,9 @@
+dataset,mode,n,annotated,complete,calls,found,required,gained,lost,mean_tokens,search_ms,wins,losses,ties,exact_two_sided_p
+LoCoMo,single,200,156,103,0,175,290,0,0,3167.03,0,0,0,156,1.0
+LoCoMo,always,200,156,102,200,173,290,6,8,3164.05,3235.84,3,4,149,1.0
+LoCoMo,selective,200,156,104,124,176,290,4,3,3164.22,2051.49,3,2,151,1.0
+LoCoMo,targeted,200,156,103,124,176,290,2,1,3162.45,1884.57,1,1,154,1.0
+LongMemEval,single,50,42,26,0,47,64,0,0,3155.74,0,0,0,42,1.0
+LongMemEval,always,50,42,30,50,49,64,5,3,3129.06,3003.72,4,0,38,0.125
+LongMemEval,selective,50,42,29,40,49,64,4,2,3139.9,2404.02,3,0,39,0.25
+LongMemEval,targeted,50,42,26,40,45,64,2,4,3115.5,2387.72,1,1,40,1.0
