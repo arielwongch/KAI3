@@ -38,12 +38,12 @@ Start with the A26 user-first selection. When its highest-ranked user turn has a
 
 ## Method and checks
 
-The [selector](../../../experiments/archive_memory/allow_companions.py) changes only the distinct-pair constraint on A30's standard individual-message objective. No speaker bonus. The usual optimizer can pick zero, one or two distinct messages, with 800 incoming tokens and 3,200 total tokens under both renderings. The [audit](../../../experiments/archive_memory/companion_audit.py) verified 444 matched controls across 111 inputs and 555 total policy contexts. All 181 offline tests passed. This is development evidence replay with no new answer grading, paid calls or production changes.
+The [selector](../../../experiments/message_slots/AllowCompanions.py) changes only the distinct-pair constraint on A30's standard individual-message objective. No speaker bonus. The usual optimizer can pick zero, one or two distinct messages, with 800 incoming tokens and 3,200 total tokens under both renderings. The [audit](../../../experiments/message_slots/CompanionAudit.py) verified 444 matched controls across 111 inputs and 555 total policy contexts. All 181 offline tests passed. This is development evidence replay with no new answer grading, paid calls or production changes.
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/companion_audit.py
+venv/Scripts/python.exe -m experiments.message_slots.CompanionAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_allow_companions test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

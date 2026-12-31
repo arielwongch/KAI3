@@ -41,12 +41,12 @@ Use the repository's local A26 and A28 caches, A31 results and pinned models. Al
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/selective_audit.py
+venv/Scripts/python.exe -m experiments.message_slots.SelectiveAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_selective_companion test_allow_companions test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Freeze](freeze.json) · [Summary](summary.csv) · [Cases](cases.csv) · [Decisions](decisions.csv) · [Clue presence](clues.csv) · [Policy](../../../experiments/archive_memory/selective_companion.py) · [Audit](../../../experiments/archive_memory/selective_audit.py) · [Tests](../../../tests/test_selective_companion.py)
+[Freeze](freeze.json) · [Summary](summary.csv) · [Cases](cases.csv) · [Decisions](decisions.csv) · [Clue presence](clues.csv) · [Policy](../../../experiments/message_slots/SelectiveCompanion.py) · [Audit](../../../experiments/message_slots/SelectiveAudit.py) · [Tests](../../../tests/test_selective_companion.py)
 
 In decisions.csv, before, proposed and after count original pairs evicted. In cases.csv, evicted counts marked messages removed from the starting context. The replacement, win, loss and displacement columns compare against user-first.

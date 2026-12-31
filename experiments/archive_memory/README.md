@@ -20,12 +20,12 @@ Use the project's virtual environment from the repository root. Required local i
 
 ```powershell
 python tests/test_dialogue_archive.py
-python experiments/archive_memory/prepare.py
+python -m experiments.archive_memory.PrepareHistories
 # Paid reader and judge, 600 predictions and 600 judgments for a fresh run
-python experiments/archive_memory/run.py
+python -m experiments.archive_memory.RunBenchmark
 # Offline analysis
-python experiments/archive_memory/analyze.py
-python experiments/archive_memory/explain.py
+python -m experiments.archive_memory.AnalyzeResults
+python -m experiments.evaluation.ExplainResults
 ```
 
 Outputs are in instance/archive_memory. The plan contains exact reader text, IDs, caps, tokenizer identity, local build and query timings. Cases include answers, judgments and provider request metadata. CSV rows use indices in the derived dataset. Use instance/locomo_diagnostic/indices.json for the original QA indices. Local ranking times include shared dense and lexical computation. Build time includes model warmup for the first index. Vector sizes exclude Python object, lexical index and source text overhead. The tiered variant reuses an existing summary whose original formation used 532,287 write tokens across ten conversations.

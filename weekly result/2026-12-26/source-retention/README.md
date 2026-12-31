@@ -37,10 +37,10 @@ Run from the repository root with the local A17 caches. All 132 offline tests pa
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/source_retention.py
+venv/Scripts/python.exe -m experiments.retrieval.SourceRetention
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [294 question and method rows](cases.csv) · [Implementation](../../../experiments/archive_memory/source_retention.py) · [Tests](../../../tests/test_source_retention.py) · [A18](../README.md)
+[Summary](summary.csv) · [294 question and method rows](cases.csv) · [Implementation](../../../experiments/retrieval/SourceRetention.py) · [Tests](../../../tests/test_source_retention.py) · [A18](../README.md)

@@ -52,10 +52,10 @@ All 66 offline tests passed, including exact matching and route fallback. The au
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/routing.py
-venv/Scripts/python.exe experiments/archive_memory/routing_audit.py
+venv/Scripts/python.exe -m experiments.retrieval.QueryRouting
+venv/Scripts/python.exe -m experiments.retrieval.RoutingAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Route decisions](decisions.csv) · [Recoverable cases](recoveries.csv) · [Paired comparisons](paired.csv) · [Discovery](discovery.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/archive_memory/routing.py)
+[Summary](summary.csv) · [Route decisions](decisions.csv) · [Recoverable cases](recoveries.csv) · [Paired comparisons](paired.csv) · [Discovery](discovery.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/retrieval/QueryRouting.py)

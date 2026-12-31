@@ -46,9 +46,9 @@ A4 should evaluate paired retrieval at both 3,200 and 6,000 on the existing Long
 From the repository root, use the project environment and the saved archive inputs. The first command freezes rankings. The second is offline. The third uses the paid provider for missing results only. The final commands verify case identities and render the chart. The frozen plan lives at instance/archive_memory/pair_budgets.json.
 
 ```powershell
-python experiments/archive_memory/pair_budgets.py
-python experiments/archive_memory/compare_budgets.py
-python experiments/archive_memory/pair_budgets.py --evaluate
-python experiments/archive_memory/compare_budgets.py
-python experiments/archive_memory/budget_chart.py
+python -m experiments.archive_memory.PairBudgets
+python -m experiments.archive_memory.CompareBudgets
+python -m experiments.archive_memory.PairBudgets --evaluate
+python -m experiments.archive_memory.CompareBudgets
+python -m experiments.archive_memory.BudgetChart
 ```

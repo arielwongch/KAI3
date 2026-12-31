@@ -1,0 +1,60 @@
+code,label,note
+1a4cf2a373fb,wrong,Wrong performer
+aee261c91172,wrong,Event instead of person
+aeec7f9b5601,full,Correct duration
+c4820372c13e,wrong,No four-year duration
+abffcdf241e1,wrong,Substitutes two different quotations
+c5ed8dfefd04,wrong,No evaluation of studio
+664a2ea18992,wrong,No description of dancers
+b46125a83051,wrong,No description of dancers
+5c7bf137bc14,wrong,Meal does not identify cakes
+b3bf1dfac197,wrong,No specific item
+f5e89cd7ccb3,wrong,Wrong item
+4a2e1cee9809,full,Identifies renovation exactly with extra claims to check
+afc1cf221278,wrong,Wrong project
+b2dce6cc2b40,wrong,Wrong project
+2f65e51790ad,wrong,Wrong count
+d7d25d4029bc,full,Correct count
+fa6084514e94,wrong,Wrong count
+58baa827cd85,wrong,Wrong count and unit
+cc2186eb54e5,wrong,Wrong count and unit
+3fa9b7c4e30c,wrong,No requested creation
+4c8be2aafc50,wrong,No requested creation
+6bffe9aec10c,wrong,No requested creation
+736bd7278093,wrong,No benefit game
+78aa5bf31d9d,wrong,No benefit game
+80eecce9d3c0,wrong,Camp instead of game
+3f19bcc2d4ad,full,Walks and hiking included with additional claims
+975660504306,wrong,Neither requested activity
+fdb694c22785,partial,Walks only
+5ef47fcbf270,wrong,Omits family
+bb97097009a9,full,Correct relationship
+ed8797027f2b,wrong,Omits family
+249dc4a86d83,ambiguous,Exact September date vs approximate summer
+a94262824fe2,ambiguous,Exact September date vs approximate summer
+d23a8b90f5b1,ambiguous,Exact September date vs approximate summer
+0b12fe7020f0,wrong,No indication of solitude
+141c420c9eae,wrong,Different emotion
+43f41f8fcfbb,wrong,Stress does not imply seeking solitude
+8c2321d06ffa,partial,Comfort without the loss
+aeec1c7a9e0c,wrong,Wrong motivation
+1c28495dc7f7,partial,Saturday without anchor
+e779cc53a4db,wrong,Wrong month
+149a24f40be1,full,Correct activity
+eeaadf73dc30,full,Correct activity
+f87b3ebdc2c9,full,Correct activity
+03f06ceb4fa5,wrong,Does not identify type
+cc0755a278ce,full,Correct type
+1d8ed758504b,wrong,Wrong city
+62bd158ddfe3,wrong,No city named
+147084b72cf6,full,Correct color
+8998a54f91e7,full,Correct color with extra attribution
+8b4fe45a80fc,full,Correct color with extra description
+3b14eab8af03,wrong,Wrong origin
+aa61222614ae,wrong,Wrong origin
+bc66fbccc76a,full,Correct origin
+3fe8d8d1a765,full,Both names
+88ec0f9dead7,full,Both names
+8e4176e656fc,full,Both artists
+b66c7b6e2fbf,full,Both artists
+cea36bdaf755,wrong,Genre instead of artists

@@ -21,7 +21,7 @@ After reviewing those misses, I added a separate rule for a reference to a previ
 
 ## Evaluation and limits
 
-The [original router](../../../experiments/archive_memory/speaker_router.py) froze hashes and choices before the evaluator joined any A26 labels. This is a development replay on previously examined questions. The router chooses between two existing contexts using question text alone. The same choice applies before and after displacement. The [evaluator](../../../experiments/archive_memory/speaker_route_eval.py) checked each chosen A26 context against its marked messages and token limits. It replayed saved outputs, so these figures measure evidence coverage without new retrieval latency or answer accuracy measurements. No paid calls or production changes. All 166 offline tests passed.
+The [original router](../../../experiments/speaker_routing/SpeakerRouter.py) froze hashes and choices before the evaluator joined any A26 labels. This is a development replay on previously examined questions. The router chooses between two existing contexts using question text alone. The same choice applies before and after displacement. The [evaluator](../../../experiments/speaker_routing/SpeakerRouteEval.py) checked each chosen A26 context against its marked messages and token limits. It replayed saved outputs, so these figures measure evidence coverage without new retrieval latency or answer accuracy measurements. No paid calls or production changes. All 166 offline tests passed.
 
 The original target required at least 35 primary completions, no more than two prior evictions, and at least 16 displaced assistant marks recovered. The original rule failed the third test. The exploratory rule meets the numbers on development data only.
 
@@ -36,11 +36,11 @@ Use the original A26 CSVs and local LongMemEval S data. The evaluation verifies 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/speaker_route_eval.py
-venv/Scripts/python.exe experiments/archive_memory/speaker_followup.py
+venv/Scripts/python.exe -m experiments.speaker_routing.SpeakerRouteEval
+venv/Scripts/python.exe -m experiments.speaker_routing.SpeakerFollowup
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Route freeze](freeze.json) · [Original decisions](routes.csv) · [Primary, reserve and stress results](summary.csv) · [Per-question comparisons](cases.csv) · [Exploratory rule](../../../experiments/archive_memory/speaker_followup.py) · [Changed policy decisions](exploratory-routes.csv) · [Exploratory summary](exploratory-summary.csv) · [Exploratory cases](exploratory-cases.csv) · [Tests](../../../tests/test_speaker_router.py)
+[Route freeze](freeze.json) · [Original decisions](routes.csv) · [Primary, reserve and stress results](summary.csv) · [Per-question comparisons](cases.csv) · [Exploratory rule](../../../experiments/speaker_routing/SpeakerFollowup.py) · [Changed policy decisions](exploratory-routes.csv) · [Exploratory summary](exploratory-summary.csv) · [Exploratory cases](exploratory-cases.csv) · [Tests](../../../tests/test_speaker_router.py)

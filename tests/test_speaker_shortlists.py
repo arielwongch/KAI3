@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from speaker_shortlists import rank, shortlist
-from speaker_shortlist_audit import stage
+from experiments.speaker_routing.SpeakerShortlists import rank, shortlist
+from experiments.speaker_routing.SpeakerShortlistAudit import stage
 
 
 def entry(i, role):

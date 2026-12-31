@@ -38,10 +38,10 @@ Test pair relevance separately from message choice. Keep the joint candidate lis
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/soft_speaker_audit.py
+venv/Scripts/python.exe -m experiments.speaker_routing.SoftSpeakerAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Cases](cases.csv) · [Clue presence](clues.csv) · [Selector](../../../experiments/archive_memory/soft_speaker.py) · [Audit](../../../experiments/archive_memory/soft_speaker_audit.py) · [Tests](../../../tests/test_soft_speaker.py)
+[Summary](summary.csv) · [Cases](cases.csv) · [Clue presence](clues.csv) · [Selector](../../../experiments/speaker_routing/SoftSpeaker.py) · [Audit](../../../experiments/speaker_routing/SoftSpeakerAudit.py) · [Tests](../../../tests/test_soft_speaker.py)

@@ -39,13 +39,13 @@ Use the A17, A20 and A21 caches plus the pinned local model. The first command b
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/score_ranking.py
-venv/Scripts/python.exe experiments/archive_memory/message_ranking.py
+venv/Scripts/python.exe -m experiments.ranking.ScoreRanking
+venv/Scripts/python.exe -m experiments.ranking.MessageRanking
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [252 contexts](cases.csv) · [Clue ranks](clues.csv) · [CPU timings](timing.csv) · [Scoring](../../../experiments/archive_memory/score_ranking.py) · [Comparison](../../../experiments/archive_memory/message_ranking.py) · [Tests](../../../tests/test_message_ranking.py)
+[Summary](summary.csv) · [252 contexts](cases.csv) · [Clue ranks](clues.csv) · [CPU timings](timing.csv) · [Scoring](../../../experiments/ranking/ScoreRanking.py) · [Comparison](../../../experiments/ranking/MessageRanking.py) · [Tests](../../../tests/test_message_ranking.py)
 
 In the clue table, position and pair_index are zero-based. The pair, maximum and fusion columns are one-based ranks. Blank ranks mean the clue was outside the pool.

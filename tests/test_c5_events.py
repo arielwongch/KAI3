@@ -1,9 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from c5_events import split, coverage, orders, reserve
+from experiments.event_retrieval.EventSearch import split, coverage, orders, reserve
 
 
 class EventLookupTests(unittest.TestCase):

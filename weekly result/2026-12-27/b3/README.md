@@ -23,7 +23,7 @@ Guarded correction recall was 75%, withdrawal recall 77.8% and supported reads 8
 
 ## Design and limits
 
-The [protocol](protocol.md) and [parser](../../../experiments/archive_memory/b3_updates.py) were fixed before scoring. The [audit](../../../experiments/archive_memory/b3_audit.py) compares all three variants on 16 new histories, with four target fields crossed with four wording variants. Each history has 20 turns, including a second badge field, backdating, assistant distractors, explicit changes, withdrawals and reversals. Both new methods know the allowed field names. B2 uses its original open-field extraction. The comparison between the two new parsers isolates the combined guards. Prompts and labels share a fixture author. These are repeated synthetic templates with no estimate of natural-language accuracy.
+The [protocol](protocol.md) and [parser](../../../experiments/fact_memory/FactUpdates.py) were fixed before scoring. The [audit](../../../experiments/fact_memory/UpdateAudit.py) compares all three variants on 16 new histories, with four target fields crossed with four wording variants. Each history has 20 turns, including a second badge field, backdating, assistant distractors, explicit changes, withdrawals and reversals. Both new methods know the allowed field names. B2 uses its original open-field extraction. The comparison between the two new parsers isolates the combined guards. Prompts and labels share a fixture author. These are repeated synthetic templates with no estimate of natural-language accuracy.
 
 Exact writes require matching field, value, effective date and source. Multi-change success requires the entire ordered event list. After every turn, read the two fields at that cutoff and compare against the reference journal. Supported reads require the right value, source and effective date, including withdrawal records. Matching absence also counts. The guarded method matched 540 values but supported only 536. A bad write can cause multiple subsequent read errors. Negative counts are per turn. Withdrawal counts are per affected field at that turn.
 
@@ -36,7 +36,7 @@ Separate explicit revocation from negative or uncertain mentions. Compare a cons
 ## Reproduction
 
 ~~~powershell
-venv/Scripts/python.exe experiments/archive_memory/b3_audit.py
+venv/Scripts/python.exe -m experiments.fact_memory.UpdateAudit
 $env:PYTHONPATH='tests'
 venv/Scripts/python.exe -m unittest test_b3_updates test_b2_wiki
 ~~~

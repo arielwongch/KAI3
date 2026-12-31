@@ -1,9 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from a51_eviction import MODES, charge, objective
+from experiments.packing.MessageEviction import MODES, charge, objective
 
 
 class IndividualEvictionTests(unittest.TestCase):

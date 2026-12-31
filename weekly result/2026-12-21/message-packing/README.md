@@ -56,13 +56,13 @@ Run from the repository root with the existing A14/A15 caches, benchmark dataset
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/encode_turns.py
-venv/Scripts/python.exe experiments/archive_memory/message_packing.py
-venv/Scripts/python.exe experiments/archive_memory/message_audit.py
-venv/Scripts/python.exe experiments/archive_memory/message_position.py
+venv/Scripts/python.exe -m experiments.ranking.EncodeTurns
+venv/Scripts/python.exe -m experiments.packing.MessagePacking
+venv/Scripts/python.exe -m experiments.packing.MessageAudit
+venv/Scripts/python.exe -m experiments.ranking.MessagePosition
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Paired outcomes](paired.csv) · [Position controls](position-summary.csv) · [Position cases](position.csv) · [Changes](changes.csv) · [Regression trace](trace.csv) · [Costs](resources.csv) · [All main cases](cases.csv) · [Message scoring](../../../experiments/archive_memory/encode_turns.py) · [Packing](../../../experiments/archive_memory/message_packing.py)
+[Summary](summary.csv) · [Paired outcomes](paired.csv) · [Position controls](position-summary.csv) · [Position cases](position.csv) · [Changes](changes.csv) · [Regression trace](trace.csv) · [Costs](resources.csv) · [All main cases](cases.csv) · [Message scoring](../../../experiments/ranking/EncodeTurns.py) · [Packing](../../../experiments/packing/MessagePacking.py)

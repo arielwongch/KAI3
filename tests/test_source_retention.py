@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from source_retention import pack
+from experiments.retrieval.SourceRetention import pack
 
 
 def run_case(texts, question, novelty=False, strict=False, cap=3200, pairs=None, tok=None):

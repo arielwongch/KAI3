@@ -43,13 +43,13 @@ Run from the repository root with local checkpoint, tokenizer, benchmark data an
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/encode_candidates.py
-venv/Scripts/python.exe experiments/archive_memory/learned_relevance.py
-venv/Scripts/python.exe experiments/archive_memory/learned_audit.py
-venv/Scripts/python.exe experiments/archive_memory/learned_passages.py
+venv/Scripts/python.exe -m experiments.ranking.EncodeCandidates
+venv/Scripts/python.exe -m experiments.ranking.LearnedRelevance
+venv/Scripts/python.exe -m experiments.ranking.LearnedAudit
+venv/Scripts/python.exe -m experiments.ranking.LearnedPassages
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Paired outcomes](paired.csv) · [Set ranks](ranks.csv) · [Passage scores](passages.csv) · [Seven regression cases](trace.csv) · [Changes](changes.csv) · [Costs](resources.csv) · [All cases](cases.csv) · [Model code](../../../experiments/archive_memory/encode_candidates.py) · [Selector](../../../experiments/archive_memory/learned_relevance.py)
+[Summary](summary.csv) · [Paired outcomes](paired.csv) · [Set ranks](ranks.csv) · [Passage scores](passages.csv) · [Seven regression cases](trace.csv) · [Changes](changes.csv) · [Costs](resources.csv) · [All cases](cases.csv) · [Model code](../../../experiments/ranking/EncodeCandidates.py) · [Selector](../../../experiments/ranking/LearnedRelevance.py)

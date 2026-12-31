@@ -1,0 +1,70 @@
+source_code,decision,turns,reason
+07022eeef05b7396,contradicted,D19:7,Jon says these words about his studio. Gina is the listener.
+40083e088507e24d,supported,D19:6,Gina says this beside the ballet photo but describes the studio.
+b6c641dbf3a6c299,supported,D19:6,Gina says this beside the ballet photo but describes the studio.
+0a3d6672110f1ed1,supported,D24:19,Evan reports yoga helped stress and flexibility in January.
+2beaed1022b599d7,supported,D24:19,Evan reports yoga helped stress and flexibility in January.
+d63f9354ed8aaf91,supported,D24:19,Evan reports yoga helped stress and flexibility in January.
+1e07cd0ae051abdb,supported,D16:14 D16:16 D16:18 D16:21,Calvin identifies the octopus design and the same discussion shows the purple finish.
+4bc9eb5cacf678b0,supported,D16:18 D16:20 D16:21,Calvin confirms customization and Dave identifies the purple glow.
+7ef854bd32f0a769,supported,D16:14 D16:16 D16:18 D16:21,Calvin credits his Japanese artist friend for the guitar shown with the purple finish.
+20876d5c063cd210,unverified,D4:10 D17:8 D25:2 D28:8,New projects and contributions do not establish three distinct completed screenplays.
+c136579f1a3fe448,unverified,D4:10 D16:1 D28:8,Starting another and later submitting or pitching scripts leaves the completed total uncertain.
+c85e66bf61db2f58,unverified,D2:3 D4:10 D27:6 D28:8,First completion and later writing do not establish exactly two finished works.
+2c8f5dc95c9c0d6e,contradicted,D26:23 D28:12 D28:13,The camp was last summer as of December 2023. January reports a charity game.
+42e92e6b248b67ff,unverified,D28:12 D28:13,Tim praises the fundraiser but gives no official theme.
+5ea5c5b8c380d6e0,unverified,D19:20 D28:12,The Alchemist is a book John reread. No such game title is given.
+32ec34d4108be5c3,unverified,D8:4 D11:3 D14:19,One trail plus unspecified others and a planned hike give no exact count.
+52ad69b854b0c79a,unverified,D8:4 D11:3 D14:19,One trail plus unspecified others and a planned hike give no exact count.
+7b162625e1d3b105,unverified,D8:4 D11:3 D14:19,One trail plus unspecified others and a planned hike give no exact count.
+34aa806cc0dfed06,unverified,D4:12 D6:4,Bonding with Anna occurred earlier at yoga. Deborah gives grief and comfort as her garden motive.
+69d19a638932abf7,unverified,D6:4 D29:1,Comfort is explicit. No reunion or retreat is established and the neighbor class was later.
+80429179af631ae4,unverified,D4:12 D6:4,Deborah mentions Anna at yoga separately from seeking comfort after losing a friend.
+36c311e0ba16f7da,unverified,D6:10 D26:1,Tomatoes appear at John's food bank. Maria only specifies something she baked.
+5105b7ff4c34af4c,unverified,D26:1,Maria mentions a baked donation without mentioning a bag.
+84120a472e2ec45f,unverified,D11:16 D26:1 D27:4,The volunteering quote is genuine but April meal preparation does not identify the July baked donation.
+36f8ba4028a15f82,contradicted,D25:7 D25:9,By September 20 John had worked for months ruling out a September start.
+4f792f1127045e11,contradicted,D25:7 D25:9,By September 20 John had worked for months ruling out a September start.
+9accb6041bd62841,contradicted,D25:7 D25:9,By September 20 John had worked for months ruling out a September start.
+37d292df46d5efae,supported,D24:14 D27:6,Dave presents a Tokyo street photo. His separate clock tower photo is Boston so the referent is ambiguous.
+4e107980c1e784ef,supported,D24:14 D27:6,Dave presents a Tokyo street photo. His separate clock tower photo is Boston so the referent is ambiguous.
+c85786f13360bf3f,supported,D10:5,Dave's July photo caption matches the scene but gives no city name.
+387e72da4e77c717,unverified,D3:5 D28:11,John distributed supplies but the hometown and prior year are only established for renovation.
+3a76482072dd4635,contradicted,D28:11 D27:4,John renovated the center but Maria is the speaker who contacted the shelter for volunteer work.
+8a60568f8ae340f6,contradicted,D28:11 D11:16,Maria describes the meal preparation attributed to John. His hometown account concerns renovation.
+3bf3996f37882067,unverified,D9:2,Gina says dance studio but the alternative quoted wording dance center is missing.
+b1ba1db43aa84a6d,contradicted,D4:2 D9:2,Wild ride describes Gina's store. She calls the studio awesome and the huge success quote is absent.
+d5571f33114d2b16,unverified,D9:2,Gina says dance studio but the alternative quoted wording dance center is missing.
+3cb5eab871f8972f,supported,D3:5 D4:8,Evan explicitly recommends flavored seltzer instead of soda.
+43a3fc3304a73b26,supported,D3:5 D4:8,Evan explicitly recommends flavored seltzer instead of soda.
+f2599e1e1071bbcf,supported,D4:8,Water is accurate at a broad level but omits flavored seltzer.
+3db376bdfcce993a,supported,D20:5 D20:6 D20:8,Calvin names both artists in response to a childhood memory prompt.
+7dbcf30522913aac,unverified,D20:7 D20:8,Calvin names both artists but the visible road trip exchange does not date it to childhood.
+c2bfdba8674a098f,unverified,D20:5 D20:8 D28:40,Dave mentions classic rock recently. Calvin names two artists for his childhood song.
+3e1bf58561f37746,unverified,D2:30 D28:28,The January plan concerns playing. September 15 concerns Susie and supplies no completion date.
+a2536884ab7f2b59,supported,D2:26 D2:30 D3:11,Jolene describes partner console gaming and next Saturday play. No completion date is claimed.
+dfad0b2d5eabf743,unverified,D2:30 D28:28,September 15 concerns a pet. No finish date follows from January plans to play.
+4783e254a637e2f0,unverified,D2:1 D6:4,Audrey announces adoption and mentions a store flyer separately. No transfer from Andrew is shown.
+5ff126639f0a8972,unverified,D2:1 D11:3 D11:4,Audrey mentions finding a breeder generally without linking Pixie specifically to that source.
+9ba4d5483865c362,unverified,D2:1,Audrey reports adopting Pixie without naming a shelter.
+5926003319412b80,supported,D24:4 D24:6 D27:7,Andrew describes settling Buddy in with Toby and prioritizing their care.
+ab774925a22abc50,unverified,D15:4 D20:1 D26:42,Andrew recounts hiking with one dog. The beach is planned and the vet visit concerns Audrey.
+efd23b6395be3247,unverified,D26:42 D8:9,Andrew hiked with one dog and proposes walking with Audrey's pups. A walk with his dogs together is unclear.
+5a24a540e29d2c38,unverified,D9:5 D9:6 D2:9,Tim's clock shelf shows fantasy books but the Harry Potter connection is only explicit for a separate picture.
+74e1accced79e782,supported,D2:7 D2:8 D2:9,Tim shows books and a picture on a shelf and identifies the picture with Harry Potter prop designers.
+b24fd5a968451e56,contradicted,D4:8 D2:7,John shares the bookmark prize photo. Tim shows a shelf with books and a picture.
+5eb0dd70495cb7de,contradicted,D11:1 D11:2 D11:3,Caroline discusses advocacy separately. Melanie names Matt Patterson as the performer.
+aa0155c318591940,contradicted,D11:1 D11:3,Melanie describes celebrating and identifies Matt Patterson as the singer.
+c9903b3b2ffe5cbe,contradicted,D11:1 D11:3,Melanie describes celebrating and identifies Matt Patterson as the singer.
+74e5ec4d91d37ee8,supported,D3:13,Caroline explicitly reports four years of friendship.
+796425e46733ed90,contradicted,D3:13,In June 2023 Caroline already knew these friends for four years.
+95762de02a128318,supported,D3:13,Caroline says she has known these friends for four years.
+77d4f0a49aec8b45,supported,D13:11 D24:4,Andrew calls pets confidantes and describes their companionship.
+b01bd46656a7f2f1,supported,D15:14 D28:18,Andrew explicitly treats pets as family members.
+b31f1bff673788af,supported,D13:11 D24:4,Andrew describes pets as friends and sources of companionship.
+a39e8bd31dacdb97,supported,D2:20 D2:22,Jolene introduces Susie and calls Seraphim her second snake.
+a52a1f8fcad5ba5f,supported,D2:20 D14:4,Jolene identifies Susie and shows Seraphim in an aquarium with a snake caption.
+ee603225b9f5ebf6,supported,D2:20 D2:22,Jolene explicitly names both snakes.
+a880895bab181854,unverified,D16:4,John says this on July 9 with no link to April 10.
+c5287508c4343632,unverified,D6:9,John discusses motivation on April 20 without dating the feeling to April 10.
+e79c7e29d1569b8a,unverified,D16:4,John reports stress and overwhelm in July without evidence for April 10.

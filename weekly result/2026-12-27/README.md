@@ -65,7 +65,7 @@ venv/Scripts/python.exe -m unittest test_d2_reader test_c2_selective test_b2_wik
 
 ## What the two LoCoMo experiments reveal together
 
-The [cross-check](../../experiments/archive_memory/d1_compare.py) matched all 200 baseline rows on required, found, complete and token counts. On the 156 annotated cases, adjacent pairs rescued `conv-26-14` and `conv-48-0`. Selective lookup rescued `conv-44-13`, `conv-49-6` and `conv-49-7`. There was no overlap. Both selective losses remained complete with adjacency.
+The [cross-check](../../experiments/reader/CompareLookups.py) matched all 200 baseline rows on required, found, complete and token counts. On the 156 annotated cases, adjacent pairs rescued `conv-26-14` and `conv-48-0`. Selective lookup rescued `conv-44-13`, `conv-49-6` and `conv-49-7`. There was no overlap. Both selective losses remained complete with adjacency.
 
 A hindsight choice between adjacency and selective lookup would reach **108/156**. That is an upper bound for these two outputs, requiring labels. Test a prospective rule on unused histories. Include unmodified retrieval and report any losses. [All changes](lookup-changes.csv) also includes the LongMemEval comparisons.
 

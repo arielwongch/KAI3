@@ -35,10 +35,10 @@ With the existing A3–A6 caches, datasets and local tokenizer, run from the rep
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/variable.py
-venv/Scripts/python.exe experiments/archive_memory/variable_audit.py
+venv/Scripts/python.exe -m experiments.retrieval.VariableBudget
+venv/Scripts/python.exe -m experiments.retrieval.VariableAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Paired results](summary.csv) · [Selection stages](selection.csv) · [Previous recoveries](prior-wins.csv) · [Missing evidence candidates](missing-pairs.csv) · [5,500 case rows](cases.csv) · [Source](../../../experiments/archive_memory/variable.py)
+[Paired results](summary.csv) · [Selection stages](selection.csv) · [Previous recoveries](prior-wins.csv) · [Missing evidence candidates](missing-pairs.csv) · [5,500 case rows](cases.csv) · [Source](../../../experiments/retrieval/VariableBudget.py)

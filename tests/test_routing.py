@@ -1,11 +1,8 @@
 ﻿"""Deterministic A9 tests. No benchmark data or model downloads."""
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from routing import route, spoken, unique_match
+from experiments.retrieval.QueryRouting import route, spoken, unique_match
 
 
 class RoutingTest(unittest.TestCase):

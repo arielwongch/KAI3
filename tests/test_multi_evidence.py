@@ -1,11 +1,8 @@
 ﻿"""A10 packing tests without models or network."""
-import sys
-from pathlib import Path
 from types import SimpleNamespace
 import unittest
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from multi_evidence import Pack,expand
+from experiments.evidence_selection.MultiEvidence import Pack,expand
 
 
 class Tokens:

@@ -2,8 +2,8 @@
 import os
 import unittest
 from test_multi_evidence import build
-from encode_sets import ce,shortlist,split_lengths,paired_inputs,predict
-from set_selection import objectives,a11
+from experiments.ranking.EncodeSets import ce,shortlist,split_lengths,paired_inputs,predict
+from experiments.evidence_selection.SetSelection import objectives,a11
 
 
 class FakeTokenizer:

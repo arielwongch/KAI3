@@ -2,7 +2,7 @@
 from types import SimpleNamespace
 import unittest
 from test_multi_evidence import Tokens,Pack
-from message_packing import compact,restore
+from experiments.packing.MessagePacking import compact,restore
 
 
 def fixture(cap=40):

@@ -59,11 +59,11 @@ The existing caches support offline re-auditing. The commands below do not call 
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/transfer_audit.py
-venv/Scripts/python.exe experiments/archive_memory/transfer_misses.py
+venv/Scripts/python.exe -m experiments.transfer.TransferAudit
+venv/Scripts/python.exe -m experiments.transfer.TransferMisses
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Protocol and IDs](cohort.json) · [Group results](summary.csv) · [Reader costs](resources.csv) · [Actual API usage](usage.json) · [All 350 answers](questions.csv) · [Transitions](transitions.csv) · [Failure locations](failure-locations.csv) · [Context builder](../../../experiments/archive_memory/transfer_contexts.py) · [Paid runner](../../../experiments/archive_memory/transfer_answers.py) · [Audit](../../../experiments/archive_memory/transfer_audit.py)
+[Protocol and IDs](cohort.json) · [Group results](summary.csv) · [Reader costs](resources.csv) · [Actual API usage](usage.json) · [All 350 answers](questions.csv) · [Transitions](transitions.csv) · [Failure locations](failure-locations.csv) · [Context builder](../../../experiments/transfer/TransferContexts.py) · [Paid runner](../../../experiments/transfer/TransferAnswers.py) · [Audit](../../../experiments/transfer/TransferAudit.py)

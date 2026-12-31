@@ -1,11 +1,8 @@
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-import a49_incoming as audit
+from experiments.evidence_selection import IncomingCoverage as audit
 
 
 RANKED = [(0, "assistant", 8), (1, "user", 7), (2, "assistant", 6),

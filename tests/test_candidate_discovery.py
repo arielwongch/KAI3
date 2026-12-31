@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from candidate_discovery import exploratory, expansions, distance, a5
+from experiments.retrieval.CandidateDiscovery import exploratory, expansions, distance, a5
 
 
 class DiscoveryTests(unittest.TestCase):

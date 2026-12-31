@@ -1,10 +1,7 @@
-from pathlib import Path
-import sys
 import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from c2_selective import selective, sample_ids, lookup
+from experiments.event_retrieval.SelectiveLinks import selective, sample_ids, lookup
 
 
 class SelectiveLinks(unittest.TestCase):

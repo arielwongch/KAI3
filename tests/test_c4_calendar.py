@@ -1,11 +1,8 @@
 """Unit tests for the isolated C4 calendar policy."""
 from datetime import date
-from pathlib import Path
-import sys
 import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from c4_calendar import MODES, intent, parse_day, reorder
+from experiments.event_retrieval.CalendarSearch import MODES, intent, parse_day, reorder
 
 
 class CalendarTest(unittest.TestCase):

@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from contextual_pairs import links, passages, bonuses, select, BONUS
+from experiments.ranking.ContextualPairs import links, passages, bonuses, select, BONUS
 from unittest.mock import patch
 
 
@@ -39,7 +36,7 @@ class ContextualPairTests(unittest.TestCase):
         entries = [entry(i, "user") for i in range(4)]
         opts = [dict(added=(1, i), net=v, keep={0, 1, i}, victim=None)
                 for i,v in [(2, 1.), (3, .98)]]
-        with patch("shortlist_search.render", return_value="ok"):
+        with patch("experiments.evidence_selection.ShortlistSearch.render", return_value="ok"):
             row, _, _ = select(opts, entries, SimpleNamespace(count=len), {(0, 3): 5})
             self.assertEqual(row["added"], (1, 2))
             row, _, score = select(opts, entries, SimpleNamespace(count=len), {(1, 3): .05})
@@ -50,6 +47,6 @@ class ContextualPairTests(unittest.TestCase):
         entries = [entry(i, "user") for i in range(3)]
         opts = [dict(added=(1, 2), net=1., keep={0, 1, 2}, victim=None),
                 dict(added=(2,), net=2., keep={0, 2}, victim=None)]
-        with patch("shortlist_search.render", side_effect=lambda e, ids: "x"*(1200*len(ids))):
+        with patch("experiments.evidence_selection.ShortlistSearch.render", side_effect=lambda e, ids: "x"*(1200*len(ids))):
             row, tested, _ = select(opts, entries, SimpleNamespace(count=len), {(1, 2): 10.})
         self.assertEqual((row["added"], tested), ((2,), 2))

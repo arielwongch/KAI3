@@ -2,12 +2,9 @@
 import unittest
 from types import SimpleNamespace
 from unittest.mock import patch
-import sys
-from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'experiments/archive_memory'))
-import transfer_contexts as exp
-from transfer_answers import requests_for
-from transfer_audit import compare
+from experiments.transfer import TransferContexts as exp
+from experiments.transfer.TransferAnswers import requests_for
+from experiments.transfer.TransferAudit import compare
 
 
 def entry(mid,sid,body):

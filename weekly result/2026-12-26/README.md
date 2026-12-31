@@ -37,7 +37,7 @@ Three already-correct answers also lack marked evidence. Annotations can omit al
 
 ## How the bound was checked
 
-The [audit](../../experiments/archive_memory/evidence_ceiling.py) verified cached context identities against the frozen cohort and checked the learned predictions and grades. It enumerated subsets of missing marked messages under the A17 incoming budget of 800 tokens, counting each original message plus one separator token. Ties favor lower cost. For each maximum it constructed a chronological context within 3,200 tokens under both original and reader formatting, keeping all prior pairs containing marks and removing the fewest other pairs needed. All 294 constructions fit. The protection experiment fixes the actual incoming choices.
+The [audit](../../experiments/retrieval/EvidenceCeiling.py) verified cached context identities against the frozen cohort and checked the learned predictions and grades. It enumerated subsets of missing marked messages under the A17 incoming budget of 800 tokens, counting each original message plus one separator token. Ties favor lower cost. For each maximum it constructed a chronological context within 3,200 tokens under both original and reader formatting, keeping all prior pairs containing marks and removing the fewest other pairs needed. All 294 constructions fit. The protection experiment fixes the actual incoming choices.
 
 These constructions use gold annotations and relax rank and query-term eviction constraints. They demonstrate feasibility under the stated budgets. A deployable selector cannot see these labels. The full-history row also relaxes candidate discovery.
 
@@ -45,7 +45,7 @@ These constructions use gold annotations and relax rank and query-term eviction 
 
 ## Blind review pending
 
-The [packet builder](../../experiments/archive_memory/transfer_review.py) produced 18 unique prompt responses across four questions. It includes all methods on three preference questions with split grades and both primary methods on the remaining primary disagreement. Identical prompts appear once. This targeted sample cannot estimate overall grading accuracy.
+The [packet builder](../../experiments/transfer/TransferReview.py) produced 18 unique prompt responses across four questions. It includes all methods on three preference questions with split grades and both primary methods on the remaining primary disagreement. Identical prompts appear once. This targeted sample cannot estimate overall grading accuracy.
 
 Give reviewers only the local files in `instance/answer_transfer/review-a18/`. Open `review.html` and save a separate copy of `blank.csv` per reviewer. Score correctness before opening the dialogue, then score support independently. Method names and automated grades stay in the parent directory's `a18-review-key.json`. Context length can still hint at the method. Human labels remain blank. Resolve disagreements before interpreting preference wins.
 
@@ -59,8 +59,8 @@ Track complete sets gained and lost per question, prior marks evicted, tokens an
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/evidence_ceiling.py
-venv/Scripts/python.exe experiments/archive_memory/transfer_review.py
+venv/Scripts/python.exe -m experiments.retrieval.EvidenceCeiling
+venv/Scripts/python.exe -m experiments.transfer.TransferReview
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

@@ -1,10 +1,7 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from b4_verification import Turn,Change,decide,allow_review
-from b4_audit import prepare,score,source_ok
+from experiments.fact_memory.WriteVerification import Turn,Change,decide,allow_review
+from experiments.fact_memory.VerificationAudit import prepare,score,source_ok
 
 
 class VerificationTests(unittest.TestCase):

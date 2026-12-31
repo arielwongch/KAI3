@@ -1,11 +1,8 @@
 ﻿"""A6 policy tests use no provider or benchmark files."""
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from adaptive import features,gate
+from experiments.retrieval.AdaptiveRetrieval import features,gate
 
 
 def decide(question, texts, proposal=(0,2)):

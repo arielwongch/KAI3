@@ -1,0 +1,7 @@
+group,mode,n,full,abstained,contradicted,supported,unverified
+sample,small,20,5,0,0,4,1
+sample,wide,20,4,0,0,3,1
+sample,lookup,20,5,0,1,4,0
+changes,small,3,2,0,0,2,0
+changes,wide,3,1,0,0,1,0
+changes,lookup,3,3,0,0,1,2

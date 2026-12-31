@@ -31,7 +31,7 @@ Pause changes to eviction cost. [A48](../../2026-12-26/packing-ceiling/README.md
 
 The [frozen protocol](protocol.md) compares four ways of pricing an eviction. The baseline charges the pair's relevance once. Protected uses the maximum of the pair and either individual message. Peak uses only the strongest message. Sum adds individual relevance scores. The protected rule can only increase a pair's removal cost. Peak can discount a pair that makes more sense together. Sum can reward duplicate evidence.
 
-We used the CPU-only MiniLM cross-encoder from [A12](../../../experiments/archive_memory/encode_candidates.py) on each member of prior pairs appearing in at least one candidate eviction. We transformed each logit with the same scaled sigmoid as the incoming scores. Scores were computed once and shared by the three experimental variants. Incoming rankings, scores and the eight-candidate shortlist were unchanged. The optimizer kept the leading pair and query-term coverage, allowed up to three additions and one pair eviction, and enforced 800 incoming and 3,200 raw and reader tokens. It could make no change. The policies saw no evidence labels.
+We used the CPU-only MiniLM cross-encoder from [A12](../../../experiments/ranking/EncodeCandidates.py) on each member of prior pairs appearing in at least one candidate eviction. We transformed each logit with the same scaled sigmoid as the incoming scores. Scores were computed once and shared by the three experimental variants. Incoming rankings, scores and the eight-candidate shortlist were unchanged. The optimizer kept the leading pair and query-term coverage, allowed up to three additions and one pair eviction, and enforced 800 incoming and 3,200 raw and reader tokens. It could make no change. The policies saw no evidence labels.
 
 This is a development replay. Several groups share histories, so compare policies within a row. Completeness requires every annotated message. Reply recovery counts individual missing assistant messages in the two displacement tests. These outcomes do not measure answer accuracy.
 
@@ -43,12 +43,12 @@ From the repository root with the A47 caches, A48 and A50 reports, local tokeniz
 $env:HF_HUB_OFFLINE='1'
 $env:CUDA_VISIBLE_DEVICES='-1'
 $env:OMP_NUM_THREADS='3'
-venv/Scripts/python.exe experiments/archive_memory/a51_eviction.py
-venv/Scripts/python.exe experiments/archive_memory/a51_check.py
+venv/Scripts/python.exe -m experiments.packing.MessageEviction
+venv/Scripts/python.exe -m experiments.packing.CheckMessageEviction
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_a51_eviction test_a50_eviction test_a49_incoming test_packing_ceiling test_soft_shortlist
 ~~~
 
-[Summary](summary.csv) · [Cases and scores](cases.csv) · [Policy](../../../experiments/archive_memory/a51_eviction.py) · [Independent checks](../../../experiments/archive_memory/a51_check.py)
+[Summary](summary.csv) · [Cases and scores](cases.csv) · [Policy](../../../experiments/packing/MessageEviction.py) · [Independent checks](../../../experiments/packing/CheckMessageEviction.py)
 
 All 206 mixed context hashes matched A47. Independent reconstruction verified 824 contexts and 36 summary rows. All 27 focused tests passed. No paid calls or production edits.

@@ -1,10 +1,7 @@
 """Controls for fixed note links and one-hop admission."""
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-import c1_links as c1
+from experiments.event_retrieval import LinkedNotes as c1
 
 
 class LinksTest(unittest.TestCase):

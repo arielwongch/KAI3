@@ -30,7 +30,7 @@ The maximum number of retained multi-session marks rises from 135 to 147 of 173.
 
 ## Method and verification
 
-The [audit](../../../experiments/archive_memory/packing_ceiling.py) matched all 206 inputs to the A47 mixed run and rebuilt all 32 misses, verifying the original context hashes. Complete cases already demonstrate feasibility. The diagnostic maximizes the number of marks across the same legal choices, breaking ties by the original scoring rule. It checks up to three incoming messages, 800 incoming tokens, at most one pair eviction, the leading pair, query-term retention, chronological order and 3,200 tokens each for raw and reader context. The two constrained searches hold either the incoming set or the eviction fixed to identify which decisions have to change.
+The [audit](../../../experiments/packing/PackingCeiling.py) matched all 206 inputs to the A47 mixed run and rebuilt all 32 misses, verifying the original context hashes. Complete cases already demonstrate feasibility. The diagnostic maximizes the number of marks across the same legal choices, breaking ties by the original scoring rule. It checks up to three incoming messages, 800 incoming tokens, at most one pair eviction, the leading pair, query-term retention, chronological order and 3,200 tokens each for raw and reader context. The two constrained searches hold either the incoming set or the eviction fixed to identify which decisions have to change.
 
 All 270 tests passed. The exported positions and coverage were checked against A47’s cases and marks. No paid calls, new answer grades or production changes.
 
@@ -47,7 +47,7 @@ Run from the repository root with A47's offline caches and tokenizer available.
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/packing_ceiling.py
+venv/Scripts/python.exe -m experiments.packing.PackingCeiling
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_packing_ceiling test_soft_shortlist test_indirect_wording test_conditional_reply test_speaker_shortlists test_contextual_pairs test_wider_proposals test_joint_transfer test_joint_replacement test_replacement test_pair_transfer test_pair_context test_third_message test_adaptive_slots test_second_slot test_independent_transfer test_selective_companion test_allow_companions test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

@@ -1,11 +1,8 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from types import SimpleNamespace
 from unittest.mock import patch
-import packing_ceiling as audit
+from experiments.packing import PackingCeiling as audit
 
 
 def option(added, victim, net):

@@ -1,9 +1,6 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from soft_shortlist import MODES, shortlist
+from experiments.evidence_selection.SoftShortlist import MODES, shortlist
 
 
 class SoftShortlistTests(unittest.TestCase):

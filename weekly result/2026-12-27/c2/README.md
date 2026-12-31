@@ -37,11 +37,11 @@ Use the local LoCoMo data, A3 manifest, MiniLM model and tokenizer. The main com
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
 $env:OPENBLAS_NUM_THREADS='1'
-venv/Scripts/python.exe experiments/archive_memory/c2_selective.py
-venv/Scripts/python.exe experiments/archive_memory/c2_check.py
+venv/Scripts/python.exe -m experiments.event_retrieval.SelectiveLinks
+venv/Scripts/python.exe -m experiments.event_retrieval.CheckSelectiveLinks
 $env:PYTHONPATH='src;tests'
 $env:HF_HUB_OFFLINE='1'
 venv/Scripts/python.exe -m unittest test_c2_selective test_c1_links test_d1_active_lookup
 ~~~
 
-[Cases and changed source IDs](cases.csv) · [Summary and paired tests](summary.csv) · [Selection code](../../../experiments/archive_memory/c2_selective.py)
+[Cases and changed source IDs](cases.csv) · [Summary and paired tests](summary.csv) · [Selection code](../../../experiments/event_retrieval/SelectiveLinks.py)

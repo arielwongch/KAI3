@@ -51,9 +51,9 @@ Run from the repository root with A26 and A38–A43 caches and the pinned local 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/speaker_shortlist_scores.py
-venv/Scripts/python.exe experiments/archive_memory/speaker_shortlist_audit.py
-venv/Scripts/python.exe experiments/archive_memory/speaker_shortlist_misses.py
+venv/Scripts/python.exe -m experiments.speaker_routing.SpeakerShortlistScores
+venv/Scripts/python.exe -m experiments.speaker_routing.SpeakerShortlistAudit
+venv/Scripts/python.exe -m experiments.speaker_routing.SpeakerShortlistMisses
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_speaker_shortlists test_contextual_pairs test_wider_proposals test_joint_transfer test_joint_replacement test_replacement test_pair_transfer test_pair_context test_third_message test_adaptive_slots test_second_slot test_independent_transfer test_selective_companion test_allow_companions test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

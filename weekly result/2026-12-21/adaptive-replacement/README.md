@@ -37,11 +37,11 @@ Run from the repository root with A3–A5 caches, the original datasets and toke
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/adaptive.py
-venv/Scripts/python.exe experiments/archive_memory/adaptive_audit.py
-venv/Scripts/python.exe experiments/archive_memory/adaptive_rescues.py
+venv/Scripts/python.exe -m experiments.retrieval.AdaptiveRetrieval
+venv/Scripts/python.exe -m experiments.retrieval.AdaptiveAudit
+venv/Scripts/python.exe -m experiments.retrieval.AdaptiveRescues
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Decision outcomes](decisions.csv) · [Six recovered pairs](rescued-pairs.csv) · [All 3,500 rows](cases.csv) · [Implementation](../../../experiments/archive_memory/adaptive.py)
+[Summary](summary.csv) · [Decision outcomes](decisions.csv) · [Six recovered pairs](rescued-pairs.csv) · [All 3,500 rows](cases.csv) · [Implementation](../../../experiments/retrieval/AdaptiveRetrieval.py)

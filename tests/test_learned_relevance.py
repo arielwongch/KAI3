@@ -2,8 +2,8 @@
 import os
 import unittest
 from test_multi_evidence import build
-from learned_relevance import gains,rescore,a11
-from encode_candidates import Encoder,windows
+from experiments.ranking.LearnedRelevance import gains,rescore,a11
+from experiments.ranking.EncodeCandidates import Encoder,windows
 
 
 class LearnedTest(unittest.TestCase):

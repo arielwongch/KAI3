@@ -43,10 +43,10 @@ Run with the A52 caches, cohort, tokenizer and pinned encoder available locally.
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
-venv/Scripts/python.exe experiments/archive_memory/a53_context.py
-venv/Scripts/python.exe experiments/archive_memory/a53_check.py
+venv/Scripts/python.exe -m experiments.retrieval.ContextualDiscovery
+venv/Scripts/python.exe -m experiments.retrieval.CheckContextualDiscovery
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_a53_context test_a52_discovery test_packing_ceiling
 ~~~
 
-[Summary](summary.csv) · [Cases](cases.csv) · [Hidden ranks](depth.csv) · [Implementation](../../../experiments/archive_memory/a53_context.py) · [Verification](../../../experiments/archive_memory/a53_check.py)
+[Summary](summary.csv) · [Cases](cases.csv) · [Hidden ranks](depth.csv) · [Implementation](../../../experiments/retrieval/ContextualDiscovery.py) · [Verification](../../../experiments/retrieval/CheckContextualDiscovery.py)

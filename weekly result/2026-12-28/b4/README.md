@@ -34,12 +34,12 @@ The bounded queue earns one review credit at the first turn and every four turns
 Run from the repository root with local Python. No network calls or model inference are needed.
 
 ~~~powershell
-venv/Scripts/python.exe experiments/archive_memory/b4_audit.py
-venv/Scripts/python.exe experiments/archive_memory/b4_check.py
+venv/Scripts/python.exe -m experiments.fact_memory.VerificationAudit
+venv/Scripts/python.exe -m experiments.fact_memory.CheckVerification
 $env:PYTHONPATH='tests'
 venv/Scripts/python.exe -m unittest test_b4_verification test_b3_updates test_b2_wiki
 ~~~
 
 All 20 focused tests passed. The checker independently replayed 1,600 new-fixture decisions across five policies.
 
-[Verifier](../../../experiments/archive_memory/b4_verification.py) · [Audit](../../../experiments/archive_memory/b4_audit.py) · [Checks](../../../experiments/archive_memory/b4_check.py) · [Frozen hashes](freeze.json) · [Turn records](cases.csv) · [Random comparator](random.csv)
+[Verifier](../../../experiments/fact_memory/WriteVerification.py) · [Audit](../../../experiments/fact_memory/VerificationAudit.py) · [Checks](../../../experiments/fact_memory/CheckVerification.py) · [Frozen hashes](freeze.json) · [Turn records](cases.csv) · [Random comparator](random.csv)

@@ -1,12 +1,9 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from independent_transfer import select
-from independent_audit import compare
-from targeted_recovery import promote
-from sgd_recall import target, history
+from experiments.transfer.IndependentTransfer import select
+from experiments.transfer.IndependentAudit import compare
+from experiments.retrieval.TargetedRecovery import promote
+from experiments.transfer.SgdRecall import target, history
 
 
 def example(key, prefix):

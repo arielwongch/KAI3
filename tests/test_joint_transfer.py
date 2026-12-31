@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from test_independent_transfer import example
-from joint_transfer import GROUPS, select
-from joint_transfer_audit import classify
+from experiments.transfer.JointTransfer import GROUPS, select
+from experiments.transfer.JointTransferAudit import classify
 
 
 def sample(key, group=0):

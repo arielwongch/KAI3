@@ -55,14 +55,14 @@ Run from the repository root with the A14 caches and previous local data and che
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/source_aware.py
-venv/Scripts/python.exe experiments/archive_memory/source_audit.py
-venv/Scripts/python.exe experiments/archive_memory/source_bounded.py
+venv/Scripts/python.exe -m experiments.retrieval.SourceAware
+venv/Scripts/python.exe -m experiments.retrieval.SourceAudit
+venv/Scripts/python.exe -m experiments.retrieval.SourceBounded
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Vote counts](votes.csv) · [Case changes](changes.csv) · [Regression trace](trace.csv) · [Cost control](bounded.csv) · [Candidates](candidates.csv) · [All cases](cases.csv) · [Selector](../../../experiments/archive_memory/source_aware.py)
+[Summary](summary.csv) · [Vote counts](votes.csv) · [Case changes](changes.csv) · [Regression trace](trace.csv) · [Cost control](bounded.csv) · [Candidates](candidates.csv) · [All cases](cases.csv) · [Selector](../../../experiments/retrieval/SourceAware.py)
 
 In the trace, each selected or required pair is shown as cross-encoder rank / primary source / vote count.

@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from speaker_ranking import speaker_scores
+from experiments.speaker_routing.SpeakerRanking import speaker_scores
 
 
 def pair(*roles):

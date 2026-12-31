@@ -26,9 +26,9 @@ The 42 primary questions supply the completion, eviction and token columns. Reco
 
 ## Method
 
-The [policy](../../../experiments/archive_memory/pair_cost.py) retains all candidate messages without a speaker bonus. Individual scoring inherits A29's neutral rank objective. Parent scoring uses whole-pair ranks and assigns each member the same relevance. Equal proposal scores favor the higher sum of individual logits. Each proposal pays one point per addition plus either one or two times incoming tokens divided by 800. The standard eviction penalty and feasibility guards stay fixed. Both methods allow at most two messages from distinct pairs, 800 incoming tokens and 3,200 total tokens.
+The [policy](../../../experiments/packing/PairCost.py) retains all candidate messages without a speaker bonus. Individual scoring inherits A29's neutral rank objective. Parent scoring uses whole-pair ranks and assigns each member the same relevance. Equal proposal scores favor the higher sum of individual logits. Each proposal pays one point per addition plus either one or two times incoming tokens divided by 800. The standard eviction penalty and feasibility guards stay fixed. Both methods allow at most two messages from distinct pairs, 800 incoming tokens and 3,200 total tokens.
 
-The [audit](../../../experiments/archive_memory/pair_cost_audit.py) reused the A29 replay code with an optional selector and decision trace. The three historical controls and neutral reference matched all 444 saved contexts across 111 inputs. We checked 777 policy contexts. All 177 offline tests passed. No paid calls or production changes.
+The [audit](../../../experiments/packing/PairCostAudit.py) reused the A29 replay code with an optional selector and decision trace. The three historical controls and neutral reference matched all 444 saved contexts across 111 inputs. We checked 777 policy contexts. All 177 offline tests passed. No paid calls or production changes.
 
 ## A31 proposal
 
@@ -41,7 +41,7 @@ Run from the repository root using the local A26 and A28 score caches, A29 resul
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/pair_cost_audit.py
+venv/Scripts/python.exe -m experiments.packing.PairCostAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

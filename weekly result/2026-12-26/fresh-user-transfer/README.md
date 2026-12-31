@@ -43,11 +43,11 @@ From the repository root with local LongMemEval S data, the A17 manifest and cac
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/fresh_user_transfer.py
-venv/Scripts/python.exe experiments/archive_memory/fresh_user_audit.py
-venv/Scripts/python.exe experiments/archive_memory/fresh_assistant_check.py
-venv/Scripts/python.exe experiments/archive_memory/fresh_member_probe.py
-venv/Scripts/python.exe experiments/archive_memory/fresh_recovery_stress.py
+venv/Scripts/python.exe -m experiments.transfer.FreshUserTransfer
+venv/Scripts/python.exe -m experiments.transfer.FreshUserAudit
+venv/Scripts/python.exe -m experiments.transfer.FreshAssistantCheck
+venv/Scripts/python.exe -m experiments.transfer.FreshMemberProbe
+venv/Scripts/python.exe -m experiments.transfer.FreshRecoveryStress
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
@@ -55,4 +55,4 @@ venv/Scripts/python.exe -m unittest test_fresh_user_transfer test_user_first tes
 
 [Summary](summary.csv) · [Cases](cases.csv) · [Marks](clues.csv) · [Speakers](speakers.csv) · [Reserve](assistant-summary.csv) · [Reserve marks](assistant-clues.csv) · [Member check](member-probe.csv) · [Stress cases](stress-cases.csv) · [Stress marks](stress-clues.csv)
 
-[Transfer](../../../experiments/archive_memory/fresh_user_transfer.py) · [Audit](../../../experiments/archive_memory/fresh_user_audit.py) · [Assistant reserve](../../../experiments/archive_memory/fresh_assistant_check.py) · [Member probe](../../../experiments/archive_memory/fresh_member_probe.py) · [Stress test](../../../experiments/archive_memory/fresh_recovery_stress.py) · [Tests](../../../tests/test_fresh_user_transfer.py)
+[Transfer](../../../experiments/transfer/FreshUserTransfer.py) · [Audit](../../../experiments/transfer/FreshUserAudit.py) · [Assistant reserve](../../../experiments/transfer/FreshAssistantCheck.py) · [Member probe](../../../experiments/transfer/FreshMemberProbe.py) · [Stress test](../../../experiments/transfer/FreshRecoveryStress.py) · [Tests](../../../tests/test_fresh_user_transfer.py)

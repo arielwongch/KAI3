@@ -47,9 +47,9 @@ Run from the repository root with existing local benchmark and model caches. All
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/slot_ceiling.py
-venv/Scripts/python.exe experiments/archive_memory/adaptive_slots_audit.py
-venv/Scripts/python.exe experiments/archive_memory/fixed_slot_ceiling.py
+venv/Scripts/python.exe -m experiments.message_slots.SlotCeiling
+venv/Scripts/python.exe -m experiments.message_slots.AdaptiveSlotsAudit
+venv/Scripts/python.exe -m experiments.message_slots.FixedSlotCeiling
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_adaptive_slots test_second_slot test_independent_transfer test_selective_companion test_allow_companions test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

@@ -1,9 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from b5_review import decide, Change, allow
-from b5_audit import Turn, plan, stream
+from experiments.fact_memory.WithdrawalReview import decide, Change, allow
+from experiments.fact_memory.WithdrawalAudit import Turn, plan, stream
 
 
 class B5Review(unittest.TestCase):

@@ -39,7 +39,7 @@ From the repository root with the A3 rankings, original dialogue cache and local
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
-venv/Scripts/python.exe experiments/archive_memory/c1_links.py
+venv/Scripts/python.exe -m experiments.event_retrieval.LinkedNotes
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_c1_links
 ~~~

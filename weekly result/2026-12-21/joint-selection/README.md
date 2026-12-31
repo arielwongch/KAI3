@@ -53,11 +53,11 @@ Run from the repository root with the previous local caches, datasets and tokeni
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/joint_selection.py
-venv/Scripts/python.exe experiments/archive_memory/joint_audit.py
-venv/Scripts/python.exe experiments/archive_memory/joint_breakdown.py
+venv/Scripts/python.exe -m experiments.evidence_selection.JointSelection
+venv/Scripts/python.exe -m experiments.evidence_selection.JointAudit
+venv/Scripts/python.exe -m experiments.evidence_selection.JointBreakdown
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Paired comparisons](paired.csv) · [Seven regression cases](trace.csv) · [Score breakdown](breakdown.csv) · [Changed counts](changes.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/archive_memory/joint_selection.py)
+[Summary](summary.csv) · [Paired comparisons](paired.csv) · [Seven regression cases](trace.csv) · [Score breakdown](breakdown.csv) · [Changed counts](changes.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/evidence_selection/JointSelection.py)

@@ -1,9 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from a52_discovery import candidates, slates
+from experiments.retrieval.LexicalDiscovery import candidates, slates
 
 
 class A52Discovery(unittest.TestCase):

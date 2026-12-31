@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from pair_context import cost, select
+from experiments.ranking.PairContext import cost, select
 
 
 def entry(i, role):
@@ -52,7 +49,7 @@ class PairContextTests(unittest.TestCase):
 
     def test_reader_cap(self):
         from unittest.mock import patch
-        with patch("pair_context.render", return_value="a"*3201):
+        with patch("experiments.ranking.PairContext.render", return_value="a"*3201):
             rows, trace = self.simulate()
         self.assertEqual({d["reason"] for d in trace}, {"reader_cap"})
         self.assertTrue(all(r["ids"] == [0, 2, 8] for r in rows.values()))

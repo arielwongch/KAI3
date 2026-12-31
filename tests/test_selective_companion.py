@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from selective_companion import candidate, decide, replace
+from experiments.message_slots.SelectiveCompanion import candidate, decide, replace
 
 
 def entry(i, role):

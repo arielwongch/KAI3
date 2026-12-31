@@ -4,10 +4,10 @@ Run from the repository root in the project virtual environment. The scripts exp
 
 ```powershell
 $env:HF_HUB_OFFLINE = '1'
-python experiments/archive_memory/longmem_pairs.py
+python -m experiments.archive_memory.LongMemEvalPairs
 # Uses the configured paid provider. The same command resumes saved cases.
-python experiments/archive_memory/longmem_pairs.py --evaluate
-python experiments/archive_memory/compare_longmem.py
+python -m experiments.archive_memory.LongMemEvalPairs --evaluate
+python -m experiments.archive_memory.CompareLongMemEval
 ```
 
 The first command is optional. The paid command completes and verifies all frozen contexts before calling the provider. The report generator never calls a model. Local plans, reader texts, requests, answers and judgments live in instance/longmem_pairs. Preserve this directory with its matching source revision. If changing the algorithm, prompts, model or packing settings, use a new output directory for a fresh experiment.

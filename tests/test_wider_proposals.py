@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from wider_proposals import neighbors
-from shortlist_search import select, users, choices, choose
+from experiments.evidence_selection.WiderProposals import neighbors
+from experiments.evidence_selection.ShortlistSearch import select, users, choices, choose
 from unittest.mock import patch
 
 
@@ -47,13 +44,13 @@ class WiderProposalTests(unittest.TestCase):
     def test_ties_check_reader_cost(self):
         entries = [entry(i, "user") for i in range(3)]
         opts = [dict(keep={0, i}, net=1) for i in (1, 2)]
-        with patch("shortlist_search.render", side_effect=lambda e, ids: "a"*(5-ids[-1])):
+        with patch("experiments.evidence_selection.ShortlistSearch.render", side_effect=lambda e, ids: "a"*(5-ids[-1])):
             row, tested = choose(opts, entries, SimpleNamespace(count=len), lambda o: o["net"])
         self.assertEqual((row["ids"], tested), ([0, 2], 2))
 
     def test_skip_infeasible_winner(self):
         entries = [entry(i, "user") for i in range(3)]
         opts = [dict(keep={0, 1}, net=4), dict(keep={0}, net=1)]
-        with patch("shortlist_search.render", side_effect=lambda e, ids: "a"*(2000*len(ids))):
+        with patch("experiments.evidence_selection.ShortlistSearch.render", side_effect=lambda e, ids: "a"*(2000*len(ids))):
             row, _ = choose(opts, entries, SimpleNamespace(count=len), lambda o: o["net"])
         self.assertEqual(row["ids"], [0])

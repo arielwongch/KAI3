@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from soft_speaker import expand, options, BONUS
+from experiments.speaker_routing.SoftSpeaker import expand, options, BONUS
 
 
 def entry(i):

@@ -1,8 +1,8 @@
 ﻿"""A14 retrieval and packing regression tests without network or weights."""
 import unittest
 from test_multi_evidence import build
-from granularity_index import interleave,grouped_order,Lexical
-from granularity_eval import coverage,rerank
+from experiments.ranking.GranularityIndex import interleave,grouped_order,Lexical
+from experiments.ranking.GranularityEval import coverage,rerank
 
 
 class GranularityTest(unittest.TestCase):

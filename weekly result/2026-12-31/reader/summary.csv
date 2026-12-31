@@ -1,0 +1,3 @@
+mode,n,f1,wins,losses,reader_tokens,output,exact,clipped,phrase,complete
+fixed,80,0.17517584282828047,0,0,286025,1602,1.0,4,24,58
+concise,80,0.33753120581912205,37,17,286231,848,13.0,4,19,58

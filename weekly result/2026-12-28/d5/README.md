@@ -44,9 +44,9 @@ Run from the repository root with the D4 cache and dataset in place. Generation 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/d5_lookup.py
-venv/Scripts/python.exe experiments/archive_memory/d5_packet.py
-venv/Scripts/python.exe experiments/archive_memory/d5_audit.py
+venv/Scripts/python.exe -m experiments.reader.SecondSearch
+venv/Scripts/python.exe -m experiments.evaluation.BlindPacket
+venv/Scripts/python.exe -m experiments.reader.SearchAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_d5_lookup
 ~~~

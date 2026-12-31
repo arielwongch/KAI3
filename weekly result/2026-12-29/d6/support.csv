@@ -1,0 +1,60 @@
+code,label,turns,note
+1a4cf2a373fb,contradicted,D11:3,Different singer
+aee261c91172,contradicted,D11:3,Different performer
+aeec7f9b5601,supported,D3:13,Explicit duration
+c4820372c13e,contradicted,D3:13,Four years already in 2023
+abffcdf241e1,unverified,D15:6,Attributed quotations absent
+c5ed8dfefd04,unverified,D15:6,Attributed descriptions absent
+664a2ea18992,unverified,D1:26,Marked turn is Jon not Gina
+b46125a83051,unverified,D1:26,Marked turn is Jon not Gina
+5c7bf137bc14,unverified,D25:19 D26:1,Baking mentioned but volunteering narrative not supported
+b3bf1dfac197,unverified,D26:1,No bag specified
+f5e89cd7ccb3,unverified,D26:1,No tomatoes specified
+4a2e1cee9809,unverified,D28:11,Renovation supported but shelter contact not established
+afc1cf221278,unverified,D28:11,No shelter meal established
+b2dce6cc2b40,unverified,D28:11,No shelter volunteering established
+2f65e51790ad,contradicted,D12:13 D12:14,Third confirmed
+d7d25d4029bc,supported,D12:13 D12:14,Third confirmed after earlier scripts
+fa6084514e94,contradicted,D12:13 D12:14,Third confirmed
+58baa827cd85,unverified,D8:4 D11:3,Two occasions with no total trail count
+cc2186eb54e5,unverified,D8:4 D11:3,Two occasions with no total trail count
+3fa9b7c4e30c,unverified,D2:9,No bookmark identified
+4c8be2aafc50,unverified,D2:9,No clock identified
+6bffe9aec10c,unverified,D2:9,No shelf identified
+736bd7278093,unverified,D28:10,Event title absent
+78aa5bf31d9d,unverified,D28:10,Theme absent
+80eecce9d3c0,contradicted,D28:10,Game instead of camp
+3f19bcc2d4ad,unverified,D14:27 D24:8,Vet and beach not established
+975660504306,supported,D14:27 D24:8,General care consistent with activities but no specific answer
+fdb694c22785,supported,D24:8,Walks supported
+5ef47fcbf270,supported,D28:18,Furry friends who are always there
+bb97097009a9,supported,D15:14,Explicit family
+ed8797027f2b,unverified,D28:18,No confidant role specified
+249dc4a86d83,contradicted,D25:9,Several months before Sep 20
+a94262824fe2,contradicted,D25:9,Several months before Sep 20
+d23a8b90f5b1,contradicted,D25:9,Several months before Sep 20
+0b12fe7020f0,unverified,D6:7,Turn refers to April 18 not April 10
+141c420c9eae,unverified,D6:7,Turn refers to April 18 not April 10
+43f41f8fcfbb,unverified,D6:7,Turn refers to April 18 not April 10
+8c2321d06ffa,unverified,D6:4,Comfort supported but claims about neighbors not established
+aeec1c7a9e0c,unverified,D6:4,No yoga connection
+1c28495dc7f7,unverified,D2:30,Relative day supported but console details unclear
+e779cc53a4db,contradicted,D2:30,September conflicts with January plan
+149a24f40be1,supported,D24:19,Explicit yoga
+eeaadf73dc30,supported,D24:19,Explicit yoga
+f87b3ebdc2c9,supported,D24:19,Explicit yoga
+03f06ceb4fa5,supported,D4:8,Generic water true but omits the requested type
+cc0755a278ce,supported,D4:8,Exact recommendation
+1d8ed758504b,contradicted,D27:6,Boston
+62bd158ddfe3,unverified,D27:6,No skyline details in marked text
+147084b72cf6,unverified,D16:20,Finish mentioned without color
+8998a54f91e7,unverified,D16:20,No color or artist attribution
+8b4fe45a80fc,unverified,D16:20,No color or octopus mentioned
+3b14eab8af03,unverified,D2:1 D11:4,Provider not explicitly linked to Pixie
+aa61222614ae,unverified,D2:1 D11:4,No link to Andrew as provider
+bc66fbccc76a,unverified,D2:1 D11:4,Breeder and Pixie mentioned months apart without explicit link
+3fe8d8d1a765,supported,D2:20 D2:22,Both names explicit
+88ec0f9dead7,supported,D2:20 D2:22,Both names explicit
+8e4176e656fc,supported,D20:8,Both artists in one turn
+b66c7b6e2fbf,supported,D20:8,Both artists in one turn
+cea36bdaf755,unverified,D20:6 D20:8,Genre absent

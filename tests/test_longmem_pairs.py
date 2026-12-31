@@ -1,14 +1,12 @@
 ﻿"""Offline checks of the A4 adapter and analysis."""
-import sys
 from copy import deepcopy
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-import longmem_pairs as experiment
-from compare_longmem import marked_ids, paired
+from experiments.archive_memory import LongMemEvalPairs as experiment
+from experiments.archive_memory.CompareLongMemEval import marked_ids, paired
 
 
 class Fake:

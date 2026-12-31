@@ -36,12 +36,12 @@ Run after D1 and C2, with their caches, the local tokenizer and Ollama serving t
 ollama pull qwen2.5:0.5b
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/d2_reader.py
-venv/Scripts/python.exe experiments/archive_memory/d2_reader.py --fresh
-venv/Scripts/python.exe experiments/archive_memory/d2_audit.py --prepare
-venv/Scripts/python.exe experiments/archive_memory/d2_audit.py
-venv/Scripts/python.exe experiments/archive_memory/d2_sanity.py
-venv/Scripts/python.exe experiments/archive_memory/d2_exploratory.py
+venv/Scripts/python.exe -m experiments.reader.LocalController
+venv/Scripts/python.exe -m experiments.reader.LocalController --fresh
+venv/Scripts/python.exe -m experiments.reader.ControllerAudit --prepare
+venv/Scripts/python.exe -m experiments.reader.ControllerAudit
+venv/Scripts/python.exe -m experiments.reader.ResponseBias
+venv/Scripts/python.exe -m experiments.reader.ControllerWording
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_d2_reader
 ~~~

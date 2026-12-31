@@ -1,0 +1,3 @@
+# C7 | Single reservation and depth
+
+Reuse all 36 C6 development histories and its packing, prefix and token limits. Compare full-question order and C6 two-hit reservation with a single hit on the missing side when exactly one event has full prefix word coverage. Otherwise retain full order. Choose the highest positive missing-side coverage that fits, breaking ties by original rank. Test depth six first and twelve separately for both policies. One full search per case, no event search. Advance only above 29 complete with no losses versus full lookup. Record paired changes, temporal results and actual tokens. No reader inference.

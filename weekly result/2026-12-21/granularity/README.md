@@ -52,14 +52,14 @@ Run from the repository root with previous caches, datasets, tokenizer and both 
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/granularity_index.py
-venv/Scripts/python.exe experiments/archive_memory/granularity_discovery.py
-venv/Scripts/python.exe experiments/archive_memory/granularity_eval.py
-venv/Scripts/python.exe experiments/archive_memory/granularity_trace.py
-venv/Scripts/python.exe experiments/archive_memory/granularity_audit.py
+venv/Scripts/python.exe -m experiments.ranking.GranularityIndex
+venv/Scripts/python.exe -m experiments.ranking.GranularityDiscovery
+venv/Scripts/python.exe -m experiments.ranking.GranularityEval
+venv/Scripts/python.exe -m experiments.ranking.GranularityTrace
+venv/Scripts/python.exe -m experiments.ranking.GranularityAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Discovery](locomo-discovery.csv) · [Mixed-pool trace](mixed-trace.csv) · [Transitions](transitions.csv) · [Regression cases](trace.csv) · [Resources](resources.csv) · [Histories](histories.csv) · [All 1,250 rows](cases.csv) · [Index](../../../experiments/archive_memory/granularity_index.py) · [Evaluator](../../../experiments/archive_memory/granularity_eval.py)
+[Summary](summary.csv) · [Discovery](locomo-discovery.csv) · [Mixed-pool trace](mixed-trace.csv) · [Transitions](transitions.csv) · [Regression cases](trace.csv) · [Resources](resources.csv) · [Histories](histories.csv) · [All 1,250 rows](cases.csv) · [Index](../../../experiments/ranking/GranularityIndex.py) · [Evaluator](../../../experiments/ranking/GranularityEval.py)

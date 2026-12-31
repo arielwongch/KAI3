@@ -1,0 +1,13 @@
+group,mode,reads,supported,withdrawals,stale_on_day,stale_reads,false_removals,erased,flags,reviewed,useful
+clean,auto,768,628,48,20,76,0,0,44,0,0
+clean,immediate,768,692,48,20,76,0,0,44,32,32
+clean,fifo,768,728,48,20,40,0,0,44,44,44
+noise,auto,768,628,48,20,76,0,0,64,0,0
+noise,immediate,768,684,48,20,76,0,0,64,48,28
+noise,fifo,768,708,48,20,52,0,0,64,48,36
+b5_clean,auto,768,704,32,0,0,0,0,16,0,0
+b5_clean,immediate,768,768,32,0,0,0,0,16,16,16
+b5_clean,fifo,768,768,32,0,0,0,0,16,16,16
+b5_noise,auto,768,704,32,0,0,0,0,16,0,0
+b5_noise,immediate,768,768,32,0,0,0,0,16,16,16
+b5_noise,fifo,768,768,32,0,0,0,0,16,16,16

@@ -39,12 +39,12 @@ From the repository root with A47 caches available, run
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/a49_incoming.py
-venv/Scripts/python.exe experiments/archive_memory/a49_check.py
+venv/Scripts/python.exe -m experiments.evidence_selection.IncomingCoverage
+venv/Scripts/python.exe -m experiments.evidence_selection.CheckIncomingCoverage
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_a49_incoming test_packing_ceiling test_soft_shortlist
 ~~~
 
-[Summary](summary.csv) · [All cases and positions](cases.csv) · [Selection and audit](../../../experiments/archive_memory/a49_incoming.py) · [Independent checks](../../../experiments/archive_memory/a49_check.py)
+[Summary](summary.csv) · [All cases and positions](cases.csv) · [Selection and audit](../../../experiments/evidence_selection/IncomingCoverage.py) · [Independent checks](../../../experiments/evidence_selection/CheckIncomingCoverage.py)
 
 Token and message counts in the summary are group totals. The independent check reconstructed all 824 evidence sets using A47 positions and checked gains against A48. All 15 focused tests passed.

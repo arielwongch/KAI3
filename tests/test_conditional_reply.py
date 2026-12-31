@@ -1,9 +1,6 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from conditional_reply import route, MODES
+from experiments.speaker_routing.ConditionalReply import route, MODES
 
 
 class ConditionalReplyTests(unittest.TestCase):

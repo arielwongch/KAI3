@@ -1,7 +1,7 @@
 ﻿"""Offline A15 provenance and selector tests."""
 import unittest
 from test_multi_evidence import build
-from source_aware import provenance,constraints,policies,a6
+from experiments.retrieval.SourceAware import provenance,constraints,policies,a6
 
 
 class SourceTest(unittest.TestCase):

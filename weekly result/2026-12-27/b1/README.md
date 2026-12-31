@@ -35,7 +35,7 @@ Version history required about 3.9 times the current-only serialized payload. Ti
 
 The [protocol](protocol.md) applied the [independent review](../../../reports/architecture-reviews/2026-12-27.md) to an offline mechanism test. This is a Mem0-inspired update comparison. No claims about the deployed Mem0 service, generated answer accuracy or natural user frequencies follow from this pilot.
 
-The [script](../../../experiments/archive_memory/b1_facts.py) crosses eight attributes with five final outcomes. A six-day stream contains an initial claim, a possible interim update, a final change, correction or withdrawal, and unrelated facts. Unchanged and never-asserted controls replace writes with questions. The reader answers a current and a January 2 question after all six days. Historical answers concern earlier reports, even if corrected later. A retraction means unknown. Templates repeat across attributes. The transition tests use separate toy attributes.
+The [script](../../../experiments/fact_memory/TemporalFacts.py) crosses eight attributes with five final outcomes. A six-day stream contains an initial claim, a possible interim update, a final change, correction or withdrawal, and unrelated facts. Unchanged and never-asserted controls replace writes with questions. The reader answers a current and a January 2 question after all six days. Historical answers concern earlier reports, even if corrected later. A retraction means unknown. Templates repeat across attributes. The transition tests use separate toy attributes.
 
 The experiment uses the repo’s DialogueArchive, FactStore and TemporalFactStore. Scripted operations map supersession and correction to replacement in the current-only store. A temporal view filters the same ranked version list to records active at the query cutoff before taking two. Current facts are compared against active versions after every prefix. The reader checks dates in every arm and reads the latest matching source sentence. A known withdrawal in temporal metadata resolves to the withdrawal source at or after that date. A missing claim prompts abstention, so correct abstentions include both explicit withdrawals and retrieval misses.
 
@@ -52,7 +52,7 @@ $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
 $env:PYTHONPATH='src;tests;experiments/archive_memory'
 venv/Scripts/python.exe -m unittest test_b1_facts
-venv/Scripts/python.exe experiments/archive_memory/b1_facts.py
+venv/Scripts/python.exe -m experiments.fact_memory.TemporalFacts
 ~~~
 
 [Summary](summary.csv) · [Predictions and citations](cases.csv)

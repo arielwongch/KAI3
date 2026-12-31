@@ -42,12 +42,12 @@ From the repository root with the A47 caches and tokenizer installed, run
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
-venv/Scripts/python.exe experiments/archive_memory/a50_eviction.py
-venv/Scripts/python.exe experiments/archive_memory/a50_check.py
+venv/Scripts/python.exe -m experiments.packing.EvictionCosts
+venv/Scripts/python.exe -m experiments.packing.CheckEvictionCosts
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_a50_eviction test_a49_incoming test_packing_ceiling test_soft_shortlist
 ~~~
 
-[Summary](summary.csv) · [Case changes and message positions](cases.csv) · [Policy](../../../experiments/archive_memory/a50_eviction.py) · [Independent checks](../../../experiments/archive_memory/a50_check.py)
+[Summary](summary.csv) · [Case changes and message positions](cases.csv) · [Policy](../../../experiments/packing/EvictionCosts.py) · [Independent checks](../../../experiments/packing/CheckEvictionCosts.py)
 
 All 824 contexts passed checks. The independent audit reconstructed mark changes from A47 positions, checked A48 bounds, compared A49 mixed controls and verified summary totals. All 21 focused tests passed.

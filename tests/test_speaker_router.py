@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from speaker_router import route
-from speaker_followup import followup
-from speaker_route_eval import compare
+from experiments.speaker_routing.SpeakerRouter import route
+from experiments.speaker_routing.SpeakerFollowup import followup
+from experiments.speaker_routing.SpeakerRouteEval import compare
 
 
 class SpeakerRouterTests(unittest.TestCase):

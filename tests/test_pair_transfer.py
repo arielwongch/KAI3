@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from test_independent_transfer import example
-from independent_transfer import select
-from pair_transfer_audit import paired, opportunity
+from experiments.transfer.IndependentTransfer import select
+from experiments.transfer.PairTransferAudit import paired, opportunity
 
 
 class TransferTests(unittest.TestCase):

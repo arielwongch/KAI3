@@ -1,7 +1,7 @@
 ﻿"""Offline tests of A11 enumeration, scoring and bounded search."""
 import unittest
 from test_multi_evidence import build
-from joint_selection import candidates,optimize,ARMS
+from experiments.evidence_selection.JointSelection import candidates,optimize,ARMS
 
 
 class JointSelectionTest(unittest.TestCase):

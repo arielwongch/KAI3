@@ -1,14 +1,11 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from d5_lookup import lookup, d1
-from d5_packet import sample
-from d5_audit import assess, interval
+from experiments.reader.SecondSearch import lookup, d1
+from experiments.evaluation.BlindPacket import sample
+from experiments.reader.SearchAudit import assess, interval
 
 
 class D5Tests(unittest.TestCase):

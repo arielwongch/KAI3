@@ -37,13 +37,13 @@ Run from the repository root with the local LongMemEval S source, A26/A41 manife
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/c3_transfer.py
-venv/Scripts/python.exe experiments/archive_memory/c3_check.py
+venv/Scripts/python.exe -m experiments.event_retrieval.LinkTransfer
+venv/Scripts/python.exe -m experiments.event_retrieval.CheckLinkTransfer
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_c3_transfer test_c1_links test_c2_selective
 ~~~
 
-[Summary](summary.csv) · [Cases](cases.csv) · [Promotion and capacity checks](capacity.csv) · [Implementation](../../../experiments/archive_memory/c3_transfer.py) · [Independent check](../../../experiments/archive_memory/c3_check.py)
+[Summary](summary.csv) · [Cases](cases.csv) · [Promotion and capacity checks](capacity.csv) · [Implementation](../../../experiments/event_retrieval/LinkTransfer.py) · [Independent check](../../../experiments/event_retrieval/CheckLinkTransfer.py)
 
 
 All 15 focused tests passed. A separate audit reconstructed the 72 contexts from cached rankings, checked session overlap and measured candidate admission under the token cap.

@@ -32,11 +32,11 @@ All 64 baseline context hashes and all A48 miss ceilings matched. The independen
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
-venv/Scripts/python.exe experiments/archive_memory/a52_discovery.py
-venv/Scripts/python.exe experiments/archive_memory/a52_depth.py
-venv/Scripts/python.exe experiments/archive_memory/a52_check.py
+venv/Scripts/python.exe -m experiments.retrieval.LexicalDiscovery
+venv/Scripts/python.exe -m experiments.retrieval.LexicalDepth
+venv/Scripts/python.exe -m experiments.retrieval.CheckLexicalDiscovery
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_a52_discovery test_packing_ceiling test_soft_shortlist
 ~~~
 
-[Summary](summary.csv) · [All contexts](cases.csv) · [A48 failure diagnoses](../../2026-12-26/packing-ceiling/README.md) · [Code](../../../experiments/archive_memory/a52_discovery.py)
+[Summary](summary.csv) · [All contexts](cases.csv) · [A48 failure diagnoses](../../2026-12-26/packing-ceiling/README.md) · [Code](../../../experiments/retrieval/LexicalDiscovery.py)

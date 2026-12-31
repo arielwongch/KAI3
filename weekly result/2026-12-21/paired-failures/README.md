@@ -48,6 +48,6 @@ Multi-hop accounts for 27/70 misses, open-domain 22, temporal 15, and single-hop
 
 ## Reproduction
 
-Run `python experiments/archive_memory/paired_audit.py` with the saved run files present. It checks original question mappings, source histories, delivered text, case identities and complete review coverage. It joins the [manual labels](../../../experiments/archive_memory/paired_review.txt) to the saved outputs and writes the three CSVs plus the complete reader contexts to local instance/archive_memory/paired_review_contexts.json. No provider calls are made.
+Run `python -m experiments.archive_memory.PairedReview` with the saved run files present. It checks original question mappings, source histories, delivered text, case identities and complete review coverage. It joins the [manual labels](../../../experiments/archive_memory/paired_review.txt) to the saved outputs and writes the three CSVs plus the complete reader contexts to local instance/archive_memory/paired_review_contexts.json. No provider calls are made.
 
 The other_correct column lists eight alternatives checked individually where successful. The alternatives are individual fusion, tiered retrieval, neighboring windows, MMR, graph, profiles, mixed and episodes. At least one succeeded on 29 misses. On 32 misses neither those alternatives nor full history succeeded. These are retrospective comparisons, not deployable selection accuracy.

@@ -1,11 +1,8 @@
 ﻿"""Local regression cases for A5 retrieval."""
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from iterative import group, merge, search
+from experiments.retrieval.Iterative import group, merge, search
 
 
 class Iterative(unittest.TestCase):

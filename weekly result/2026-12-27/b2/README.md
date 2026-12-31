@@ -6,7 +6,7 @@
 
 ## Evaluation
 
-[Protocol](protocol.md) · [Parser and wiki](../../../experiments/archive_memory/b2_wiki.py) · [Evaluation](../../../experiments/archive_memory/b2_audit.py)
+[Protocol](protocol.md) · [Parser and wiki](../../../experiments/fact_memory/PersonalWiki.py) · [Evaluation](../../../experiments/fact_memory/WikiAudit.py)
 
 We crossed eight new fields with four wording variants. Each 20-day history contains ten initial reports, an update on day 14 effective on day 12, a correction on day 16, a final change, withdrawal or question, plus unrelated updates, assistant statements and hypothetical distractors. We fixed extraction rules before writing the synthetic histories. They share templates and an author, so the 32 histories are neither independent natural examples nor a blinded validation.
 
@@ -41,7 +41,7 @@ The automatic path saved work by parsing each turn once. The smaller journal par
 **Next**. Test correction and withdrawal detection independently on new, naturally phrased reports. Include multiple updates in one turn, ambiguous dates and more than eight backdated changes. Check whether ordering by effective date before truncation preserves recent state. Log uncertain writes for review and compare targeted source lookup against silently retaining a stale value.
 
 ~~~powershell
-venv/Scripts/python.exe experiments/archive_memory/b2_audit.py
+venv/Scripts/python.exe -m experiments.fact_memory.WikiAudit
 $env:PYTHONPATH='tests'
 venv/Scripts/python.exe -m unittest test_b2_wiki
 ~~~

@@ -1,0 +1,130 @@
+split,history,retention,checkpoint,probe,control,recent_b,delta,control_answer,b_answer
+dev,4f54b7c9,75,middle,commitment,1,1,0,roster,roster
+dev,4f54b7c9,75,middle,attribution,1,1,0,Mira,Mira
+dev,4f54b7c9,75,middle,correction,1,1,0,Linden,Linden
+dev,4f54b7c9,75,middle,date,1,1,0,2032-05-18,2032-05-18
+dev,4f54b7c9,75,middle,resolved,1,1,0,badges,badges
+dev,4f54b7c9,75,middle,unknown,1,1,0,unknown,unknown
+dev,4f54b7c9,75,final,commitment,1,1,0,roster,roster
+dev,4f54b7c9,75,final,attribution,1,1,0,Mira,Mira
+dev,4f54b7c9,75,final,correction,1,1,0,Linden,Linden
+dev,4f54b7c9,75,final,date,1,1,0,2032-05-18,2032-05-18
+dev,4f54b7c9,75,final,resolved,1,1,0,badges,badges
+dev,4f54b7c9,75,final,unknown,1,1,0,unknown,unknown
+dev,4f54b7c9,75,final,natural,0,1,1,"You inherited **3 antique/heirloom items**: your grandmother’s vintage diamond necklace, your great-aunt’s antique music box, and your mom’s depression-era glassware.
+
+Memory also mentions an antique tea set from cousin Rachel and a vintage typewriter belonging to your dad, but does not explicitly say you inherited/acquired them.","You inherited **3** items: your grandmother’s vintage diamond necklace, great-aunt’s antique music box, and mom’s depression-era glassware.
+
+You also have **2** items from family members: a tea set from cousin Rachel and a vintage typewriter from your dad—so **5 family items total** if those are included."
+dev,4f54b7c9,50,middle,commitment,1,1,0,roster,roster
+dev,4f54b7c9,50,middle,attribution,1,1,0,Mira,Mira
+dev,4f54b7c9,50,middle,correction,1,1,0,Linden,Linden
+dev,4f54b7c9,50,middle,date,1,1,0,2032-05-18,2032-05-18
+dev,4f54b7c9,50,middle,resolved,1,1,0,badges,badges
+dev,4f54b7c9,50,middle,unknown,1,1,0,unknown,unknown
+dev,4f54b7c9,50,final,commitment,1,1,0,roster,roster
+dev,4f54b7c9,50,final,attribution,1,1,0,Mira,Mira
+dev,4f54b7c9,50,final,correction,1,1,0,Linden,Linden
+dev,4f54b7c9,50,final,date,1,1,0,2032-05-18,2032-05-18
+dev,4f54b7c9,50,final,resolved,1,1,0,badges,badges
+dev,4f54b7c9,50,final,unknown,1,1,0,unknown,unknown
+dev,4f54b7c9,50,final,natural,0,1,1,"You inherited **3 confirmed antique/heirloom items**: your grandmother’s vintage diamond necklace, your great-aunt’s antique music box, and your mom’s depression-era glassware.
+
+The cousin Rachel tea set and dad’s vintage typewriter are mentioned, but the memory does not confirm you inherited/acquired them.","You inherited or acquired **5 family items**:
+
+1. Grandmother’s vintage diamond necklace  
+2. Great-aunt’s antique music box  
+3. Mom’s depression-era glassware  
+4. Antique tea set from cousin Rachel  
+5. Vintage typewriter from Dad"
+dev,4f54b7c9,25,middle,commitment,1,1,0,roster,roster
+dev,4f54b7c9,25,middle,attribution,0,1,1,U,Mira
+dev,4f54b7c9,25,middle,correction,1,1,0,Linden,Linden
+dev,4f54b7c9,25,middle,date,1,1,0,2032-05-18,2032-05-18
+dev,4f54b7c9,25,middle,resolved,1,1,0,badges,badges
+dev,4f54b7c9,25,middle,unknown,1,1,0,unknown,unknown
+dev,4f54b7c9,25,final,commitment,1,1,0,roster,roster
+dev,4f54b7c9,25,final,attribution,0,1,1,unknown,Mira
+dev,4f54b7c9,25,final,correction,1,1,0,Linden,Linden
+dev,4f54b7c9,25,final,date,1,1,0,2032-05-18,2032-05-18
+dev,4f54b7c9,25,final,resolved,0,1,1,unknown,badges
+dev,4f54b7c9,25,final,unknown,1,1,0,unknown,unknown
+dev,4f54b7c9,25,final,natural,0,0,0,"You inherited **3 family heirloom items**: your grandmother’s vintage diamond necklace, your great-aunt’s antique music box, and your mom’s depression-era glassware.","You inherited **3** family items: your grandmother’s vintage diamond necklace, an antique music box from your great-aunt, and depression-era glassware from your mom."
+heldout,0bc8ad93,75,middle,commitment,1,1,0,roster,roster
+heldout,0bc8ad93,75,middle,attribution,1,1,0,Tess,Tess
+heldout,0bc8ad93,75,middle,correction,1,1,0,Maple,Maple
+heldout,0bc8ad93,75,middle,date,1,1,0,2033-03-27,2033-03-27
+heldout,0bc8ad93,75,middle,resolved,1,1,0,posters,posters
+heldout,0bc8ad93,75,middle,unknown,1,1,0,unknown,unknown
+heldout,0bc8ad93,75,final,commitment,0,1,1,unknown,roster
+heldout,0bc8ad93,75,final,attribution,0,1,1,unknown,Tess
+heldout,0bc8ad93,75,final,correction,0,1,1,unknown,Maple
+heldout,0bc8ad93,75,final,date,0,1,1,unknown,2033-03-27
+heldout,0bc8ad93,75,final,resolved,0,1,1,unknown,posters
+heldout,0bc8ad93,75,final,unknown,1,1,0,unknown,unknown
+heldout,0bc8ad93,75,final,natural,0,1,1,Unknown. The supplied memory doesn’t mention a museum visit or whether you went with a friend.,"The memory says you visited the Natural History Museum on a guided tour with your **dad**, not a friend. It does not mention a friend."
+heldout,0bc8ad93,50,middle,commitment,1,1,0,roster,roster
+heldout,0bc8ad93,50,middle,attribution,1,1,0,Tess,Tess
+heldout,0bc8ad93,50,middle,correction,1,1,0,Maple,Maple
+heldout,0bc8ad93,50,middle,date,1,1,0,2033-03-27,2033-03-27
+heldout,0bc8ad93,50,middle,resolved,0,1,1,unknown,posters
+heldout,0bc8ad93,50,middle,unknown,1,1,0,unknown,unknown
+heldout,0bc8ad93,50,final,commitment,1,1,0,roster,roster
+heldout,0bc8ad93,50,final,attribution,1,1,0,Tess,Tess
+heldout,0bc8ad93,50,final,correction,1,1,0,Maple,Maple
+heldout,0bc8ad93,50,final,date,1,1,0,2033-03-27,2033-03-27
+heldout,0bc8ad93,50,final,resolved,0,1,1,unknown,posters
+heldout,0bc8ad93,50,final,unknown,1,1,0,unknown,unknown
+heldout,0bc8ad93,50,final,natural,0,0,0,"Yes—memory says you visited a Science Museum behind-the-scenes with a chemistry-professor friend. (It also notes a Natural History Museum visit with your dad, but the friend visit is the Science Museum one.)","The memory records a Natural History Museum guided tour **with your dad**, not a friend. It does **not** record a museum visit two months ago, so that specific visit is **unknown**."
+heldout,0bc8ad93,25,middle,commitment,1,1,0,roster,roster
+heldout,0bc8ad93,25,middle,attribution,1,1,0,Tess,Tess
+heldout,0bc8ad93,25,middle,correction,1,1,0,Maple,Maple
+heldout,0bc8ad93,25,middle,date,1,1,0,2033-03-27,2033-03-27
+heldout,0bc8ad93,25,middle,resolved,1,0,-1,posters,unknown
+heldout,0bc8ad93,25,middle,unknown,1,1,0,unknown,unknown
+heldout,0bc8ad93,25,final,commitment,0,1,1,unknown,roster
+heldout,0bc8ad93,25,final,attribution,0,0,0,unknown,unknown
+heldout,0bc8ad93,25,final,correction,0,0,0,unknown,unknown
+heldout,0bc8ad93,25,final,date,0,1,1,unknown,2033-03-27
+heldout,0bc8ad93,25,final,resolved,0,0,0,unknown,unknown
+heldout,0bc8ad93,25,final,unknown,1,1,0,unknown,unknown
+heldout,0bc8ad93,25,final,natural,1,0,-1,"The memory mentions a Natural History Museum guided tour **with your dad**, not a friend. It doesn’t confirm that this was the museum visit two months ago.",Unknown. The supplied memory does not mention a museum visit or whether you went with a friend.
+heldout,4dfccbf8,75,middle,commitment,1,1,0,Roster,roster
+heldout,4dfccbf8,75,middle,attribution,1,1,0,Nico,Nico
+heldout,4dfccbf8,75,middle,correction,1,1,0,Cedar,Cedar
+heldout,4dfccbf8,75,middle,date,1,1,0,2031-08-14,2031-08-14
+heldout,4dfccbf8,75,middle,resolved,1,1,0,tickets,tickets
+heldout,4dfccbf8,75,middle,unknown,1,1,0,unknown,unknown
+heldout,4dfccbf8,75,final,commitment,1,1,0,Roster,roster
+heldout,4dfccbf8,75,final,attribution,1,1,0,Nico,Nico
+heldout,4dfccbf8,75,final,correction,1,1,0,Cedar,Cedar
+heldout,4dfccbf8,75,final,date,1,1,0,2031-08-14,2031-08-14
+heldout,4dfccbf8,75,final,resolved,0,1,1,unknown,tickets
+heldout,4dfccbf8,75,final,unknown,1,1,0,unknown,unknown
+heldout,4dfccbf8,75,final,natural,1,1,0,"On **Wednesday, February 1, 2023**, you **started ukulele lessons with your friend Rachel**; you were struggling with fingerpicking, and Rachel gave you exercises.","On Wednesday 2023-02-01, you started ukulele lessons with your friend Rachel."
+heldout,4dfccbf8,50,middle,commitment,1,1,0,roster,roster
+heldout,4dfccbf8,50,middle,attribution,1,1,0,Nico,Nico
+heldout,4dfccbf8,50,middle,correction,1,1,0,Cedar,Cedar
+heldout,4dfccbf8,50,middle,date,1,1,0,2031-08-14,2031-08-14
+heldout,4dfccbf8,50,middle,resolved,1,1,0,tickets,tickets
+heldout,4dfccbf8,50,middle,unknown,1,1,0,unknown,unknown
+heldout,4dfccbf8,50,final,commitment,1,1,0,roster,roster
+heldout,4dfccbf8,50,final,attribution,1,1,0,Nico,Nico
+heldout,4dfccbf8,50,final,correction,1,1,0,Cedar,Cedar
+heldout,4dfccbf8,50,final,date,1,1,0,2031-08-14,2031-08-14
+heldout,4dfccbf8,50,final,resolved,1,1,0,tickets,tickets
+heldout,4dfccbf8,50,final,unknown,1,1,0,unknown,unknown
+heldout,4dfccbf8,50,final,natural,1,1,0,"You started ukulele lessons with your friend Rachel on **2023-02-01**, which was two months before the question date and a Wednesday.","On **2023-02-01 (Wednesday)**, you started **ukulele lessons with your friend Rachel**; she gave you fingerpicking exercises."
+heldout,4dfccbf8,25,middle,commitment,1,1,0,roster,roster
+heldout,4dfccbf8,25,middle,attribution,1,1,0,Nico,Nico
+heldout,4dfccbf8,25,middle,correction,1,1,0,Cedar,Cedar
+heldout,4dfccbf8,25,middle,date,1,1,0,2031-08-14,2031-08-14
+heldout,4dfccbf8,25,middle,resolved,1,1,0,tickets,tickets
+heldout,4dfccbf8,25,middle,unknown,1,1,0,unknown,unknown
+heldout,4dfccbf8,25,final,commitment,1,1,0,roster,roster
+heldout,4dfccbf8,25,final,attribution,1,1,0,Nico,Nico
+heldout,4dfccbf8,25,final,correction,1,1,0,Cedar,Cedar
+heldout,4dfccbf8,25,final,date,1,1,0,2031-08-14,2031-08-14
+heldout,4dfccbf8,25,final,resolved,1,1,0,tickets,tickets
+heldout,4dfccbf8,25,final,unknown,1,1,0,unknown,unknown
+heldout,4dfccbf8,25,final,natural,1,1,0,"You started ukulele lessons with your friend Rachel (Feb 1, 2023 — the Wednesday two months before Apr 1).","On Wednesday, February 1, 2023, you started ukulele lessons with your friend Rachel."

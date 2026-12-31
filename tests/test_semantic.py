@@ -1,10 +1,7 @@
 ﻿"""A8 deterministic unit tests, no model download."""
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from semantic import fusion,orders,semantic_scores
+from experiments.retrieval.SemanticRetrieval import fusion,orders,semantic_scores
 
 
 class Fake:

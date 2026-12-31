@@ -43,12 +43,12 @@ User ranking uses the user message score, falling back to the whole pair when no
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/user_first.py
+venv/Scripts/python.exe -m experiments.speaker_routing.UserFirst
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [168 contexts and evicted positions](cases.csv) · [88 clue traces](clues.csv) · [Implementation](../../../experiments/archive_memory/user_first.py) · [Tests](../../../tests/test_user_first.py)
+[Summary](summary.csv) · [168 contexts and evicted positions](cases.csv) · [88 clue traces](clues.csv) · [Implementation](../../../experiments/speaker_routing/UserFirst.py) · [Tests](../../../tests/test_user_first.py)
 
 Ranks are one-based. Message positions and pair indices are zero-based. Blank ranks indicate clues outside the candidate pool. Wins and losses use the whole-pair keyword baseline. Member wins and losses use keyword selection under the same ranking.

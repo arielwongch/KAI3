@@ -37,12 +37,12 @@ Cross whole-pair and user-message ranking with keyword versus user-first message
 
 ## Method and reproduction
 
-The [experiment](../../../experiments/archive_memory/speaker_ranking.py) uses cached A23 local scores. The role variants score the requested speaker, using the higher score for repeated roles and whole-pair scoring for singletons or missing roles. All use the same keyword member selection, joint optimizer, two incoming slots, 800 incoming tokens and 3,200 raw and reader tokens. Only scoring diagnostics use annotations and question categories. All 84 A23 whole-pair and maximum-score keyword controls matched. All 153 offline tests passed. Production defaults are unchanged.
+The [experiment](../../../experiments/speaker_routing/SpeakerRanking.py) uses cached A23 local scores. The role variants score the requested speaker, using the higher score for repeated roles and whole-pair scoring for singletons or missing roles. All use the same keyword member selection, joint optimizer, two incoming slots, 800 incoming tokens and 3,200 raw and reader tokens. Only scoring diagnostics use annotations and question categories. All 84 A23 whole-pair and maximum-score keyword controls matched. All 153 offline tests passed. Production defaults are unchanged.
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/speaker_ranking.py
+venv/Scripts/python.exe -m experiments.speaker_routing.SpeakerRanking
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline

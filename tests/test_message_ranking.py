@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from types import SimpleNamespace
 from unittest.mock import patch
-from message_ranking import evaluate, hits, rankings, ranks
+from experiments.ranking.MessageRanking import evaluate, hits, rankings, ranks
 
 
 class MessageRankingTests(unittest.TestCase):
@@ -37,9 +34,9 @@ class MessageRankingTests(unittest.TestCase):
         data = dict(pair=dict(scores={0: 1}, seconds=1), turn=dict(scores={}, seconds=0),
                     device="cpu")
         case = dict(question_id="q", question_type="example")
-        with patch("message_ranking.a14.rerank", return_value=row), \
-             patch("message_ranking.a5.marked_ids", return_value={"clue"}), \
-             patch("message_ranking.render", return_value="text"):
+        with patch("experiments.ranking.MessageRanking.a14.rerank", return_value=row), \
+             patch("experiments.ranking.MessageRanking.a5.marked_ids", return_value={"clue"}), \
+             patch("experiments.ranking.MessageRanking.render", return_value="text"):
             rows, trace, _ = evaluate(case, entries, [entries], [0], dict(overlap=pack, single=pack),
                                       data, SimpleNamespace(count=lambda s: 1))
         self.assertEqual(len(rows), 6)

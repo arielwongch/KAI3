@@ -1,13 +1,10 @@
-import sys
 import unittest
 import numpy as np
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from types import SimpleNamespace
 from unittest.mock import patch
-from d4_answers import OPTIONS, generate, route, select
-from d4_audit import contains_reference, paired_interval, selected_cap, summarize
+from experiments.reader.ContextBudgets import OPTIONS, generate, route, select
+from experiments.reader.BudgetAudit import contains_reference, paired_interval, selected_cap, summarize
 
 
 class D4Tests(unittest.TestCase):
@@ -48,7 +45,7 @@ class D4Tests(unittest.TestCase):
                  for i,t in enumerate(("Tokyo", "Paris"))]
         job = ("id", pairs, [0,1], {"ids":[0,1]}, {"question":"Paris?", "answer":"Tokyo"})
         model = SimpleNamespace(predict_proba=lambda _: np.array([[0.8,0.2]]))
-        with patch("d2_reader.d1.FIRST", 2):
+        with patch("experiments.reader.LocalController.d1.FIRST", 2):
             r = route(job, SimpleNamespace(count=lambda s:len(s.split())), model)
         self.assertEqual(selected_cap("rule", r), 6000)
         self.assertEqual(selected_cap("learned", r), 3200)

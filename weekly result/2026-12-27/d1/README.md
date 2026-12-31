@@ -17,7 +17,7 @@
 
 ## Controlled lookup
 
-The [controller](../../../experiments/archive_memory/d1_active_lookup.py) reuses [A5](../../2026-12-21/iterative-retrieval/README.md) rankings and lexical search. It reads the leading whole pairs of the baseline up to 2,400 tokens. If a non-stopword content term from the question is absent, the selective policy requests one lexical lookup using the whole question. The targeted variant sends only missing terms. Always searches on every input. With no request, the original ranking supplies the remainder.
+The [controller](../../../experiments/reader/ActiveLookup.py) reuses [A5](../../2026-12-21/iterative-retrieval/README.md) rankings and lexical search. It reads the leading whole pairs of the baseline up to 2,400 tokens. If a non-stopword content term from the question is absent, the selective policy requests one lexical lookup using the whole question. The targeted variant sends only missing terms. Always searches on every input. With no request, the original ranking supplies the remainder.
 
 A lookup keeps the entire first page, skips duplicate pairs, fills remaining space with lexical results and backfills from the baseline. All outputs are chronological and capped at 3,200 evidence tokens. The first page is counted once. There is no extra model prompt or generated query. Search timings in [summary.csv](summary.csv) are cumulative local lexical search milliseconds per arm. The single-pass ranking was cached. These timings exclude packing, model generation and initial retrieval.
 
@@ -38,8 +38,8 @@ Use the local A5 inputs, cached ranks and tokenizer. The comparison command addi
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/d1_active_lookup.py
-venv/Scripts/python.exe experiments/archive_memory/d1_compare.py
+venv/Scripts/python.exe -m experiments.reader.ActiveLookup
+venv/Scripts/python.exe -m experiments.reader.CompareLookups
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_d1_active_lookup
 ~~~

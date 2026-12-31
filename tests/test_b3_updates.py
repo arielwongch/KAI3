@@ -1,10 +1,7 @@
-import sys
-from pathlib import Path
 import unittest
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from b2_wiki import Change, Turn
-from b3_updates import extract, read
+from experiments.fact_memory.PersonalWiki import Change, Turn
+from experiments.fact_memory.FactUpdates import extract, read
 
 
 class ChangeTests(unittest.TestCase):

@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from joint_replacement import select
-from joint_replacement_audit import compare
+from experiments.packing.JointReplacement import select
+from experiments.packing.JointReplacementAudit import compare
 from unittest.mock import patch
 
 
@@ -25,7 +22,7 @@ class JointReplacementTests(unittest.TestCase):
                 return 3201 if text.count("x") > reader_limit else 100
             return 3201 if len(text.split("\n\n")) > capacity else 100
 
-        with patch("joint_replacement.render", side_effect=lambda e, ids: "reader"+"x"*len(ids)):
+        with patch("experiments.packing.JointReplacement.render", side_effect=lambda e, ids: "reader"+"x"*len(ids)):
             return select(entries, pairs, [0, 1, 2], [3, 4], dict(ids=[0, 1, 4, 5]),
                           {4: 1, 5: score}, {0: -10, 1: 5, 2: 3}, question,
                           SimpleNamespace(count=count))

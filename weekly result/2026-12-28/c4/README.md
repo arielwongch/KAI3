@@ -27,7 +27,7 @@ A conversation date tells us when an event was reported. It can differ from the 
 
 ## Method and verification
 
-[Calendar policy](../../../experiments/archive_memory/c4_calendar.py) · [Audit](../../../experiments/archive_memory/c4_audit.py) · [Summary](summary.csv) · [Cases](cases.csv) · [Missing pairs](gaps.csv)
+[Calendar policy](../../../experiments/event_retrieval/CalendarSearch.py) · [Audit](../../../experiments/event_retrieval/CalendarAudit.py) · [Summary](summary.csv) · [Cases](cases.csv) · [Missing pairs](gaps.csv)
 
 We replayed the [C3](../../2026-12-27/c3/README.md) cohort with its cached paired ranking. The single pass reproduced C3 token counts and evidence totals. Both controls matched [D3](../../2026-12-27/d3/README.md) case by case on required marks, found marks and completeness. Lookup keeps the same prefix up to 2,400 tokens. It reorders remaining lexical hits in blocks of six and fills to 3,200 with chronological rendering. All 216 contexts passed budget checks. Average local index and query-cue preparation took 0.71 ms and combined reranking 0.16 ms per case, excluding retrieval and packing.
 
@@ -38,7 +38,7 @@ From the repo root with C3 caches, D3 artifacts and local tokenizer installed, r
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
-venv/Scripts/python.exe experiments/archive_memory/c4_audit.py
+venv/Scripts/python.exe -m experiments.event_retrieval.CalendarAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_c4_calendar
 ~~~

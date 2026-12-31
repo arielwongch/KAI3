@@ -1,12 +1,9 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from types import SimpleNamespace
-from d3_inputs import features, visible_turns
-from d3_budget import matched_random
-from d3_lookup import grade, summarize, training
+from experiments.reader.LookupInputs import features, visible_turns
+from experiments.reader.BudgetReplay import matched_random
+from experiments.reader.LookupPrediction import grade, summarize, training
 
 
 class LookupTest(unittest.TestCase):

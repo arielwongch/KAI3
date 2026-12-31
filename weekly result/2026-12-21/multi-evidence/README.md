@@ -44,11 +44,11 @@ From the repository root with previous benchmark caches, local tokenizer and dat
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/multi_evidence.py
-venv/Scripts/python.exe experiments/archive_memory/multi_audit.py
-venv/Scripts/python.exe experiments/archive_memory/multi_trace.py
+venv/Scripts/python.exe -m experiments.evidence_selection.MultiEvidence
+venv/Scripts/python.exe -m experiments.evidence_selection.MultiAudit
+venv/Scripts/python.exe -m experiments.evidence_selection.MultiTrace
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Paired tests](paired.csv) · [Feasibility](opportunities.csv) · [Changed evidence counts](changes.csv) · [Two-pair trace](two-pair-trace.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/archive_memory/multi_evidence.py)
+[Summary](summary.csv) · [Paired tests](paired.csv) · [Feasibility](opportunities.csv) · [Changed evidence counts](changes.csv) · [Two-pair trace](two-pair-trace.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/evidence_selection/MultiEvidence.py)

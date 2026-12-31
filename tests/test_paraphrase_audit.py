@@ -1,9 +1,6 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from paraphrase_audit import compare, probe, ROUTERS
+from experiments.speaker_routing.ParaphraseAudit import compare, probe, ROUTERS
 
 
 class ParaphraseTests(unittest.TestCase):

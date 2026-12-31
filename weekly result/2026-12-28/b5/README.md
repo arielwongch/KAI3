@@ -43,9 +43,9 @@ Test whether the withdrawal cue actually governs the field. Compare immediate ad
 The [protocol](protocol.md), source and fixture [fingerprints](freeze.json) were fixed before scoring. The audit rechecks hashes. All 20 focused tests passed, and an independent replay of the saved 3,264 plans reproduced the nine summary rows for automatic and oracle support, stale counts and queue outcomes.
 
 ~~~powershell
-venv/Scripts/python.exe experiments/archive_memory/b5_audit.py
+venv/Scripts/python.exe -m experiments.fact_memory.WithdrawalAudit
 $env:PYTHONPATH='tests'
 venv/Scripts/python.exe -m unittest test_b5_review test_b4_verification test_b3_updates
 ~~~
 
-[Summary](summary.csv) · [Per-turn plans](cases.csv) · [Policy](../../../experiments/archive_memory/b5_review.py) · [Audit](../../../experiments/archive_memory/b5_audit.py) · [Tests](../../../tests/test_b5_review.py)
+[Summary](summary.csv) · [Per-turn plans](cases.csv) · [Policy](../../../experiments/fact_memory/WithdrawalReview.py) · [Audit](../../../experiments/fact_memory/WithdrawalAudit.py) · [Tests](../../../tests/test_b5_review.py)

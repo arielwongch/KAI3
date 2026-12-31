@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from pair_cost import options
-from pair_cost_audit import passed
-from soft_speaker import options as neutral
+from experiments.packing.PairCost import options
+from experiments.packing.PairCostAudit import passed
+from experiments.speaker_routing.SoftSpeaker import options as neutral
 
 
 class PairCostTests(unittest.TestCase):

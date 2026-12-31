@@ -1,10 +1,7 @@
-import sys
 import unittest
-from pathlib import Path
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-import c3_transfer as c3
+from experiments.event_retrieval import LinkTransfer as c3
 
 
 def sample(key, sid, text, question=None):

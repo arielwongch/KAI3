@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from evidence_ceiling import best, witness
-from transfer_review import ARMS, disputes
+from experiments.retrieval.EvidenceCeiling import best, witness
+from experiments.transfer.TransferReview import ARMS, disputes
 
 
 class CeilingTests(unittest.TestCase):

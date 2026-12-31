@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from allow_companions import proposals, same_parent, select
+from experiments.message_slots.AllowCompanions import proposals, same_parent, select
 
 
 class CompanionTests(unittest.TestCase):

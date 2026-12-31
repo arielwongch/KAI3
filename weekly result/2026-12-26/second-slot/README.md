@@ -44,17 +44,17 @@ First measure the attainable evidence ceiling with two, three and four incoming 
 
 ## Reproduction
 
-Use the A26, A28 and A33 caches, local models and saved control results. The [selection code](../../../experiments/archive_memory/second_slot.py) is fingerprinted before scoring.
+Use the A26, A28 and A33 caches, local models and saved control results. The [selection code](../../../experiments/message_slots/SecondSlot.py) is fingerprinted before scoring.
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/second_slot_audit.py
+venv/Scripts/python.exe -m experiments.message_slots.SecondSlotAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_second_slot test_independent_transfer test_selective_companion test_allow_companions test_pair_cost test_soft_speaker test_paraphrase_audit test_speaker_router test_fresh_user_transfer test_user_first test_speaker_ranking test_message_ranking test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Cases](cases.csv) · [Replacement decisions](decisions.csv) · [Clue presence](clues.csv) · [Audit](../../../experiments/archive_memory/second_slot_audit.py) · [Tests](../../../tests/test_second_slot.py)
+[Summary](summary.csv) · [Cases](cases.csv) · [Replacement decisions](decisions.csv) · [Clue presence](clues.csv) · [Audit](../../../experiments/message_slots/SecondSlotAudit.py) · [Tests](../../../tests/test_second_slot.py)
 
 Decision positions are zero-based. Margin is the challenger score minus the incumbent score. Wins, losses and displaced incoming user clues compare against user-first. The router columns compare against the A27 enhanced rule.

@@ -1,11 +1,8 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from fresh_user_transfer import select
-from fresh_recovery_stress import relocate
-from fresh_user_audit import shared_sessions, summarize
+from experiments.transfer.FreshUserTransfer import select
+from experiments.transfer.FreshRecoveryStress import relocate
+from experiments.transfer.FreshUserAudit import shared_sessions, summarize
 
 
 def sample(key, sid=None, text=None, kind="single-session-user"):

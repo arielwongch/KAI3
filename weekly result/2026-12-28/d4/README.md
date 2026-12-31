@@ -42,10 +42,10 @@ Run from the repository root with the original local LoCoMo data, previous bench
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/d4_answers.py
-venv/Scripts/python.exe experiments/archive_memory/d4_audit.py
+venv/Scripts/python.exe -m experiments.reader.ContextBudgets
+venv/Scripts/python.exe -m experiments.reader.BudgetAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_d4_answers
 ~~~
 
-[Generator](../../../experiments/archive_memory/d4_answers.py) · [Scorer](../../../experiments/archive_memory/d4_audit.py) · [Tests](../../../tests/test_d4_answers.py)
+[Generator](../../../experiments/reader/ContextBudgets.py) · [Scorer](../../../experiments/reader/BudgetAudit.py) · [Tests](../../../tests/test_d4_answers.py)

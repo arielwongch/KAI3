@@ -22,10 +22,10 @@ The preceding archive plan and cases must exist under instance/archive_memory. T
 ```powershell
 python tests/test_dialogue_archive.py
 python tests/test_archive_rankers.py
-python experiments/archive_memory/extensions.py
+python -m experiments.archive_memory.RetrievalVariants
 # Paid DeepSeek reader and judge. Repeat this command to resume.
-python experiments/archive_memory/run.py --extensions
-python experiments/archive_memory/compare_extensions.py
+python -m experiments.archive_memory.RunBenchmark --extensions
+python -m experiments.archive_memory.CompareVariants
 ```
 
 The last step is offline. It can also be run before paid evaluation to inspect raw evidence coverage. It produces extension-*.csv in instance/archive_memory. Scores are counts. The paired file counts wins and losses relative to the reference and flags outcomes that differ despite identical reader text.

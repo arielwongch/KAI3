@@ -34,10 +34,10 @@ With the existing A3/A4 caches, datasets and provider tokenizer installed, run f
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/iterative.py
-venv/Scripts/python.exe experiments/archive_memory/iterative_audit.py
+venv/Scripts/python.exe -m experiments.retrieval.Iterative
+venv/Scripts/python.exe -m experiments.retrieval.IterativeAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-40 tests passed. [Summary and paired tests](summary.csv) · [Discovery versus eviction](discovery.csv) · [Per-question results](cases.csv) · [Implementation](../../../experiments/archive_memory/iterative.py). Local selected IDs are under instance/iterative.
+40 tests passed. [Summary and paired tests](summary.csv) · [Discovery versus eviction](discovery.csv) · [Per-question results](cases.csv) · [Implementation](../../../experiments/retrieval/Iterative.py). Local selected IDs are under instance/iterative.

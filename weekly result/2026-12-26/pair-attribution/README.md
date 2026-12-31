@@ -43,12 +43,12 @@ Run from the repository root with local caches and model weights. All 144 offlin
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/pair_attribution.py
+venv/Scripts/python.exe -m experiments.ranking.PairAttribution
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_pair_attribution test_fixed_eviction test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Per question](cases.csv) · [22 missing clues](missing.csv) · [Packing witnesses](witnesses.csv) · [Implementation](../../../experiments/archive_memory/pair_attribution.py) · [Tests](../../../tests/test_pair_attribution.py)
+[Summary](summary.csv) · [Per question](cases.csv) · [22 missing clues](missing.csv) · [Packing witnesses](witnesses.csv) · [Implementation](../../../experiments/ranking/PairAttribution.py) · [Tests](../../../tests/test_pair_attribution.py)
 
 Pair indices and message positions are zero-based. A blank rank indicates a clue outside the pool. The keyword match flag records whether the pool's keyword selector would supply that specific message.

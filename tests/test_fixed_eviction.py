@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from fixed_eviction import a10, stricter
+from experiments.packing.FixedEviction import a10, stricter
 
 
 def setup_pack(words, cap):

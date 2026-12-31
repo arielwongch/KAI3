@@ -57,13 +57,13 @@ Run from the repository root with the existing local checkpoint, benchmark data 
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/set_shortlist.py
-venv/Scripts/python.exe experiments/archive_memory/encode_sets.py
-venv/Scripts/python.exe experiments/archive_memory/set_selection.py
-venv/Scripts/python.exe experiments/archive_memory/set_audit.py
+venv/Scripts/python.exe -m experiments.evidence_selection.SetShortlist
+venv/Scripts/python.exe -m experiments.ranking.EncodeSets
+venv/Scripts/python.exe -m experiments.evidence_selection.SetSelection
+venv/Scripts/python.exe -m experiments.evidence_selection.SetAudit
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Paired results](paired.csv) · [Shortlists](shortlists.csv) · [Regression trace](trace.csv) · [Changes](changes.csv) · [Costs](resources.csv) · [All cases](cases.csv) · [Encoder](../../../experiments/archive_memory/encode_sets.py) · [Selector](../../../experiments/archive_memory/set_selection.py)
+[Summary](summary.csv) · [Paired results](paired.csv) · [Shortlists](shortlists.csv) · [Regression trace](trace.csv) · [Changes](changes.csv) · [Costs](resources.csv) · [All cases](cases.csv) · [Encoder](../../../experiments/ranking/EncodeSets.py) · [Selector](../../../experiments/evidence_selection/SetSelection.py)

@@ -1,9 +1,6 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from pair_attribution import plans, cause
+from experiments.ranking.PairAttribution import plans, cause
 
 
 class AttributionTests(unittest.TestCase):

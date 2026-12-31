@@ -1,9 +1,6 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from b2_wiki import Change, Turn, Wiki, extract, rebuild
+from experiments.fact_memory.PersonalWiki import Change, Turn, Wiki, extract, rebuild
 
 
 class WikiTest(unittest.TestCase):

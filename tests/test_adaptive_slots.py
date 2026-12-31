@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 from types import SimpleNamespace
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from adaptive_slots import extend
+from experiments.message_slots.AdaptiveSlots import extend
 
 
 def entry(i, role):
@@ -46,7 +43,7 @@ class ExpansionTests(unittest.TestCase):
 
     def test_reader_limit(self):
         from unittest.mock import patch
-        with patch("adaptive_slots.render", return_value="a"*3201):
+        with patch("experiments.message_slots.AdaptiveSlots.render", return_value="a"*3201):
             rows, trace = self.simulate()
         self.assertEqual(rows["four"]["ids"], [0, 1, 6])
         self.assertEqual({t["reason"] for t in trace}, {"reader_cap"})

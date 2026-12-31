@@ -1,11 +1,8 @@
 ﻿"""A7 replacement tests with a deterministic whitespace tokenizer."""
-import sys
 import unittest
-from pathlib import Path
 from types import SimpleNamespace
 
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"experiments/archive_memory"))
-from variable import propose
+from experiments.retrieval.VariableBudget import propose
 
 
 class Tokens:

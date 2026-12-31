@@ -38,10 +38,10 @@ Use the C3 cache, C4 results, LongMemEval S dataset and local tokenizer from the
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='2'
-venv/Scripts/python.exe experiments/archive_memory/c5_audit.py
-venv/Scripts/python.exe experiments/archive_memory/c5_check.py
+venv/Scripts/python.exe -m experiments.event_retrieval.EventSearchAudit
+venv/Scripts/python.exe -m experiments.event_retrieval.CheckEventSearch
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_c5_events test_c4_calendar test_d1_active_lookup
 ~~~
 
-[Summary](summary.csv) · [Cases](cases.csv) · [Lexical misses](gaps.csv) · [Policy](../../../experiments/archive_memory/c5_events.py) · [Audit](../../../experiments/archive_memory/c5_audit.py) · [Independent check](../../../experiments/archive_memory/c5_check.py)
+[Summary](summary.csv) · [Cases](cases.csv) · [Lexical misses](gaps.csv) · [Policy](../../../experiments/event_retrieval/EventSearch.py) · [Audit](../../../experiments/event_retrieval/EventSearchAudit.py) · [Independent check](../../../experiments/event_retrieval/CheckEventSearch.py)

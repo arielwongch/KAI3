@@ -43,7 +43,7 @@ On LoCoMo, the deterministic rule spent 17.1% fewer answer tokens than always wi
 
 How much of this performance comes from simply spending more? Under uniformly random allocation of exactly 124 wide contexts on LoCoMo, the expected score was 137.82/200. About 11% of such allocations scored at least 141. At 101 wide contexts the expected score was 136.56 and about 20% reached 139. On LongMemEval the learned policy's 45 matched the full wide score, but 56% of random allocations of 43 wide contexts also reached 45. The exact allocation calculation conditions on these fixed outcomes and call counts. It does not control exact token expenditure or establish generalization.
 
-[Budget outcomes](budget-cases.csv) · [Allocation comparison](budget-summary.csv) · [Replay code](../../../experiments/archive_memory/d3_budget.py)
+[Budget outcomes](budget-cases.csv) · [Allocation comparison](budget-summary.csv) · [Replay code](../../../experiments/reader/BudgetReplay.py)
 
 ## Reproduction and scope
 
@@ -58,12 +58,12 @@ Run after D1, D2, C2 and C3, with their local artifacts, caches, and tokenizer. 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/d3_inputs.py
-venv/Scripts/python.exe experiments/archive_memory/d3_inputs.py --transfer
-venv/Scripts/python.exe experiments/archive_memory/d3_lookup.py
-venv/Scripts/python.exe experiments/archive_memory/d3_budget.py
+venv/Scripts/python.exe -m experiments.reader.LookupInputs
+venv/Scripts/python.exe -m experiments.reader.LookupInputs --transfer
+venv/Scripts/python.exe -m experiments.reader.LookupPrediction
+venv/Scripts/python.exe -m experiments.reader.BudgetReplay
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_d3_lookup
 ~~~
 
-[Summary](summary.csv) · [All decisions](cases.csv) · [Features and controls](../../../experiments/archive_memory/d3_inputs.py) · [Training and scoring](../../../experiments/archive_memory/d3_lookup.py)
+[Summary](summary.csv) · [All decisions](cases.csv) · [Features and controls](../../../experiments/reader/LookupInputs.py) · [Training and scoring](../../../experiments/reader/LookupPrediction.py)

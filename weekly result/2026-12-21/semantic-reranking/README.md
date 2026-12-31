@@ -47,10 +47,10 @@ Run with A3–A7 caches, local model weights and datasets present.
 
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
-venv/Scripts/python.exe experiments/archive_memory/semantic.py
-venv/Scripts/python.exe experiments/archive_memory/semantic_audit.py
+venv/Scripts/python.exe -m experiments.retrieval.SemanticRetrieval
+venv/Scripts/python.exe -m experiments.retrieval.SemanticAudit
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Selection diagnostics](selection.csv) · [Paired tests](paired.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/archive_memory/semantic.py). Detailed rankings and scores are cached in instance/semantic.
+[Summary](summary.csv) · [Selection diagnostics](selection.csv) · [Paired tests](paired.csv) · [All cases](cases.csv) · [Implementation](../../../experiments/retrieval/SemanticRetrieval.py). Detailed rankings and scores are cached in instance/semantic.

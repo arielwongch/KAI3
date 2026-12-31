@@ -43,11 +43,11 @@ Run from the repository root with cached A17 histories and local models. The dis
 ~~~powershell
 $env:HF_HUB_OFFLINE='1'
 $env:OMP_NUM_THREADS='4'
-venv/Scripts/python.exe experiments/archive_memory/transfer_ranks.py
-venv/Scripts/python.exe experiments/archive_memory/candidate_discovery.py
+venv/Scripts/python.exe -m experiments.transfer.TransferRanks
+venv/Scripts/python.exe -m experiments.retrieval.CandidateDiscovery
 $env:CHECK_LOCAL_ENCODER='1'
 $env:PYTHONPATH='src;tests'
 venv/Scripts/python.exe -m unittest test_candidate_discovery test_source_retention test_evidence_ceiling test_transfer_answers test_message_packing test_source_aware test_granularity test_set_selection test_learned_relevance test_joint_selection test_multi_evidence test_routing test_semantic test_variable test_adaptive test_iterative test_longmem_pairs test_dialogue_archive test_longmemeval test_longmemeval_baseline
 ~~~
 
-[Summary](summary.csv) · [Per question](cases.csv) · [Unseen ranks, one-based](outside.csv) · [Rank replay](../../../experiments/archive_memory/transfer_ranks.py) · [Experiment](../../../experiments/archive_memory/candidate_discovery.py) · [Tests](../../../tests/test_candidate_discovery.py)
+[Summary](summary.csv) · [Per question](cases.csv) · [Unseen ranks, one-based](outside.csv) · [Rank replay](../../../experiments/transfer/TransferRanks.py) · [Experiment](../../../experiments/retrieval/CandidateDiscovery.py) · [Tests](../../../tests/test_candidate_discovery.py)

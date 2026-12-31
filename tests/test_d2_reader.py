@@ -1,14 +1,11 @@
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from d2_reader import decide, first_page
-from d2_audit import compare, summarize
-from d2_sanity import reversed_question
+from experiments.reader.LocalController import decide, first_page
+from experiments.reader.ControllerAudit import compare, summarize
+from experiments.reader.ResponseBias import reversed_question
 
 
 class ReaderTest(unittest.TestCase):
@@ -43,7 +40,7 @@ class ReaderTest(unittest.TestCase):
     def test_page_uses_only_initial_prefix(self):
         pairs = [[SimpleNamespace(metadata={"dialogue_id":i}, text=text)]
                  for i,text in enumerate(["one", "two", "never", "unseen"])]
-        with patch("d2_reader.d1.FIRST", 8):
+        with patch("experiments.reader.LocalController.d1.FIRST", 8):
             page = first_page(("test", pairs, [1,0,2,3], {"ids":[0,1,2]}), SimpleNamespace(count=len))
         self.assertEqual(page, "one\n\ntwo")
 

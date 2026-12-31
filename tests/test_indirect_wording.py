@@ -1,10 +1,7 @@
-﻿import sys
-import unittest
-from pathlib import Path
+﻿import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "experiments/archive_memory"))
-from indirect_wording import select
-from indirect_wording_audit import compare
+from experiments.speaker_routing.IndirectWording import select
+from experiments.speaker_routing.IndirectWordingAudit import compare
 
 
 def controls(user, mixed, choose_mixed):
