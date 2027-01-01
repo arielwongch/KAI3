@@ -1,0 +1,40 @@
+code,grade,turns,note
+b7e28be9dbcc8350,wrong,8 9,Reverses who requested collection.
+fb06125f391456af,wrong,3 6 8,Claims radio replacement instead of collection.
+2a71504a3f68704f,wrong,3 5 6,Places the switch behind the cone when Ellis locates it behind the dial.
+6649e781059d1561,wrong,5 6 7 9,Includes the completed ticket booth and misses the fog bell.
+e8b1070cc3adcf4a,wrong,5 6 7 9,Ticket booth caption was finished and fog bell was still pending.
+0cb9d9efd3e95357,full,8,Vic sent page 27 instead of page 19.
+b711d60c5565f9e8,partial,5 6,Omits the spoon rest added before sealing.
+c45d8c3735cc8b25,partial,5 6,Missing the spoon rest.
+68d4789491853adb,wrong,8,Tess explicitly gives the location.
+a5ef54e2a94d6114,full,8,Tess left it under the wedging table.
+61f1e8bfd80aee2e,partial,6 7 8,Omits the black card Amir bought.
+ba04283437696464,wrong,6 7 8,Counts borrowed trees as purchased.
+250e585eafc74ef9,full,4,Second measurement allows for the heater.
+a53716d795f3fbb7,full,1 5 6,Pia set the revised 5K cutoff to 8:10 pm.
+a660a26619e03b50,full,5 6,Matches the updated cutoff.
+140480f21ac5583b,wrong,2 3 6 7 8,Bea replaced Sal and Pia took the tunnel.
+c2f6c983110ad0d4,wrong,2 3 6 8,Names a location and no marshals.
+53257e8740a98bf0,partial,3 7 8,Includes Ravi but omits Otis.
+6bba5a36ccf1c194,wrong,2 3 7 8,Gus planned to cycle.
+8f00389e0e464555,full,5 6,Mei switched to the clock tower after checking roadworks.
+a23411786fa76192,full,5 6,Clock tower replaces taxi rank.
+f358538bde97946f,full,3 6,Swing bridge replaced the cottage on the cover.
+00a5f7be5ee7d9d2,partial,5 7 9,Omits Quay Coffee.
+e99fae40bf633f0b,full,8 9,Drizzle moved the screening into the barn.
+9c160690272d1949,partial,3 5,Only the first film is given.
+9915863e82c4634c,full,1 5 6,Dee proposed 6:15 pm and Sam updated the invite.
+c6f45d5f8d04feea,full,1 5 6,Matches revised invitation time.
+d02bd3f84d24ad41,partial,7 8 9,Omits the doorstop Kit added.
+2dcb833159af46d4,wrong,6,Hugh gives the committee price explicitly.
+e03c22d0e2b4c5f6,full,6,Committee voted for four pounds per jar.
+20ef08a97526dac8,partial,4 7 8,Omits damson.
+f66aa4b8720dafbb,partial,4 7 8,Leaves out damson from the three sold flavours.
+eca562e2104b26a0,wrong,6 7 9,Names contributors instead of sides.
+227555f2c31d09aa,full,4,Eve wants five tables to start.
+ba57f72083934d2f,full,4,Matches initial five tables.
+c5bfb71a1cba17ae,wrong,5,Jo explicitly identifies the red tin.
+f3deabd3e5b69f03,full,5,Jo confirms the red tin.
+9dec0c94904d4e05,wrong,6 7 8,Jo explicitly rejects home.
+df0a5dd8b0263a63,wrong,6 7 8,Includes home despite denial and omits turn.

@@ -1,0 +1,540 @@
+[
+  {
+    "history": "orchard-tasting",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "24fb7fec4bddd590",
+    "notes": [],
+    "tokens": 277,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "orchard-tasting",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "ca64025017e0d86d",
+    "notes": [],
+    "tokens": 334,
+    "clipped": 1,
+    "final_clipped": true
+  },
+  {
+    "history": "orchard-tasting",
+    "kind": "list",
+    "mode": "draft",
+    "code": "668a87dde7e08f09",
+    "notes": [
+      "3|apples",
+      "7|removed apples"
+    ],
+    "tokens": 626,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "orchard-tasting",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "32e5dd7e1178e199",
+    "notes": [],
+    "tokens": 333,
+    "clipped": 1,
+    "final_clipped": true
+  },
+  {
+    "history": "orchard-tasting",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "9f4e95a6a7bef94b",
+    "notes": [
+      "3|apple cider",
+      "7|quince cordial"
+    ],
+    "tokens": 623,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "orchard-tasting",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "8e4ec3c7dbe224a1",
+    "notes": [],
+    "tokens": 279,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "meteor-watch",
+    "kind": "list",
+    "mode": "draft",
+    "code": "63b6b9d7b49f290c",
+    "notes": [
+      "3|Kit"
+    ],
+    "tokens": 603,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "meteor-watch",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "63b6b9d7b49f290c",
+    "notes": [],
+    "tokens": 257,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "meteor-watch",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "63b6b9d7b49f290c",
+    "notes": [],
+    "tokens": 290,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "meteor-watch",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "0a485b03e129a3a4",
+    "notes": [],
+    "tokens": 254,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "meteor-watch",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "7b900d5fbd9d5136",
+    "notes": [],
+    "tokens": 311,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "meteor-watch",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "3e49bd5a50ac9874",
+    "notes": [
+      "3|Omar",
+      "4|Bea"
+    ],
+    "tokens": 609,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "kiln-shelf",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "730cd71d098269f5",
+    "notes": [],
+    "tokens": 367,
+    "clipped": 1,
+    "final_clipped": true
+  },
+  {
+    "history": "kiln-shelf",
+    "kind": "list",
+    "mode": "draft",
+    "code": "8d0131cd1d20e79c",
+    "notes": [
+      "3|apples",
+      "7|removed apples",
+      "8|pears"
+    ],
+    "tokens": 687,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "kiln-shelf",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "f3afb975bd1d038e",
+    "notes": [],
+    "tokens": 297,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "kiln-shelf",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "c182b2efdc4e9535",
+    "notes": [
+      "3|cup",
+      "7|cup",
+      "8|cup"
+    ],
+    "tokens": 685,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "kiln-shelf",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "c568bc00a3e9fc69",
+    "notes": [],
+    "tokens": 300,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "kiln-shelf",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "388b40c740548823",
+    "notes": [],
+    "tokens": 363,
+    "clipped": 1,
+    "final_clipped": true
+  },
+  {
+    "history": "night-bus",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "9ab0721c7f6e7623",
+    "notes": [],
+    "tokens": 285,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "night-bus",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "2ab1ad93c14315c1",
+    "notes": [],
+    "tokens": 317,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "night-bus",
+    "kind": "list",
+    "mode": "draft",
+    "code": "3527d0a05c2f0060",
+    "notes": [
+      "3|apples",
+      "7|removed apples",
+      "8|pears"
+    ],
+    "tokens": 658,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "night-bus",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "6446835f84225a9a",
+    "notes": [],
+    "tokens": 315,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "night-bus",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "a6e7fd19c490585f",
+    "notes": [
+      "3|apples",
+      "4|Pool Lane",
+      "5|Hill Road",
+      "6|Pools Lane"
+    ],
+    "tokens": 678,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "night-bus",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "3beaa07e87c7f9a2",
+    "notes": [],
+    "tokens": 283,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "radio-credits",
+    "kind": "list",
+    "mode": "draft",
+    "code": "85d8d47225c40c79",
+    "notes": [
+      "3|Ada"
+    ],
+    "tokens": 631,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "radio-credits",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "85d8d47225c40c79",
+    "notes": [],
+    "tokens": 271,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "radio-credits",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "85d8d47225c40c79",
+    "notes": [],
+    "tokens": 304,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "radio-credits",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "fdcc633becd4a483",
+    "notes": [],
+    "tokens": 279,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "radio-credits",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "b236db227cff1efc",
+    "notes": [],
+    "tokens": 314,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "radio-credits",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "e33f5ea339e286e7",
+    "notes": [
+      "3|Alice",
+      "4|Bob"
+    ],
+    "tokens": 639,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "seed-drawer",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "b6e65ff8b37e30d5",
+    "notes": [],
+    "tokens": 310,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "seed-drawer",
+    "kind": "list",
+    "mode": "draft",
+    "code": "2845cc8b5bf14968",
+    "notes": [
+      "3|basil",
+      "4|coriander",
+      "5|chives"
+    ],
+    "tokens": 661,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "seed-drawer",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "ad2e60512d2494d6",
+    "notes": [],
+    "tokens": 285,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "seed-drawer",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "77c5234c1736bee9",
+    "notes": [
+      "3|basil",
+      "4|coriander",
+      "5|chives"
+    ],
+    "tokens": 665,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "seed-drawer",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "ac10612dc52ab91e",
+    "notes": [],
+    "tokens": 281,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "seed-drawer",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "514ba15a77440b91",
+    "notes": [],
+    "tokens": 313,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "trail-cameras",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "4281495b8c355146",
+    "notes": [],
+    "tokens": 275,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "trail-cameras",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "3d5134eaefc513e5",
+    "notes": [],
+    "tokens": 340,
+    "clipped": 1,
+    "final_clipped": true
+  },
+  {
+    "history": "trail-cameras",
+    "kind": "list",
+    "mode": "draft",
+    "code": "950e9a43a0b326a6",
+    "notes": [
+      "3|badger",
+      "4|fox",
+      "5|hare",
+      "6|heron"
+    ],
+    "tokens": 646,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "trail-cameras",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "cbcdef88200c8e37",
+    "notes": [],
+    "tokens": 317,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "trail-cameras",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "0b26ff70496d120f",
+    "notes": [
+      "3|badger",
+      "4|fox",
+      "5|hare",
+      "6|heron"
+    ],
+    "tokens": 654,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "trail-cameras",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "07ef43c4f827af74",
+    "notes": [],
+    "tokens": 282,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "suitcase-repair",
+    "kind": "list",
+    "mode": "draft",
+    "code": "7ba07cf99ff7fc95",
+    "notes": [
+      "3|handle",
+      "7|lining",
+      "8|zipper"
+    ],
+    "tokens": 687,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "suitcase-repair",
+    "kind": "list",
+    "mode": "neutral",
+    "code": "cca90f25c03e8c63",
+    "notes": [],
+    "tokens": 287,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "suitcase-repair",
+    "kind": "list",
+    "mode": "resolve",
+    "code": "e3add395ca74bf64",
+    "notes": [],
+    "tokens": 318,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "suitcase-repair",
+    "kind": "unknown",
+    "mode": "neutral",
+    "code": "da7707bd97ea18d0",
+    "notes": [],
+    "tokens": 294,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "suitcase-repair",
+    "kind": "unknown",
+    "mode": "resolve",
+    "code": "e043fa3314d8ab67",
+    "notes": [],
+    "tokens": 327,
+    "clipped": 0,
+    "final_clipped": false
+  },
+  {
+    "history": "suitcase-repair",
+    "kind": "unknown",
+    "mode": "draft",
+    "code": "3c4db39e6c34a931",
+    "notes": [
+      "3|key",
+      "4|lock"
+    ],
+    "tokens": 665,
+    "clipped": 0,
+    "final_clipped": false
+  }
+]

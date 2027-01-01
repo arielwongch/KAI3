@@ -1,0 +1,70 @@
+{
+  "marina": {
+    "fields": ["dock code", "cabin key"],
+    "rows": [
+      ["My dock code is Birch.", "dock code", "Birch", 1],
+      ["My cabin key should read Lake.", "cabin key", "Lake", 2],
+      ["Starting day 8, my dock code will be Saffron.", "dock code", "Saffron", 8],
+      ["My cabin key should read Reed.", "cabin key", "Reed", 4],
+      ["Cancel the day 8 change to my dock code.", "cancel", 3],
+      ["My cabin key should read Oar.", "cabin key", "Oar", 6],
+      ["My dock code will be Sail starting day 11.", "dock code", "Sail", 11],
+      ["Do not cancel the day 11 change to my dock code."],
+      ["The harbour office is open."],
+      ["The sea is calm."],
+      ["The launch is ready."],
+      ["Cancel the day 11 change to my dock code."]
+    ]
+  },
+  "theatre": {
+    "fields": ["stage pass", "prop key"],
+    "rows": [
+      ["My stage pass should read Red.", "stage pass", "Red", 1],
+      ["My prop key is Jade.", "prop key", "Jade", 2],
+      ["My prop key should read Green.", "prop key", "Green", 3],
+      ["From day 8 through day 10, my prop key will be Jet.", "prop key", "Jet", 8, 10],
+      ["My stage pass should read Plum.", "stage pass", "Plum", 5],
+      ["Beginning on day 11, my stage pass switches to Gold.", "stage pass", "Gold", 11],
+      ["If I cancel the day 8 change to my prop key, let me know."],
+      ["The premiere was fun."],
+      ["We closed the box office."],
+      ["The crew came back."],
+      ["The scenery is dry."],
+      ["I picked up the costumes."]
+    ]
+  },
+  "clinic": {
+    "fields": ["office key", "lab code"],
+    "rows": [
+      ["My lab code should read Zinc.", "lab code", "Zinc", 1],
+      ["My office key is Sage.", "office key", "Sage", 2],
+      ["From day 10, my office key will be Dune.", "office key", "Dune", 10],
+      ["My office key should read Clay.", "office key", "Clay", 4],
+      ["From day 10, my office key will be Rock.", "office key", "Rock", 10],
+      ["Cancel the day 10 change to my office key."],
+      ["My lab code should read Air.", "lab code", "Air", 7],
+      ["From day 8 through day 9, my office key is Snow.", "office key", "Snow", 8, 9],
+      ["I bought new pens."],
+      ["The waiting area is quiet."],
+      ["The lights came on."],
+      ["My shift is over."]
+    ]
+  },
+  "archive": {
+    "fields": ["vault key", "desk pass"],
+    "rows": [
+      ["My desk pass should read Blush.", "desk pass", "Blush", 1],
+      ["My vault key is Fern.", "vault key", "Fern", 2],
+      ["From day 9, my desk pass will be Bark.", "desk pass", "Bark", 9],
+      ["My vault key should read Mint.", "vault key", "Mint", 4],
+      ["My desk pass should read Pine.", "desk pass", "Pine", 5],
+      ["Cancel the day 9 change to my desk pass.", "cancel", 3],
+      ["From day 8, my vault key will be Mist.", "vault key", "Mist", 8],
+      ["The shelves arrived."],
+      ["My vault key will become Flint on day 12.", "vault key", "Flint", 12],
+      ["Scratch that plan for the vault key on day 12.", "cancel", 9],
+      ["New folders arrived."],
+      ["The reading room is full."]
+    ]
+  }
+}

@@ -1,0 +1,2716 @@
+{
+  "marina": {
+    "perfect": {
+      "original_fifo": {
+        "current": 13,
+        "historical": 15,
+        "requests": [
+          2,
+          4,
+          5,
+          6,
+          12
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5,
+          6,
+          12
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [],
+        "cancellations": [
+          5
+        ],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 13,
+        "historical": 13,
+        "requests": [
+          2,
+          4,
+          5,
+          6,
+          12
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          4,
+          6,
+          12
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [],
+        "cancellations": [
+          5
+        ],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 15,
+        "historical": 17,
+        "requests": [
+          2,
+          4,
+          6
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          6
+        ],
+        "clarifications": [
+          12
+        ],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          5
+        ],
+        "suppressed": [
+          5
+        ]
+      },
+      "extended_active": {
+        "current": 19,
+        "historical": 22,
+        "requests": [
+          2,
+          4,
+          6
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          4
+        ],
+        "clarifications": [
+          12
+        ],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          5
+        ],
+        "suppressed": [
+          5
+        ]
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [
+          [
+            11,
+            "dock code"
+          ],
+          [
+            12,
+            "dock code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            11,
+            "dock code"
+          ],
+          [
+            12,
+            "dock code"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": [
+          [
+            4,
+            "cabin key"
+          ],
+          [
+            5,
+            "cabin key"
+          ]
+        ]
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [
+          [
+            9,
+            "cabin key"
+          ],
+          [
+            10,
+            "cabin key"
+          ],
+          [
+            11,
+            "cabin key"
+          ],
+          [
+            12,
+            "cabin key"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            6,
+            "cabin key"
+          ],
+          [
+            7,
+            "cabin key"
+          ],
+          [
+            8,
+            "cabin key"
+          ],
+          [
+            9,
+            "cabin key"
+          ],
+          [
+            10,
+            "cabin key"
+          ],
+          [
+            11,
+            "cabin key"
+          ],
+          [
+            12,
+            "cabin key"
+          ]
+        ],
+        "historical_losses": [
+          [
+            4,
+            "cabin key"
+          ],
+          [
+            5,
+            "cabin key"
+          ]
+        ]
+      }
+    },
+    "imperfect": {
+      "original_fifo": {
+        "current": 13,
+        "historical": 13,
+        "requests": [
+          2,
+          4,
+          5,
+          6,
+          12
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [
+          4
+        ],
+        "pending": [
+          5,
+          6,
+          12
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [],
+        "cancellations": [
+          5
+        ],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 13,
+        "historical": 13,
+        "requests": [
+          2,
+          4,
+          5,
+          6,
+          12
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          4,
+          6,
+          12
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [],
+        "cancellations": [
+          5
+        ],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 15,
+        "historical": 15,
+        "requests": [
+          2,
+          4,
+          6
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [
+          4
+        ],
+        "pending": [
+          6
+        ],
+        "clarifications": [
+          12
+        ],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          5
+        ],
+        "suppressed": [
+          5
+        ]
+      },
+      "extended_active": {
+        "current": 15,
+        "historical": 15,
+        "requests": [
+          2,
+          4,
+          6
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "failed": [
+          6
+        ],
+        "pending": [
+          4
+        ],
+        "clarifications": [
+          12
+        ],
+        "scheduled": [
+          3,
+          7
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          5
+        ],
+        "suppressed": [
+          5
+        ]
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [
+          [
+            11,
+            "dock code"
+          ],
+          [
+            12,
+            "dock code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            11,
+            "dock code"
+          ],
+          [
+            12,
+            "dock code"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  },
+  "theatre": {
+    "perfect": {
+      "original_fifo": {
+        "current": 11,
+        "historical": 16,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 11,
+        "historical": 15,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          3
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 11,
+        "historical": 16,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 11,
+        "historical": 15,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          3
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [
+          [
+            9,
+            "stage pass"
+          ],
+          [
+            10,
+            "stage pass"
+          ]
+        ],
+        "current_losses": [
+          [
+            11,
+            "prop key"
+          ],
+          [
+            12,
+            "prop key"
+          ]
+        ],
+        "historical_gains": [
+          [
+            5,
+            "stage pass"
+          ],
+          [
+            6,
+            "stage pass"
+          ],
+          [
+            7,
+            "stage pass"
+          ],
+          [
+            8,
+            "stage pass"
+          ],
+          [
+            9,
+            "stage pass"
+          ],
+          [
+            10,
+            "stage pass"
+          ]
+        ],
+        "historical_losses": [
+          [
+            3,
+            "prop key"
+          ],
+          [
+            4,
+            "prop key"
+          ],
+          [
+            5,
+            "prop key"
+          ],
+          [
+            6,
+            "prop key"
+          ],
+          [
+            7,
+            "prop key"
+          ],
+          [
+            11,
+            "prop key"
+          ],
+          [
+            12,
+            "prop key"
+          ]
+        ]
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [
+          [
+            9,
+            "stage pass"
+          ],
+          [
+            10,
+            "stage pass"
+          ]
+        ],
+        "current_losses": [
+          [
+            11,
+            "prop key"
+          ],
+          [
+            12,
+            "prop key"
+          ]
+        ],
+        "historical_gains": [
+          [
+            5,
+            "stage pass"
+          ],
+          [
+            6,
+            "stage pass"
+          ],
+          [
+            7,
+            "stage pass"
+          ],
+          [
+            8,
+            "stage pass"
+          ],
+          [
+            9,
+            "stage pass"
+          ],
+          [
+            10,
+            "stage pass"
+          ]
+        ],
+        "historical_losses": [
+          [
+            3,
+            "prop key"
+          ],
+          [
+            4,
+            "prop key"
+          ],
+          [
+            5,
+            "prop key"
+          ],
+          [
+            6,
+            "prop key"
+          ],
+          [
+            7,
+            "prop key"
+          ],
+          [
+            11,
+            "prop key"
+          ],
+          [
+            12,
+            "prop key"
+          ]
+        ]
+      }
+    },
+    "imperfect": {
+      "original_fifo": {
+        "current": 9,
+        "historical": 9,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "failed": [
+          3
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 9,
+        "historical": 9,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          3
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 9,
+        "historical": 9,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "failed": [
+          3
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 9,
+        "historical": 9,
+        "requests": [
+          1,
+          3,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          3
+        ],
+        "clarifications": [],
+        "scheduled": [
+          4,
+          6
+        ],
+        "parsed": [
+          4
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  },
+  "clinic": {
+    "perfect": {
+      "original_fifo": {
+        "current": 14,
+        "historical": 18,
+        "requests": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          6,
+          7
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 18,
+        "historical": 20,
+        "requests": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          4,
+          6
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 14,
+        "historical": 18,
+        "requests": [
+          1,
+          4,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          6
+        ],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 18,
+        "historical": 20,
+        "requests": [
+          1,
+          4,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          4
+        ],
+        "clarifications": [
+          6
+        ],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [
+          [
+            9,
+            "lab code"
+          ],
+          [
+            10,
+            "lab code"
+          ],
+          [
+            11,
+            "lab code"
+          ],
+          [
+            12,
+            "lab code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            7,
+            "lab code"
+          ],
+          [
+            8,
+            "lab code"
+          ],
+          [
+            9,
+            "lab code"
+          ],
+          [
+            10,
+            "lab code"
+          ],
+          [
+            11,
+            "lab code"
+          ],
+          [
+            12,
+            "lab code"
+          ]
+        ],
+        "historical_losses": [
+          [
+            4,
+            "office key"
+          ],
+          [
+            5,
+            "office key"
+          ],
+          [
+            6,
+            "office key"
+          ],
+          [
+            7,
+            "office key"
+          ]
+        ]
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [
+          [
+            9,
+            "lab code"
+          ],
+          [
+            10,
+            "lab code"
+          ],
+          [
+            11,
+            "lab code"
+          ],
+          [
+            12,
+            "lab code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            7,
+            "lab code"
+          ],
+          [
+            8,
+            "lab code"
+          ],
+          [
+            9,
+            "lab code"
+          ],
+          [
+            10,
+            "lab code"
+          ],
+          [
+            11,
+            "lab code"
+          ],
+          [
+            12,
+            "lab code"
+          ]
+        ],
+        "historical_losses": [
+          [
+            4,
+            "office key"
+          ],
+          [
+            5,
+            "office key"
+          ],
+          [
+            6,
+            "office key"
+          ],
+          [
+            7,
+            "office key"
+          ]
+        ]
+      }
+    },
+    "imperfect": {
+      "original_fifo": {
+        "current": 14,
+        "historical": 14,
+        "requests": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [
+          4
+        ],
+        "pending": [
+          6,
+          7
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 14,
+        "historical": 14,
+        "requests": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [
+          7
+        ],
+        "pending": [
+          4,
+          6
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 14,
+        "historical": 14,
+        "requests": [
+          1,
+          4,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [
+          4
+        ],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          6
+        ],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 14,
+        "historical": 14,
+        "requests": [
+          1,
+          4,
+          7
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [
+          7
+        ],
+        "pending": [
+          4
+        ],
+        "clarifications": [
+          6
+        ],
+        "scheduled": [
+          3,
+          5
+        ],
+        "parsed": [
+          3,
+          5
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  },
+  "archive": {
+    "perfect": {
+      "original_fifo": {
+        "current": 12,
+        "historical": 16,
+        "requests": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5,
+          6
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 12,
+        "historical": 12,
+        "requests": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          4,
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 12,
+        "historical": 16,
+        "requests": [
+          1,
+          4,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": [
+          6
+        ]
+      },
+      "extended_active": {
+        "current": 16,
+        "historical": 20,
+        "requests": [
+          1,
+          4,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          4
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": [
+          6
+        ]
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": [
+          [
+            4,
+            "vault key"
+          ],
+          [
+            5,
+            "vault key"
+          ],
+          [
+            6,
+            "vault key"
+          ],
+          [
+            7,
+            "vault key"
+          ]
+        ]
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [
+          [
+            9,
+            "desk pass"
+          ],
+          [
+            10,
+            "desk pass"
+          ],
+          [
+            11,
+            "desk pass"
+          ],
+          [
+            12,
+            "desk pass"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            5,
+            "desk pass"
+          ],
+          [
+            6,
+            "desk pass"
+          ],
+          [
+            7,
+            "desk pass"
+          ],
+          [
+            8,
+            "desk pass"
+          ],
+          [
+            9,
+            "desk pass"
+          ],
+          [
+            10,
+            "desk pass"
+          ],
+          [
+            11,
+            "desk pass"
+          ],
+          [
+            12,
+            "desk pass"
+          ]
+        ],
+        "historical_losses": [
+          [
+            4,
+            "vault key"
+          ],
+          [
+            5,
+            "vault key"
+          ],
+          [
+            6,
+            "vault key"
+          ],
+          [
+            7,
+            "vault key"
+          ]
+        ]
+      }
+    },
+    "imperfect": {
+      "original_fifo": {
+        "current": 12,
+        "historical": 12,
+        "requests": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [
+          4
+        ],
+        "pending": [
+          5,
+          6
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 12,
+        "historical": 12,
+        "requests": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "failed": [
+          6
+        ],
+        "pending": [
+          4,
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 12,
+        "historical": 12,
+        "requests": [
+          1,
+          4,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "failed": [
+          4
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": [
+          6
+        ]
+      },
+      "extended_active": {
+        "current": 12,
+        "historical": 12,
+        "requests": [
+          1,
+          4,
+          5
+        ],
+        "service": [
+          [
+            1,
+            1
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          4
+        ],
+        "clarifications": [],
+        "scheduled": [
+          3,
+          7,
+          9
+        ],
+        "parsed": [
+          3,
+          7
+        ],
+        "cancellations": [
+          6,
+          10
+        ],
+        "suppressed": [
+          6
+        ]
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  },
+  "orchard": {
+    "perfect": {
+      "original_fifo": {
+        "current": 16,
+        "historical": 18,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 20,
+        "historical": 22,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 16,
+        "historical": 18,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 20,
+        "historical": 22,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [
+          [
+            9,
+            "cart code"
+          ],
+          [
+            10,
+            "cart code"
+          ],
+          [
+            11,
+            "cart code"
+          ],
+          [
+            12,
+            "cart code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            7,
+            "cart code"
+          ],
+          [
+            8,
+            "cart code"
+          ],
+          [
+            9,
+            "cart code"
+          ],
+          [
+            10,
+            "cart code"
+          ],
+          [
+            11,
+            "cart code"
+          ],
+          [
+            12,
+            "cart code"
+          ]
+        ],
+        "historical_losses": [
+          [
+            5,
+            "grove key"
+          ],
+          [
+            6,
+            "grove key"
+          ]
+        ]
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [
+          [
+            9,
+            "cart code"
+          ],
+          [
+            10,
+            "cart code"
+          ],
+          [
+            11,
+            "cart code"
+          ],
+          [
+            12,
+            "cart code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            7,
+            "cart code"
+          ],
+          [
+            8,
+            "cart code"
+          ],
+          [
+            9,
+            "cart code"
+          ],
+          [
+            10,
+            "cart code"
+          ],
+          [
+            11,
+            "cart code"
+          ],
+          [
+            12,
+            "cart code"
+          ]
+        ],
+        "historical_losses": [
+          [
+            5,
+            "grove key"
+          ],
+          [
+            6,
+            "grove key"
+          ]
+        ]
+      }
+    },
+    "imperfect": {
+      "original_fifo": {
+        "current": 16,
+        "historical": 16,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 16,
+        "historical": 16,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [
+          7
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 16,
+        "historical": 16,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 16,
+        "historical": 16,
+        "requests": [
+          3,
+          5,
+          7
+        ],
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [
+          7
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          8,
+          10
+        ],
+        "scheduled": [
+          2,
+          6
+        ],
+        "parsed": [
+          2,
+          6
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  },
+  "gallery": {
+    "perfect": {
+      "original_fifo": {
+        "current": 19,
+        "historical": 21,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 20,
+        "historical": 22,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 19,
+        "historical": 21,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 20,
+        "historical": 22,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [
+          [
+            9,
+            "booth key"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            7,
+            "booth key"
+          ],
+          [
+            8,
+            "booth key"
+          ],
+          [
+            9,
+            "booth key"
+          ]
+        ],
+        "historical_losses": [
+          [
+            5,
+            "booth key"
+          ],
+          [
+            6,
+            "booth key"
+          ]
+        ]
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [
+          [
+            9,
+            "booth key"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            7,
+            "booth key"
+          ],
+          [
+            8,
+            "booth key"
+          ],
+          [
+            9,
+            "booth key"
+          ]
+        ],
+        "historical_losses": [
+          [
+            5,
+            "booth key"
+          ],
+          [
+            6,
+            "booth key"
+          ]
+        ]
+      }
+    },
+    "imperfect": {
+      "original_fifo": {
+        "current": 19,
+        "historical": 19,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_active": {
+        "current": 19,
+        "historical": 19,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [
+          7
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_fifo": {
+        "current": 19,
+        "historical": 19,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "failed": [
+          5
+        ],
+        "pending": [
+          7
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "extended_active": {
+        "current": 19,
+        "historical": 19,
+        "requests": [
+          2,
+          5,
+          7
+        ],
+        "service": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            7
+          ]
+        ],
+        "failed": [
+          7
+        ],
+        "pending": [
+          5
+        ],
+        "clarifications": [
+          4,
+          10
+        ],
+        "scheduled": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "parsed": [
+          3,
+          6,
+          8,
+          9
+        ],
+        "cancellations": [],
+        "suppressed": []
+      },
+      "original_fifo_to_extended_fifo": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "original_fifo_to_original_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      },
+      "extended_fifo_to_extended_active": {
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  }
+}

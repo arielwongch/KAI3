@@ -23,6 +23,18 @@ Start with the task you want to investigate. The [module index](ModuleIndex.md) 
 
 ## Speaker and date checks
 
+- [ListAssembly](reader/ListAssembly.py) compares direct and drafted lists. [DraftCitations](reader/DraftCitations.py) checks copying and cited text.
+- [CandidateAvailability](packing/CandidateAvailability.py) locates missing evidence in the ranking and measures how much could fit.
+- [ReviewPriority](fact_memory/ReviewPriority.py) tests allocating review credits to active corrections.
+
+- [PromptTransfer](reader/PromptTransfer.py) compares single answers and lists on complete synthetic histories.
+- [SemanticEvent](packing/SemanticEvent.py) tests event similarity and tense filters for preceding turns.
+- [ScheduledChanges](fact_memory/ScheduledChanges.py) replays future and temporary changes under limited review.
+
+- [PromptFactors](reader/PromptFactors.py) isolates brevity and speaker/time instructions on matched inputs. [PromptReview](evaluation/PromptReview.py) checks correctness and source support.
+- [TargetedQualifier](packing/TargetedQualifier.py) tests when to restore a preceding turn.
+- [DateTransfer](fact_memory/DateTransfer.py) tests backdated reports under competing reviews. [DateClarification](fact_memory/DateClarification.py) explores withholding unresolved dates.
+
 - [EffectiveDates](fact_memory/EffectiveDates.py) compares a fact's effective date with the day it was reported.
 - [QualifierReplay](packing/QualifierReplay.py) measures which evidence is displaced when retaining adjacent dialogue.
 - [ConciseAnswers](reader/ConciseAnswers.py) replays cached answers by default. The optional `--generate` flag uses local Ollama for missing responses.

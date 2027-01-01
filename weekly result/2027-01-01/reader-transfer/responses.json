@@ -1,0 +1,530 @@
+{
+  "da90a193a4e97a4f7e8053d79c38e5dd28ed4be81335c3297b76234a5ef823fd": {
+    "binding": "da90a193a4e97a4f7e8053d79c38e5dd28ed4be81335c3297b76234a5ef823fd",
+    "result": {
+      "answer": "The picture that ended up on the front of the postcard pack was the swing bridge on the front.",
+      "ms": 4305.63,
+      "prompt": 369,
+      "output": 22,
+      "stop": "stop"
+    },
+    "checksum": "d7900502252f62453afd6a158eef5dd8a3c9b8302a9e7d31ae8478f9fbeb01e9"
+  },
+  "b62c9e45c44e1a674adc2d1820887b668dbee56878945fe1d11927b1b4597f3c": {
+    "binding": "b62c9e45c44e1a674adc2d1820887b668dbee56878945fe1d11927b1b4597f3c",
+    "result": {
+      "answer": "The picture that ended up on the front of the postcard pack was the swing bridge on the front.",
+      "ms": 220.85,
+      "prompt": 327,
+      "output": 22,
+      "stop": "stop"
+    },
+    "checksum": "cc1e05824b3a728e1b7faab8a0d17b95ae790c59380a1452c077e9e3a79cf552"
+  },
+  "286bd88ee5c9c5aa26cd6360c365bfca269581554096de73f15667ee0aa2e9c7": {
+    "binding": "286bd88ee5c9c5aa26cd6360c365bfca269581554096de73f15667ee0aa2e9c7",
+    "result": {
+      "answer": "[2026-01-14] Leon: Moss Books said yes.",
+      "ms": 255.92,
+      "prompt": 323,
+      "output": 20,
+      "stop": "stop"
+    },
+    "checksum": "92a89259941201643b5c4c504e0eeb52fc1886a39d7899af6b5745aaa62af4b4"
+  },
+  "56706a3250429b9bea670e6cbe70c05704d394adb832805f72637da5c3248044": {
+    "binding": "56706a3250429b9bea670e6cbe70c05704d394adb832805f72637da5c3248044",
+    "result": {
+      "answer": "[2026-01-14] Leon: Moss Books said yes.",
+      "ms": 193.07,
+      "prompt": 365,
+      "output": 20,
+      "stop": "stop"
+    },
+    "checksum": "b74b70e01a153a4d813fbaf948f421c6a950e59de3f59c6d530d8617e269ce95"
+  },
+  "3ad91680ef91b60d0ba3f1a0e6175d3bb06d243b97d8774cf6f517cb9ff9562a": {
+    "binding": "3ad91680ef91b60d0ba3f1a0e6175d3bb06d243b97d8774cf6f517cb9ff9562a",
+    "result": {
+      "answer": "6:15 pm",
+      "ms": 145.66,
+      "prompt": 326,
+      "output": 6,
+      "stop": "stop"
+    },
+    "checksum": "1e009524b4001b89e89b0184a8af963f0f69d88f0222ee0b66a0a84c4d0da9d1"
+  },
+  "a80ff3df51eb478e90189f9391c16e6f8744e024fe368f917f19fe51f9bc469a": {
+    "binding": "a80ff3df51eb478e90189f9391c16e6f8744e024fe368f917f19fe51f9bc469a",
+    "result": {
+      "answer": "The revised start time for the first read-through was 6:15 pm.",
+      "ms": 231.77,
+      "prompt": 368,
+      "output": 18,
+      "stop": "stop"
+    },
+    "checksum": "57627f157073ff5f9c3c295f27727e22733726bac3f24f7c14b5e8623a36051d"
+  },
+  "b6699636e170b98f3f1c36fd337bba0472bb885ecc03a45e75c295c678811efa": {
+    "binding": "b6699636e170b98f3f1c36fd337bba0472bb885ecc03a45e75c295c678811efa",
+    "result": {
+      "answer": "Kit said they were packing pencils and a roll of tape for the read-through.",
+      "ms": 226.68,
+      "prompt": 371,
+      "output": 17,
+      "stop": "stop"
+    },
+    "checksum": "efaf0edd54e2e1db02021d8a4712f3488630256684f3e6c6151815128fb511dd"
+  },
+  "8b5ccbb3745d895b581180c1d2a1b17935fad5cc11f4158582f1e06812ee11bd": {
+    "binding": "8b5ccbb3745d895b581180c1d2a1b17935fad5cc11f4158582f1e06812ee11bd",
+    "result": {
+      "answer": "Kit said they were packing pencils and a roll of tape for the read-through.",
+      "ms": 185.17,
+      "prompt": 329,
+      "output": 17,
+      "stop": "stop"
+    },
+    "checksum": "d9889688e1479194852e2b43879be36b0739ff889b539afdd07ef2e9e705e49e"
+  },
+  "cb85a7c61ca431fc7dd50a768bde47da54684865bacd1dc4471e4db2cf2b9f16": {
+    "binding": "cb85a7c61ca431fc7dd50a768bde47da54684865bacd1dc4471e4db2cf2b9f16",
+    "result": {
+      "answer": "unknown",
+      "ms": 132.21,
+      "prompt": 373,
+      "output": 2,
+      "stop": "stop"
+    },
+    "checksum": "d06b8f0ea90e99e827c36116ab0e52423b26f8e273d37909af42df9cad61cded"
+  },
+  "09d22df7bdd2bafe64ecb0f1851398c3b8a97c654761de21adb4f7432f31e73a": {
+    "binding": "09d22df7bdd2bafe64ecb0f1851398c3b8a97c654761de21adb4f7432f31e73a",
+    "result": {
+      "answer": "The treats were kept in the red tin.",
+      "ms": 175.37,
+      "prompt": 331,
+      "output": 10,
+      "stop": "stop"
+    },
+    "checksum": "273efba53429dc97811f93a4ebf8ebbce0f1771e3df54d77b9d1d54af2a38294"
+  },
+  "fd08d605d80d825fa4169c6526f5b02072fb62647952ceddaaf5920d5a409bb4": {
+    "binding": "fd08d605d80d825fa4169c6526f5b02072fb62647952ceddaaf5920d5a409bb4",
+    "result": {
+      "answer": "The walking cues that Jo said Pippin knows or practises are:\n\n1. \"Wait\" at crossings\n2. \"Close\" if you want him by your knee\n3. \"Home\"",
+      "ms": 281.91,
+      "prompt": 336,
+      "output": 42,
+      "stop": "stop"
+    },
+    "checksum": "ca14ec99367ade21eea2f8ff64e9a6964a963ba5babce90115ae706132c8f50b"
+  },
+  "29c6fa1e2801e0f7e5ecc762205c6bf900a6ea6a98e27229ef56f59bbcb9b82b": {
+    "binding": "29c6fa1e2801e0f7e5ecc762205c6bf900a6ea6a98e27229ef56f59bbcb9b82b",
+    "result": {
+      "answer": "Jo said Pippin knows \"home\" and \"turn\" to head back.",
+      "ms": 175.94,
+      "prompt": 378,
+      "output": 18,
+      "stop": "stop"
+    },
+    "checksum": "f28b98b01964eb7442e7d8f27a40ad0407057e1c8176aac94ceb2c6863819fcc"
+  },
+  "146d92566c56dcee93e7ff2e5f284a53b5ce85cf49a7134a07a9f1aff893715f": {
+    "binding": "146d92566c56dcee93e7ff2e5f284a53b5ce85cf49a7134a07a9f1aff893715f",
+    "result": {
+      "answer": "Four pounds a jar.",
+      "ms": 145.89,
+      "prompt": 305,
+      "output": 6,
+      "stop": "stop"
+    },
+    "checksum": "600a69d5306caf9a98a629171baf3463b4ddd357f2de470337a94195d5b296ee"
+  },
+  "4a2a660d8383f42341e99dc8f4fddfa699d8a02dea3e748e2edb3f9d90349468": {
+    "binding": "4a2a660d8383f42341e99dc8f4fddfa699d8a02dea3e748e2edb3f9d90349468",
+    "result": {
+      "answer": "unknown",
+      "ms": 127.85,
+      "prompt": 347,
+      "output": 2,
+      "stop": "stop"
+    },
+    "checksum": "47f14b7a850815d2f2080485b2203c9b1bcf2f29df2636ad6e6a49a62fe3cf5f"
+  },
+  "b00a3886ce92bd234ff3d608976fcd4d26beda0df999e58fb3b52f89db093215": {
+    "binding": "b00a3886ce92bd234ff3d608976fcd4d26beda0df999e58fb3b52f89db093215",
+    "result": {
+      "answer": "Apricot and gooseberry were sold at the stall.",
+      "ms": 163.08,
+      "prompt": 343,
+      "output": 12,
+      "stop": "stop"
+    },
+    "checksum": "a578444e525c0afbc6fbdc1a5efb5ddba6a4119f9c04de8f12992cd9b6846bdf"
+  },
+  "9a6750f1a27b0147ef18f546f90a3641a9797735b4d6058b03e58dfbfeab2255": {
+    "binding": "9a6750f1a27b0147ef18f546f90a3641a9797735b4d6058b03e58dfbfeab2255",
+    "result": {
+      "answer": "Apricot and gooseberry.",
+      "ms": 136.06,
+      "prompt": 301,
+      "output": 7,
+      "stop": "stop"
+    },
+    "checksum": "de1735940a27ffd9cd0cf6a591de6eaf13f9d3f4c3e3304f1438bfeb5ed0a5a0"
+  },
+  "b166ba66cdecf6632204d1fa34a0ea57ed4e9bd9c5f72e670d14354b45ca8e02": {
+    "binding": "b166ba66cdecf6632204d1fa34a0ea57ed4e9bd9c5f72e670d14354b45ca8e02",
+    "result": {
+      "answer": "The station group should meet by the clock tower after Mei checked the roadworks.",
+      "ms": 180.55,
+      "prompt": 383,
+      "output": 17,
+      "stop": "stop"
+    },
+    "checksum": "92ec20d288bf0f35f5b80b894a945219925f796eb37d02b3e2102e79eb31b2dc"
+  },
+  "75efd35733b306dbb38c4f1663940c46af580f9d6be9e68c6b54e69988570823": {
+    "binding": "75efd35733b306dbb38c4f1663940c46af580f9d6be9e68c6b54e69988570823",
+    "result": {
+      "answer": "The station group should meet by the clock tower.",
+      "ms": 170.13,
+      "prompt": 341,
+      "output": 11,
+      "stop": "stop"
+    },
+    "checksum": "5c37d4e159d14f79eefad59d889b616404147ea278255c05bdef263981221fd3"
+  },
+  "296786426d7f4a438a0a87a187d559f56f17971504f1ac7fd15ddf398356210b": {
+    "binding": "296786426d7f4a438a0a87a187d559f56f17971504f1ac7fd15ddf398356210b",
+    "result": {
+      "answer": "Gus remained on the station pickup list after the changes.",
+      "ms": 188.79,
+      "prompt": 337,
+      "output": 13,
+      "stop": "stop"
+    },
+    "checksum": "b24e3431d1e862a1779d29549fda2ce908ded9bf23a146ba88c945143f73892a"
+  },
+  "6e86dd9671742b4c3c8b3f1507693ef41d7a5c2c6c2e5337be5b8f91de6e9633": {
+    "binding": "6e86dd9671742b4c3c8b3f1507693ef41d7a5c2c6c2e5337be5b8f91de6e9633",
+    "result": {
+      "answer": "Ravi remained on the station pickup list after the changes.",
+      "ms": 197.81,
+      "prompt": 379,
+      "output": 13,
+      "stop": "stop"
+    },
+    "checksum": "8997f54298c9de4a567388926db0ac99b5d8d393567d53b7a1ad5b7e0fa499af"
+  },
+  "83529cce2fc27e755265a4590aa1806e5695df36c34dd126dccfbbfd903b145c": {
+    "binding": "83529cce2fc27e755265a4590aa1806e5695df36c34dd126dccfbbfd903b145c",
+    "result": {
+      "answer": "The radio was replaced in the workshop.",
+      "ms": 157.45,
+      "prompt": 324,
+      "output": 9,
+      "stop": "stop"
+    },
+    "checksum": "4b2c6475708d518c7c53b5ffbffddcc020c0c96f4edf4cbb8595cb63f00be23c"
+  },
+  "bad1049297dc6329830b203de981f3bd361be307a3ab26f590bbc24193fc7648": {
+    "binding": "bad1049297dc6329830b203de981f3bd361be307a3ab26f590bbc24193fc7648",
+    "result": {
+      "answer": "Pat asked Ellis to collect the radio at the workshop.",
+      "ms": 189.27,
+      "prompt": 366,
+      "output": 12,
+      "stop": "stop"
+    },
+    "checksum": "959cddaf3a27b18cf7d572788e23d0e9bf116dca1425799bf5303c9ab97a2b61"
+  },
+  "8070e382546b997120159811e0452121183e7419c9b512bf6bd90d6c0d1c1ef5": {
+    "binding": "8070e382546b997120159811e0452121183e7419c9b512bf6bd90d6c0d1c1ef5",
+    "result": {
+      "answer": "The two parts Ellis replaced are the speaker cone and the switch behind it.",
+      "ms": 190.82,
+      "prompt": 362,
+      "output": 16,
+      "stop": "stop"
+    },
+    "checksum": "b4e7e3159a54ce954a8a6d28a64ea80382d8a3059a8a59bd89b1d00ebe578270"
+  },
+  "22e4e616780ec4840ade3fb10d0c70573c5601acf7e105c83f2339e902ec8e35": {
+    "binding": "22e4e616780ec4840ade3fb10d0c70573c5601acf7e105c83f2339e902ec8e35",
+    "result": {
+      "answer": "The two parts Ellis replaced are the speaker cone and the switch behind it.",
+      "ms": 227.61,
+      "prompt": 320,
+      "output": 16,
+      "stop": "stop"
+    },
+    "checksum": "d22674e7b4c25c2a3a20938c75d747c5af9794a3666f88263b4f7c50469180b0"
+  },
+  "3ff9af35c609abffef688abfb0b990977d088e7920b57ef83d84e54da12ccf2d": {
+    "binding": "3ff9af35c609abffef688abfb0b990977d088e7920b57ef83d84e54da12ccf2d",
+    "result": {
+      "answer": "The screening took place in the barn after the weather changed.",
+      "ms": 177.2,
+      "prompt": 388,
+      "output": 13,
+      "stop": "stop"
+    },
+    "checksum": "f75780e918d5f25a5081714c3cfab44c166d4a547fb4206d34cd10cf1837b2b5"
+  },
+  "b682bc7d4bd4ab126f960f14b3206f1ff8b2624322abe143dfbba6e2e4b17a29": {
+    "binding": "b682bc7d4bd4ab126f960f14b3206f1ff8b2624322abe143dfbba6e2e4b17a29",
+    "result": {
+      "answer": "The screening took place in the barn after the weather changed.",
+      "ms": 193.09,
+      "prompt": 346,
+      "output": 13,
+      "stop": "stop"
+    },
+    "checksum": "8f85f8384217a6ad96b6b917e95a41942df712022828f00b85821726d2c6922c"
+  },
+  "c50820a2e46c87a34dc21d7145bc6f79006cf86b895f07e5093980a4ce2a562f": {
+    "binding": "c50820a2e46c87a34dc21d7145bc6f79006cf86b895f07e5093980a4ce2a562f",
+    "result": {
+      "answer": "Low Water",
+      "ms": 126.82,
+      "prompt": 345,
+      "output": 3,
+      "stop": "stop"
+    },
+    "checksum": "a712d609dc70710d3a233ceed14f991eb6146af1e2b898c9abe2e8154bb7716d"
+  },
+  "72f640b103ade03db98320386e6d5fb28af4c39e1c3eeebd90d2ffe87b1cc8b3": {
+    "binding": "72f640b103ade03db98320386e6d5fb28af4c39e1c3eeebd90d2ffe87b1cc8b3",
+    "result": {
+      "answer": "Low Water",
+      "ms": 117.12,
+      "prompt": 387,
+      "output": 3,
+      "stop": "stop"
+    },
+    "checksum": "03bb607880bc2ed258606e94b9430f93b4ea5e8cbdd76135fd23604f1f2c08e9"
+  },
+  "2c6790930a6cd3f4d8d3254a184cc17abeecf596d85d08df65e8cb56d7245576": {
+    "binding": "2c6790930a6cd3f4d8d3254a184cc17abeecf596d85d08df65e8cb56d7245576",
+    "result": {
+      "answer": "Under the wedging table.",
+      "ms": 144.71,
+      "prompt": 313,
+      "output": 7,
+      "stop": "stop"
+    },
+    "checksum": "1a0e1661017bbb8d5046199fc3dacf75e8c0416efe2c1616cb635daa0916adee"
+  },
+  "2a918b442a2a5236c7f83f198082476a3942c9de76dfb41e80c1f8092c067dc8": {
+    "binding": "2a918b442a2a5236c7f83f198082476a3942c9de76dfb41e80c1f8092c067dc8",
+    "result": {
+      "answer": "unknown",
+      "ms": 133.81,
+      "prompt": 355,
+      "output": 2,
+      "stop": "stop"
+    },
+    "checksum": "c503563afce490cdd81c9ae1e927dc45e33f3af5d6c6d0e54bc166686f75adc4"
+  },
+  "0e126952bb4eccbbfe91564304f8678782571c018bddff1ffa921079d05ad45b": {
+    "binding": "0e126952bb4eccbbfe91564304f8678782571c018bddff1ffa921079d05ad45b",
+    "result": {
+      "answer": "Tess packed two cereal bowls and a butter dish into Ira's box.",
+      "ms": 191.96,
+      "prompt": 358,
+      "output": 17,
+      "stop": "stop"
+    },
+    "checksum": "77507e7ffb809ffd495e039f09f1ff6c8f58402e7445fd761190326f4fad0c48"
+  },
+  "e8bdaf6409e65ddccd97f4bc78b0a025348b84ef42989eaed72ddc8fc9fb8baf": {
+    "binding": "e8bdaf6409e65ddccd97f4bc78b0a025348b84ef42989eaed72ddc8fc9fb8baf",
+    "result": {
+      "answer": "Two cereal bowls and a butter dish.",
+      "ms": 174.02,
+      "prompt": 316,
+      "output": 9,
+      "stop": "stop"
+    },
+    "checksum": "986d5e983f9da2098fb56c94bf6ec72e609feeb2cce89b3e8cc8e528847a0163"
+  },
+  "d491621c8ce3443efc2f1594e36c174bdb64605d6c8f6dd67219343be585fbe4": {
+    "binding": "d491621c8ce3443efc2f1594e36c174bdb64605d6c8f6dd67219343be585fbe4",
+    "result": {
+      "answer": "Page 27.",
+      "ms": 149.12,
+      "prompt": 366,
+      "output": 6,
+      "stop": "stop"
+    },
+    "checksum": "14eed52d716c4404deda6c809fe694dfc1c1f834868252b7ec4302d0dfc0eeae"
+  },
+  "6ad29ddc95a2acc13898bb3e35a58efb043d2de79170b8aeb133700d153a4aff": {
+    "binding": "6ad29ddc95a2acc13898bb3e35a58efb043d2de79170b8aeb133700d153a4aff",
+    "result": {
+      "answer": "Page 27.",
+      "ms": 152.18,
+      "prompt": 324,
+      "output": 6,
+      "stop": "stop"
+    },
+    "checksum": "16d022e8451a5ed9685499c917ddf16627c53ee22ad9e62ef6cab9b7f73ab139"
+  },
+  "e20d7ec5215fbbb309ce2bc3a2001c4a94528b142fb32e2b4aa521ffcde50b52": {
+    "binding": "e20d7ec5215fbbb309ce2bc3a2001c4a94528b142fb32e2b4aa521ffcde50b52",
+    "result": {
+      "answer": "The sketches still needed captions at the end of the exchange are the ticket booth and the engine room.",
+      "ms": 210.87,
+      "prompt": 323,
+      "output": 21,
+      "stop": "stop"
+    },
+    "checksum": "e37db36ed022f1797db9631176d3b89b2dd0b382220d98c191d4d41b16beb0c7"
+  },
+  "115f08a4e3fc569cee9aac7983f49b87895cc66b5627b6141375001144b63a49": {
+    "binding": "115f08a4e3fc569cee9aac7983f49b87895cc66b5627b6141375001144b63a49",
+    "result": {
+      "answer": "The sketches still needed captions at the end of the exchange were the ticket booth and the engine room.",
+      "ms": 191.55,
+      "prompt": 365,
+      "output": 21,
+      "stop": "stop"
+    },
+    "checksum": "7a381abae1e6b462a1a5b5cc09a3e81c3fc723dccb33816c429f6728c588af08"
+  },
+  "7b12c33da0ad53fadf24287577bee62e6e8236f2c0db619fcce9e71229da3cc9": {
+    "binding": "7b12c33da0ad53fadf24287577bee62e6e8236f2c0db619fcce9e71229da3cc9",
+    "result": {
+      "answer": "8:10 pm",
+      "ms": 144.23,
+      "prompt": 315,
+      "output": 6,
+      "stop": "stop"
+    },
+    "checksum": "e4259936f5e5d80183c43a1832a3cbbd87a15afaa2a1fca2ecdb3856f2a65cee"
+  },
+  "beee099b24f414732b10c1077c25daa155e62796d568c16b9c43bc3552e97031": {
+    "binding": "beee099b24f414732b10c1077c25daa155e62796d568c16b9c43bc3552e97031",
+    "result": {
+      "answer": "Pia set the cut-off time for the 5K race to be 8:10 PM.",
+      "ms": 236.74,
+      "prompt": 357,
+      "output": 23,
+      "stop": "stop"
+    },
+    "checksum": "6230796719086d591aeadf366529b84ecce0b0997b2885b5c4e15d22bd916570"
+  },
+  "e565ea582e91c6e93721bb57442fd69dde4a5688382e05a69c67c4161295ea8b": {
+    "binding": "e565ea582e91c6e93721bb57442fd69dde4a5688382e05a69c67c4161295ea8b",
+    "result": {
+      "answer": "Sal was the final marshals at the footbridge, and Niko was the final marshals at the tunnel.",
+      "ms": 231.3,
+      "prompt": 365,
+      "output": 24,
+      "stop": "stop"
+    },
+    "checksum": "8685d91cb9c9386a3a79a138a0a0180a716dd1313597f77d166c8b83ae66f7df"
+  },
+  "8384543607675dad03d4aae66e35a5672cb32f06cdfca56747a3a13fbf98f3bb": {
+    "binding": "8384543607675dad03d4aae66e35a5672cb32f06cdfca56747a3a13fbf98f3bb",
+    "result": {
+      "answer": "old mill",
+      "ms": 128.29,
+      "prompt": 323,
+      "output": 3,
+      "stop": "stop"
+    },
+    "checksum": "deea5d2dba966226dd1dc46fab863846a747f74c09588f582972b08d235dce40"
+  },
+  "f3b1bd17a0c1c6347014d3b8d6aa34cb6c65b0a6eac9ae9c704a0cce6d7b8e4d": {
+    "binding": "f3b1bd17a0c1c6347014d3b8d6aa34cb6c65b0a6eac9ae9c704a0cce6d7b8e4d",
+    "result": {
+      "answer": "68 cm",
+      "ms": 139.4,
+      "prompt": 356,
+      "output": 4,
+      "stop": "stop"
+    },
+    "checksum": "1cb5c2122769639cec1a721bcfab9a591a20e0ee4cdd25480d7dc1262f92c7ae"
+  },
+  "65c93e0a30a2da9b51b6c8c61aea0af7b583f42b84bdf233a40cad646e49a3ce": {
+    "binding": "65c93e0a30a2da9b51b6c8c61aea0af7b583f42b84bdf233a40cad646e49a3ce",
+    "result": {
+      "answer": "68 cm",
+      "ms": 147.1,
+      "prompt": 314,
+      "output": 4,
+      "stop": "stop"
+    },
+    "checksum": "4f9c6c459591ed58dd1671fd6337974c800a379fdbfc04528a0c35709b367f66"
+  },
+  "8c12f619955336a84570cbd679c863ffab8234c444c5d4502a2e6661bd152c92": {
+    "binding": "8c12f619955336a84570cbd679c863ffab8234c444c5d4502a2e6661bd152c92",
+    "result": {
+      "answer": "The materials that Nell and Amir bought for the display are cotton batting and silver thread.",
+      "ms": 226.47,
+      "prompt": 312,
+      "output": 19,
+      "stop": "stop"
+    },
+    "checksum": "578256046f76adc96310c771c734ed9b7599afb16a53f25ca3b7b467191a416c"
+  },
+  "b019683bc1a8985d8f09c1c86a814d12fe99b7cfc120d306d9260713002897d6": {
+    "binding": "b019683bc1a8985d8f09c1c86a814d12fe99b7cfc120d306d9260713002897d6",
+    "result": {
+      "answer": "Based on the dialogue, Nell and Amir bought the following materials for the display:\n\n1. Cotton batting\n2. Silver thread\n3. Tiny trees\n4. Black card for the skyline",
+      "ms": 285.22,
+      "prompt": 354,
+      "output": 40,
+      "stop": "stop"
+    },
+    "checksum": "79b62fe98fb7711f00689ad7dff8f20d3bda8d2ce7327048dec531c5043de1a6"
+  },
+  "660f3cdf2085b71cb51ccab417fe597a75eebdcf2ac1dc65840fdc23cd77bc0d": {
+    "binding": "660f3cdf2085b71cb51ccab417fe597a75eebdcf2ac1dc65840fdc23cd77bc0d",
+    "result": {
+      "answer": "5 tables.",
+      "ms": 129.92,
+      "prompt": 317,
+      "output": 4,
+      "stop": "stop"
+    },
+    "checksum": "461cd6583876dacf78edfb1e248a6729101a9494989f9cba7af29e9122002aa9"
+  },
+  "8fe2f00c466f9d15fab82f3d8bedbe8e1ce216de53b02e6fcabfa2f9369620a9": {
+    "binding": "8fe2f00c466f9d15fab82f3d8bedbe8e1ce216de53b02e6fcabfa2f9369620a9",
+    "result": {
+      "answer": "5 tables",
+      "ms": 144.31,
+      "prompt": 359,
+      "output": 3,
+      "stop": "stop"
+    },
+    "checksum": "8b6e9d91a79b666f82cc35788b32d0af224c332191f9dc1f4547d2fdbdd6cd54"
+  },
+  "a2ae39236d180f5ae297e9c92d5c67b706534ee805c922119fa26a9282ac0d62": {
+    "binding": "a2ae39236d180f5ae297e9c92d5c67b706534ee805c922119fa26a9282ac0d62",
+    "result": {
+      "answer": "Mo and Suki",
+      "ms": 146.96,
+      "prompt": 362,
+      "output": 5,
+      "stop": "stop"
+    },
+    "checksum": "7fb9219fc26180270b7a4969ba83cea2f21c63674c684aeb43ee9976dce1dd95"
+  },
+  "75e3a0d75d9a338fdd0e22db2d7a522cb3cb68032531a450b73221cc1d88b280": {
+    "binding": "75e3a0d75d9a338fdd0e22db2d7a522cb3cb68032531a450b73221cc1d88b280",
+    "result": {
+      "answer": "Mo and Suki",
+      "ms": 145.32,
+      "prompt": 320,
+      "output": 5,
+      "stop": "stop"
+    },
+    "checksum": "6afc37cdde3991060d1c10ce82a8f080fcaed09c9e1f08f35ff360308124e200"
+  }
+}

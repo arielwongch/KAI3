@@ -1,0 +1,9 @@
+# Reader transfer | 1 January 2027
+
+Use twelve new synthetic histories independently written without inspecting the reader prompts. Each history has one single-value and one list question. Include every dated turn in order for both questions, including distractors. Use no retrieval. Verify the source against existing LoCoMo text and freeze the input before generation. This diagnostic tests the reader under complete context. It cannot establish transfer to long natural dialogues.
+
+Compare the unchanged original and neutral prompts from round 9 with the pinned local model and settings. Generate once per question and prompt, alternating which comes first and counterbalancing within question types. No answer or evidence IDs sent to the model. Only the dated text and question appear in the user message.
+
+Blindly grade distinct responses against the reference and visible history. Full requires every requested item without material unsupported extras. Accept harmless wording, equivalent units, reordered lists, numerical paraphrases and subjects unambiguously inherited from the question. A correct subset is partial unless it includes a materially wrong claim. Incorrect counts, wrong speakers, contradictions or unjustified abstention are wrong. Ambiguous evidence stays ambiguous. Check that dates and qualifiers in the question itself are substantiated, flag unsupported premises separately and exclude no rows. Cite visible turn numbers for full answers.
+
+Primary outcome is supported full answers. Report paired gains and losses overall and for each question type. Advance neutral only with more supported full answers and zero losses overall. No savings claim unless reader tokens fall at least 5% without supported losses. Report clipping, uncertainty by resampling whole histories and input limitations. No production promotion from synthetic results.

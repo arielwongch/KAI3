@@ -1,0 +1,114 @@
+{
+  "1ef58ec38968cdde226be74aeb386878bf81c05f65af0c7fc5a40349e546ab6c": {
+    "answer": "1. Apple cider\n2. Plum nectar\n3. Quince cordial",
+    "ms": 537.89,
+    "prompt": 284,
+    "output": 18,
+    "stop": "stop"
+  },
+  "858ee9e5e5b57204baad44042c04b3331aac953f29140788b0468ebb3f323aee": {
+    "answer": "1. [2026-01-10] Ravi: What are we pouring at the orchard tasting?\n2. [2026-01-11] Nell: I've bottled pear",
+    "ms": 305.11,
+    "prompt": 283,
+    "output": 48,
+    "stop": "length"
+  },
+  "4d4fa73b314ed70d45c6c06afec05b1ab3d916faa09a6789bff25b17fc256016": {
+    "answer": "1. Kit",
+    "ms": 114.96,
+    "prompt": 286,
+    "output": 4,
+    "stop": "stop"
+  },
+  "692f4eb55d70b5c0aaefba96509f9aa86ca9d98600287d36558412ad0bc8a2dd": {
+    "answer": "1. Bea\n2. Lin",
+    "ms": 134.14,
+    "prompt": 282,
+    "output": 8,
+    "stop": "stop"
+  },
+  "2ed9101fe8fa7f2b3696c4e0e87baa1860978436abec0bc9c93bc5e83b6b6eb0": {
+    "answer": "1. [2026-03-10] Yuki: Did anything on my shelf survive the firing?\n2. [2026-03-11] Sol: Your blue jug came through intact",
+    "ms": 315.85,
+    "prompt": 317,
+    "output": 48,
+    "stop": "length"
+  },
+  "b159832945a6ed64e2e7e0bfe61c2abbb542ab5fac9cb6e9395dba5c847925d0": {
+    "answer": "1. Yuki's blue jug\n2. Yuki's little cups\n3. Yuki's vase\n4. Yuki's salt pig",
+    "ms": 238.9,
+    "prompt": 313,
+    "output": 31,
+    "stop": "stop"
+  },
+  "b8a854b74e1d2886df2f26c7d2a988c709ace1ff0a5abf6034ad027b6f06c871": {
+    "answer": "1. Market Square\n2. Hill Road\n3. Pool Lane",
+    "ms": 201.33,
+    "prompt": 301,
+    "output": 15,
+    "stop": "stop"
+  },
+  "f2d193986a26eda71269cb62b5856ebf56c34bd62188e1ec4b5c8820e8f0f170": {
+    "answer": "1. Hill Road\n2. Pool Lane",
+    "ms": 145.24,
+    "prompt": 301,
+    "output": 10,
+    "stop": "stop"
+  },
+  "6c5bd3cbe623cf7ef8b818a6ec52357ccc714a09625365cc0717d0a2772588b8": {
+    "answer": "1. Ada\n2. Max\n3. Fern",
+    "ms": 154.04,
+    "prompt": 300,
+    "output": 12,
+    "stop": "stop"
+  },
+  "1f05ce5e3bc193c62fc15ef6e1da9bcdb209e5109fa9dddb61206f4c97f8a1f3": {
+    "answer": "1. [2026-05-10] Milo: I'm typing the radio drama credits. Who made the live effects?\n2. [2026-05-11] Tess: Ada worked",
+    "ms": 377.41,
+    "prompt": 299,
+    "output": 48,
+    "stop": "length"
+  },
+  "1821a9deddceef97995cd6603e09b9effedbe4be22d92f795b572e497c276591": {
+    "answer": "1. basil\n2. chives",
+    "ms": 135.11,
+    "prompt": 299,
+    "output": 9,
+    "stop": "stop"
+  },
+  "b76a72d81ad55b3c27efb7d1b5dafe3d0c12f7acef6de9c56772f8c1dd9f2b66": {
+    "answer": "1. basil\n2. chives",
+    "ms": 147.44,
+    "prompt": 301,
+    "output": 9,
+    "stop": "stop"
+  },
+  "ca221bcd0764801dff3495aa4fedc855035e7cef8f0ef78a98476ce8efcf271b": {
+    "answer": "1. Pia: I checked the creek camera. It caught a badger right before dawn.\n2. Dev: The ridge camera caught a fox at lunch.\n3. Pia: I think we got a hare at the creek too",
+    "ms": 375.51,
+    "prompt": 290,
+    "output": 48,
+    "stop": "length"
+  },
+  "15a934d602d1298b3e91ac24e2f39830b430b0d32ce9387a515799146504a9ef": {
+    "answer": "1. Pia saw a badger.\n2. Pia saw a fox.\n3. Pia saw a hare.\n4. Pia saw a heron.",
+    "ms": 280.6,
+    "prompt": 294,
+    "output": 35,
+    "stop": "stop"
+  },
+  "498e6bb9136be7055ed9e6b3963ddc9ff5b21034a4e4eaa9cb77e68e943bc913": {
+    "answer": "1. Handle\n2. Lining\n3. Zipper\n4. Rear wheels\n5. Front wheels\n6. Lock",
+    "ms": 265.65,
+    "prompt": 308,
+    "output": 28,
+    "stop": "stop"
+  },
+  "ccb73d6bde4dbb697c62a997040274f2850b0ee97a56dedfbf37fb35cb3d6a23": {
+    "answer": "1. Wax\n2. Oil",
+    "ms": 153.94,
+    "prompt": 312,
+    "output": 8,
+    "stop": "stop"
+  }
+}

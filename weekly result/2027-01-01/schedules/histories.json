@@ -1,0 +1,30 @@
+{
+  "orchard": [
+    ["My grove key is Dawn.", "grove key", "Dawn", 1],
+    ["From day 7, my grove key will be Pearl.", "grove key", "Pearl", 7],
+    ["My cart code should read Moss.", "cart code", "Moss", 3],
+    ["As of day 1 or day 2, my grove key was Plum."],
+    ["My grove key should read Pine.", "grove key", "Pine", 5],
+    ["From day 8 through day 10, my grove key will be Sun.", "grove key", "Sun", 8, 10],
+    ["My cart code should read Rain.", "cart code", "Rain", 7],
+    ["On day 11, my cart code was Snow."],
+    ["From day 4 through day 5, my cart code was Fern.", "cart code", "Fern", 4, 5],
+    ["From day 12 through day 9, my cart code will be Sage."],
+    ["The cart is empty."],
+    ["The orchard is quiet."]
+  ],
+  "gallery": [
+    ["My hall pass is Clover.", "hall pass", "Clover", 1],
+    ["My booth key should read Jade.", "booth key", "Jade", 2],
+    ["From day 5 through day 9, my hall pass will be Sky.", "hall pass", "Sky", 5, 9],
+    ["From day 6 or day 7, my hall pass will be Ice."],
+    ["My booth key should read River.", "booth key", "River", 5],
+    ["From day 7 through day 8, my hall pass will be Ash.", "hall pass", "Ash", 7, 8],
+    ["My booth key should read Ocean.", "booth key", "Ocean", 7],
+    ["From day 10, my booth key will be Rose.", "booth key", "Rose", 10],
+    ["From day 10, my booth key will be Lilac.", "booth key", "Lilac", 10],
+    ["As of day 0, my hall pass was Pearl."],
+    ["From day 12, my hall pass might be Mint."],
+    ["The show has closed."]
+  ]
+}

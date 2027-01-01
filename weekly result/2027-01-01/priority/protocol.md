@@ -1,0 +1,9 @@
+# Review priority under scheduled changes
+
+Use the two frozen round 10 histories for development replay. Score four new synthetic 12-day histories separately. Each uses two predeclared fields. A single author designed both the probes and the rule, so this is a stress test. No random split or generalization claim.
+
+Keep the round 10 writer as a control. Compare a variant recognizing “Starting day N, my X will be Y” and “My X will be Y starting day N”, plus “Cancel the day N change to my X” for exactly one known future write. A cancellation suppresses the targeted source without removing the underlying field. Test other paraphrases, negations, same date conflicts and a rejected cancellation after activation. An annotation ["cancel", source] suppresses that source. Unlabelled turns do nothing.
+
+Cross writers with FIFO and active-first review. Spend one credit per eight turns with carryover. Among flagged turns prioritize the oldest candidate whose field and effective day are known and whose proposed order is still current at service time. Compare against confirmed visible writes and other queued candidates, with no access to answers, labels or future turns. If none qualify use FIFO. Simulate perfect review as replacing the source with its annotation. Repeat with every second service consuming credit without a repair.
+
+Score exact value, effective day and source for each field after daily service, then repeat for every day using the final journal. Count paired gains and losses by history, expose all requests and review outcomes. Assess cancellations using source suppression, and scheduled writes using exact source plans even if subsequently cancelled. Advance priority only with equal spending, strict net current gain and no historical losses on new cases. No deployment decision from synthetic histories.
