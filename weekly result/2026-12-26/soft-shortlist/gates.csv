@@ -1,0 +1,6 @@
+mode,multi-session,stress,temporal-reasoning,knowledge-update,matched_original,matched_indirect,ordinary_loss,passed
+mixed,45,18,18,20,7,7,0,0
+bonus_list,45,18,18,20,7,7,0,0
+bonus,45,18,18,20,7,7,0,0
+rank_list,45,18,18,20,7,7,0,0
+rank,46,13,18,20,7,3,0,0

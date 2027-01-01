@@ -1,0 +1,8 @@
+mode,complete,found,gained,lost,evicted,recovered,added,mean_incoming,mean_reader,mean_lost_terms,mean_selection_ms,mean_historical_lookup_s
+pairs3200,29,48,0,0,0,0,0,0,2914.5952,,,0.0465
+overlap,31,54,2,0,2,8,84,399.381,2735.7857,,,5.2617
+single,31,52,2,0,3,7,81,485.2857,2752.881,,,10.4043
+keyword,28,46,1,2,6,4,81,631.2619,2705.8095,0.0714,129.7079,
+keyword_keep,29,47,1,1,5,4,81,631.2619,2706.9048,0,126.8809,
+coverage,29,45,1,1,5,2,80,626.6429,2695.9048,0.0476,128.7811,
+coverage_keep,29,45,1,1,5,2,80,626.6429,2703.4048,0,124.6554,

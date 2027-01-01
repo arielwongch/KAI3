@@ -1,0 +1,9 @@
+# D6 | Reference grading and source audit
+
+Freeze the D5 comparison before revealing individual answers. Keep the same three cached answers per question (fixed 3,200, fixed 6,000, always search at 3,200). Exclude D5's 20 reviewed questions and all cases where complete evidence differs between fixed 3,200 and always search. Draw the first two remaining questions per conversation by SHA-256 order of ["D6", key]. Review the three changes in completeness separately. They cannot affect sample estimates.
+
+First show only question, reference and distinct anonymized outputs. Share grades for identical answers to the same question. Record full for the complete requested content without a material error, partial for a correct subset or incomplete date, wrong for contradictions, wrong events and unwarranted abstention, ambiguous for unresolved interpretation. Ignore harmless wording and formatting. Freeze these grades before inspecting the sources. Seek a second blinded assistant rating of the sample and report agreement and disagreements separately if available. No claim of human independence.
+
+Then check answers against dated annotated turns in the source conversation. Record supported when the turns substantiate all material claims, contradicted when they conflict with a material claim, unverified when insufficient or ambiguous, and abstained for a non-answer. Cite turn IDs for the judgment and check their presence in each input. These checks cannot rule out other valid support elsewhere in the conversation. A supported subset can be incomplete. A complete reference match may contain unsupported additions.
+
+Report paired full-answer changes and full answers with visible source support by method, plus a separate account of every change in completeness. Keep the first grader as primary. Do not tune or promote policies on this reused sample. No new generations or paid models.

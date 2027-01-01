@@ -1,0 +1,25 @@
+﻿sample,derived_index,question,prior_cap,missing_1200,correct_1200,missing_3200,correct_3200,missing_6000,correct_6000,last_cited_pair_rank,pairs_at_6000,total_pairs
+conv-26,2,What does Melanie do to destress?,3110,D5:4 D7:22,0,D5:4 D7:22,0,D5:4 D7:22,1,98,52,214
+conv-41,0,What people has Maria met and helped while volunteering?,1223,D21:19 D27:8 D6:5,0,D21:19 D27:8,0,D21:19,0,59,46,340
+conv-41,2,What causes does John feel passionate about supporting?,1223,D12:5 D15:3 D1:8 D9:8,0,D12:5 D1:8 D9:8,0,D12:5 D9:8,1,245,50,340
+conv-41,4,What are the names of John's children?,1223,D22:7 D8:4,0,D22:7,0,D22:7,0,248,52,340
+conv-41,6,What activities has Maria done with her church friends?,1223,D25:2 D28:5,0,D28:5,1,D28:5,1,321,51,340
+conv-41,11,What event did John volunteer at last weekend?,1223,D10:13,0,,1,,1,14,45,340
+conv-42,2,What places has Joanna submitted her work to?,1399,D16:1 D2:7,0,D16:1 D2:7,0,D2:7,0,67,51,323
+conv-42,11,What kind of job is Joanna beginning to preform the duties of because of her movie scripts?,1399,D29:1,0,,1,,1,12,50,323
+conv-43,4,which country has Tim visited most frequently in his travels?,6208,D13:1 D18:1,0,D13:1 D18:1,0,D13:1 D18:1,0,178,49,349
+conv-44,2,What are the classes that Audrey took for her dogs to?,5225,D10:1 D6:4,0,D6:4,1,D6:4,1,86,47,343
+conv-44,9,What items has Audrey bought or made for her dogs?,5225,D18:10 D1:2 D9:5,0,D18:10 D1:2 D9:5,0,D18:10 D1:2 D9:5,0,279,49,343
+conv-47,2,Who or which organizations have been the beneficiaries of John's charity tournaments?,5585,D10:12,0,D10:12,0,D10:12,0,104,49,355
+conv-47,4,Which countries has James visited?,5585,D16:9 D17:22,0,D16:9 D17:22,0,D16:9 D17:22,0,141,64,355
+conv-47,6,Did John and James study together?,5585,D17:13,0,D17:13,0,D17:13,0,286,60,355
+conv-48,0,In what country did Jolene buy snake Seraphim?,3721,D2:24,0,D2:24,0,D2:24,0,102,58,347
+conv-48,11,Which locations does Deborah practice her yoga at?,3721,D2:11 D2:13 D4:12 D6:10,0,D2:11 D2:13 D6:10,0,D2:11 D6:10,0,138,50,347
+conv-49,6,What recurring adventure does Evan have with strangers?,1107,D14:2,0,D14:2,0,,1,43,50,260
+conv-49,8,Which new activity does Sam take up in October 2023?,1107,D13:8,0,D13:8,0,D13:8,1,113,57,260
+conv-50,0,When did Calvin's place get flooded in Tokyo?,1374,D6:3,0,,1,,1,25,49,292
+conv-50,3,What does Calvin do to relax?,1374,D5:10 D7:5,0,D5:10 D7:5,0,D5:10,0,181,52,292
+conv-50,7,What shared activities do Dave and Calvin have?,1374,D21:3 D21:4,0,D21:3 D21:4,0,D21:3 D21:4,0,290,51,292
+conv-50,8,What was Dave doing in the first weekend of October 2023?,1374,D22:1,0,,1,,1,16,47,292
+conv-50,9,Which events in Dave's life inspired him to take up auto engineering?,1374,D12:2 D12:4 D25:12 D26:6,0,D12:2 D12:4 D25:12,0,D12:2 D12:4 D25:12,0,180,44,292
+conv-50,14,What emotion does Dave mention feeling when he sees the relief of someone whose car he fixed?,1374,D17:5,0,,1,,1,19,43,292

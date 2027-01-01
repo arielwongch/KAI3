@@ -1,0 +1,487 @@
+[
+  {
+    "id": "orchard-tasting",
+    "turns": [
+      {
+        "date": "2026-01-10",
+        "speaker": "Ravi",
+        "text": "What are we pouring at the orchard tasting?"
+      },
+      {
+        "date": "2026-01-11",
+        "speaker": "Nell",
+        "text": "I've bottled pear juice for the tasting. Plenty for both tables."
+      },
+      {
+        "date": "2026-01-12",
+        "speaker": "Ravi",
+        "text": "Should I put apple cider on the board too?"
+      },
+      {
+        "date": "2026-01-13",
+        "speaker": "Nell",
+        "text": "Yes, the press is booked for tomorrow."
+      },
+      {
+        "date": "2026-01-14",
+        "speaker": "Ravi",
+        "text": "Press broke. Take apple cider off the board. I've got plum nectar to pour instead."
+      },
+      {
+        "date": "2026-01-15",
+        "speaker": "Nell",
+        "text": "Can I have the spare apples for pies?"
+      },
+      {
+        "date": "2026-01-16",
+        "speaker": "Ravi",
+        "text": "All yours. I added quince cordial to the tasting board this morning."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Which drinks made the final orchard tasting lineup?",
+        "reference": "pear juice, plum nectar, quince cordial",
+        "evidence": [
+          2,
+          5,
+          7
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which drinks did the judges give medals to?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "meteor-watch",
+    "turns": [
+      {
+        "date": "2026-02-10",
+        "speaker": "Alba",
+        "text": "I'll bring the red torches for the meteor watch."
+      },
+      {
+        "date": "2026-02-11",
+        "speaker": "Kit",
+        "text": "Thanks. I've got the blankets. Is the north gate open?"
+      },
+      {
+        "date": "2026-02-12",
+        "speaker": "Alba",
+        "text": "Only for vehicles. Who's driving people back?"
+      },
+      {
+        "date": "2026-02-13",
+        "speaker": "Kit",
+        "text": "Omar offered a lift home. I think Bea did too."
+      },
+      {
+        "date": "2026-02-14",
+        "speaker": "Alba",
+        "text": "Bea just texted. She's bringing people out but has to leave before dark."
+      },
+      {
+        "date": "2026-02-15",
+        "speaker": "Kit",
+        "text": "Good catch. Lin can drive a group home after the watch."
+      },
+      {
+        "date": "2026-02-16",
+        "speaker": "Alba",
+        "text": "I'll tell everyone to find their driver by the gates at midnight."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Who offered to drive people home after the meteor watch?",
+        "reference": "Omar, Lin",
+        "evidence": [
+          4,
+          6
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which passengers rode home with Omar?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "kiln-shelf",
+    "turns": [
+      {
+        "date": "2026-03-10",
+        "speaker": "Yuki",
+        "text": "Did anything on my shelf survive the firing?"
+      },
+      {
+        "date": "2026-03-11",
+        "speaker": "Sol",
+        "text": "Your blue jug came through intact. I put it by the sink."
+      },
+      {
+        "date": "2026-03-12",
+        "speaker": "Yuki",
+        "text": "And those little cups? I want them for the fair."
+      },
+      {
+        "date": "2026-03-13",
+        "speaker": "Sol",
+        "text": "I thought they were yours but I checked the stamp. They're Jo's."
+      },
+      {
+        "date": "2026-03-14",
+        "speaker": "Yuki",
+        "text": "Oh right, mine were in the other kiln. How about the vase?"
+      },
+      {
+        "date": "2026-03-15",
+        "speaker": "Sol",
+        "text": "The vase split down the middle. Your salt pig is fine though."
+      },
+      {
+        "date": "2026-03-16",
+        "speaker": "Yuki",
+        "text": "I'll pick them up after work."
+      },
+      {
+        "date": "2026-03-17",
+        "speaker": "Sol",
+        "text": "Found your spoon rest behind the bricks too. No cracks on that one."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Which of Yuki's pieces does Sol say survived the firing intact?",
+        "reference": "blue jug, salt pig, spoon rest",
+        "evidence": [
+          2,
+          6,
+          8
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which pieces did Yuki sell at the fair?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "night-bus",
+    "turns": [
+      {
+        "date": "2026-04-10",
+        "speaker": "Elsa",
+        "text": "Any stops being skipped on the night bus during the race?"
+      },
+      {
+        "date": "2026-04-11",
+        "speaker": "Vic",
+        "text": "Market Square is closed to buses all weekend."
+      },
+      {
+        "date": "2026-04-12",
+        "speaker": "Elsa",
+        "text": "The paper has Hill Road down as closed too."
+      },
+      {
+        "date": "2026-04-13",
+        "speaker": "Vic",
+        "text": "That's last year's map. They're still serving Hill Road."
+      },
+      {
+        "date": "2026-04-14",
+        "speaker": "Elsa",
+        "text": "How about the stop by the baths?"
+      },
+      {
+        "date": "2026-04-15",
+        "speaker": "Vic",
+        "text": "Pool Lane? Yes, the night bus will skip Pool Lane while the barriers are up."
+      },
+      {
+        "date": "2026-04-16",
+        "speaker": "Elsa",
+        "text": "I'll walk from Hill Road then. Is the day route changing?"
+      },
+      {
+        "date": "2026-04-17",
+        "speaker": "Vic",
+        "text": "They haven't sent us the daytime notice yet."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Which stops will the night bus skip during the race?",
+        "reference": "Market Square, Pool Lane",
+        "evidence": [
+          2,
+          6
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which stops will the daytime bus skip during the race?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "radio-credits",
+    "turns": [
+      {
+        "date": "2026-05-10",
+        "speaker": "Milo",
+        "text": "I'm typing the radio drama credits. Who made the live effects?"
+      },
+      {
+        "date": "2026-05-11",
+        "speaker": "Tess",
+        "text": "Ada worked the gravel tray for the footsteps."
+      },
+      {
+        "date": "2026-05-12",
+        "speaker": "Milo",
+        "text": "Did Max do the thunder?"
+      },
+      {
+        "date": "2026-05-13",
+        "speaker": "Tess",
+        "text": "I put him down for that, but he just lent us the sheet of metal. Fern shook it live."
+      },
+      {
+        "date": "2026-05-14",
+        "speaker": "Milo",
+        "text": "That explains why Max was in the audience! Who did the rain?"
+      },
+      {
+        "date": "2026-05-15",
+        "speaker": "Tess",
+        "text": "Rain was a recording from the archive."
+      },
+      {
+        "date": "2026-05-16",
+        "speaker": "Milo",
+        "text": "And the door slam?"
+      },
+      {
+        "date": "2026-05-17",
+        "speaker": "Tess",
+        "text": "Bo slammed a real door in the studio. That's all the live effects."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Who performed the live sound effects for the radio drama?",
+        "reference": "Ada, Fern, Bo",
+        "evidence": [
+          2,
+          4,
+          8
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which actors played the detectives in the radio drama?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "seed-drawer",
+    "turns": [
+      {
+        "date": "2026-06-10",
+        "speaker": "Gus",
+        "text": "Can you check what's left in the school seed drawer?"
+      },
+      {
+        "date": "2026-06-11",
+        "speaker": "Mina",
+        "text": "There's a sealed packet of dill. I also see a packet marked basil."
+      },
+      {
+        "date": "2026-06-12",
+        "speaker": "Gus",
+        "text": "Basil should go in the greenhouse."
+      },
+      {
+        "date": "2026-06-13",
+        "speaker": "Mina",
+        "text": "That basil packet is empty. I'll recycle it."
+      },
+      {
+        "date": "2026-06-14",
+        "speaker": "Gus",
+        "text": "Is the coriander still in there?"
+      },
+      {
+        "date": "2026-06-15",
+        "speaker": "Mina",
+        "text": "I took it home by mistake. I'll bring it next term."
+      },
+      {
+        "date": "2026-06-16",
+        "speaker": "Gus",
+        "text": "Anything behind the dividers?"
+      },
+      {
+        "date": "2026-06-17",
+        "speaker": "Mina",
+        "text": "One unopened packet of chives. That's the whole drawer."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Which herbs still have seeds in the school drawer?",
+        "reference": "dill, chives",
+        "evidence": [
+          2,
+          8
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which herbs did the pupils plant in the greenhouse last term?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "trail-cameras",
+    "turns": [
+      {
+        "date": "2026-07-10",
+        "speaker": "Pia",
+        "text": "I checked the creek camera. It caught a badger right before dawn."
+      },
+      {
+        "date": "2026-07-11",
+        "speaker": "Dev",
+        "text": "Nice. The ridge camera caught a fox at lunch."
+      },
+      {
+        "date": "2026-07-12",
+        "speaker": "Pia",
+        "text": "I think we got a hare at the creek too. I'll zoom in tonight."
+      },
+      {
+        "date": "2026-07-13",
+        "speaker": "Dev",
+        "text": "Can you check the clock while you're there?"
+      },
+      {
+        "date": "2026-07-14",
+        "speaker": "Pia",
+        "text": "Clock's fine. That hare was a clump of grass. A heron walked past the creek camera later though."
+      },
+      {
+        "date": "2026-07-15",
+        "speaker": "Dev",
+        "text": "Is that everything on the card?"
+      },
+      {
+        "date": "2026-07-16",
+        "speaker": "Pia",
+        "text": "One more clip of the same badger. The rest are blank."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Which animals were confirmed on the creek camera?",
+        "reference": "badger, heron",
+        "evidence": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which animals did the volunteers see in person on their walk back?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "id": "suitcase-repair",
+    "turns": [
+      {
+        "date": "2026-08-10",
+        "speaker": "Eve",
+        "text": "Did the shop send the repair slip for my suitcase?"
+      },
+      {
+        "date": "2026-08-11",
+        "speaker": "Ash",
+        "text": "Yes. They replaced the handle. They also cleaned the lining."
+      },
+      {
+        "date": "2026-08-12",
+        "speaker": "Eve",
+        "text": "That lining was filthy. What happened to the zipper?"
+      },
+      {
+        "date": "2026-08-13",
+        "speaker": "Ash",
+        "text": "They quoted for a new one, then got the old one moving with wax."
+      },
+      {
+        "date": "2026-08-14",
+        "speaker": "Eve",
+        "text": "Great. Do I owe them for wheels?"
+      },
+      {
+        "date": "2026-08-15",
+        "speaker": "Ash",
+        "text": "They replaced the rear wheels under warranty. The front pair just needed oil."
+      },
+      {
+        "date": "2026-08-16",
+        "speaker": "Eve",
+        "text": "I'll pick it up tomorrow. Did they fix the lock too?"
+      },
+      {
+        "date": "2026-08-17",
+        "speaker": "Ash",
+        "text": "Yes, they fitted a new lock. The keys are in the side pocket."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "list",
+        "question": "Which suitcase parts did the shop replace?",
+        "reference": "handle, rear wheels, lock",
+        "evidence": [
+          2,
+          6,
+          8
+        ]
+      },
+      {
+        "kind": "unknown",
+        "question": "Which tools did the shop use to remove the old lock?",
+        "reference": "unknown",
+        "evidence": []
+      }
+    ]
+  }
+]

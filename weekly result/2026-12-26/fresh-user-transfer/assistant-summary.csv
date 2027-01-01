@@ -1,0 +1,4 @@
+group,mode,n,required,found,complete,gained,lost,recovered,evicted,mean_incoming,mean_reader
+assistant_reserve,prior,21,21,21,21,0,0,0,0,0,2904.62
+assistant_reserve,pair_keyword,21,21,21,21,0,0,0,0,540.1,2680.67
+assistant_reserve,user_first,21,21,21,21,0,0,0,0,187.19,2613.1

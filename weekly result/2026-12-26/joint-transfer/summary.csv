@@ -1,0 +1,15 @@
+group,mode,n,required,found,complete,retained,gained,lost,added,dropped,recovered,evicted,incoming,reader
+temporal-reasoning,prior,20,39,30,13,13,0,0,0,0,0,0,0,2931.95
+temporal-reasoning,three,20,39,35,16,12,4,1,53,27,7,2,331.45,2859.55
+temporal-reasoning,append,20,39,30,13,13,0,0,4,0,0,0,13.05,2941.55
+temporal-reasoning,one,20,39,36,18,13,5,0,44,20,6,0,248.15,2879.65
+temporal-reasoning,guard,20,39,36,18,13,5,0,44,20,6,0,248.15,2879.65
+temporal-reasoning,count,20,39,36,18,13,5,0,51,20,7,1,291.65,2820.45
+temporal-reasoning,gain,20,39,37,18,13,5,0,49,20,7,0,278.85,2829.15
+knowledge-update,prior,20,40,34,15,15,0,0,0,0,0,0,0,2941.6
+knowledge-update,three,20,40,40,20,15,5,0,54,23,6,0,349.15,2840.75
+knowledge-update,append,20,40,36,17,15,2,0,4,0,2,0,17.4,2955.15
+knowledge-update,one,20,40,40,20,15,5,0,50,20,6,0,331.55,2833.4
+knowledge-update,guard,20,40,40,20,15,5,0,48,19,6,0,299.2,2833.6
+knowledge-update,count,20,40,40,20,15,5,0,54,20,6,0,349.15,2818.05
+knowledge-update,gain,20,40,40,20,15,5,0,49,19,6,0,303.9,2835.3

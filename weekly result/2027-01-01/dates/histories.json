@@ -1,0 +1,30 @@
+{
+  "harbor": [
+    ["My ferry pass is Birch.", "ferry pass", "Birch", 1],
+    ["My dock key is Reef.", "dock key", "Reef", 2],
+    ["As of day 4, my ferry pass is Cedar.", null],
+    ["Was my dock key Pearl?", null],
+    ["Correction: my dock key is Flint.", "dock key", "Flint", 5],
+    ["As of day 3, my ferry pass was Elm.", "ferry pass", "Elm", 3],
+    ["On day 6, my dock key was Quartz.", "dock key", "Quartz", 6],
+    ["As of day 5 or day 6, my ferry pass was Pine.", null],
+    ["My ferry pass is Spruce.", "ferry pass", "Spruce", 9],
+    ["As of day 8, my ferry pass was Oak.", "ferry pass", "Oak", 8],
+    ["As of day 8, my ferry pass was Ash.", "ferry pass", "Ash", 8],
+    ["As of day 12, my dock key is Ruby.", "dock key", "Ruby", 12]
+  ],
+  "theatre": [
+    ["My stage name is Iris.", "stage name", "Iris", 1],
+    ["My seat label is Copper.", "seat label", "Copper", 2],
+    ["As of day 0, my seat label was Gold.", null],
+    ["As of day 2, my stage name was Rose on day 3.", null],
+    ["I think my seat label is Silver.", null],
+    ["My stage name is Daisy.", "stage name", "Daisy", 6],
+    ["Since day 4, my seat label is Bronze.", "seat label", "Bronze", 4],
+    ["As of day 6, my stage name was Lily.", "stage name", "Lily", 6],
+    ["As of day 5, my stage name was Poppy.", "stage name", "Poppy", 5],
+    ["As of day 10, my seat label is Steel.", "seat label", "Steel", 10],
+    ["My stage name is Iris.", "stage name", "Iris", 11],
+    ["As of day 09, my seat label was Zinc.", "seat label", "Zinc", 9]
+  ]
+}

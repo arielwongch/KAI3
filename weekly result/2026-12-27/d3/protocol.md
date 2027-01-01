@@ -1,0 +1,8 @@
+# D3 protocol | Does predicting missing evidence justify another lookup?
+
+Use only the visible first page (up to 2,400 tokens) and question. The optional action is D1's single full-question lexical lookup with the same 3,200 final evidence cap. No generated queries or paid calls.
+
+- Train standardized logistic regression (C=1, balanced class weights, threshold 0.5) to flag incomplete first pages using only D1's original annotated LoCoMo examples. Inputs are query length in unique content terms, missing fraction, best single-turn coverage, fraction covered twice or more, fraction of turns matching any term and log turn count. No labels at inference.
+- Exclude each LoCoMo conversation from its own training, including on C2's later questions. Report original LoCoMo, C2, original LongMemEval and the independent C3 cohort separately. Freeze the full LoCoMo model for LongMemEval. The first three datasets were inspected in earlier rounds. C3 is the transfer test.
+- Compare no lookup, unconditional lookup, D1's missing-word rule and the learned gate. Track missing-page detection separately from whether the second search improves the final context. Count gains, harms, ties, total calls, measured gate time and estimated gate plus lexical search time. Exclude unannotated questions from evidence metrics but charge all calls.
+- Advance only with at least 25% fewer searches than unconditional lookup, no fewer complete cases than either D1 rule or always searching, and no losses against single pass on C3. Report how often a missing first page could be completed only via the lookup, and the hindsight upper bound. No threshold search.

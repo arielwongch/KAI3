@@ -1,0 +1,6 @@
+mode,supported_full,full,partial,wrong,ambiguous
+neutral,8,8,5,7,0
+check,6,6,5,9,0
+value,5,6,5,8,1
+both,6,7,6,6,1
+original,6,8,5,6,1

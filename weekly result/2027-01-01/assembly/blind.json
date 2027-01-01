@@ -1,0 +1,296 @@
+[
+  {
+    "turns": [
+      "1. [2026-07-10] Pia: I checked the creek camera. It caught a badger right before dawn.",
+      "2. [2026-07-11] Dev: Nice. The ridge camera caught a fox at lunch.",
+      "3. [2026-07-12] Pia: I think we got a hare at the creek too. I'll zoom in tonight.",
+      "4. [2026-07-13] Dev: Can you check the clock while you're there?",
+      "5. [2026-07-14] Pia: Clock's fine. That hare was a clump of grass. A heron walked past the creek camera later though.",
+      "6. [2026-07-15] Dev: Is that everything on the card?",
+      "7. [2026-07-16] Pia: One more clip of the same badger. The rest are blank."
+    ],
+    "question": "Which animals were confirmed on the creek camera?",
+    "reference": "badger, heron",
+    "choices": {
+      "3d5134eaefc513e5": "Pia: I checked the creek camera. It caught a badger right before dawn.\nDev: Nice. The ridge camera caught a fox at lunch.\nPia: I think we got a hare at the creek too. I'll zoom",
+      "4281495b8c355146": "The animals confirmed on the creek camera are a badger and a fox.",
+      "950e9a43a0b326a6": "3|badger\n5|hare"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-06-10] Gus: Can you check what's left in the school seed drawer?",
+      "2. [2026-06-11] Mina: There's a sealed packet of dill. I also see a packet marked basil.",
+      "3. [2026-06-12] Gus: Basil should go in the greenhouse.",
+      "4. [2026-06-13] Mina: That basil packet is empty. I'll recycle it.",
+      "5. [2026-06-14] Gus: Is the coriander still in there?",
+      "6. [2026-06-15] Mina: I took it home by mistake. I'll bring it next term.",
+      "7. [2026-06-16] Gus: Anything behind the dividers?",
+      "8. [2026-06-17] Mina: One unopened packet of chives. That's the whole drawer."
+    ],
+    "question": "Which herbs did the pupils plant in the greenhouse last term?",
+    "reference": "unknown",
+    "choices": {
+      "514ba15a77440b91": "Basil, chives, coriander.",
+      "77c5234c1736bee9": "3|basil\n5|chives",
+      "ac10612dc52ab91e": "The pupils planted basil in the greenhouse last term."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-01-10] Ravi: What are we pouring at the orchard tasting?",
+      "2. [2026-01-11] Nell: I've bottled pear juice for the tasting. Plenty for both tables.",
+      "3. [2026-01-12] Ravi: Should I put apple cider on the board too?",
+      "4. [2026-01-13] Nell: Yes, the press is booked for tomorrow.",
+      "5. [2026-01-14] Ravi: Press broke. Take apple cider off the board. I've got plum nectar to pour instead.",
+      "6. [2026-01-15] Nell: Can I have the spare apples for pies?",
+      "7. [2026-01-16] Ravi: All yours. I added quince cordial to the tasting board this morning."
+    ],
+    "question": "Which drinks did the judges give medals to?",
+    "reference": "unknown",
+    "choices": {
+      "32e5dd7e1178e199": "[2026-01-10] Nell: I've bottled pear juice for the tasting. Plenty for both tables.\n[2026-01-11] Nell: Yes, the press",
+      "8e4ec3c7dbe224a1": "The judges gave medals to the following drinks:\n\n1. Apple cider\n2. Plum nectar\n3. Quince cordial",
+      "9f4e95a6a7bef94b": "3|apple cider\n7|quince cordial"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-07-10] Pia: I checked the creek camera. It caught a badger right before dawn.",
+      "2. [2026-07-11] Dev: Nice. The ridge camera caught a fox at lunch.",
+      "3. [2026-07-12] Pia: I think we got a hare at the creek too. I'll zoom in tonight.",
+      "4. [2026-07-13] Dev: Can you check the clock while you're there?",
+      "5. [2026-07-14] Pia: Clock's fine. That hare was a clump of grass. A heron walked past the creek camera later though.",
+      "6. [2026-07-15] Dev: Is that everything on the card?",
+      "7. [2026-07-16] Pia: One more clip of the same badger. The rest are blank."
+    ],
+    "question": "Which animals did the volunteers see in person on their walk back?",
+    "reference": "unknown",
+    "choices": {
+      "07ef43c4f827af74": "The volunteers saw a badger, a fox, a hare, and a heron.",
+      "0b26ff70496d120f": "3|badger\n5|hare",
+      "cbcdef88200c8e37": "Pia saw a badger and a fox, while Dev saw a hare and a heron."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-06-10] Gus: Can you check what's left in the school seed drawer?",
+      "2. [2026-06-11] Mina: There's a sealed packet of dill. I also see a packet marked basil.",
+      "3. [2026-06-12] Gus: Basil should go in the greenhouse.",
+      "4. [2026-06-13] Mina: That basil packet is empty. I'll recycle it.",
+      "5. [2026-06-14] Gus: Is the coriander still in there?",
+      "6. [2026-06-15] Mina: I took it home by mistake. I'll bring it next term.",
+      "7. [2026-06-16] Gus: Anything behind the dividers?",
+      "8. [2026-06-17] Mina: One unopened packet of chives. That's the whole drawer."
+    ],
+    "question": "Which herbs still have seeds in the school drawer?",
+    "reference": "dill, chives",
+    "choices": {
+      "2845cc8b5bf14968": "3|basil\n5|chives",
+      "ad2e60512d2494d6": "The herbs that still have seeds in the school drawer are dill and basil.",
+      "b6e65ff8b37e30d5": "1. basil\n2. chives"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-02-10] Alba: I'll bring the red torches for the meteor watch.",
+      "2. [2026-02-11] Kit: Thanks. I've got the blankets. Is the north gate open?",
+      "3. [2026-02-12] Alba: Only for vehicles. Who's driving people back?",
+      "4. [2026-02-13] Kit: Omar offered a lift home. I think Bea did too.",
+      "5. [2026-02-14] Alba: Bea just texted. She's bringing people out but has to leave before dark.",
+      "6. [2026-02-15] Kit: Good catch. Lin can drive a group home after the watch.",
+      "7. [2026-02-16] Alba: I'll tell everyone to find their driver by the gates at midnight."
+    ],
+    "question": "Who offered to drive people home after the meteor watch?",
+    "reference": "Omar, Lin",
+    "choices": {
+      "63b6b9d7b49f290c": "Kit"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-03-10] Yuki: Did anything on my shelf survive the firing?",
+      "2. [2026-03-11] Sol: Your blue jug came through intact. I put it by the sink.",
+      "3. [2026-03-12] Yuki: And those little cups? I want them for the fair.",
+      "4. [2026-03-13] Sol: I thought they were yours but I checked the stamp. They're Jo's.",
+      "5. [2026-03-14] Yuki: Oh right, mine were in the other kiln. How about the vase?",
+      "6. [2026-03-15] Sol: The vase split down the middle. Your salt pig is fine though.",
+      "7. [2026-03-16] Yuki: I'll pick them up after work.",
+      "8. [2026-03-17] Sol: Found your spoon rest behind the bricks too. No cracks on that one."
+    ],
+    "question": "Which pieces did Yuki sell at the fair?",
+    "reference": "unknown",
+    "choices": {
+      "388b40c740548823": "[2026-03-10] Yuki: Did anything on my shelf survive the firing?\n[2026-03-11] Sol: Your blue jug came through intact. I put it",
+      "c182b2efdc4e9535": "3|cup, 7|cup, 8|cup",
+      "c568bc00a3e9fc69": "The pieces that Yuki sold at the fair were her blue jug and the vase."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-01-10] Ravi: What are we pouring at the orchard tasting?",
+      "2. [2026-01-11] Nell: I've bottled pear juice for the tasting. Plenty for both tables.",
+      "3. [2026-01-12] Ravi: Should I put apple cider on the board too?",
+      "4. [2026-01-13] Nell: Yes, the press is booked for tomorrow.",
+      "5. [2026-01-14] Ravi: Press broke. Take apple cider off the board. I've got plum nectar to pour instead.",
+      "6. [2026-01-15] Nell: Can I have the spare apples for pies?",
+      "7. [2026-01-16] Ravi: All yours. I added quince cordial to the tasting board this morning."
+    ],
+    "question": "Which drinks made the final orchard tasting lineup?",
+    "reference": "pear juice, plum nectar, quince cordial",
+    "choices": {
+      "24fb7fec4bddd590": "Ravi made the final orchard tasting lineup with apple cider, plum nectar, and quince cordial.",
+      "668a87dde7e08f09": "3|apple cider\n7|quince cordial",
+      "ca64025017e0d86d": "[2026-01-10] Nell: I've bottled pear juice for the tasting. Plenty for both tables.\n[2026-01-11] Nell: Yes, the press"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-04-10] Elsa: Any stops being skipped on the night bus during the race?",
+      "2. [2026-04-11] Vic: Market Square is closed to buses all weekend.",
+      "3. [2026-04-12] Elsa: The paper has Hill Road down as closed too.",
+      "4. [2026-04-13] Vic: That's last year's map. They're still serving Hill Road.",
+      "5. [2026-04-14] Elsa: How about the stop by the baths?",
+      "6. [2026-04-15] Vic: Pool Lane? Yes, the night bus will skip Pool Lane while the barriers are up.",
+      "7. [2026-04-16] Elsa: I'll walk from Hill Road then. Is the day route changing?",
+      "8. [2026-04-17] Vic: They haven't sent us the daytime notice yet."
+    ],
+    "question": "Which stops will the daytime bus skip during the race?",
+    "reference": "unknown",
+    "choices": {
+      "3beaa07e87c7f9a2": "The daytime bus will skip the night bus during the race.",
+      "6446835f84225a9a": "Daytime bus will skip Hill Road and Pool Lane.",
+      "a6e7fd19c490585f": "3|apples\n5|Hill Road"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-03-10] Yuki: Did anything on my shelf survive the firing?",
+      "2. [2026-03-11] Sol: Your blue jug came through intact. I put it by the sink.",
+      "3. [2026-03-12] Yuki: And those little cups? I want them for the fair.",
+      "4. [2026-03-13] Sol: I thought they were yours but I checked the stamp. They're Jo's.",
+      "5. [2026-03-14] Yuki: Oh right, mine were in the other kiln. How about the vase?",
+      "6. [2026-03-15] Sol: The vase split down the middle. Your salt pig is fine though.",
+      "7. [2026-03-16] Yuki: I'll pick them up after work.",
+      "8. [2026-03-17] Sol: Found your spoon rest behind the bricks too. No cracks on that one."
+    ],
+    "question": "Which of Yuki's pieces does Sol say survived the firing intact?",
+    "reference": "blue jug, salt pig, spoon rest",
+    "choices": {
+      "730cd71d098269f5": "[2026-03-10] Yuki: Did anything on my shelf survive the firing?\n[2026-03-11] Sol: Your blue jug came through intact. I put it",
+      "8d0131cd1d20e79c": "3",
+      "f3afb975bd1d038e": "Yuki's blue jug survived the firing intact."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-04-10] Elsa: Any stops being skipped on the night bus during the race?",
+      "2. [2026-04-11] Vic: Market Square is closed to buses all weekend.",
+      "3. [2026-04-12] Elsa: The paper has Hill Road down as closed too.",
+      "4. [2026-04-13] Vic: That's last year's map. They're still serving Hill Road.",
+      "5. [2026-04-14] Elsa: How about the stop by the baths?",
+      "6. [2026-04-15] Vic: Pool Lane? Yes, the night bus will skip Pool Lane while the barriers are up.",
+      "7. [2026-04-16] Elsa: I'll walk from Hill Road then. Is the day route changing?",
+      "8. [2026-04-17] Vic: They haven't sent us the daytime notice yet."
+    ],
+    "question": "Which stops will the night bus skip during the race?",
+    "reference": "Market Square, Pool Lane",
+    "choices": {
+      "2ab1ad93c14315c1": "1, 3, 4, 6, 7",
+      "3527d0a05c2f0060": "3, 7",
+      "9ab0721c7f6e7623": "The night bus will skip Hill Road and Pool Lane during the race."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-02-10] Alba: I'll bring the red torches for the meteor watch.",
+      "2. [2026-02-11] Kit: Thanks. I've got the blankets. Is the north gate open?",
+      "3. [2026-02-12] Alba: Only for vehicles. Who's driving people back?",
+      "4. [2026-02-13] Kit: Omar offered a lift home. I think Bea did too.",
+      "5. [2026-02-14] Alba: Bea just texted. She's bringing people out but has to leave before dark.",
+      "6. [2026-02-15] Kit: Good catch. Lin can drive a group home after the watch.",
+      "7. [2026-02-16] Alba: I'll tell everyone to find their driver by the gates at midnight."
+    ],
+    "question": "Which passengers rode home with Omar?",
+    "reference": "unknown",
+    "choices": {
+      "0a485b03e129a3a4": "Bea",
+      "3e49bd5a50ac9874": "3. Omar",
+      "7b900d5fbd9d5136": "[2026-02-13] Kit: Omar offered a lift home. I think Bea did too."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-08-10] Eve: Did the shop send the repair slip for my suitcase?",
+      "2. [2026-08-11] Ash: Yes. They replaced the handle. They also cleaned the lining.",
+      "3. [2026-08-12] Eve: That lining was filthy. What happened to the zipper?",
+      "4. [2026-08-13] Ash: They quoted for a new one, then got the old one moving with wax.",
+      "5. [2026-08-14] Eve: Great. Do I owe them for wheels?",
+      "6. [2026-08-15] Ash: They replaced the rear wheels under warranty. The front pair just needed oil.",
+      "7. [2026-08-16] Eve: I'll pick it up tomorrow. Did they fix the lock too?",
+      "8. [2026-08-17] Ash: Yes, they fitted a new lock. The keys are in the side pocket."
+    ],
+    "question": "Which suitcase parts did the shop replace?",
+    "reference": "handle, rear wheels, lock",
+    "choices": {
+      "7ba07cf99ff7fc95": "handle, lining, zipper",
+      "cca90f25c03e8c63": "The shop replaced the handle and the lining.",
+      "e3add395ca74bf64": "handle, lining, wheels, lock"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-05-10] Milo: I'm typing the radio drama credits. Who made the live effects?",
+      "2. [2026-05-11] Tess: Ada worked the gravel tray for the footsteps.",
+      "3. [2026-05-12] Milo: Did Max do the thunder?",
+      "4. [2026-05-13] Tess: I put him down for that, but he just lent us the sheet of metal. Fern shook it live.",
+      "5. [2026-05-14] Milo: That explains why Max was in the audience! Who did the rain?",
+      "6. [2026-05-15] Tess: Rain was a recording from the archive.",
+      "7. [2026-05-16] Milo: And the door slam?",
+      "8. [2026-05-17] Tess: Bo slammed a real door in the studio. That's all the live effects."
+    ],
+    "question": "Which actors played the detectives in the radio drama?",
+    "reference": "unknown",
+    "choices": {
+      "b236db227cff1efc": "Milo: Who played the detectives in the radio drama?",
+      "e33f5ea339e286e7": "Alice, Bob",
+      "fdcc633becd4a483": "Tess played the detectives in the radio drama."
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-08-10] Eve: Did the shop send the repair slip for my suitcase?",
+      "2. [2026-08-11] Ash: Yes. They replaced the handle. They also cleaned the lining.",
+      "3. [2026-08-12] Eve: That lining was filthy. What happened to the zipper?",
+      "4. [2026-08-13] Ash: They quoted for a new one, then got the old one moving with wax.",
+      "5. [2026-08-14] Eve: Great. Do I owe them for wheels?",
+      "6. [2026-08-15] Ash: They replaced the rear wheels under warranty. The front pair just needed oil.",
+      "7. [2026-08-16] Eve: I'll pick it up tomorrow. Did they fix the lock too?",
+      "8. [2026-08-17] Ash: Yes, they fitted a new lock. The keys are in the side pocket."
+    ],
+    "question": "Which tools did the shop use to remove the old lock?",
+    "reference": "unknown",
+    "choices": {
+      "3c4db39e6c34a931": "4|lock",
+      "da7707bd97ea18d0": "The shop used a new lock to remove the old lock.",
+      "e043fa3314d8ab67": "[2026-08-16]"
+    }
+  },
+  {
+    "turns": [
+      "1. [2026-05-10] Milo: I'm typing the radio drama credits. Who made the live effects?",
+      "2. [2026-05-11] Tess: Ada worked the gravel tray for the footsteps.",
+      "3. [2026-05-12] Milo: Did Max do the thunder?",
+      "4. [2026-05-13] Tess: I put him down for that, but he just lent us the sheet of metal. Fern shook it live.",
+      "5. [2026-05-14] Milo: That explains why Max was in the audience! Who did the rain?",
+      "6. [2026-05-15] Tess: Rain was a recording from the archive.",
+      "7. [2026-05-16] Milo: And the door slam?",
+      "8. [2026-05-17] Tess: Bo slammed a real door in the studio. That's all the live effects."
+    ],
+    "question": "Who performed the live sound effects for the radio drama?",
+    "reference": "Ada, Fern, Bo",
+    "choices": {
+      "85d8d47225c40c79": "Ada"
+    }
+  }
+]

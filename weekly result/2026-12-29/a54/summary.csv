@@ -1,0 +1,7 @@
+slate,mode,n,required,found,complete,wins,losses,changed,gains,drops,available,feasible,max_marks,distinct_pair,novel_pair,incoming,raw,reader
+raw,control,64,173,138,45,0,0,0,0,0,50,49,149,48,10,28790,196676,181284
+raw,novel,64,173,137,44,0,1,3,0,1,50,49,149,48,13,29102,196811,181437
+raw,distinct,64,173,139,45,0,0,5,1,0,50,49,149,53,10,29496,196838,181432
+mixed,control,64,173,135,45,0,0,0,0,0,50,49,147,47,10,28918,196617,181243
+mixed,novel,64,173,134,44,0,1,3,0,1,50,49,147,47,13,29230,196752,181396
+mixed,distinct,64,173,137,45,0,0,6,2,0,50,49,147,53,10,29606,196761,181373

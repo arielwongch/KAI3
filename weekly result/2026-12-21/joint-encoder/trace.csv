@@ -1,0 +1,50 @@
+dataset,key,mode,needed,retained,target_rank,chosen,found,complete
+LoCoMo,conv-26-0,full_rank,3 7,1,,7 5,1,0
+LoCoMo,conv-26-0,independent,3 7,1,10,7 5,1,0
+LoCoMo,conv-26-0,forward,3 7,1,17,7 5,1,0
+LoCoMo,conv-26-0,reverse,3 7,1,4,7 5,1,0
+LoCoMo,conv-26-0,mean,3 7,1,14,7 5,1,0
+LoCoMo,conv-26-0,absolute,3 7,1,28,,0,0
+LoCoMo,conv-26-0,direct,3 7,1,27,,0,0
+LoCoMo,conv-30-7,full_rank,8 30,0,,3 16,0,0
+LoCoMo,conv-30-7,independent,8 30,0,,3 16,0,0
+LoCoMo,conv-30-7,forward,8 30,0,,3 16,0,0
+LoCoMo,conv-30-7,reverse,8 30,0,,3 30,1,0
+LoCoMo,conv-30-7,mean,8 30,0,,16 30,1,0
+LoCoMo,conv-30-7,absolute,8 30,0,,16,0,0
+LoCoMo,conv-30-7,direct,8 30,0,,16 30,1,0
+LoCoMo,conv-50-3,full_rank,2 5,1,,1 5,2,0
+LoCoMo,conv-50-3,independent,2 5,1,11,1 5,2,0
+LoCoMo,conv-50-3,forward,2 5,1,11,5 3,2,0
+LoCoMo,conv-50-3,reverse,2 5,1,24,3 16,1,0
+LoCoMo,conv-50-3,mean,2 5,1,18,35 1,1,0
+LoCoMo,conv-50-3,absolute,2 5,1,18,,1,0
+LoCoMo,conv-50-3,direct,2 5,1,22,35 1,1,0
+LongMemEval,long-19,full_rank,1,1,,1,2,1
+LongMemEval,long-19,independent,1,1,1,1,2,1
+LongMemEval,long-19,forward,1,1,1,1,2,1
+LongMemEval,long-19,reverse,1,1,1,1,2,1
+LongMemEval,long-19,mean,1,1,1,1,2,1
+LongMemEval,long-19,absolute,1,1,1,1,2,1
+LongMemEval,long-19,direct,1,1,1,1,2,1
+LongMemEval,long-23,full_rank,4,1,,4,2,1
+LongMemEval,long-23,independent,4,1,1,4,2,1
+LongMemEval,long-23,forward,4,1,1,4,2,1
+LongMemEval,long-23,reverse,4,1,1,4,2,1
+LongMemEval,long-23,mean,4,1,1,4,2,1
+LongMemEval,long-23,absolute,4,1,1,4,2,1
+LongMemEval,long-23,direct,4,1,1,4,2,1
+LongMemEval,long-28,full_rank,4,1,,2,1,0
+LongMemEval,long-28,independent,4,1,2,2,1,0
+LongMemEval,long-28,forward,4,1,2,2,1,0
+LongMemEval,long-28,reverse,4,1,2,2,1,0
+LongMemEval,long-28,mean,4,1,2,2,1,0
+LongMemEval,long-28,absolute,4,1,1,,1,0
+LongMemEval,long-28,direct,4,1,1,,1,0
+LongMemEval,long-29,full_rank,5,1,,5,2,1
+LongMemEval,long-29,independent,5,1,1,5,2,1
+LongMemEval,long-29,forward,5,1,1,5,2,1
+LongMemEval,long-29,reverse,5,1,1,5,2,1
+LongMemEval,long-29,mean,5,1,1,5,2,1
+LongMemEval,long-29,absolute,5,1,2,,1,0
+LongMemEval,long-29,direct,5,1,2,,1,0

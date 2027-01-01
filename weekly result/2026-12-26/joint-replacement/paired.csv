@@ -1,0 +1,7 @@
+control,changed,mode,wins,losses,ties,discordant,exact_two_sided,reader_delta,incoming_delta
+three,36,count,4,1,59,5,0.375,-908,0
+three,37,gain,5,1,58,6,0.21875,443,-1135
+one,22,count,5,3,56,8,0.7265625,-3531,4745
+one,17,gain,4,1,59,5,0.375,-2180,3610
+guard,26,count,5,3,56,8,0.7265625,-4127,6614
+guard,19,gain,4,1,59,5,0.375,-2776,5479

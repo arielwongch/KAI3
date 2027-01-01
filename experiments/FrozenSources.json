@@ -1,0 +1,87 @@
+{
+  "AmendmentGuard.py": {
+    "original": "b6_guard.py",
+    "original_sha256": "4f9728336ff592386b963459ae12d3689e48a01794bbdfee4cee69c570bf285c",
+    "relocated_sha256": "5d7f9510232b78be92d0fdcffd3da6471f3d7b45821a6939ec9973359e49fa2e"
+  },
+  "CheckVerification.py": {
+    "original": "b4_check.py",
+    "original_sha256": "c564706aae6fa3cd6f2f09ec604f5c3e5d2d3953a0a2ed9393604be9ecf931cb",
+    "relocated_sha256": "a41cdd4584b01337827772b5da5c8eca739104d97286493f2fe71bd38fd9a293"
+  },
+  "FactUpdates.py": {
+    "original": "b3_updates.py",
+    "original_sha256": "db4d6a2b4948b2e63e13be15d1e747327faf895265267556ca940a3cff7ee30d",
+    "relocated_sha256": "c58909378bf32f765d7f31041b8a240eb3dabf1f64da7be422fdfe0bd8e8c413"
+  },
+  "FieldChanges.py": {
+    "original": "b6_review.py",
+    "original_sha256": "727e6d9635599f2b196fcad011148d2cdd81db3a898665efdfbe51477b414037",
+    "relocated_sha256": "0ba706ca118d1215e57570d15bfd6b8b176ff6e8f77f8747c5f0a17d974409b9"
+  },
+  "LinkedNotes.py": {
+    "original": "c1_links.py",
+    "original_sha256": "8db7a0de2f9e165144f8b556aeef4e81f4da513fe3e19a6e1bfb3498c57a32fa",
+    "relocated_sha256": "215848b50ea7d084f425b3863445b42b8c7b2ad2d29de3bb6bb9bf49cb92f4c0"
+  },
+  "PersonalWiki.py": {
+    "original": "b2_wiki.py",
+    "original_sha256": "6ac71f66a6eeb02089b70f15da39588e4f19933376d97f44935c675c3058df1e",
+    "relocated_sha256": "6ac71f66a6eeb02089b70f15da39588e4f19933376d97f44935c675c3058df1e"
+  },
+  "ReviewQueue.py": {
+    "original": "b6_audit.py",
+    "original_sha256": "b029e2e5c2722899484b75b2723d0c6732eca067f3647eeb2cbe9c042ee7396e",
+    "relocated_sha256": "ec14f2ffd7a2a9d8341b5436a4ce995f23bfc41ea8553836afaa703820122ce3"
+  },
+  "ReviewScheduling.py": {
+    "original": "b7_audit.py",
+    "original_sha256": "1169cb2307bac8dfafd10aca57c14ac06f51668864619724e299c5d61a936691",
+    "relocated_sha256": "2d49c442c0cdc712f02401ecb3bad5bcdb8194af02f756694df29ef6bc90bdee"
+  },
+  "SpeakerFollowup.py": {
+    "original": "speaker_followup.py",
+    "original_sha256": "4bce8c160b3496ee6704c58f9dd08d37ef40a0a99ada6fe3fbef450ee4fcfe49",
+    "relocated_sha256": "776d22554d7b813474b3cc8314f6b40df52d6e1412a5614d935aa896679e78a8"
+  },
+  "SpeakerRouter.py": {
+    "original": "speaker_router.py",
+    "original_sha256": "aac0da474f3de84306eafe470d145c4fc2d724b340b8d28870f81fd7ea292249",
+    "relocated_sha256": "cd24294fb59cc17a77538ffdb23ea3911e8e283ea17c9c11f178e683499b0b73"
+  },
+  "TemporalFacts.py": {
+    "original": "b1_facts.py",
+    "original_sha256": "ab3c7904cae97b72124bc013d47cc5a7e86e7172272e85a88433d33b3ed02688",
+    "relocated_sha256": "ab3c7904cae97b72124bc013d47cc5a7e86e7172272e85a88433d33b3ed02688"
+  },
+  "UpdateAudit.py": {
+    "original": "b3_audit.py",
+    "original_sha256": "afae4feba9a79ec861767caa4bd242f172ed9750591d80af3c80b0e4c8047b82",
+    "relocated_sha256": "2f36755824c1e69c69f93a7f5bd4581331a03ec86d5e267cdfd378ec34745469"
+  },
+  "VerificationAudit.py": {
+    "original": "b4_audit.py",
+    "original_sha256": "42de4a9172eb223f4dc2cc1cacf99659feff116902e0e2b5c61870bc3a02c84b",
+    "relocated_sha256": "9e28c820b3fb084d42671d59500f70fbc871cc09d454949800d4b8971dcec84b"
+  },
+  "WikiAudit.py": {
+    "original": "b2_audit.py",
+    "original_sha256": "d0211fec00c8e691e64d4118481260116e5ac3b507384d9bfd00bdf545f14a26",
+    "relocated_sha256": "dfba6f36b262488b40db773223ffc544954f43fc954cebbe644239eaa026aa9f"
+  },
+  "WithdrawalAudit.py": {
+    "original": "b5_audit.py",
+    "original_sha256": "e09d929efb6b585ac45ac8ce7bf4117eb8a3bb099b2547266718f56be95a4684",
+    "relocated_sha256": "03ef390791b47f633cbcd5b7aacd4a9f0f15aa45bedbc77d2e152d6e671c479b"
+  },
+  "WithdrawalReview.py": {
+    "original": "b5_review.py",
+    "original_sha256": "76d29f595d37099502e5a63be13609f9816f30d3b62c83a2b922a175a6696d30",
+    "relocated_sha256": "4e37faff0c34874e00a0a2cf63b3067108f1b06316582609ed5ee17a36080052"
+  },
+  "WriteVerification.py": {
+    "original": "b4_verification.py",
+    "original_sha256": "313c038cdd46b3010f1087bcb6b111a55ac9e258c779da5ca3f9a8d9beeefd17",
+    "relocated_sha256": "d70c02868da5f93d823fef5288ff434fffdb60ab017eff2ae9e74e3021eac0b0"
+  }
+}

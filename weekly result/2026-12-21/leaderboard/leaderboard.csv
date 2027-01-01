@@ -1,0 +1,48 @@
+cohort,method,correct,n,judged,accuracy_pct,success_pct,answerable_pct,reader_tokens,answer_api_tokens,answer_seconds,text_bytes_per_history,vector_bytes_per_history,extra_matrix_bytes_per_history,build_api_tokens,reused,notes,source
+LoCoMo diagnostic,full_context,153,200,200,76.5,76.5,71.069,32966.4,34344.92,6.367,0,,,0,0,Unbounded reference. No stored module state.,instance\locomo_diagnostic\full_context.json
+LoCoMo diagnostic,pairs,130,200,200,65.0,65.0,55.975,3200.295,3448.845,2.037,115357.1,462489.6,0,0,0,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,mmr,125,200,200,62.5,62.5,52.83,3201.495,3455.26,1.947,115357.1,462489.6,375926.8,0,49,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,graph,124,200,200,62.0,62.0,52.201,3199.39,3446.41,1.879,115357.1,462489.6,751853.6,0,19,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,window,124,200,200,62.0,62.0,52.201,3182.53,3426.96,1.774,114782.9,903475.2,0,0,0,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,tiered,122,200,200,61.0,61.0,51.572,3189.515,3452.55,1.903,118654.3,903475.2,0,532287,0,Includes reused repeated summary cost.,instance\archive_memory\cases
+LoCoMo diagnostic,fusion,120,200,200,60.0,60.0,50.314,3176.79,3447.115,1.891,114782.9,903475.2,0,0,0,Local indexing. Lexical index excluded.,instance\archive_memory\cases
+LoCoMo diagnostic,episodes,88,200,200,44.0,44.0,29.56,3075.8,3321.645,1.833,11415.9,0,0,1517476,0,Shared extraction across three arms. Packed notes only.,instance\archive_memory\cases
+LoCoMo diagnostic,mixed,88,200,200,44.0,44.0,29.56,3127.6,3345.47,1.714,11692.6,0,0,1517476,0,Shared extraction across three arms. Packed notes only.,instance\archive_memory\cases
+LoCoMo diagnostic,one_shot,85,200,200,42.5,42.5,28.302,1471.7,1708.01,5.582,6892,,,413216,0,,instance\locomo_diagnostic\one_shot.json
+LoCoMo diagnostic,repeated,81,200,200,40.5,40.5,26.415,3232.5,3446.74,10.045,11916.9,,,532287,0,,instance\locomo_diagnostic\repeated.json
+LoCoMo diagnostic,dated,78,200,200,39.0,39.0,23.27,3226.2,3446.12,10.436,11767.4,,,717668,0,,instance\locomo_diagnostic\dated.json
+LoCoMo diagnostic,profiles,74,200,200,37.0,37.0,20.755,3087.7,3293.74,1.668,11513.9,0,0,1517476,0,Shared extraction across three arms. Packed notes only.,instance\archive_memory\cases
+LoCoMo historical,full_context,72,100,100,72.0,72.0,72,,34510.67,3.318,,,,,0,Unbounded reference. No stored module state. Resumed. Latest snapshots only. Incomplete prompt provenance.,data\result\locomo-results(full_context).json
+LoCoMo historical,Compaction_50%_one_shot,61,100,100,61.0,61.0,61,3904.9,3963.56,27.495,16032.5,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(Compaction_50%_one_shot).json
+LoCoMo historical,Compaction_25%_one_shot,55,100,100,55.0,55.0,55,2839.6,2967.97,6.576,11666.7,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(Compaction_25%_one_shot).json
+LoCoMo historical,Compaction_50%_repeated,51,100,100,51.0,51.0,51,4811.1,5083.17,11.004,19309.2,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(Compaction_50%_repeated).json
+LoCoMo historical,Compaction_75%_one_shot,51,100,100,51.0,51.0,51,3346.4,3432.86,8.499,13628.1,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(Compaction_75%_one_shot).json
+LoCoMo historical,delta_k=50,51,100,100,51.0,51.0,51,2000,2559.14,3.416,122956.9,,,3024039,0,,data\result\locomo-results(delta_k=50).json
+LoCoMo historical,delta_k=20,50,100,100,50.0,50.0,50,2000,2612.72,3.811,122759.4,,,3144730,0,,data\result\locomo-results(delta_k=20).json
+LoCoMo historical,delta_k=10,49,100,100,49.0,49.0,49,1929.37,2531.91,4.05,121448.6,,,3289939,0,,data\result\locomo-results(delta_k=10).json
+LoCoMo historical,vector_k=50,47,100,100,47.0,47.0,47,1987.57,2590.19,3.168,114782.9,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(vector_k=50).json
+LoCoMo historical,"vector_reranker_k=50,10",47,100,99,47.47,47.0,47.475,594.01,1062.81,3.006,114782.9,,,0,0,Incomplete judgments. Check judged count.,"data\result\locomo-results(vector_reranker_k=50,10).json"
+LoCoMo historical,Compaction_75%_repeated,46,100,100,46.0,46.0,46,4930.7,5031.07,12.063,19429.7,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(Compaction_75%_repeated).json
+LoCoMo historical,vector_k=20,40,100,100,40.0,40.0,40,1157.96,1641.83,2.645,114782.9,,,0,0,,data\result\locomo-results(vector_k=20).json
+LoCoMo historical,alpha_k=100,39,100,100,39.0,39.0,39,,8110.46,2.526,29180.3,,,2082250,0,Incomplete prompt provenance.,data\result\locomo-results(alpha_k=100).json
+LoCoMo historical,summarization_turn=1,39,100,100,39.0,39.0,39,,2662.01,2.594,9803,,,3283002,0,Incomplete prompt provenance.,data\result\locomo-results(summarization_turn=1).json
+LoCoMo historical,gamma_k=100,38,100,100,38.0,38.0,38,,6207.23,2.207,154561.2,,,,0,Resumed. Latest snapshots only. Incomplete prompt provenance.,data\result\locomo-results(gamma_k=100).json
+LoCoMo historical,Compaction_25%_repeated,36,100,100,36.0,36.0,36,4089.1,4331.06,11.067,15398.5,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(Compaction_25%_repeated).json
+LoCoMo historical,windowed_summary_k=10,36,100,100,36.0,36.0,36,2000,2200.15,1.868,10660.8,,,3432705,0,,data\result\locomo-results(windowed_summary_k=10).json
+LoCoMo historical,"vector_reranker_k=10,3",35,100,100,35.0,35.0,35,305.17,657.63,2.498,114782.9,,,0,0,,"data\result\locomo-results(vector_reranker_k=10,3).json"
+LoCoMo historical,windowed_summary_k=50,35,100,100,35.0,35.0,35,1998.9,2229.66,2.926,17840.9,,,965268,0,,data\result\locomo-results(windowed_summary_k=50).json
+LoCoMo historical,windowed_summary_k=20,34,100,100,34.0,34.0,34,2000,2233.11,2.027,12330.3,,,,0,Resumed. Latest snapshots only.,data\result\locomo-results(windowed_summary_k=20).json
+LoCoMo historical,vector_k=10,30,100,100,30.0,30.0,30,580.96,1080.82,2.398,114782.9,,,0,0,,data\result\locomo-results(vector_k=10).json
+LoCoMo historical,beta_k=10,29,100,100,29.0,29.0,29,,6344.9,2.189,114782.9,,,0,0,Incomplete prompt provenance.,data\result\locomo-results(beta_k=10).json
+LoCoMo historical,"vector_reranker_k=20,5",29,100,99,29.29,29.0,29.293,181.82,523.54,2.59,114782.9,,,0,0,Incomplete judgments. Check judged count.,"data\result\locomo-results(vector_reranker_k=20,5).json"
+LoCoMo historical,sliding_window_k=10,2,100,100,2.0,2.0,2,550.1,756.78,1.091,1926.7,,,0,0,,data\result\locomo-results(sliding_window_k=10).json
+LoCoMo historical,question_only,0,100,100,0,0.0,0,,113.88,0.686,0,,,0,0,,data\result\locomo-results(question_only).json
+LongMemEval S,full_context,47,50,50,94.0,94.0,,123400.7,123851.66,5.737,0,,,0,0,Unbounded reference. No stored module state.,instance\longmemeval\8777f76c-d15e-408e-85d5-753a028ff9b6.json
+LongMemEval S,compaction repeated 75%,25,50,50,50.0,50.0,,6330.28,6669.08,4.463,27738.74,,,,0,,instance\longmemeval\e0cc1cc7-d096-4178-9834-d8f40c81d04a.json
+LongMemEval S,compaction repeated 25%,23,50,50,46.0,46.0,,5405.98,5730.56,4.341,23323.08,,,9362927,0,,instance\longmemeval\02ef12c4-70b9-403a-a71e-3edbc4c0104d.json
+LongMemEval S,compaction repeated 50%,22,50,50,44.0,44.0,,5669.66,5998.18,4.406,24765.62,,,9928625,0,,instance\longmemeval\eb484275-6a32-4e47-bbcf-1f6430a85fbd.json
+LongMemEval S,sliding_window 100,13,50,50,26.0,26.0,,9981.18,10257.48,3.716,107831.48,,,0,0,,instance\longmemeval\bbdd911b-aacc-44b0-ab2b-ec66c167b236.json
+LongMemEval S,sliding_window 75,13,50,50,26.0,26.0,,9977.84,10249.96,3.533,80686.48,,,0,0,,instance\longmemeval\6ec4a30b-1f83-4c1f-879e-28bbf77f4243.json
+LongMemEval S,sliding_window 50,12,50,50,24.0,24.0,,9914.82,10187.42,3.403,54347.64,,,0,0,,instance\longmemeval\862c5771-cc93-4358-a466-b242828f3d60.json
+LongMemEval S,sliding_window 25,10,50,50,20.0,20.0,,6416.62,6668.5,2.702,27984.46,,,0,0,,instance\longmemeval\a43dbaf4-c5d9-4cf1-a286-a4c17dc45445.json
+LongMemEval S,question_only,8,50,50,16.0,16.0,,0,201.72,1.931,0,,,0,0,,instance\longmemeval\d2974287-9d66-4118-8331-d37212091710.json

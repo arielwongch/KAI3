@@ -1,0 +1,1773 @@
+{
+  "harbor": {
+    "auto": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 9,
+        "supported": 10,
+        "service": [],
+        "flags": 0,
+        "requests": []
+      },
+      "repair": {
+        "historical_hits": 24,
+        "supported": 23,
+        "service": [],
+        "flags": 1,
+        "requests": [
+          3
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "dock key"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          8,
+          "ferry pass"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "fifo": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 9,
+        "supported": 10,
+        "service": [],
+        "flags": 0,
+        "requests": []
+      },
+      "repair": {
+        "unchanged": 1,
+        "wait": 0,
+        "delayed_fixes": 0,
+        "historical_hits": 24,
+        "supported": 23,
+        "service": [
+          [
+            3,
+            3
+          ]
+        ],
+        "flags": 1,
+        "requests": [
+          3
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "dock key"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          8,
+          "ferry pass"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "imperfect": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 9,
+        "supported": 10,
+        "service": [],
+        "flags": 0,
+        "requests": []
+      },
+      "repair": {
+        "unchanged": 1,
+        "wait": 0,
+        "delayed_fixes": 0,
+        "historical_hits": 24,
+        "supported": 23,
+        "service": [
+          [
+            3,
+            3
+          ]
+        ],
+        "flags": 1,
+        "requests": [
+          3
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "dock key"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          8,
+          "ferry pass"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "historical_losses": []
+    }
+  },
+  "harbor_busy": {
+    "auto": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 8,
+        "supported": 8,
+        "service": [],
+        "flags": 1,
+        "requests": [
+          5
+        ]
+      },
+      "repair": {
+        "historical_hits": 23,
+        "supported": 21,
+        "service": [],
+        "flags": 2,
+        "requests": [
+          3,
+          5
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "dock key"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          8,
+          "ferry pass"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "fifo": {
+      "reads": 24,
+      "guard": {
+        "unchanged": 0,
+        "wait": 0,
+        "delayed_fixes": 0,
+        "historical_hits": 9,
+        "supported": 10,
+        "service": [
+          [
+            5,
+            5
+          ]
+        ],
+        "flags": 1,
+        "requests": [
+          5
+        ]
+      },
+      "repair": {
+        "unchanged": 1,
+        "wait": 4,
+        "delayed_fixes": 1,
+        "historical_hits": 24,
+        "supported": 21,
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "flags": 2,
+        "requests": [
+          3,
+          5
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "current_losses": [
+        [
+          5,
+          "dock key"
+        ],
+        [
+          6,
+          "dock key"
+        ]
+      ],
+      "historical_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "dock key"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          8,
+          "ferry pass"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "imperfect": {
+      "reads": 24,
+      "guard": {
+        "unchanged": 0,
+        "wait": 0,
+        "delayed_fixes": 0,
+        "historical_hits": 9,
+        "supported": 10,
+        "service": [
+          [
+            5,
+            5
+          ]
+        ],
+        "flags": 1,
+        "requests": [
+          5
+        ]
+      },
+      "repair": {
+        "unchanged": 2,
+        "wait": 4,
+        "delayed_fixes": 0,
+        "historical_hits": 23,
+        "supported": 21,
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            5
+          ]
+        ],
+        "flags": 2,
+        "requests": [
+          3,
+          5
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "current_losses": [
+        [
+          5,
+          "dock key"
+        ],
+        [
+          6,
+          "dock key"
+        ]
+      ],
+      "historical_gains": [
+        [
+          3,
+          "ferry pass"
+        ],
+        [
+          4,
+          "ferry pass"
+        ],
+        [
+          5,
+          "ferry pass"
+        ],
+        [
+          6,
+          "dock key"
+        ],
+        [
+          6,
+          "ferry pass"
+        ],
+        [
+          7,
+          "dock key"
+        ],
+        [
+          7,
+          "ferry pass"
+        ],
+        [
+          8,
+          "dock key"
+        ],
+        [
+          8,
+          "ferry pass"
+        ],
+        [
+          9,
+          "dock key"
+        ],
+        [
+          10,
+          "dock key"
+        ],
+        [
+          10,
+          "ferry pass"
+        ],
+        [
+          11,
+          "dock key"
+        ],
+        [
+          11,
+          "ferry pass"
+        ],
+        [
+          12,
+          "ferry pass"
+        ]
+      ],
+      "historical_losses": [
+        [
+          5,
+          "dock key"
+        ]
+      ]
+    }
+  },
+  "theatre": {
+    "auto": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 8,
+        "supported": 11,
+        "service": [],
+        "flags": 0,
+        "requests": []
+      },
+      "repair": {
+        "historical_hits": 24,
+        "supported": 24,
+        "service": [],
+        "flags": 2,
+        "requests": [
+          3,
+          4
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "seat label"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "seat label"
+        ],
+        [
+          7,
+          "seat label"
+        ],
+        [
+          8,
+          "seat label"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          3,
+          "stage name"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "seat label"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "seat label"
+        ],
+        [
+          6,
+          "stage name"
+        ],
+        [
+          7,
+          "seat label"
+        ],
+        [
+          7,
+          "stage name"
+        ],
+        [
+          8,
+          "seat label"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "fifo": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 8,
+        "supported": 11,
+        "service": [],
+        "flags": 0,
+        "requests": []
+      },
+      "repair": {
+        "unchanged": 2,
+        "wait": 5,
+        "delayed_fixes": 0,
+        "historical_hits": 24,
+        "supported": 24,
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "flags": 2,
+        "requests": [
+          3,
+          4
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "seat label"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "seat label"
+        ],
+        [
+          7,
+          "seat label"
+        ],
+        [
+          8,
+          "seat label"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          3,
+          "stage name"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "seat label"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "seat label"
+        ],
+        [
+          6,
+          "stage name"
+        ],
+        [
+          7,
+          "seat label"
+        ],
+        [
+          7,
+          "stage name"
+        ],
+        [
+          8,
+          "seat label"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "imperfect": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 8,
+        "supported": 11,
+        "service": [],
+        "flags": 0,
+        "requests": []
+      },
+      "repair": {
+        "unchanged": 2,
+        "wait": 5,
+        "delayed_fixes": 0,
+        "historical_hits": 24,
+        "supported": 24,
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "flags": 2,
+        "requests": [
+          3,
+          4
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "seat label"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "seat label"
+        ],
+        [
+          7,
+          "seat label"
+        ],
+        [
+          8,
+          "seat label"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          3,
+          "stage name"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "seat label"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "seat label"
+        ],
+        [
+          6,
+          "stage name"
+        ],
+        [
+          7,
+          "seat label"
+        ],
+        [
+          7,
+          "stage name"
+        ],
+        [
+          8,
+          "seat label"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "historical_losses": []
+    }
+  },
+  "theatre_busy": {
+    "auto": {
+      "reads": 24,
+      "guard": {
+        "historical_hits": 8,
+        "supported": 11,
+        "service": [],
+        "flags": 1,
+        "requests": [
+          5
+        ]
+      },
+      "repair": {
+        "historical_hits": 20,
+        "supported": 19,
+        "service": [],
+        "flags": 3,
+        "requests": [
+          3,
+          4,
+          5
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "current_losses": [],
+      "historical_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          3,
+          "stage name"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "stage name"
+        ],
+        [
+          7,
+          "stage name"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "historical_losses": []
+    },
+    "fifo": {
+      "reads": 24,
+      "guard": {
+        "unchanged": 0,
+        "wait": 0,
+        "delayed_fixes": 0,
+        "historical_hits": 10,
+        "supported": 13,
+        "service": [
+          [
+            5,
+            5
+          ]
+        ],
+        "flags": 1,
+        "requests": [
+          5
+        ]
+      },
+      "repair": {
+        "unchanged": 2,
+        "wait": 5,
+        "delayed_fixes": 0,
+        "historical_hits": 20,
+        "supported": 19,
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "flags": 3,
+        "requests": [
+          3,
+          4,
+          5
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "current_losses": [
+        [
+          5,
+          "seat label"
+        ],
+        [
+          6,
+          "seat label"
+        ]
+      ],
+      "historical_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          3,
+          "stage name"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "stage name"
+        ],
+        [
+          7,
+          "stage name"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "historical_losses": [
+        [
+          5,
+          "seat label"
+        ],
+        [
+          6,
+          "seat label"
+        ]
+      ]
+    },
+    "imperfect": {
+      "reads": 24,
+      "guard": {
+        "unchanged": 0,
+        "wait": 0,
+        "delayed_fixes": 0,
+        "historical_hits": 10,
+        "supported": 13,
+        "service": [
+          [
+            5,
+            5
+          ]
+        ],
+        "flags": 1,
+        "requests": [
+          5
+        ]
+      },
+      "repair": {
+        "unchanged": 2,
+        "wait": 5,
+        "delayed_fixes": 0,
+        "historical_hits": 20,
+        "supported": 19,
+        "service": [
+          [
+            3,
+            3
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "flags": 3,
+        "requests": [
+          3,
+          4,
+          5
+        ]
+      },
+      "current_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "current_losses": [
+        [
+          5,
+          "seat label"
+        ],
+        [
+          6,
+          "seat label"
+        ]
+      ],
+      "historical_gains": [
+        [
+          3,
+          "seat label"
+        ],
+        [
+          3,
+          "stage name"
+        ],
+        [
+          4,
+          "seat label"
+        ],
+        [
+          4,
+          "stage name"
+        ],
+        [
+          5,
+          "stage name"
+        ],
+        [
+          6,
+          "stage name"
+        ],
+        [
+          7,
+          "stage name"
+        ],
+        [
+          8,
+          "stage name"
+        ],
+        [
+          9,
+          "seat label"
+        ],
+        [
+          9,
+          "stage name"
+        ],
+        [
+          10,
+          "stage name"
+        ],
+        [
+          12,
+          "seat label"
+        ]
+      ],
+      "historical_losses": [
+        [
+          5,
+          "seat label"
+        ],
+        [
+          6,
+          "seat label"
+        ]
+      ]
+    }
+  }
+}

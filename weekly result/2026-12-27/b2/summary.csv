@@ -1,0 +1,7 @@
+method,mode,first,before_report,late_report,correction,before_effective,current,unknown,historical,supported,false_claims
+reference,latest,0,0,0,8,0,32,32,8,72,0
+reference,late,0,32,32,32,32,32,32,128,192,0
+reference,early,32,32,32,32,32,32,32,160,224,0
+regex,latest,0,0,8,8,0,16,32,16,64,8
+regex,late,0,32,24,24,32,16,32,112,160,8
+regex,early,24,32,24,24,32,16,32,136,184,8

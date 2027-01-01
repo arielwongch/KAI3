@@ -1,0 +1,6 @@
+mode,old_absent,old_recovered,new_absent,new_recovered,matched,matched_old,matched_new
+user,9,0,11,0,9,0,0
+mixed,9,7,11,9,9,7,7
+wording,9,7,11,0,9,7,0
+score,9,7,11,9,9,7,7
+conditional,9,7,11,2,9,7,2

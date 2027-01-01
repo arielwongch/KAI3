@@ -1,0 +1,5 @@
+speaker,mode,required,prior,in_pool,found,recovered,evicted
+user,pair_keyword,63,43,14,47,6,2
+user,user_first,63,43,14,51,10,2
+assistant,pair_keyword,9,9,0,9,0,0
+assistant,user_first,9,9,0,9,0,0

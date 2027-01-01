@@ -1,0 +1,3 @@
+dataset,n,doubles,clipped,order_changed,changed_marked,changed_complete,mean_encode_ms,mean_select_ms
+LoCoMo,200,5600,0,120,96,0,2592.09,194.54
+LongMemEval,50,105,84,4,4,0,551.74,172.02

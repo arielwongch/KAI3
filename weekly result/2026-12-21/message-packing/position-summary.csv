@@ -1,0 +1,13 @@
+dataset,reference,n,complete,first_marks,required,wins,losses,ties,exact_two_sided_p
+LoCoMo,whole,156,106,162,290,1,0,155,1.0
+LoCoMo,first,156,102,162,290,5,0,151,0.0625
+LoCoMo,last,156,107,162,290,0,0,156,1.0
+LoCoMo,overlap,156,103,162,290,4,0,152,0.125
+LoCoMo,pairs6000,156,114,162,290,2,9,145,0.065429688
+LoCoMo,single,156,107,162,290,0,0,156,1.0
+LongMemEval,whole,42,31,55,64,8,0,34,0.0078125
+LongMemEval,first,42,38,55,64,1,0,41,1.0
+LongMemEval,last,42,24,55,64,15,0,27,6.1035156e-05
+LongMemEval,overlap,42,38,55,64,1,0,41,1.0
+LongMemEval,pairs6000,42,36,55,64,4,1,37,0.375
+LongMemEval,single,42,39,55,64,0,0,42,1.0

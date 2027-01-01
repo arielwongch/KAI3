@@ -1,0 +1,4 @@
+mode,required,found,complete,won,lost,evicted,recovered,saved,dropped,missing_source_terms,changed,rejected,added,mean_reader
+standard,70,54,31,0,0,2,8,0,0,2,0,0,84,2735.79
+strict,70,54,31,0,0,2,8,0,0,0,2,0,84,2720.81
+oracle,70,56,32,1,0,0,8,2,0,16,42,0,84,2667.57

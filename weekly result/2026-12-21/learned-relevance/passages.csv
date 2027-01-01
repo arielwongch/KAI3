@@ -1,0 +1,11 @@
+dataset,key,pool_size,fusion_rank,model_rank,logit,gain,lexical,encoder,hybrid,rank
+LoCoMo,conv-26-0,38,3,4,-9.084,0.0422,0,0,0,0
+LoCoMo,conv-26-0,38,7,2,-8.2507,0.0636,0,0,0,1
+LoCoMo,conv-30-7,34,8,26,-8.6013,0.0535,0,0,0,0
+LoCoMo,conv-30-7,34,30,4,-1.7719,1.1678,0,0,0,0
+LoCoMo,conv-50-3,40,2,5,-4.3062,0.4162,0,0,0,0
+LoCoMo,conv-50-3,40,5,2,-2.4924,0.8934,0,0,0,1
+LongMemEval,long-19,24,1,1,2.8264,3.2171,1,1,1,1
+LongMemEval,long-23,29,4,1,3.8608,3.4932,1,1,1,1
+LongMemEval,long-28,29,4,2,-5.8398,0.2047,1,0,1,0
+LongMemEval,long-29,28,5,1,-4.7034,0.3477,1,0,0,1

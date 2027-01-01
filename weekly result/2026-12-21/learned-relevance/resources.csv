@@ -1,0 +1,3 @@
+dataset,n,candidates,chunks,mean_encode_ms,mean_select_ms
+LoCoMo,200,6768,6768,1029.87,412.29
+LongMemEval,50,1341,2181,5134.56,508.32

@@ -1,0 +1,70 @@
+﻿26.1|inference|Support influenced Caroline. The counterfactual about her career without that support has no unique answer.
+26.2|retrieval|The two omitted turns explicitly connect running and pottery to stress relief. Outdoor time alone misses both.
+26.9|inference|A delivered beach caption at D10:8 shows three children. It does not establish that all three are Melanie's. Check the wider family evidence before treating this as counting failure.
+26.11|inference|Adoption interviews establish a current commitment. The reader declines to infer whether that rules out moving abroad.
+26.15|bridge|D18:17 says they just did it. The trail-walk caption at D18:15 and the intervening question at D18:16 were outside the retrieved pair.
+30.4|retrieval|The reader gets advertising activity but misses specific promotion examples including the limited edition line.
+30.5|reference|The cited fair and networking turns are present. D8:4 concerns Gina's store. Review what ties Jon's dance competition to venture promotion.
+30.7|reference|January 20 to June 20 is about five months, consistent with the prediction. The reference counts six. Check elapsed versus inclusive months.
+41.0|retrieval|Only Jean survives. The omitted volunteering exchanges identify David, Cindy and Laura.
+41.1|inference|A policy career linked to a degree suggests possible fields but does not identify the actual degree. The reader avoids guessing.
+41.2|retrieval|Veterans, education and infrastructure appear in skipped turns. Generic community service does not recover the list.
+41.3|reader|The reader quotes ten years in the family but does not estimate 2013 from the June 2023 account. An approximate year would address the question.
+41.4|retrieval|The missing turns explicitly name Kyle and Sara. Both are needed.
+41.5|inference|The reader declines to infer home proximity from beach imagery and outings. A beach visit does not fix a home address.
+41.6|retrieval|The picnic is supplied. The other cited exchanges, including the hiking account, were skipped.
+41.7|inference|The answer offers supported personality traits but the reference requires a specific combination. Inspect adjective equivalence before treating it as a retrieval miss.
+41.10|inference|Shelter volunteering provides background for several possible careers. The reader abstains on a speculative job choice.
+41.11|retrieval|The career fair at D10:13 was skipped. The reader substituted a different community fundraiser.
+41.14|reader|The reader identifies the convention but drops the tech-for-good theme in D12:9.
+42.1|reference|The May 20 exchange confirms the third screenplay and recent motivation. Review whether that establishes when writing began.
+42.2|retrieval|Film contest and festival submissions are scattered. The reader received neither cited turn and failed to name the venues.
+42.5|reference|The cited D25:1 is a greeting. D25:2 supplies last Sunday but identifying that showing as script number two is uncertain.
+42.6|retrieval|The rejection letter and a blog reader's letter are separate events. Neither was retrieved.
+42.7|inference|The reader names content creation. The reference extrapolates a zoo career from turtle care. Both involve speculation about future work.
+42.8|retrieval|None of the four cited hike mentions were supplied. Count distinct outings separately from repeated references.
+42.9|retrieval|Five of nine cited tournament turns are present. Counting requires retrieving the missing mentions and resolving duplicates.
+42.10|retrieval|Only three of nine cited recipe turns survive. The answer lacks specifics such as the vanilla cake filling and frosting.
+42.11|retrieval|The missing filming announcement distinguishes filmmaking from the screenwriting evidence the reader used.
+43.2|inference|Universal Studios is named. The reader declines to supply possible US states using external geographic knowledge.
+43.3|inference|The reader offers plausible post-career options but the key expects coaching. Review whether more than one answer should qualify.
+43.4|retrieval|Two omitted visits are needed to establish the UK as the most frequent destination.
+43.6|reference|D21:11 discusses violin but D21:12 explicitly asks about piano. D21:13 answers four months. Check instrument attribution before scoring subtraction.
+43.10|inference|The reference proposes travel blogging from writing and travel interests. Other plausible travel hobbies were not accepted.
+43.11|inference|Interest in the films and Ireland does not itself enumerate filming sites. Answering requires outside knowledge.
+44.1|inference|The answer lists indoor dog activities. The key selects cooking treats from two interests. Consider accepting multiple grounded suggestions.
+44.2|retrieval|Two classes survive but the missing positive reinforcement workshop distinguishes the requested list.
+44.3|inference|The reference proposes changing work arrangements. The predicted self-care advice is a different recommendation, not a recalled fact.
+44.4|reference|The prediction preserves last week relative to October 24. The reference narrows that interval. Verify the bounds against surrounding dates.
+44.7|inference|The cited park visit and map caption do not name Voyageurs. Review how much outside geography the task permits.
+44.9|retrieval|The answer includes collars, tags and toys but misses beds. Relevant dog-bed images are outside the supplied context. Verify purchase attribution separately.
+44.10|inference|Installing a feeder is a proposed solution rather than a reported action. The reader suggests other ways to fit in birdwatching.
+44.11|reference|D25:14 states a plan to order sushi. The prediction preserves that distinction while the key treats dinner as eaten.
+47.2|retrieval|The answer names the shelter and hospital. The missing exchange describes using leftover funds for food for homeless people.
+47.4|retrieval|Two cited travel turns are absent. The list omits Canada and Greenland.
+47.6|retrieval|The elementary school photograph and recollection that support the answer are absent.
+47.11|reference|Meeting in August and officially becoming a couple in September yield different durations by October 31. Define the start of dating.
+48.0|retrieval|The skipped purchase turn names Paris using a pronoun. Retrieve it with the exchange identifying the snake.
+48.1|retrieval|The 2010 pendant story and later purchase in Paris are absent. Combining those mentions supports two visits.
+48.7|retrieval|The Talkeetna clue was skipped. The state also requires a geographic inference.
+48.11|retrieval|The answer omits the old home and studio. Three of five cited location turns are absent.
+48.13|reference|The question asks about Jolene. D7:20 attributes the target phrase to Deborah. Do not teach the model to swap speakers.
+49.0|reference|The source says last week on June 6. The prediction preserves that phrase. The reference chooses the first week of June despite possible May dates.
+49.5|retrieval|The reader recovered painting and hiking from other turns. None of the eight citations for the broader hobby list were supplied.
+49.6|retrieval|One encounter survives. The missing encounter matters because the question asks about recurrence.
+49.7|reference|The omitted Lake Tahoe clue alone cannot identify a unique state. Check for a more specific location before accepting California alone.
+49.8|retrieval|The October kayaking discussion was skipped. Check intent versus completion as D13:8 expresses interest rather than participation.
+49.9|retrieval|The omitted stomach emergency account is important for naming gastritis. Verify the separate causal claim about weight.
+49.10|reference|The omitted November 9 turn says last month. October is supported but the reference adds end of October. Verify that precision.
+49.11|retrieval|The marriage announcement is present but the August report of meeting his partner is absent. The duration requires both.
+49.12|reference|The caption identifies a forest scene in the gift painting. Check whether the same subject is established for Evan's own first painting.
+49.13|reader|The August 19 turn says last month and includes a skiing caption. The reader focused on July-dated turns and missed the relative date and image clue.
+50.0|retrieval|The omitted turn anchors the flood to last week relative to May 16.
+50.3|retrieval|The reader identifies drives and repairs. The omitted nature discussion supplies the missing relaxation activity.
+50.5|inference|There are no annotated IDs. Preference for classic cars could support the Charger. The reader abstains and the question also requires car knowledge.
+50.7|retrieval|The cited car-related activities were skipped. The reader substitutes a shared music plan. Check for multiple acceptable common interests.
+50.8|retrieval|The omitted last-Friday car show provides the specific activity and time anchor.
+50.9|retrieval|The reader recovers the car show and neighbor's car but misses the summer restoration with Dad at D12:4.
+50.10|bridge|D2:1 calls the first car a luxury car. The Ferrari service reference D12:1 is outside the context. Verify concurrent ownership before assuming two.
+50.11|bridge|The supplied party account says Japanese house. Earlier Tokyo references are outside the context. Verify that they identify this same house.
+50.14|retrieval|The omitted repair exchange explicitly says the customers' relief makes Dave proud.

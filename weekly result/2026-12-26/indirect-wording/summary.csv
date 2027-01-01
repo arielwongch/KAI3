@@ -1,0 +1,16 @@
+group,mode,n,old_mixed,new_mixed,flipped,original,old_pack_new_route,new_pack_old_route,rewritten,pack_delta,route_delta,wins,losses,mark_delta,prior_lost_before,prior_lost_after,incoming_delta,reader_delta
+ordinary,user,12,0,0,0,11,11,11,11,0,0,0,0,0,1,0,-698,881
+ordinary,mixed,12,12,12,0,11,11,12,12,1,0,1,0,1,1,0,-421,538
+ordinary,wording,12,11,0,11,11,11,11,11,0,0,0,0,0,1,0,-3409,-1117
+ordinary,score,12,10,12,2,11,11,11,12,0,1,1,0,1,1,0,-421,538
+ordinary,conditional,12,11,1,10,11,11,11,11,0,0,0,0,0,1,0,-3243,-947
+stress,user,12,0,0,0,3,3,1,1,-2,0,0,2,-2,0,0,-323,406
+stress,mixed,12,12,12,0,10,10,10,10,0,0,0,0,0,0,0,-610,1109
+stress,wording,12,11,0,11,10,3,9,1,-1,-8,0,9,-9,0,0,-3132,2026
+stress,score,12,12,12,0,10,10,10,10,0,0,0,0,0,0,0,-610,1109
+stress,conditional,12,12,3,9,10,5,10,3,0,-7,0,7,-7,0,0,-2440,1763
+multi-session,user,12,0,0,0,10,10,8,8,-2,0,0,2,-1,0,1,166,-269
+multi-session,mixed,12,12,12,0,10,10,8,8,-2,0,0,2,-2,0,1,166,210
+multi-session,wording,12,0,0,0,10,10,8,8,-2,0,0,2,-1,0,1,166,-269
+multi-session,score,12,11,11,0,10,10,8,8,-2,0,0,2,-2,0,1,166,210
+multi-session,conditional,12,0,11,11,10,10,8,8,-2,0,0,2,-2,0,1,2336,1186

@@ -1,0 +1,9 @@
+dataset,mode,n,wide,correct,wins,losses,random_mean_correct,random_at_least_as_good,context_tokens,answer_tokens
+LoCoMo,fixed3200,200,0,131,0,0,131.0,1.0,633407,684829
+LoCoMo,fixed6000,200,200,142,16,5,142.0,1.0,1189603,1246775
+LoCoMo,rule,200,124,141,12,2,137.82,0.109989,978164,1033056
+LoCoMo,learned,200,101,139,10,2,136.555,0.195309,914166,966933
+LongMemEval,fixed3200,50,0,42,0,0,42.0,1.0,157787,176765
+LongMemEval,fixed6000,50,50,45,5,2,45.0,1.0,297248,316954
+LongMemEval,rule,50,40,44,4,2,44.4,0.811512,269410,289523
+LongMemEval,learned,50,43,45,5,2,44.58,0.558106,277680,297301

@@ -1,0 +1,38 @@
+code,grade,note
+76416fa94ec9e71c,full,Two matches twice
+b0d297e562d0a3c0,wrong,Three trails misses the count of two occasions
+8ba1cee00a997817,wrong,Shelter volunteering misses the community center renovation
+d630a1022eb75df5,full,Identifies the community center renovation
+31e61ca7d3f44324,wrong,September 10 conflicts with the January Saturday
+53713161c6fed5dc,wrong,September 15 conflicts with the January Saturday
+2aee82acdc6bf212,wrong,Generic care omits walks and hiking
+a2d15dc3a9c53346,wrong,Bookshelf description omits the MinaLima artwork
+ad689588229a5ea9,wrong,Bookshelf description omits the MinaLima artwork
+0658323e9a2d4595,full,Correctly identifies purple
+6d964b5e4c81ed22,full,Correctly identifies purple despite incidental guitar detail
+88243b01fc799914,ambiguous,September 20 can fall in summer 2022 but the reference cannot establish the exact day
+c4586c8e48b9fe76,ambiguous,September 1 can fall in summer 2022 but the reference cannot establish the exact day
+4a004f2ee8883be2,full,Correct duration of four years
+e6cee1dc2d86a6a6,full,Correct duration of four years
+1bd7006f1bc3395b,full,Identifies flavored seltzer water
+8ab7885b7412a80a,full,Identifies flavored seltzer water
+e8e775faec80b023,wrong,Names Tokyo instead of Boston
+6613cb92528a4077,wrong,Companionship and trust do not establish family status
+6dc6878aef4269cd,wrong,Friendship does not establish family status
+0a269e4308ab3dbe,wrong,Names no food item
+d7c1be88c526cd30,wrong,Names tomatoes instead of cakes
+45da7e9713cf94c8,wrong,Excitement misses the desire for solitude
+8db40a9aafb1e102,wrong,Vague emotion does not convey seeking solitude
+025520cf96bc1563,full,Identifies yoga
+09ffa88d1d90c9d9,full,Identifies yoga
+2ecd4f08401c46c8,wrong,Names studio type without conveying praise
+89a561893dcc9b8f,wrong,Names studio type without conveying praise
+7cde35565c30ffef,wrong,Describes a pose without conveying grace
+bc84da814ef9feef,wrong,Comments on the studio and omits the dancers' grace
+2f73735422b01440,full,Correct count of three screenplays
+d2252723b2d4cfeb,wrong,Two conflicts with three screenplays
+7df0d2f419a0c109,wrong,General remarks on balance omit comfort after loss
+d9e5563a40d010ae,wrong,Attributes gardening to yoga bonding and misses bereavement
+c1b047d2b798688f,wrong,Names Melanie instead of Matt Patterson
+a47dc53b14358234,wrong,Generic fundraising description omits basketball
+ecde2ed2d3c54deb,wrong,Trivia conflicts with the benefit basketball game

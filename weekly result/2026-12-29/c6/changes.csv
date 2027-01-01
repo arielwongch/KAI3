@@ -1,0 +1,8 @@
+key,group,mode,control,required,prefix_marks,gained,lost,added,removed,changed_evidence
+gpt4_2f584639,temporal-reasoning,pack,always,2,2,0,0,53,6 57,
+gpt4_2f584639,temporal-reasoning,target,always,2,2,0,0,53,6 57,
+gpt4_8c8961ae,temporal-reasoning,pack,always,2,1,0,0,25 26,99,
+gpt4_8c8961ae,temporal-reasoning,target,always,2,1,0,0,26 102,55 99,
+gpt4_8c8961ae,temporal-reasoning,target,pack,2,1,0,0,102,25 55,
+2a1811e2,temporal-reasoning,pack,always,2,1,0,1,94,140,140
+2a1811e2,temporal-reasoning,target,always,2,1,0,1,94,140,140

@@ -1,0 +1,16 @@
+group,against,wins,losses,ties,changed
+multi,prior,5,1,14,20
+multi,pair_keyword,2,0,18,13
+multi,user_first,0,0,20,0
+multi,allow_both,1,0,19,9
+multi,enhanced,0,0,20,0
+sgd,prior,0,0,24,24
+sgd,pair_keyword,0,0,24,14
+sgd,user_first,0,0,24,3
+sgd,allow_both,0,0,24,9
+sgd,enhanced,0,0,24,5
+sgd_stress,prior,1,0,23,24
+sgd_stress,pair_keyword,0,1,23,24
+sgd_stress,user_first,1,0,23,14
+sgd_stress,allow_both,0,1,23,10
+sgd_stress,enhanced,0,1,23,18

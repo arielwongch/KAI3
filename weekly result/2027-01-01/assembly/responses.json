@@ -1,0 +1,450 @@
+{
+  "b3c477f5f37f7e46dbdb480c0ee3fd46f5f6f675fba2f20791071420c8fdfc9b": {
+    "answer": "Ravi made the final orchard tasting lineup with apple cider, plum nectar, and quince cordial.",
+    "ms": 3732.53,
+    "prompt": 253,
+    "output": 24,
+    "stop": "stop"
+  },
+  "f54f613204014a08fbeb73c1f349b4f64e283ffb64bf75feb80a2fe0ae151c12": {
+    "answer": "[2026-01-10] Nell: I've bottled pear juice for the tasting. Plenty for both tables.\n[2026-01-11] Nell: Yes, the press",
+    "ms": 339.83,
+    "prompt": 286,
+    "output": 48,
+    "stop": "length"
+  },
+  "e086b3231052326d837e0271b10a83f1e27586aeaa45671ed113775c937c6f67": {
+    "answer": "3|apples\n7|removed apples\n8|pears",
+    "ms": 175.47,
+    "prompt": 300,
+    "output": 15,
+    "stop": "stop"
+  },
+  "f37935e49997984c6d4b4e6845890cfa4d2bfaf14e29d462d6e337bfc8ff207c": {
+    "answer": "3|apple cider\n7|quince cordial",
+    "ms": 172.43,
+    "prompt": 299,
+    "output": 12,
+    "stop": "stop"
+  },
+  "0b76aa33dab147283c39cfe4be7c966e807c7afca1fb00db0d9a9a2aff252e98": {
+    "answer": "[2026-01-10] Nell: I've bottled pear juice for the tasting. Plenty for both tables.\n[2026-01-11] Nell: Yes, the press",
+    "ms": 335.09,
+    "prompt": 285,
+    "output": 48,
+    "stop": "length"
+  },
+  "21cc9377ec8d7de3a2db006bb58e414fce5dc3f637571ef4da84a9dc3f446258": {
+    "answer": "3|apple cider\n7|quince cordial",
+    "ms": 187.39,
+    "prompt": 299,
+    "output": 12,
+    "stop": "stop"
+  },
+  "75a1fca8e25bf47dfa52a90aab0633b4e6a8516be49d56b8f9f9b14ac20576e5": {
+    "answer": "3|apple cider\n7|quince cordial",
+    "ms": 169.18,
+    "prompt": 300,
+    "output": 12,
+    "stop": "stop"
+  },
+  "353f4c41b59587ef405acdee5c2f6410812093eb565b04b4afa2c47f06225646": {
+    "answer": "The judges gave medals to the following drinks:\n\n1. Apple cider\n2. Plum nectar\n3. Quince cordial",
+    "ms": 243.75,
+    "prompt": 252,
+    "output": 27,
+    "stop": "stop"
+  },
+  "e12ff452f583d764e7bcf728b412cd7fe28cacfce5771bf1c096dc82d44733f2": {
+    "answer": "3|Kit",
+    "ms": 154.4,
+    "prompt": 302,
+    "output": 4,
+    "stop": "stop"
+  },
+  "0100adede01e08828002b10a2276af9d0027a8f40cb0877c56c016114b85a4e3": {
+    "answer": "Kit",
+    "ms": 123.55,
+    "prompt": 295,
+    "output": 2,
+    "stop": "stop"
+  },
+  "89568d68a9e16eae42257f10393a40920084da367417f1bd812c60fb513e283f": {
+    "answer": "Kit",
+    "ms": 120.05,
+    "prompt": 255,
+    "output": 2,
+    "stop": "stop"
+  },
+  "cff27ae150472b5b6b798bc3cac5149eab346f82a8460cb9bcaa7ee0f06f5c77": {
+    "answer": "Kit",
+    "ms": 95.15,
+    "prompt": 288,
+    "output": 2,
+    "stop": "stop"
+  },
+  "45d8d29993119250b4bdf23dbb7817261203dcfc403745188a6bc00a92f47587": {
+    "answer": "Bea",
+    "ms": 117.09,
+    "prompt": 251,
+    "output": 3,
+    "stop": "stop"
+  },
+  "d0e6edfefd32df0ef180fc195e19aec2b0a1a0ccfd6d51e0d5eadcf5c316a1c8": {
+    "answer": "[2026-02-13] Kit: Omar offered a lift home. I think Bea did too.",
+    "ms": 251.25,
+    "prompt": 284,
+    "output": 27,
+    "stop": "stop"
+  },
+  "e19faba015dde53c5e4458dcb6a760361d5f3de9d75f982cede9992548610719": {
+    "answer": "3|Omar\n4|Bea",
+    "ms": 157.67,
+    "prompt": 298,
+    "output": 10,
+    "stop": "stop"
+  },
+  "cbc1ddd564c36c7bf56789ab33ed56528a9f9f7b57dbe44b6cb45da65b7f3b47": {
+    "answer": "3. Omar",
+    "ms": 131.63,
+    "prompt": 297,
+    "output": 4,
+    "stop": "stop"
+  },
+  "c907d9e7ccdc8893d10c3d76656aa724e8e2e1b3913af451311b496723857a90": {
+    "answer": "[2026-03-10] Yuki: Did anything on my shelf survive the firing?\n[2026-03-11] Sol: Your blue jug came through intact. I put it",
+    "ms": 358.65,
+    "prompt": 319,
+    "output": 48,
+    "stop": "length"
+  },
+  "1eea6181629380650e6005ecd1a2852327cbd0c6eb3c0c6bf08ddd6af11d7166": {
+    "answer": "3|apples\n7|removed apples\n8|pears",
+    "ms": 181.78,
+    "prompt": 333,
+    "output": 15,
+    "stop": "stop"
+  },
+  "e5e2b765e0a6e71cd2ac020850442ea837fe237c0223189709ae7cb88bffd595": {
+    "answer": "3",
+    "ms": 109.25,
+    "prompt": 337,
+    "output": 2,
+    "stop": "stop"
+  },
+  "ef5a23c2fc88b410ec47ff67ec9f3aa473a276011736fb8cc9fd0639f11041fa": {
+    "answer": "Yuki's blue jug survived the firing intact.",
+    "ms": 164.06,
+    "prompt": 286,
+    "output": 11,
+    "stop": "stop"
+  },
+  "fb8e4dd8722933da9f49ba2bad2e942816999e41c95293806c07499a75813d9a": {
+    "answer": "3|cup\n7|cup\n8|cup",
+    "ms": 185.05,
+    "prompt": 329,
+    "output": 12,
+    "stop": "stop"
+  },
+  "bd92b52efab0bb476f1e20aad3c2fa5dcf8a1ac2a49bc8be355d7ca05fadf36b": {
+    "answer": "3|cup, 7|cup, 8|cup",
+    "ms": 172.98,
+    "prompt": 330,
+    "output": 14,
+    "stop": "stop"
+  },
+  "5ae26f137b68ad85e31ab2fcf035fadea6f7557fd24a844297549185868adb53": {
+    "answer": "The pieces that Yuki sold at the fair were her blue jug and the vase.",
+    "ms": 194.32,
+    "prompt": 282,
+    "output": 18,
+    "stop": "stop"
+  },
+  "7d93fcdfca8739746d597ed93e7e99ca93e83b854cc6ef1573bb06f55d4027a1": {
+    "answer": "[2026-03-10] Yuki: Did anything on my shelf survive the firing?\n[2026-03-11] Sol: Your blue jug came through intact. I put it",
+    "ms": 351.31,
+    "prompt": 315,
+    "output": 48,
+    "stop": "length"
+  },
+  "dc4ddaac1690c87bd6eabed8e260fd5f2c7b774fc6466dcd1a3d2d62792c29de": {
+    "answer": "The night bus will skip Hill Road and Pool Lane during the race.",
+    "ms": 175.01,
+    "prompt": 270,
+    "output": 15,
+    "stop": "stop"
+  },
+  "dbf30ef220f022a5eee76b01feb069ed1c53953ad24ff21930d504944d420832": {
+    "answer": "1, 3, 4, 6, 7",
+    "ms": 178.17,
+    "prompt": 303,
+    "output": 14,
+    "stop": "stop"
+  },
+  "b569a2adcd50615cf37a11132247ef90073332d70b40d4b4e7fe70cc8eff69e5": {
+    "answer": "3|apples\n7|removed apples\n8|pears",
+    "ms": 170.84,
+    "prompt": 317,
+    "output": 15,
+    "stop": "stop"
+  },
+  "1c90d17f34edaa4e5939dd762f8b1015972f560638f9ac417aaa983569fc8aff": {
+    "answer": "3, 7",
+    "ms": 140.56,
+    "prompt": 321,
+    "output": 5,
+    "stop": "stop"
+  },
+  "23148b34609509c1eb913c1f45a26d5af50742b8e816cb12cc38eeaf11f9fde1": {
+    "answer": "Daytime bus will skip Hill Road and Pool Lane.",
+    "ms": 150.93,
+    "prompt": 303,
+    "output": 12,
+    "stop": "stop"
+  },
+  "2111e21da42ab487be4c3d9eaebdf9b4c5b13aa2015d364c6c5eb5844a3cdfa9": {
+    "answer": "3|apples\n4|Pool Lane\n5|Hill Road\n6|Pools Lane",
+    "ms": 188.02,
+    "prompt": 317,
+    "output": 22,
+    "stop": "stop"
+  },
+  "8163beb7386a1db3cf432877fb068829d60abc0f2157f563d429687e76c02bca": {
+    "answer": "3|apples\n5|Hill Road",
+    "ms": 157.93,
+    "prompt": 328,
+    "output": 11,
+    "stop": "stop"
+  },
+  "0b89cca6e51029ca536f26bb4b923ab1b3ce3bef6f9687aa2a41b27184919990": {
+    "answer": "The daytime bus will skip the night bus during the race.",
+    "ms": 146.18,
+    "prompt": 270,
+    "output": 13,
+    "stop": "stop"
+  },
+  "0c71fcaf6d9777a36c535569e1e236e1b583dff972fcee7f138d9f1ca1bc0da5": {
+    "answer": "3|Ada",
+    "ms": 129.25,
+    "prompt": 316,
+    "output": 4,
+    "stop": "stop"
+  },
+  "f85b891668b32326f3d93ce31cbf0f5fedb9d97f8b5b982b34344bd2b76cf019": {
+    "answer": "Ada",
+    "ms": 107.75,
+    "prompt": 309,
+    "output": 2,
+    "stop": "stop"
+  },
+  "06dd224a0843a92997835da716c8d42fb957d6c994f432780f198389e7b502f4": {
+    "answer": "Ada",
+    "ms": 118.11,
+    "prompt": 269,
+    "output": 2,
+    "stop": "stop"
+  },
+  "7da3a72c034352b75b029e3cfbacc3c7e172ac93593263d7dd89a6e8ee0971a5": {
+    "answer": "Ada",
+    "ms": 115.04,
+    "prompt": 302,
+    "output": 2,
+    "stop": "stop"
+  },
+  "8b6bb12a0fa915e983059bc48347670ebe577c213ad3bf5c887f257a6d4648fd": {
+    "answer": "Tess played the detectives in the radio drama.",
+    "ms": 140.02,
+    "prompt": 268,
+    "output": 11,
+    "stop": "stop"
+  },
+  "b540b460b650cee2897c8e28aada7a66389f0364d172984e2b5d37968dc602c6": {
+    "answer": "Milo: Who played the detectives in the radio drama?",
+    "ms": 154.47,
+    "prompt": 301,
+    "output": 13,
+    "stop": "stop"
+  },
+  "2cef9e75a82a10d2f2a156af46537f7cf864ccf61682c60fd2074652b697ba2a": {
+    "answer": "3|Alice\n4|Bob",
+    "ms": 181.02,
+    "prompt": 315,
+    "output": 8,
+    "stop": "stop"
+  },
+  "1be97ac1bbb0554a38bca8f5af65754b827bc11b8412fa3b36b4cdba4065c316": {
+    "answer": "Alice, Bob",
+    "ms": 120.02,
+    "prompt": 312,
+    "output": 4,
+    "stop": "stop"
+  },
+  "ebf1df4cc8124fcce9703bcecdcba0cd538837205486c73e68c3f653b7d8aead": {
+    "answer": "1. basil\n2. chives",
+    "ms": 136.45,
+    "prompt": 301,
+    "output": 9,
+    "stop": "stop"
+  },
+  "0b4b2786fa8052cc4522b1f64371319ec03474fc69b14850eeab97e00d7abf98": {
+    "answer": "3|basil\n4|coriander\n5|chives",
+    "ms": 183.09,
+    "prompt": 315,
+    "output": 16,
+    "stop": "stop"
+  },
+  "57d4639bf775e91dd7187a314c9cc50f0f7f12fa874acc16c341ba0c88f9d67b": {
+    "answer": "3|basil\n5|chives",
+    "ms": 167.43,
+    "prompt": 320,
+    "output": 10,
+    "stop": "stop"
+  },
+  "628c2d39a8fc7cb6e3581372b2b190dfa8bffbef660b9d8c191d2ed5201fd8c2": {
+    "answer": "The herbs that still have seeds in the school drawer are dill and basil.",
+    "ms": 204.23,
+    "prompt": 268,
+    "output": 17,
+    "stop": "stop"
+  },
+  "abb266e02d8d28ef757b68557cf7b855607a7f0ac5473e4fe7ab8b74d0436533": {
+    "answer": "3|basil\n4|coriander\n5|chives",
+    "ms": 196.6,
+    "prompt": 317,
+    "output": 16,
+    "stop": "stop"
+  },
+  "acce56e41f4a11c4bf61b01a79592719df352ba5e581ced892c1704709d45831": {
+    "answer": "3|basil\n5|chives",
+    "ms": 134.44,
+    "prompt": 322,
+    "output": 10,
+    "stop": "stop"
+  },
+  "77eee93ffd8dd476f3144f03c6641b73898fe89ce4900e0dc648c6fe6c133fb0": {
+    "answer": "The pupils planted basil in the greenhouse last term.",
+    "ms": 154.44,
+    "prompt": 270,
+    "output": 11,
+    "stop": "stop"
+  },
+  "00c53f5d16047d68a3c91a55d4173f9d4f117ce1ffbf1cf001d0903a022b0470": {
+    "answer": "Basil, chives, coriander.",
+    "ms": 153.01,
+    "prompt": 303,
+    "output": 10,
+    "stop": "stop"
+  },
+  "e79138c85d21c6aaf730f4c0fb0c8e45582d9e31c30a4b94dfdd2b3c2402f586": {
+    "answer": "The animals confirmed on the creek camera are a badger and a fox.",
+    "ms": 194.79,
+    "prompt": 259,
+    "output": 16,
+    "stop": "stop"
+  },
+  "5f0e6f5a5a9331a86c00a3d0439e9ff78d63acb0b18cfcceee8da072cecab9a4": {
+    "answer": "Pia: I checked the creek camera. It caught a badger right before dawn.\nDev: Nice. The ridge camera caught a fox at lunch.\nPia: I think we got a hare at the creek too. I'll zoom",
+    "ms": 371.68,
+    "prompt": 292,
+    "output": 48,
+    "stop": "length"
+  },
+  "69f7c4838882039948dc55313fcbda2e80eac17a3a3c12c0f1788ac639c3dc51": {
+    "answer": "3|badger\n4|fox\n5|hare\n6|heron",
+    "ms": 197.77,
+    "prompt": 306,
+    "output": 18,
+    "stop": "stop"
+  },
+  "4abc7152774354b747fddc5525ccba0326108a06a0351ee7189f12d998f74c33": {
+    "answer": "3|badger\n5|hare",
+    "ms": 155.8,
+    "prompt": 313,
+    "output": 9,
+    "stop": "stop"
+  },
+  "7372a2c5ae34636f5734c10137e3438a7ab6185c69483e4fa9447e1e9dfc7c3c": {
+    "answer": "Pia saw a badger and a fox, while Dev saw a hare and a heron.",
+    "ms": 191.17,
+    "prompt": 296,
+    "output": 21,
+    "stop": "stop"
+  },
+  "90385fabfcc89fb19bca17d52bccdea40e25032229579819d01a5a2e3ef7e9a3": {
+    "answer": "3|badger\n4|fox\n5|hare\n6|heron",
+    "ms": 184.79,
+    "prompt": 310,
+    "output": 18,
+    "stop": "stop"
+  },
+  "2dff842fb2cbbebfeb1b8244561abd167ddc84e2e7f34d164d2ed01e8b220a3b": {
+    "answer": "3|badger\n5|hare",
+    "ms": 145.18,
+    "prompt": 317,
+    "output": 9,
+    "stop": "stop"
+  },
+  "98ed6d1f60597bc3b34c6e4fbc954bd09147a95f6a20a2ae7ef5ffe6255e3d88": {
+    "answer": "The volunteers saw a badger, a fox, a hare, and a heron.",
+    "ms": 203.01,
+    "prompt": 263,
+    "output": 19,
+    "stop": "stop"
+  },
+  "c5fed7e399f20c247c27da91dbd36dcb0acef334d712840b332d49eaed508118": {
+    "answer": "3|handle\n7|lining\n8|zipper\n10|rear wheels\n11|front wheels\n12|lock",
+    "ms": 284.14,
+    "prompt": 324,
+    "output": 31,
+    "stop": "stop"
+  },
+  "4dc9b00b8bbdef35dd02c652229b8bce9e8da8ea4f59a22dc062e3f19d5e017f": {
+    "answer": "handle, lining, zipper",
+    "ms": 147.99,
+    "prompt": 326,
+    "output": 6,
+    "stop": "stop"
+  },
+  "b52fb4b0e1367111e8111b3b7b50cd42a57f9929da872332037dfd046eecd250": {
+    "answer": "The shop replaced the handle and the lining.",
+    "ms": 161.87,
+    "prompt": 277,
+    "output": 10,
+    "stop": "stop"
+  },
+  "33cdb40573bad6a6d86c5ed55a01260702d81b307ca79935866c6cd804b5e31c": {
+    "answer": "handle, lining, wheels, lock",
+    "ms": 136.23,
+    "prompt": 310,
+    "output": 8,
+    "stop": "stop"
+  },
+  "b258ffd12b26cda5649b8ee2843c244d3be9cb29348a066a244bf6f3a0434ba8": {
+    "answer": "The shop used a new lock to remove the old lock.",
+    "ms": 191.09,
+    "prompt": 281,
+    "output": 13,
+    "stop": "stop"
+  },
+  "5563245c548c992640dc45c12f4913913d14023a5414147163974f12f5b79a2b": {
+    "answer": "[2026-08-16]",
+    "ms": 158.13,
+    "prompt": 314,
+    "output": 13,
+    "stop": "stop"
+  },
+  "33d80c70a533266335912859baae4be0d39d176e49d5d47d0485d172bc835029": {
+    "answer": "3|key\n4|lock",
+    "ms": 190.52,
+    "prompt": 328,
+    "output": 8,
+    "stop": "stop"
+  },
+  "2f507caf8fe66241c98b30a177de5825dd3f1c182f1670363b77c481681d7809": {
+    "answer": "4|lock",
+    "ms": 134.08,
+    "prompt": 325,
+    "output": 4,
+    "stop": "stop"
+  }
+}

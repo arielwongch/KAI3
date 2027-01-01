@@ -1,0 +1,17 @@
+dataset,mode,minimum,reference,wins,losses,ties,exact_two_sided_p
+LoCoMo,single,1,fixed_single,0,0,156,1.0
+LoCoMo,adaptive,1,single,0,0,156,1.0
+LoCoMo,adaptive,1,fixed_single,0,0,156,1.0
+LoCoMo,a15_trim,1,a15,2,0,154,0.5
+LoCoMo,single,2,fixed_single,0,0,63,1.0
+LoCoMo,adaptive,2,single,0,0,63,1.0
+LoCoMo,adaptive,2,fixed_single,0,0,63,1.0
+LoCoMo,a15_trim,2,a15,0,0,63,1.0
+LongMemEval,single,1,fixed_single,6,1,35,0.125
+LongMemEval,adaptive,1,single,0,0,42,1.0
+LongMemEval,adaptive,1,fixed_single,6,1,35,0.125
+LongMemEval,a15_trim,1,a15,4,0,38,0.125
+LongMemEval,single,2,fixed_single,4,1,14,0.375
+LongMemEval,adaptive,2,single,0,0,19,1.0
+LongMemEval,adaptive,2,fixed_single,4,1,14,0.375
+LongMemEval,a15_trim,2,a15,3,0,16,0.25

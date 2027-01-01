@@ -1,0 +1,4 @@
+mode,turns,flags,flag_errors,reviewed,fixed_turns,reads,supported,stale,erased
+verified,320,56,24,0,0,640,544,12,0
+bounded_oracle,320,56,24,40,24,640,628,8,0
+all_flags_oracle,320,56,24,56,24,640,628,8,0

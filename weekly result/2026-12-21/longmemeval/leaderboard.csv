@@ -1,0 +1,12 @@
+﻿method,all,answerable,abstention,single-session-user,single-session-assistant,single-session-preference,multi-session,temporal-reasoning,knowledge-update,accuracy,macro_accuracy,mean_context,answer_tokens,write_tokens,mean_answer_s
+full_context,47,40,7,9,9,7,7,7,8,94.0,93.8,123400.7,6192583,0,5.737
+pairs_6000,45,37,8,7,9,7,8,6,8,90.0,90.0,5945.0,316954,0,2.589
+pairs_3200,42,35,7,7,9,8,5,5,8,84.0,83.8,3155.7,176765,0,2.44
+compaction_75,25,17,8,5,1,5,4,3,7,50.0,50.7,6330.3,333454,,4.463
+compaction_25,23,16,7,3,0,5,5,4,6,46.0,47.2,5406.0,286528,9362927,4.341
+compaction_50,22,15,7,4,1,4,4,3,6,44.0,44.7,5669.7,299909,9928625,4.406
+sliding_window_75,13,5,8,4,1,0,2,2,4,26.0,25.9,9977.8,512498,0,3.533
+sliding_window_100,13,5,8,4,1,0,2,2,4,26.0,25.9,9981.2,512874,0,3.716
+sliding_window_50,12,4,8,3,1,0,2,2,4,24.0,24.1,9914.8,509371,0,3.403
+sliding_window_25,10,2,8,3,0,0,2,2,3,20.0,20.1,6416.6,333425,0,2.702
+question_only,8,0,8,2,0,0,2,2,2,16.0,16.2,0,10086,0,1.931

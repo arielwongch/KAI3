@@ -1,0 +1,9 @@
+method,all_ids_found,n,coverage_pct
+dense,80,156,51.28
+bm25,77,156,49.36
+fusion,97,156,62.18
+tiered,75,156,48.08
+pairs,96,156,61.54
+graph,95,156,60.9
+mmr,95,156,60.9
+window,93,156,59.62

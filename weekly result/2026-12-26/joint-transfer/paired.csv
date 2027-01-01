@@ -1,0 +1,13 @@
+group,control,changed,mode,wins,losses,ties,discordant,exact_two_sided,reader_delta,incoming_delta
+temporal-reasoning,three,10,gain,2,0,18,2,0.5,-608,-1052
+temporal-reasoning,three,10,count,2,0,18,2,0.5,-782,-796
+temporal-reasoning,guard,4,gain,0,0,20,0,1.0,-1010,614
+temporal-reasoning,guard,5,count,0,0,20,0,1.0,-1184,870
+temporal-reasoning,one,4,gain,0,0,20,0,1.0,-1010,614
+temporal-reasoning,one,5,count,0,0,20,0,1.0,-1184,870
+knowledge-update,three,7,gain,0,0,20,0,1.0,-109,-905
+knowledge-update,three,6,count,0,0,20,0,1.0,-454,0
+knowledge-update,guard,1,gain,0,0,20,0,1.0,34,94
+knowledge-update,guard,3,count,0,0,20,0,1.0,-311,999
+knowledge-update,one,2,gain,0,0,20,0,1.0,38,-553
+knowledge-update,one,2,count,0,0,20,0,1.0,-307,352

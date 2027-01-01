@@ -1,0 +1,1 @@
+{"policy": "af6c99aaf0cf87f1d0c66f49998f7719157de0973451f0fecacd374bacf6363c", "modes": ["blend", "pair", "guarded_blend"], "min_complete": 35, "max_evicted": 2, "min_recovered": 17, "min_each_wording": 6, "min_multi": 13, "max_displaced": 0, "min_targeted": 20, "min_linked": 24, "min_primary_marks": 59}

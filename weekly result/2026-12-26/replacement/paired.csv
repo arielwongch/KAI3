@@ -1,0 +1,5 @@
+mode,wins,losses,ties,discordant,exact_two_sided,reader_delta,incoming_delta
+prior,3,25,36,28,2.744048833847046e-05,9943,-23019
+append,3,23,38,26,8.797645568847656e-05,10744,-22026
+one,5,4,55,9,1.0,2623,-4745
+guard,5,4,55,9,1.0,3219,-6614

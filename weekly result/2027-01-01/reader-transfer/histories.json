@@ -1,0 +1,826 @@
+[
+  {
+    "id": "canal-postcards",
+    "turns": [
+      {
+        "date": "2026-01-08",
+        "speaker": "Inez",
+        "text": "Did we ever get a price on printing the canal postcards?"
+      },
+      {
+        "date": "2026-01-08",
+        "speaker": "Leon",
+        "text": "Thirty euros for the proof set. I'll take it to the club on Monday."
+      },
+      {
+        "date": "2026-01-12",
+        "speaker": "Leon",
+        "text": "We picked the lock keeper's cottage for the front of the pack. The little map goes on the back."
+      },
+      {
+        "date": "2026-01-13",
+        "speaker": "Inez",
+        "text": "Great. Who's agreed to sell packs so far?"
+      },
+      {
+        "date": "2026-01-14",
+        "speaker": "Leon",
+        "text": "Moss Books said yes. Still waiting on the bike shop."
+      },
+      {
+        "date": "2026-01-16",
+        "speaker": "Leon",
+        "text": "Scratch the cottage for the cover. The artist only cleared that drawing for the inside. We're going with the swing bridge on the front."
+      },
+      {
+        "date": "2026-01-18",
+        "speaker": "Inez",
+        "text": "Add Quay Coffee to the sellers. I just dropped off their display stand."
+      },
+      {
+        "date": "2026-01-19",
+        "speaker": "Leon",
+        "text": "Bike shop passed, but we can leave a flyer in the window."
+      },
+      {
+        "date": "2026-01-21",
+        "speaker": "Inez",
+        "text": "That's two stockists then. I'll split the first box evenly."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "What picture ended up on the front of the postcard pack?",
+        "reference": "the swing bridge",
+        "evidence": [
+          6
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which businesses agreed to sell postcard packs?",
+        "reference": "Moss Books, Quay Coffee",
+        "evidence": [
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loft-rehearsal",
+    "turns": [
+      {
+        "date": "2026-02-03",
+        "speaker": "Sam",
+        "text": "I can get us the loft for our first read-through on the 11th. Start at seven?"
+      },
+      {
+        "date": "2026-02-03",
+        "speaker": "Dee",
+        "text": "Works for me. Do we have enough chairs?"
+      },
+      {
+        "date": "2026-02-04",
+        "speaker": "Sam",
+        "text": "There are twelve up there. The folding ones downstairs belong to the choir."
+      },
+      {
+        "date": "2026-02-05",
+        "speaker": "Kit",
+        "text": "Put me down for stage directions. I can also bring a kettle if we need one."
+      },
+      {
+        "date": "2026-02-06",
+        "speaker": "Dee",
+        "text": "Sam, the caretaker says the loft's ours only until eight. Let's move the start to 6:15 pm."
+      },
+      {
+        "date": "2026-02-06",
+        "speaker": "Sam",
+        "text": "Done, I've changed the invite. We'll skip the tea break."
+      },
+      {
+        "date": "2026-02-07",
+        "speaker": "Kit",
+        "text": "I'm packing pencils and a roll of tape for the read-through. Anything else?"
+      },
+      {
+        "date": "2026-02-08",
+        "speaker": "Dee",
+        "text": "A doorstop, please. The latch clicks every time someone goes out."
+      },
+      {
+        "date": "2026-02-09",
+        "speaker": "Kit",
+        "text": "Doorstop's in my bag too. Leaving the kettle here."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "What was the revised start time for the first read-through?",
+        "reference": "6:15 pm",
+        "evidence": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "What did Kit say they were packing or had packed for the read-through?",
+        "reference": "pencils, a roll of tape, doorstop",
+        "evidence": [
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pippin-weekend",
+    "turns": [
+      {
+        "date": "2026-03-12",
+        "speaker": "Jo",
+        "text": "Thanks for taking Pippin over the weekend. I'll drop him off after work tomorrow."
+      },
+      {
+        "date": "2026-03-12",
+        "speaker": "Ali",
+        "text": "Is he still getting half a scoop at dinner?"
+      },
+      {
+        "date": "2026-03-12",
+        "speaker": "Jo",
+        "text": "Yes, and the same at breakfast. His scoop's in the food tin."
+      },
+      {
+        "date": "2026-03-13",
+        "speaker": "Ali",
+        "text": "Found a little green pouch clipped to the lead. Is that for treats?"
+      },
+      {
+        "date": "2026-03-13",
+        "speaker": "Jo",
+        "text": "That's the spare bags. Treats are in the red tin. Sorry, I think I told you blue on the phone."
+      },
+      {
+        "date": "2026-03-13",
+        "speaker": "Jo",
+        "text": "For walks he knows \"wait\" at crossings and \"close\" if you want him by your knee."
+      },
+      {
+        "date": "2026-03-14",
+        "speaker": "Ali",
+        "text": "We got all the way to the pond and then he sat down. Does he know \"home\"?"
+      },
+      {
+        "date": "2026-03-14",
+        "speaker": "Jo",
+        "text": "No, but try \"turn\" to head back. That's the other cue we practise on walks."
+      },
+      {
+        "date": "2026-03-15",
+        "speaker": "Ali",
+        "text": "That worked! He spotted your car before I did."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "Where did Jo say the treats were kept?",
+        "reference": "the red tin",
+        "evidence": [
+          5
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which walking cues did Jo say Pippin knows or practises?",
+        "reference": "wait, close, turn",
+        "evidence": [
+          6,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apricot-stall",
+    "turns": [
+      {
+        "date": "2026-04-02",
+        "speaker": "Noor",
+        "text": "Did the school confirm how much table space we get for the jam sale?"
+      },
+      {
+        "date": "2026-04-03",
+        "speaker": "Hugh",
+        "text": "One metre. I've booked us a second table for empty jars out back."
+      },
+      {
+        "date": "2026-04-05",
+        "speaker": "Noor",
+        "text": "I put six jars of plum aside for the raffle. What are we actually selling?"
+      },
+      {
+        "date": "2026-04-05",
+        "speaker": "Hugh",
+        "text": "Apricot and gooseberry for sure. Might have enough rhubarb by Friday."
+      },
+      {
+        "date": "2026-04-08",
+        "speaker": "Noor",
+        "text": "I'll paint the price board tonight. Three pounds a jar like last year?"
+      },
+      {
+        "date": "2026-04-08",
+        "speaker": "Hugh",
+        "text": "The committee voted for four pounds a jar this time. Same price for every flavour."
+      },
+      {
+        "date": "2026-04-09",
+        "speaker": "Hugh",
+        "text": "No rhubarb after all. But Val just brought over a tray of damson to sell."
+      },
+      {
+        "date": "2026-04-10",
+        "speaker": "Noor",
+        "text": "Sale's done. All three flavours sold out by lunch, and the raffle winner got the plum."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "How much did the committee set as the sale price per jar?",
+        "reference": "four pounds",
+        "evidence": [
+          6
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which jam flavours were sold at the stall?",
+        "reference": "Apricot, gooseberry, damson",
+        "evidence": [
+          4,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tidepool-van",
+    "turns": [
+      {
+        "date": "2026-05-04",
+        "speaker": "Mei",
+        "text": "The van for the tide pool trip seats nine including the driver. I can drive."
+      },
+      {
+        "date": "2026-05-04",
+        "speaker": "Gus",
+        "text": "I'll meet you there on my bike. Who needs a lift from the station?"
+      },
+      {
+        "date": "2026-05-05",
+        "speaker": "Mei",
+        "text": "Otis and Fran both asked for station pickup. Cal's getting on at the hostel."
+      },
+      {
+        "date": "2026-05-06",
+        "speaker": "Gus",
+        "text": "Which exit should I mark on the sheet? Last time the van waited by the taxi rank."
+      },
+      {
+        "date": "2026-05-06",
+        "speaker": "Mei",
+        "text": "Taxi rank again, I think. Let me check the roadworks."
+      },
+      {
+        "date": "2026-05-07",
+        "speaker": "Mei",
+        "text": "Good thing I looked. Tell the station group to meet by the clock tower instead. The taxi rank's fenced off."
+      },
+      {
+        "date": "2026-05-08",
+        "speaker": "Gus",
+        "text": "Fran just called. She's cycling with me, so take her off the van list."
+      },
+      {
+        "date": "2026-05-08",
+        "speaker": "Mei",
+        "text": "OK. I've also put Ravi down for station pickup. He'll be on the same train as Otis."
+      },
+      {
+        "date": "2026-05-09",
+        "speaker": "Gus",
+        "text": "I've sent the sheet round. See you on the beach."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "Where should the station group meet the van after Mei checked the roadworks?",
+        "reference": "the clock tower",
+        "evidence": [
+          6
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Who remained on the station pickup list after the changes?",
+        "reference": "Otis, Ravi",
+        "evidence": [
+          3,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radio-repair",
+    "turns": [
+      {
+        "date": "2026-06-11",
+        "speaker": "Ellis",
+        "text": "That walnut radio from the community hall is on my bench now. Does the owner want the scratches polished out?"
+      },
+      {
+        "date": "2026-06-11",
+        "speaker": "Pat",
+        "text": "No, she likes them. She just wants the sound back before the reunion."
+      },
+      {
+        "date": "2026-06-12",
+        "speaker": "Ellis",
+        "text": "I've replaced the speaker cone. Music's clear now but the volume cuts out when I touch the dial."
+      },
+      {
+        "date": "2026-06-13",
+        "speaker": "Pat",
+        "text": "I can bring a spare dial from the garage."
+      },
+      {
+        "date": "2026-06-13",
+        "speaker": "Ellis",
+        "text": "Keep it for now. The dial itself looks fine. I think it's the switch behind it."
+      },
+      {
+        "date": "2026-06-15",
+        "speaker": "Ellis",
+        "text": "Replaced the volume switch this morning. I cleaned the dial and put it back on."
+      },
+      {
+        "date": "2026-06-15",
+        "speaker": "Pat",
+        "text": "Nice. I'll pick it up at the hall on Thursday."
+      },
+      {
+        "date": "2026-06-16",
+        "speaker": "Ellis",
+        "text": "Small change, please collect it from the workshop. I'm not going to the hall this week."
+      },
+      {
+        "date": "2026-06-16",
+        "speaker": "Pat",
+        "text": "Workshop it is. I'll bring the receipt."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "Where did Ellis finally ask Pat to collect the radio?",
+        "reference": "the workshop",
+        "evidence": [
+          8
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which two parts did Ellis replace?",
+        "reference": "speaker cone, volume switch",
+        "evidence": [
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "orchard-screening",
+    "turns": [
+      {
+        "date": "2026-07-01",
+        "speaker": "Luz",
+        "text": "Can we borrow the orchard for a short film night on the 18th?"
+      },
+      {
+        "date": "2026-07-02",
+        "speaker": "Ben",
+        "text": "Yes, if we clear up before the morning fruit pick. The barn's free in case of rain."
+      },
+      {
+        "date": "2026-07-03",
+        "speaker": "Luz",
+        "text": "For the running order I have Paper Suns first, then Half a Mile, then Low Water."
+      },
+      {
+        "date": "2026-07-05",
+        "speaker": "Ben",
+        "text": "Low Water's director wants to do a Q&A but has to leave early. Can we open with that one?"
+      },
+      {
+        "date": "2026-07-06",
+        "speaker": "Luz",
+        "text": "Sure. I'll move Low Water to the start and keep the other two in order."
+      },
+      {
+        "date": "2026-07-09",
+        "speaker": "Ben",
+        "text": "We're borrowing the projector from the library. They have a reel of local adverts too."
+      },
+      {
+        "date": "2026-07-10",
+        "speaker": "Luz",
+        "text": "Let's skip the adverts. We've only got time for the three shorts and the Q&A."
+      },
+      {
+        "date": "2026-07-18",
+        "speaker": "Ben",
+        "text": "We've moved the screening into the barn because of the drizzle. Can you put a sign on the orchard gate?"
+      },
+      {
+        "date": "2026-07-18",
+        "speaker": "Luz",
+        "text": "Sign's up. Just starting the first short now."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "Where did the screening take place after the weather changed?",
+        "reference": "the barn",
+        "evidence": [
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "What was the final order of the three shorts?",
+        "reference": "Low Water, Paper Suns, Half a Mile",
+        "evidence": [
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kiln-shelf",
+    "turns": [
+      {
+        "date": "2026-08-03",
+        "speaker": "Tess",
+        "text": "I'm unloading the kiln tomorrow. Are you collecting your bowls or should I box them up?"
+      },
+      {
+        "date": "2026-08-03",
+        "speaker": "Ira",
+        "text": "Box them please. Are the test tiles out yet?"
+      },
+      {
+        "date": "2026-08-04",
+        "speaker": "Tess",
+        "text": "Yes. The speckled glaze cracked on every tile. I'd stick with satin white for the bowls next time."
+      },
+      {
+        "date": "2026-08-04",
+        "speaker": "Ira",
+        "text": "Thanks. What made it into the box?"
+      },
+      {
+        "date": "2026-08-04",
+        "speaker": "Tess",
+        "text": "Two cereal bowls and a butter dish. Your little pitcher is still drying."
+      },
+      {
+        "date": "2026-08-05",
+        "speaker": "Tess",
+        "text": "Almost forgot, I slipped the spoon rest in on top before I taped it shut."
+      },
+      {
+        "date": "2026-08-05",
+        "speaker": "Ira",
+        "text": "Could you leave it on the high shelf by the sink?"
+      },
+      {
+        "date": "2026-08-06",
+        "speaker": "Tess",
+        "text": "Too heavy for that shelf. I left the sealed box under the wedging table."
+      },
+      {
+        "date": "2026-08-06",
+        "speaker": "Ira",
+        "text": "Thanks. I'll collect the test tiles separately next week."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "Where did Tess leave the sealed box?",
+        "reference": "under the wedging table",
+        "evidence": [
+          8
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "What pieces did Tess pack into Ira's box?",
+        "reference": "Two cereal bowls, a butter dish, spoon rest",
+        "evidence": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ferry-sketches",
+    "turns": [
+      {
+        "date": "2026-09-02",
+        "speaker": "Uma",
+        "text": "I've scanned the sketchbooks for the ferry exhibition. There are salt stains on a few pages."
+      },
+      {
+        "date": "2026-09-03",
+        "speaker": "Vic",
+        "text": "Keep the stains in the scans. Can we have one drawing blown up for the stairwell?"
+      },
+      {
+        "date": "2026-09-03",
+        "speaker": "Uma",
+        "text": "I was thinking page 19, the gulls on the rail."
+      },
+      {
+        "date": "2026-09-04",
+        "speaker": "Vic",
+        "text": "That would work. Which sketches still need captions?"
+      },
+      {
+        "date": "2026-09-04",
+        "speaker": "Uma",
+        "text": "The ticket booth and the engine room. I'm asking the crew about dates."
+      },
+      {
+        "date": "2026-09-05",
+        "speaker": "Vic",
+        "text": "I found the date for the ticket booth in a logbook and finished its caption."
+      },
+      {
+        "date": "2026-09-06",
+        "speaker": "Uma",
+        "text": "I missed one. The fog bell needs a caption too."
+      },
+      {
+        "date": "2026-09-07",
+        "speaker": "Vic",
+        "text": "The gulls look fuzzy at that size. I've sent page 27 to the printer for the stairwell instead."
+      },
+      {
+        "date": "2026-09-08",
+        "speaker": "Uma",
+        "text": "Print arrived and fits perfectly. I'll tackle the two missing captions tomorrow."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "Which page was actually sent to the printer for the stairwell?",
+        "reference": "page 27",
+        "evidence": [
+          8
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which sketches still needed captions at the end of the exchange?",
+        "reference": "engine room, fog bell",
+        "evidence": [
+          5,
+          6,
+          7,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "night-run",
+    "turns": [
+      {
+        "date": "2026-10-01",
+        "speaker": "Pia",
+        "text": "We're trying the new 5K route after dark next week. Can you check the marshal rota?"
+      },
+      {
+        "date": "2026-10-02",
+        "speaker": "Dan",
+        "text": "I've got Sal at the footbridge and Niko at the old mill. Still need someone at the tunnel."
+      },
+      {
+        "date": "2026-10-02",
+        "speaker": "Pia",
+        "text": "I'll take the tunnel. Do we have a cut-off time?"
+      },
+      {
+        "date": "2026-10-03",
+        "speaker": "Dan",
+        "text": "I put 8:30 pm on the draft, but parks staff want us out by then."
+      },
+      {
+        "date": "2026-10-04",
+        "speaker": "Pia",
+        "text": "Make the cut-off 8:10 pm so we've got time to collect the signs."
+      },
+      {
+        "date": "2026-10-04",
+        "speaker": "Dan",
+        "text": "Updated the race sheet. Also, Sal's on nights now. Bea's taking over at the footbridge."
+      },
+      {
+        "date": "2026-10-05",
+        "speaker": "Pia",
+        "text": "Is Niko still happy at the mill? There's no shelter if it rains."
+      },
+      {
+        "date": "2026-10-05",
+        "speaker": "Dan",
+        "text": "Yes. I'll be at the finish handing out water."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "What cut-off time did Pia set for the run?",
+        "reference": "8:10 pm",
+        "evidence": [
+          5
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Who were the final marshals at the footbridge, old mill and tunnel, in that order?",
+        "reference": "Bea, Niko, Pia",
+        "evidence": [
+          2,
+          3,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winter-window",
+    "turns": [
+      {
+        "date": "2026-11-03",
+        "speaker": "Nell",
+        "text": "The toy shop wants a winter window. I've got a model railway we can borrow from my dad."
+      },
+      {
+        "date": "2026-11-04",
+        "speaker": "Amir",
+        "text": "Lovely. I can cut a skyline out of card. How deep is the window?"
+      },
+      {
+        "date": "2026-11-04",
+        "speaker": "Nell",
+        "text": "I measured 80 cm this morning. I'll double-check once the old display is down."
+      },
+      {
+        "date": "2026-11-06",
+        "speaker": "Nell",
+        "text": "Just measured again. Usable depth is 68 cm once you allow for the heater."
+      },
+      {
+        "date": "2026-11-06",
+        "speaker": "Amir",
+        "text": "That's enough. The shop's paying for materials. What have you bought so far?"
+      },
+      {
+        "date": "2026-11-07",
+        "speaker": "Nell",
+        "text": "Just cotton batting and silver thread. My dad lent us some tiny trees too."
+      },
+      {
+        "date": "2026-11-08",
+        "speaker": "Amir",
+        "text": "I bought black card for the skyline. I already had glue and a spare blade."
+      },
+      {
+        "date": "2026-11-09",
+        "speaker": "Nell",
+        "text": "I'll put all three purchases on one claim. Can you leave your receipt in the till?"
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "How much usable depth did Nell measure after allowing for the heater?",
+        "reference": "68 cm",
+        "evidence": [
+          4
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which materials did Nell and Amir buy for the display?",
+        "reference": "cotton batting, silver thread, black card",
+        "evidence": [
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "soup-club",
+    "turns": [
+      {
+        "date": "2026-12-07",
+        "speaker": "Rob",
+        "text": "Is the last soup club of the year still at the parish hall?"
+      },
+      {
+        "date": "2026-12-07",
+        "speaker": "Eve",
+        "text": "Yes, but we're in the games room this time. The main hall is booked for a dance."
+      },
+      {
+        "date": "2026-12-08",
+        "speaker": "Rob",
+        "text": "The games room has six tables. Do you want all of them set up?"
+      },
+      {
+        "date": "2026-12-09",
+        "speaker": "Eve",
+        "text": "Let's start with five tables. We can always unfold the last one."
+      },
+      {
+        "date": "2026-12-10",
+        "speaker": "Rob",
+        "text": "I'm making leek soup. What did people sign up to bring with it?"
+      },
+      {
+        "date": "2026-12-10",
+        "speaker": "Eve",
+        "text": "Mo offered rye bread and Suki offered pickles. I'll bring the bowls."
+      },
+      {
+        "date": "2026-12-11",
+        "speaker": "Eve",
+        "text": "Just heard from Mo. The bakery's out of rye so he's bringing oat rolls instead."
+      },
+      {
+        "date": "2026-12-11",
+        "speaker": "Rob",
+        "text": "My neighbour offered some apples. Should I say yes?"
+      },
+      {
+        "date": "2026-12-12",
+        "speaker": "Eve",
+        "text": "We're fine, thanks. Just the two sides will do."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "single",
+        "question": "How many tables did Eve want set up initially?",
+        "reference": "five",
+        "evidence": [
+          4
+        ]
+      },
+      {
+        "kind": "list",
+        "question": "Which two sides were people due to bring after the bakery substitution?",
+        "reference": "oat rolls, pickles",
+        "evidence": [
+          6,
+          7,
+          9
+        ]
+      }
+    ]
+  }
+]

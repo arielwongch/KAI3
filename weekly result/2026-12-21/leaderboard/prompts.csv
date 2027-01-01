@@ -1,0 +1,42 @@
+study,variant,metric,passed,n
+dev-scores,limit_recent_changes,Scored answers excluding unknown probes,27,33
+dev-scores,recent_a,Scored answers excluding unknown probes,32,33
+dev-scores,recent_b,Scored answers excluding unknown probes,32,33
+dev-scores,recent_c,Scored answers excluding unknown probes,32,33
+dev-scores,recent_ab,Scored answers excluding unknown probes,32,33
+heldout-scores,limit_recent_changes,Scored answers excluding unknown probes,51,66
+heldout-scores,recent_b,Scored answers excluding unknown probes,60,66
+heldout-scores,recent_ab,Scored answers excluding unknown probes,58,66
+prompt-screen,baseline,Complete within strict target,1,1
+prompt-screen,ceiling_first,Complete within strict target,1,1
+prompt-screen,ceiling_last,Complete within strict target,1,1
+prompt-screen,goal_85_percent,Complete within strict target,1,1
+prompt-screen,goal_80_percent,Complete within strict target,1,1
+prompt-screen,target_range,Complete within strict target,0,1
+prompt-screen,word_budget,Complete within strict target,0,1
+prompt-screen,weighted_sections,Complete within strict target,1,1
+prompt-screen,short_sections,Complete within strict target,1,1
+prompt-screen,line_budget,Complete within strict target,1,1
+prompt-screen,section_checkpoints,Complete within strict target,1,1
+prompt-screen,plan_then_write,Complete within strict target,1,1
+prompt-screen,draft_then_trim,Complete within strict target,1,1
+prompt-screen,fixed_length_densify,Complete within strict target,1,1
+prompt-screen,priority_cutoff,Complete within strict target,1,1
+prompt-screen,atomic_claims,Complete within strict target,0,1
+prompt-screen,state_ledger,Complete within strict target,1,1
+prompt-screen,timeline,Complete within strict target,1,1
+prompt-screen,entity_profiles,Complete within strict target,0,1
+prompt-screen,extractive_hybrid,Complete within strict target,1,1
+prompt-screen,selective_source_ids,Complete within strict target,1,1
+prompt-repeated,baseline,Passed conditions,0,3
+prompt-repeated,section_checkpoints,Passed conditions,0,3
+prompt-repeated,goal_80_percent,Passed conditions,0,3
+prompt-repeated,weighted_sections,Passed conditions,0,3
+prompt-tolerance10,baseline,Passed conditions,0,3
+prompt-tolerance10,limit_recent_changes,Passed conditions,3,3
+prompt-tolerance10,limit_merge_topics,Passed conditions,0,3
+prompt-tolerance10,limit_four_lists,Passed conditions,0,3
+replay,limit_recent_changes,Passed conditions,12,12
+replay,recent_a,Passed conditions,12,12
+replay,recent_b,Passed conditions,12,12
+replay,recent_c,Passed conditions,12,12

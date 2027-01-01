@@ -1,0 +1,9 @@
+control,treatment,gains,losses,net,gained,lost
+original,neutral,2,0,2,conv-49-114 conv-50-146,
+original,check,2,2,0,conv-49-114 conv-50-146,conv-47-102 conv-50-71
+original,value,3,4,-1,conv-42-96 conv-49-116 conv-50-146,conv-43-114 conv-47-102 conv-48-95 conv-50-71
+original,both,3,3,0,conv-42-96 conv-49-116 conv-50-146,conv-47-102 conv-48-95 conv-50-71
+neutral,value,2,5,-3,conv-42-96 conv-49-116,conv-43-114 conv-47-102 conv-48-95 conv-49-114 conv-50-71
+check,both,2,2,0,conv-42-96 conv-49-116,conv-48-95 conv-49-114
+neutral,check,0,2,-2,,conv-47-102 conv-50-71
+value,both,1,0,1,conv-43-114,

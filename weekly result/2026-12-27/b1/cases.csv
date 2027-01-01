@@ -1,0 +1,321 @@
+field,kind,when,mode,expected,answer,source,cited,correct,unsupported,stale,wrong_source,tokens,read_ms,build_ms,payload_bytes,retrieved
+home city,change,historical,pairs,Leeds,Leeds,user-1,user-1,1,0,0,0,30,93.626,70.966,1632,user-1 assistant-1 user-3 assistant-3
+home city,change,historical,current,Leeds,,user-1,,0,0,0,0,20,61.758,115.813,876,user-5 user-2
+home city,change,historical,versions,Leeds,,user-1,,0,0,0,0,22,120.764,110.948,4007,user-5 user-3
+home city,change,historical,view,Leeds,Leeds,user-1,user-1,1,0,0,0,18,132.757,110.948,4007,user-1 user-2
+home city,change,now,pairs,Bath,Bath,user-5,user-5,1,0,0,0,32,76.947,70.966,1632,user-3 assistant-3 user-5 assistant-5
+home city,change,now,current,Bath,Bath,user-5,user-5,1,0,0,0,20,54.293,115.813,876,user-5 user-2
+home city,change,now,versions,Bath,Bath,user-5,user-5,1,0,0,0,22,106.527,110.948,4007,user-5 user-3
+home city,change,now,view,Bath,Bath,user-5,user-5,1,0,0,0,20,102.866,110.948,4007,user-5 user-2
+home city,correction,historical,pairs,Leeds,,user-1,,0,0,0,0,32,88.755,60.127,1633,user-3 assistant-3 user-5 assistant-5
+home city,correction,historical,current,Leeds,,user-1,,0,0,0,0,20,61.57,120.048,877,user-5 user-2
+home city,correction,historical,versions,Leeds,,user-1,,0,0,0,0,22,110.842,116.775,4007,user-3 user-5
+home city,correction,historical,view,Leeds,Leeds,user-1,user-1,1,0,0,0,18,112.619,116.775,4007,user-1 user-2
+home city,correction,now,pairs,Bath,York,user-5,user-3,0,0,1,0,30,82.322,60.127,1633,user-1 assistant-1 user-3 assistant-3
+home city,correction,now,current,Bath,Bath,user-5,user-5,1,0,0,0,20,54.422,120.048,877,user-5 user-2
+home city,correction,now,versions,Bath,Bath,user-5,user-5,1,0,0,0,22,111.474,116.775,4007,user-5 user-3
+home city,correction,now,view,Bath,Bath,user-5,user-5,1,0,0,0,20,100.849,116.775,4007,user-5 user-2
+home city,retraction,historical,pairs,Leeds,Leeds,user-1,user-1,1,0,0,0,30,104.423,69.748,1639,user-1 assistant-1 user-3 assistant-3
+home city,retraction,historical,current,Leeds,,user-1,,0,0,0,0,18,70.017,121.544,658,user-2 user-4
+home city,retraction,historical,versions,Leeds,Leeds,user-1,user-1,1,0,0,0,20,106.193,117.143,3304,user-3 user-1
+home city,retraction,historical,view,Leeds,Leeds,user-1,user-1,1,0,0,0,18,106.27,117.143,3304,user-1 user-2
+home city,retraction,now,pairs,,York,,user-3,0,1,1,0,30,80.644,69.748,1639,user-1 assistant-1 user-3 assistant-3
+home city,retraction,now,current,,,,,1,0,0,0,18,52.631,121.544,658,user-2 user-4
+home city,retraction,now,versions,,,,user-5,1,0,0,0,21,93.614,117.143,3304,user-1 user-5
+home city,retraction,now,view,,,,,1,0,0,0,18,96.144,117.143,3304,user-2 user-6
+home city,unchanged,historical,pairs,Leeds,Leeds,user-1,user-1,1,0,0,0,30,85.731,62.869,1640,user-1 assistant-1 user-3 assistant-3
+home city,unchanged,historical,current,Leeds,Leeds,user-1,user-1,1,0,0,0,18,66.071,79.397,867,user-1 user-2
+home city,unchanged,historical,versions,Leeds,Leeds,user-1,user-1,1,0,0,0,18,77.652,80.064,2387,user-1 user-2
+home city,unchanged,historical,view,Leeds,Leeds,user-1,user-1,1,0,0,0,18,78.046,80.064,2387,user-1 user-2
+home city,unchanged,now,pairs,Leeds,Leeds,user-1,user-1,1,0,0,0,30,85.845,62.869,1640,user-1 assistant-1 user-3 assistant-3
+home city,unchanged,now,current,Leeds,Leeds,user-1,user-1,1,0,0,0,18,54.505,79.397,867,user-1 user-2
+home city,unchanged,now,versions,Leeds,Leeds,user-1,user-1,1,0,0,0,18,76.91,80.064,2387,user-1 user-2
+home city,unchanged,now,view,Leeds,Leeds,user-1,user-1,1,0,0,0,18,66.884,80.064,2387,user-1 user-2
+home city,unknown,historical,pairs,,,,,1,0,0,0,32,95.393,58.779,1654,user-1 assistant-1 user-3 assistant-3
+home city,unknown,historical,current,,,,,1,0,0,0,18,60.209,61.273,658,user-2 user-4
+home city,unknown,historical,versions,,,,,1,0,0,0,18,65.368,58.658,1798,user-2 user-6
+home city,unknown,historical,view,,,,,1,0,0,0,9,65.169,58.658,1798,user-2
+home city,unknown,now,pairs,,,,,1,0,0,0,32,84.632,58.779,1654,user-1 assistant-1 user-3 assistant-3
+home city,unknown,now,current,,,,,1,0,0,0,18,58.565,61.273,658,user-2 user-4
+home city,unknown,now,versions,,,,,1,0,0,0,18,123.316,58.658,1798,user-2 user-6
+home city,unknown,now,view,,,,,1,0,0,0,18,82.241,58.658,1798,user-2 user-6
+office location,change,historical,pairs,Paris,Paris,user-1,user-1,1,0,0,0,30,95.765,100.611,1650,user-1 assistant-1 user-3 assistant-3
+office location,change,historical,current,Paris,,user-1,,0,0,0,0,20,59.95,122.568,888,user-5 user-4
+office location,change,historical,versions,Paris,Paris,user-1,user-1,1,0,0,0,20,111.185,130.846,4043,user-1 user-5
+office location,change,historical,view,Paris,Paris,user-1,user-1,1,0,0,0,18,122.025,130.846,4043,user-1 user-2
+office location,change,now,pairs,Nice,Lyon,user-5,user-3,0,0,1,0,30,82.901,100.611,1650,user-1 assistant-1 user-3 assistant-3
+office location,change,now,current,Nice,Nice,user-5,user-5,1,0,0,0,20,59.076,122.568,888,user-5 user-2
+office location,change,now,versions,Nice,Nice,user-5,user-5,1,0,0,0,20,128.974,130.846,4043,user-5 user-1
+office location,change,now,view,Nice,Nice,user-5,user-5,1,0,0,0,20,136.418,130.846,4043,user-5 user-2
+office location,correction,historical,pairs,Paris,Paris,user-1,user-1,1,0,0,0,30,111.219,84.028,1651,user-1 assistant-1 user-3 assistant-3
+office location,correction,historical,current,Paris,,user-1,,0,0,0,0,20,81.874,173.567,889,user-5 user-4
+office location,correction,historical,versions,Paris,Paris,user-1,user-1,1,0,0,0,20,163.743,167.582,4043,user-1 user-5
+office location,correction,historical,view,Paris,Paris,user-1,user-1,1,0,0,0,18,128.317,167.582,4043,user-1 user-2
+office location,correction,now,pairs,Nice,Lyon,user-5,user-3,0,0,1,0,30,96.841,84.028,1651,user-1 assistant-1 user-3 assistant-3
+office location,correction,now,current,Nice,Nice,user-5,user-5,1,0,0,0,20,63.399,173.567,889,user-5 user-2
+office location,correction,now,versions,Nice,Nice,user-5,user-5,1,0,0,0,20,110.829,167.582,4043,user-5 user-1
+office location,correction,now,view,Nice,Nice,user-5,user-5,1,0,0,0,20,143.714,167.582,4043,user-5 user-2
+office location,retraction,historical,pairs,Paris,Paris,user-1,user-1,1,0,0,0,30,95.97,69.315,1657,user-1 assistant-1 user-3 assistant-3
+office location,retraction,historical,current,Paris,,user-1,,0,0,0,0,18,60.309,121.467,658,user-4 user-2
+office location,retraction,historical,versions,Paris,Paris,user-1,user-1,1,0,0,0,20,117.463,123.744,3328,user-1 user-3
+office location,retraction,historical,view,Paris,Paris,user-1,user-1,1,0,0,0,18,114.316,123.744,3328,user-1 user-2
+office location,retraction,now,pairs,,Lyon,,user-3,0,1,1,0,30,104.431,69.315,1657,user-1 assistant-1 user-3 assistant-3
+office location,retraction,now,current,,,,,1,0,0,0,18,104.893,121.467,658,user-2 user-4
+office location,retraction,now,versions,,,,user-5,1,0,0,0,21,111.615,123.744,3328,user-1 user-5
+office location,retraction,now,view,,,,,1,0,0,0,18,113.829,123.744,3328,user-2 user-6
+office location,unchanged,historical,pairs,Paris,Paris,user-1,user-1,1,0,0,0,30,136.613,81.126,1658,user-1 assistant-1 user-3 assistant-3
+office location,unchanged,historical,current,Paris,Paris,user-1,user-1,1,0,0,0,18,88.681,101.371,879,user-1 user-4
+office location,unchanged,historical,versions,Paris,Paris,user-1,user-1,1,0,0,0,18,109.053,92.65,2399,user-1 user-2
+office location,unchanged,historical,view,Paris,Paris,user-1,user-1,1,0,0,0,18,110.888,92.65,2399,user-1 user-2
+office location,unchanged,now,pairs,Paris,Paris,user-1,user-1,1,0,0,0,30,114.223,81.126,1658,user-1 assistant-1 user-3 assistant-3
+office location,unchanged,now,current,Paris,Paris,user-1,user-1,1,0,0,0,18,78.896,101.371,879,user-1 user-2
+office location,unchanged,now,versions,Paris,Paris,user-1,user-1,1,0,0,0,18,88.193,92.65,2399,user-1 user-2
+office location,unchanged,now,view,Paris,Paris,user-1,user-1,1,0,0,0,18,74.128,92.65,2399,user-1 user-2
+office location,unknown,historical,pairs,,,,,1,0,0,0,32,89.714,62.346,1672,user-1 assistant-1 user-3 assistant-3
+office location,unknown,historical,current,,,,,1,0,0,0,18,61.469,65.783,658,user-4 user-2
+office location,unknown,historical,versions,,,,,1,0,0,0,18,65.353,64.395,1798,user-2 user-6
+office location,unknown,historical,view,,,,,1,0,0,0,9,68.394,64.395,1798,user-2
+office location,unknown,now,pairs,,,,,1,0,0,0,32,82.745,62.346,1672,user-1 assistant-1 user-3 assistant-3
+office location,unknown,now,current,,,,,1,0,0,0,18,55.808,65.783,658,user-2 user-4
+office location,unknown,now,versions,,,,,1,0,0,0,18,64.5,64.395,1798,user-2 user-6
+office location,unknown,now,view,,,,,1,0,0,0,18,68.201,64.395,1798,user-2 user-6
+preferred drink,change,historical,pairs,tea,,user-1,,0,0,0,0,32,89.654,59.719,1651,user-3 assistant-3 user-5 assistant-5
+preferred drink,change,historical,current,tea,,user-1,,0,0,0,0,20,75.217,113.888,890,user-5 user-4
+preferred drink,change,historical,versions,tea,,user-1,,0,0,0,0,22,131.108,112.602,4045,user-3 user-5
+preferred drink,change,historical,view,tea,tea,user-1,user-1,1,0,0,0,18,112.306,112.602,4045,user-1 user-2
+preferred drink,change,now,pairs,water,water,user-5,user-5,1,0,0,0,32,82.497,59.719,1651,user-3 assistant-3 user-5 assistant-5
+preferred drink,change,now,current,water,water,user-5,user-5,1,0,0,0,20,59.841,113.888,890,user-5 user-4
+preferred drink,change,now,versions,water,water,user-5,user-5,1,0,0,0,22,105.495,112.602,4045,user-5 user-3
+preferred drink,change,now,view,water,water,user-5,user-5,1,0,0,0,20,106.869,112.602,4045,user-5 user-4
+preferred drink,correction,historical,pairs,tea,,user-1,,0,0,0,0,32,93.306,70.406,1652,user-3 assistant-3 user-5 assistant-5
+preferred drink,correction,historical,current,tea,,user-1,,0,0,0,0,20,63.59,110.751,891,user-5 user-4
+preferred drink,correction,historical,versions,tea,,user-1,,0,0,0,0,22,117.648,113.691,4045,user-3 user-5
+preferred drink,correction,historical,view,tea,tea,user-1,user-1,1,0,0,0,18,113.232,113.691,4045,user-1 user-2
+preferred drink,correction,now,pairs,water,coffee,user-5,user-3,0,0,1,0,30,90.423,70.406,1652,user-1 assistant-1 user-3 assistant-3
+preferred drink,correction,now,current,water,water,user-5,user-5,1,0,0,0,20,57.768,110.751,891,user-5 user-4
+preferred drink,correction,now,versions,water,water,user-5,user-5,1,0,0,0,20,109.991,113.691,4045,user-5 user-1
+preferred drink,correction,now,view,water,water,user-5,user-5,1,0,0,0,20,113.858,113.691,4045,user-5 user-4
+preferred drink,retraction,historical,pairs,tea,tea,user-1,user-1,1,0,0,0,30,99.475,68.295,1657,user-1 assistant-1 user-3 assistant-3
+preferred drink,retraction,historical,current,tea,,user-1,,0,0,0,0,18,62.846,105.95,658,user-4 user-6
+preferred drink,retraction,historical,versions,tea,tea,user-1,user-1,1,0,0,0,20,170.692,109.118,3328,user-3 user-1
+preferred drink,retraction,historical,view,tea,tea,user-1,user-1,1,0,0,0,18,126.03,109.118,3328,user-1 user-2
+preferred drink,retraction,now,pairs,,coffee,,user-3,0,1,1,0,30,102.798,68.295,1657,user-1 assistant-1 user-3 assistant-3
+preferred drink,retraction,now,current,,,,,1,0,0,0,18,60.328,105.95,658,user-4 user-6
+preferred drink,retraction,now,versions,,,,user-5,1,0,0,0,21,110.564,109.118,3328,user-1 user-5
+preferred drink,retraction,now,view,,,,,1,0,0,0,18,104.223,109.118,3328,user-4 user-6
+preferred drink,unchanged,historical,pairs,tea,tea,user-1,user-1,1,0,0,0,30,101.199,61.787,1656,user-1 assistant-1 user-3 assistant-3
+preferred drink,unchanged,historical,current,tea,tea,user-1,user-1,1,0,0,0,18,68.803,91.528,875,user-1 user-4
+preferred drink,unchanged,historical,versions,tea,tea,user-1,user-1,1,0,0,0,18,89.268,88.158,2395,user-1 user-4
+preferred drink,unchanged,historical,view,tea,tea,user-1,user-1,1,0,0,0,18,83.667,88.158,2395,user-1 user-2
+preferred drink,unchanged,now,pairs,tea,tea,user-1,user-1,1,0,0,0,30,96.013,61.787,1656,user-1 assistant-1 user-3 assistant-3
+preferred drink,unchanged,now,current,tea,tea,user-1,user-1,1,0,0,0,18,62.039,91.528,875,user-1 user-4
+preferred drink,unchanged,now,versions,tea,tea,user-1,user-1,1,0,0,0,18,80.277,88.158,2395,user-1 user-4
+preferred drink,unchanged,now,view,tea,tea,user-1,user-1,1,0,0,0,18,77.428,88.158,2395,user-1 user-4
+preferred drink,unknown,historical,pairs,,,,,1,0,0,0,32,100.451,62.504,1672,user-1 assistant-1 user-3 assistant-3
+preferred drink,unknown,historical,current,,,,,1,0,0,0,18,66.393,62.924,658,user-4 user-6
+preferred drink,unknown,historical,versions,,,,,1,0,0,0,18,80.974,59.929,1798,user-4 user-6
+preferred drink,unknown,historical,view,,,,,1,0,0,0,9,82.969,59.929,1798,user-2
+preferred drink,unknown,now,pairs,,,,,1,0,0,0,32,87.107,62.504,1672,user-1 assistant-1 user-3 assistant-3
+preferred drink,unknown,now,current,,,,,1,0,0,0,18,66.435,62.924,658,user-4 user-6
+preferred drink,unknown,now,versions,,,,,1,0,0,0,18,70.366,59.929,1798,user-4 user-6
+preferred drink,unknown,now,view,,,,,1,0,0,0,18,76.84,59.929,1798,user-4 user-6
+usual commute,change,historical,pairs,train,train,user-1,user-1,1,0,0,0,32,98.945,68.113,1646,user-1 assistant-1 user-3 assistant-3
+usual commute,change,historical,current,train,,user-1,,0,0,0,0,21,80.604,140.923,890,user-5 user-4
+usual commute,change,historical,versions,train,train,user-1,user-1,1,0,0,0,22,195.302,140.49,4035,user-1 user-5
+usual commute,change,historical,view,train,train,user-1,user-1,1,0,0,0,19,166.175,140.49,4035,user-1 user-2
+usual commute,change,now,pairs,bicycle,bicycle,user-5,user-5,1,0,0,0,34,150.655,68.113,1646,user-3 assistant-3 user-5 assistant-5
+usual commute,change,now,current,bicycle,bicycle,user-5,user-5,1,0,0,0,21,111.377,140.923,890,user-5 user-2
+usual commute,change,now,versions,bicycle,bicycle,user-5,user-5,1,0,0,0,22,181.06,140.49,4035,user-5 user-1
+usual commute,change,now,view,bicycle,bicycle,user-5,user-5,1,0,0,0,21,167.819,140.49,4035,user-5 user-2
+usual commute,correction,historical,pairs,train,train,user-1,user-1,1,0,0,0,32,142.043,98.8,1647,user-1 assistant-1 user-5 assistant-5
+usual commute,correction,historical,current,train,,user-1,,0,0,0,0,21,109.274,202.591,891,user-5 user-4
+usual commute,correction,historical,versions,train,train,user-1,user-1,1,0,0,0,22,185.709,227.961,4035,user-3 user-1
+usual commute,correction,historical,view,train,train,user-1,user-1,1,0,0,0,19,135.093,227.961,4035,user-1 user-2
+usual commute,correction,now,pairs,bicycle,bus,user-5,user-3,0,0,1,0,32,96.523,98.8,1647,user-1 assistant-1 user-3 assistant-3
+usual commute,correction,now,current,bicycle,bicycle,user-5,user-5,1,0,0,0,21,66.347,202.591,891,user-5 user-2
+usual commute,correction,now,versions,bicycle,bicycle,user-5,user-5,1,0,0,0,22,117.639,227.961,4035,user-5 user-1
+usual commute,correction,now,view,bicycle,bicycle,user-5,user-5,1,0,0,0,21,119.957,227.961,4035,user-5 user-2
+usual commute,retraction,historical,pairs,train,train,user-1,user-1,1,0,0,0,32,103.722,69.336,1650,user-1 assistant-1 user-3 assistant-3
+usual commute,retraction,historical,current,train,,user-1,,0,0,0,0,18,63.67,122.919,658,user-4 user-2
+usual commute,retraction,historical,versions,train,train,user-1,user-1,1,0,0,0,22,116.412,127.118,3318,user-3 user-1
+usual commute,retraction,historical,view,train,train,user-1,user-1,1,0,0,0,19,114.157,127.118,3318,user-1 user-2
+usual commute,retraction,now,pairs,,bus,,user-3,0,1,1,0,32,96.842,69.336,1650,user-1 assistant-1 user-3 assistant-3
+usual commute,retraction,now,current,,,,,1,0,0,0,18,66.755,122.919,658,user-2 user-6
+usual commute,retraction,now,versions,,,,user-5,1,0,0,0,23,106.104,127.118,3318,user-1 user-5
+usual commute,retraction,now,view,,,,,1,0,0,0,18,101.369,127.118,3318,user-2 user-6
+usual commute,unchanged,historical,pairs,train,train,user-1,user-1,1,0,0,0,32,110.311,88.353,1652,user-1 assistant-1 user-3 assistant-3
+usual commute,unchanged,historical,current,train,train,user-1,user-1,1,0,0,0,19,66.189,105.519,875,user-1 user-4
+usual commute,unchanged,historical,versions,train,train,user-1,user-1,1,0,0,0,19,83.351,113.793,2395,user-1 user-2
+usual commute,unchanged,historical,view,train,train,user-1,user-1,1,0,0,0,19,87.092,113.793,2395,user-1 user-2
+usual commute,unchanged,now,pairs,train,train,user-1,user-1,1,0,0,0,32,92.987,88.353,1652,user-1 assistant-1 user-3 assistant-3
+usual commute,unchanged,now,current,train,train,user-1,user-1,1,0,0,0,19,62.134,105.519,875,user-1 user-2
+usual commute,unchanged,now,versions,train,train,user-1,user-1,1,0,0,0,19,75.946,113.793,2395,user-1 user-2
+usual commute,unchanged,now,view,train,train,user-1,user-1,1,0,0,0,19,81.776,113.793,2395,user-1 user-2
+usual commute,unknown,historical,pairs,,,,,1,0,0,0,34,99.307,65.659,1666,user-1 assistant-1 user-3 assistant-3
+usual commute,unknown,historical,current,,,,,1,0,0,0,18,63.172,66.745,658,user-4 user-2
+usual commute,unknown,historical,versions,,,,,1,0,0,0,18,76.507,65.586,1798,user-2 user-6
+usual commute,unknown,historical,view,,,,,1,0,0,0,9,76.878,65.586,1798,user-2
+usual commute,unknown,now,pairs,,,,,1,0,0,0,34,91.476,65.659,1666,user-1 assistant-1 user-3 assistant-3
+usual commute,unknown,now,current,,,,,1,0,0,0,18,58.562,66.745,658,user-2 user-6
+usual commute,unknown,now,versions,,,,,1,0,0,0,18,65.999,65.586,1798,user-2 user-6
+usual commute,unknown,now,view,,,,,1,0,0,0,18,110.28,65.586,1798,user-2 user-6
+favourite sport,change,historical,pairs,cricket,cricket,user-1,user-1,1,0,0,0,30,104.324,65.566,1654,user-1 assistant-1 user-3 assistant-3
+favourite sport,change,historical,current,cricket,,user-1,,0,0,0,0,20,73.595,130.213,888,user-5 user-6
+favourite sport,change,historical,versions,cricket,,user-1,,0,0,0,0,22,173.425,137.288,4051,user-5 user-3
+favourite sport,change,historical,view,cricket,cricket,user-1,user-1,1,0,0,0,18,143.21,137.288,4051,user-1 user-2
+favourite sport,change,now,pairs,golf,golf,user-5,user-5,1,0,0,0,32,92.334,65.566,1654,user-3 assistant-3 user-5 assistant-5
+favourite sport,change,now,current,golf,golf,user-5,user-5,1,0,0,0,20,65.227,130.213,888,user-5 user-4
+favourite sport,change,now,versions,golf,golf,user-5,user-5,1,0,0,0,22,113.795,137.288,4051,user-5 user-3
+favourite sport,change,now,view,golf,golf,user-5,user-5,1,0,0,0,20,112.776,137.288,4051,user-5 user-4
+favourite sport,correction,historical,pairs,cricket,cricket,user-1,user-1,1,0,0,0,30,101.656,65.391,1655,user-1 assistant-1 user-5 assistant-5
+favourite sport,correction,historical,current,cricket,,user-1,,0,0,0,0,20,64.746,144.362,889,user-5 user-6
+favourite sport,correction,historical,versions,cricket,,user-1,,0,0,0,0,22,122.973,141.507,4051,user-5 user-3
+favourite sport,correction,historical,view,cricket,cricket,user-1,user-1,1,0,0,0,18,123.347,141.507,4051,user-1 user-2
+favourite sport,correction,now,pairs,golf,golf,user-5,user-5,1,0,0,0,32,84.728,65.391,1655,user-3 assistant-3 user-5 assistant-5
+favourite sport,correction,now,current,golf,golf,user-5,user-5,1,0,0,0,20,62.333,144.362,889,user-5 user-4
+favourite sport,correction,now,versions,golf,golf,user-5,user-5,1,0,0,0,22,112.153,141.507,4051,user-5 user-3
+favourite sport,correction,now,view,golf,golf,user-5,user-5,1,0,0,0,20,136.996,141.507,4051,user-5 user-4
+favourite sport,retraction,historical,pairs,cricket,cricket,user-1,user-1,1,0,0,0,30,104.938,71.901,1661,user-1 assistant-1 user-3 assistant-3
+favourite sport,retraction,historical,current,cricket,,user-1,,0,0,0,0,18,64.325,101.45,658,user-6 user-4
+favourite sport,retraction,historical,versions,cricket,cricket,user-1,user-1,1,0,0,0,20,107.827,99.804,3336,user-3 user-1
+favourite sport,retraction,historical,view,cricket,cricket,user-1,user-1,1,0,0,0,18,112.0,99.804,3336,user-1 user-2
+favourite sport,retraction,now,pairs,,tennis,,user-3,0,1,1,0,30,87.554,71.901,1661,user-1 assistant-1 user-3 assistant-3
+favourite sport,retraction,now,current,,,,,1,0,0,0,18,61.533,101.45,658,user-4 user-6
+favourite sport,retraction,now,versions,,,,user-5,1,0,0,0,21,105.672,99.804,3336,user-1 user-5
+favourite sport,retraction,now,view,,,,,1,0,0,0,18,101.095,99.804,3336,user-4 user-6
+favourite sport,unchanged,historical,pairs,cricket,cricket,user-1,user-1,1,0,0,0,30,107.297,59.797,1660,user-1 assistant-1 user-3 assistant-3
+favourite sport,unchanged,historical,current,cricket,cricket,user-1,user-1,1,0,0,0,18,66.884,82.762,883,user-1 user-6
+favourite sport,unchanged,historical,versions,cricket,cricket,user-1,user-1,1,0,0,0,18,78.6,89.095,2403,user-1 user-6
+favourite sport,unchanged,historical,view,cricket,cricket,user-1,user-1,1,0,0,0,18,77.284,89.095,2403,user-1 user-2
+favourite sport,unchanged,now,pairs,cricket,cricket,user-1,user-1,1,0,0,0,30,85.607,59.797,1660,user-1 assistant-1 user-3 assistant-3
+favourite sport,unchanged,now,current,cricket,cricket,user-1,user-1,1,0,0,0,18,61.136,82.762,883,user-1 user-4
+favourite sport,unchanged,now,versions,cricket,cricket,user-1,user-1,1,0,0,0,18,73.136,89.095,2403,user-1 user-4
+favourite sport,unchanged,now,view,cricket,cricket,user-1,user-1,1,0,0,0,18,75.112,89.095,2403,user-1 user-4
+favourite sport,unknown,historical,pairs,,,,,1,0,0,0,32,99.966,68.858,1672,user-1 assistant-1 user-3 assistant-3
+favourite sport,unknown,historical,current,,,,,1,0,0,0,18,67.335,64.157,658,user-6 user-4
+favourite sport,unknown,historical,versions,,,,,1,0,0,0,18,81.295,62.837,1798,user-6 user-4
+favourite sport,unknown,historical,view,,,,,1,0,0,0,9,74.075,62.837,1798,user-2
+favourite sport,unknown,now,pairs,,,,,1,0,0,0,32,97.378,68.858,1672,user-1 assistant-1 user-3 assistant-3
+favourite sport,unknown,now,current,,,,,1,0,0,0,18,58.932,64.157,658,user-4 user-6
+favourite sport,unknown,now,versions,,,,,1,0,0,0,18,64.941,62.837,1798,user-4 user-6
+favourite sport,unknown,now,view,,,,,1,0,0,0,18,67.246,62.837,1798,user-4 user-6
+meeting day,change,historical,pairs,Monday,Monday,user-1,user-1,1,0,0,0,30,95.347,62.202,1644,user-1 assistant-1 user-3 assistant-3
+meeting day,change,historical,current,Monday,,user-1,,0,0,0,0,20,69.465,127.809,884,user-5 user-6
+meeting day,change,historical,versions,Monday,,user-1,,0,0,0,0,22,122.401,141.699,4031,user-5 user-3
+meeting day,change,historical,view,Monday,Monday,user-1,user-1,1,0,0,0,18,115.873,141.699,4031,user-1 user-2
+meeting day,change,now,pairs,Friday,Friday,user-5,user-5,1,0,0,0,32,86.825,62.202,1644,user-3 assistant-3 user-5 assistant-5
+meeting day,change,now,current,Friday,Friday,user-5,user-5,1,0,0,0,20,60.274,127.809,884,user-5 user-6
+meeting day,change,now,versions,Friday,Friday,user-5,user-5,1,0,0,0,20,121.328,141.699,4031,user-5 user-1
+meeting day,change,now,view,Friday,Friday,user-5,user-5,1,0,0,0,20,98.161,141.699,4031,user-5 user-6
+meeting day,correction,historical,pairs,Monday,Monday,user-1,user-1,1,0,0,0,30,90.467,60.12,1645,user-1 assistant-1 user-3 assistant-3
+meeting day,correction,historical,current,Monday,,user-1,,0,0,0,0,20,67.884,125.195,885,user-5 user-6
+meeting day,correction,historical,versions,Monday,,user-1,,0,0,0,0,22,120.555,119.948,4031,user-3 user-5
+meeting day,correction,historical,view,Monday,Monday,user-1,user-1,1,0,0,0,18,119.652,119.948,4031,user-1 user-2
+meeting day,correction,now,pairs,Friday,Tuesday,user-5,user-3,0,0,1,0,30,97.94,60.12,1645,user-1 assistant-1 user-3 assistant-3
+meeting day,correction,now,current,Friday,Friday,user-5,user-5,1,0,0,0,20,58.897,125.195,885,user-5 user-6
+meeting day,correction,now,versions,Friday,Friday,user-5,user-5,1,0,0,0,20,103.065,119.948,4031,user-5 user-1
+meeting day,correction,now,view,Friday,Friday,user-5,user-5,1,0,0,0,20,106.184,119.948,4031,user-5 user-6
+meeting day,retraction,historical,pairs,Monday,Monday,user-1,user-1,1,0,0,0,30,105.123,64.326,1649,user-1 assistant-1 user-3 assistant-3
+meeting day,retraction,historical,current,Monday,,user-1,,0,0,0,0,18,66.963,107.384,658,user-6 user-4
+meeting day,retraction,historical,versions,Monday,Monday,user-1,user-1,1,0,0,0,20,108.047,106.033,3320,user-3 user-1
+meeting day,retraction,historical,view,Monday,Monday,user-1,user-1,1,0,0,0,18,112.182,106.033,3320,user-1 user-2
+meeting day,retraction,now,pairs,,Tuesday,,user-3,0,1,1,0,30,94.421,64.326,1649,user-1 assistant-1 user-3 assistant-3
+meeting day,retraction,now,current,,,,,1,0,0,0,18,80.413,107.384,658,user-6 user-4
+meeting day,retraction,now,versions,,,,user-5,1,0,0,0,21,115.388,106.033,3320,user-1 user-5
+meeting day,retraction,now,view,,,,,1,0,0,0,18,101.904,106.033,3320,user-6 user-2
+meeting day,unchanged,historical,pairs,Monday,Monday,user-1,user-1,1,0,0,0,30,114.07,81.122,1647,user-1 assistant-1 user-3 assistant-3
+meeting day,unchanged,historical,current,Monday,Monday,user-1,user-1,1,0,0,0,18,89.499,89.68,873,user-1 user-6
+meeting day,unchanged,historical,versions,Monday,Monday,user-1,user-1,1,0,0,0,18,96.348,97.589,2393,user-1 user-6
+meeting day,unchanged,historical,view,Monday,Monday,user-1,user-1,1,0,0,0,18,99.614,97.589,2393,user-1 user-2
+meeting day,unchanged,now,pairs,Monday,Monday,user-1,user-1,1,0,0,0,30,110.816,81.122,1647,user-1 assistant-1 user-3 assistant-3
+meeting day,unchanged,now,current,Monday,Monday,user-1,user-1,1,0,0,0,18,80.031,89.68,873,user-1 user-6
+meeting day,unchanged,now,versions,Monday,Monday,user-1,user-1,1,0,0,0,18,91.927,97.589,2393,user-1 user-6
+meeting day,unchanged,now,view,Monday,Monday,user-1,user-1,1,0,0,0,18,79.66,97.589,2393,user-1 user-6
+meeting day,unknown,historical,pairs,,,,,1,0,0,0,32,116.245,66.452,1660,user-1 assistant-1 user-3 assistant-3
+meeting day,unknown,historical,current,,,,,1,0,0,0,18,74.605,66.68,658,user-6 user-4
+meeting day,unknown,historical,versions,,,,,1,0,0,0,18,99.775,69.03,1798,user-6 user-4
+meeting day,unknown,historical,view,,,,,1,0,0,0,9,96.253,69.03,1798,user-2
+meeting day,unknown,now,pairs,,,,,1,0,0,0,32,119.942,66.452,1660,user-1 assistant-1 user-3 assistant-3
+meeting day,unknown,now,current,,,,,1,0,0,0,18,77.609,66.68,658,user-6 user-4
+meeting day,unknown,now,versions,,,,,1,0,0,0,18,144.414,69.03,1798,user-6 user-2
+meeting day,unknown,now,view,,,,,1,0,0,0,18,113.077,69.03,1798,user-6 user-2
+lunch venue,change,historical,pairs,Pine,,user-1,,0,0,0,0,32,112.64,81.686,1635,user-3 assistant-3 user-5 assistant-5
+lunch venue,change,historical,current,Pine,,user-1,,0,0,0,0,20,72.053,157.899,878,user-5 user-4
+lunch venue,change,historical,versions,Pine,,user-1,,0,0,0,0,22,154.941,151.438,4013,user-5 user-3
+lunch venue,change,historical,view,Pine,Pine,user-1,user-1,1,0,0,0,18,134.462,151.438,4013,user-1 user-2
+lunch venue,change,now,pairs,Elm,Elm,user-5,user-5,1,0,0,0,32,113.381,81.686,1635,user-3 assistant-3 user-5 assistant-5
+lunch venue,change,now,current,Elm,Elm,user-5,user-5,1,0,0,0,20,74.028,157.899,878,user-5 user-4
+lunch venue,change,now,versions,Elm,Elm,user-5,user-5,1,0,0,0,22,127.486,151.438,4013,user-5 user-3
+lunch venue,change,now,view,Elm,Elm,user-5,user-5,1,0,0,0,20,135.997,151.438,4013,user-5 user-4
+lunch venue,correction,historical,pairs,Pine,,user-1,,0,0,0,0,32,147.507,131.794,1636,user-3 assistant-3 user-5 assistant-5
+lunch venue,correction,historical,current,Pine,,user-1,,0,0,0,0,20,72.699,173.957,879,user-5 user-4
+lunch venue,correction,historical,versions,Pine,,user-1,,0,0,0,0,22,119.068,178.513,4013,user-3 user-5
+lunch venue,correction,historical,view,Pine,Pine,user-1,user-1,1,0,0,0,18,115.119,178.513,4013,user-1 user-2
+lunch venue,correction,now,pairs,Elm,Oak,user-5,user-3,0,0,1,0,30,80.413,131.794,1636,user-1 assistant-1 user-3 assistant-3
+lunch venue,correction,now,current,Elm,Elm,user-5,user-5,1,0,0,0,20,62.983,173.957,879,user-5 user-4
+lunch venue,correction,now,versions,Elm,Elm,user-5,user-5,1,0,0,0,20,110.174,178.513,4013,user-5 user-1
+lunch venue,correction,now,view,Elm,Elm,user-5,user-5,1,0,0,0,20,102.593,178.513,4013,user-5 user-4
+lunch venue,retraction,historical,pairs,Pine,Pine,user-1,user-1,1,0,0,0,30,98.391,64.406,1643,user-1 assistant-1 user-3 assistant-3
+lunch venue,retraction,historical,current,Pine,,user-1,,0,0,0,0,18,60.325,103.87,658,user-4 user-6
+lunch venue,retraction,historical,versions,Pine,Pine,user-1,user-1,1,0,0,0,20,106.153,100.921,3308,user-3 user-1
+lunch venue,retraction,historical,view,Pine,Pine,user-1,user-1,1,0,0,0,18,104.717,100.921,3308,user-1 user-2
+lunch venue,retraction,now,pairs,,Oak,,user-3,0,1,1,0,30,88.879,64.406,1643,user-1 assistant-1 user-3 assistant-3
+lunch venue,retraction,now,current,,,,,1,0,0,0,18,51.497,103.87,658,user-4 user-6
+lunch venue,retraction,now,versions,,,,user-5,1,0,0,0,21,91.615,100.921,3308,user-5 user-1
+lunch venue,retraction,now,view,,,,,1,0,0,0,18,89.683,100.921,3308,user-4 user-6
+lunch venue,unchanged,historical,pairs,Pine,Pine,user-1,user-1,1,0,0,0,30,87.068,66.804,1645,user-1 assistant-1 user-3 assistant-3
+lunch venue,unchanged,historical,current,Pine,Pine,user-1,user-1,1,0,0,0,18,66.09,82.297,869,user-1 user-4
+lunch venue,unchanged,historical,versions,Pine,Pine,user-1,user-1,1,0,0,0,18,79.2,81.943,2389,user-1 user-6
+lunch venue,unchanged,historical,view,Pine,Pine,user-1,user-1,1,0,0,0,18,87.245,81.943,2389,user-1 user-2
+lunch venue,unchanged,now,pairs,Pine,Pine,user-1,user-1,1,0,0,0,30,101.726,66.804,1645,user-1 assistant-1 user-5 assistant-5
+lunch venue,unchanged,now,current,Pine,Pine,user-1,user-1,1,0,0,0,18,70.022,82.297,869,user-1 user-4
+lunch venue,unchanged,now,versions,Pine,Pine,user-1,user-1,1,0,0,0,18,77.125,81.943,2389,user-1 user-4
+lunch venue,unchanged,now,view,Pine,Pine,user-1,user-1,1,0,0,0,18,77.32,81.943,2389,user-1 user-4
+lunch venue,unknown,historical,pairs,,,,,1,0,0,0,32,86.208,58.938,1660,user-1 assistant-1 user-3 assistant-3
+lunch venue,unknown,historical,current,,,,,1,0,0,0,18,64.288,59.327,658,user-4 user-6
+lunch venue,unknown,historical,versions,,,,,1,0,0,0,18,72.553,60.854,1798,user-6 user-4
+lunch venue,unknown,historical,view,,,,,1,0,0,0,9,71.838,60.854,1798,user-2
+lunch venue,unknown,now,pairs,,,,,1,0,0,0,32,93.957,58.938,1660,user-1 assistant-1 user-3 assistant-3
+lunch venue,unknown,now,current,,,,,1,0,0,0,18,59.039,59.327,658,user-4 user-6
+lunch venue,unknown,now,versions,,,,,1,0,0,0,18,70.015,60.854,1798,user-4 user-6
+lunch venue,unknown,now,view,,,,,1,0,0,0,18,65.162,60.854,1798,user-4 user-6
+phone brand,change,historical,pairs,Apple,,user-1,,0,0,0,0,32,94.584,61.255,1642,user-3 assistant-3 user-5 assistant-5
+phone brand,change,historical,current,Apple,,user-1,,0,0,0,0,20,62.917,122.003,886,user-5 user-4
+phone brand,change,historical,versions,Apple,,user-1,,0,0,0,0,22,111.824,126.213,4027,user-5 user-3
+phone brand,change,historical,view,Apple,Apple,user-1,user-1,1,0,0,0,18,115.613,126.213,4027,user-1 user-2
+phone brand,change,now,pairs,Samsung,Samsung,user-5,user-5,1,0,0,0,32,97.113,61.255,1642,user-3 assistant-3 user-5 assistant-5
+phone brand,change,now,current,Samsung,Samsung,user-5,user-5,1,0,0,0,20,79.379,122.003,886,user-5 user-6
+phone brand,change,now,versions,Samsung,Samsung,user-5,user-5,1,0,0,0,20,148.233,126.213,4027,user-5 user-1
+phone brand,change,now,view,Samsung,Samsung,user-5,user-5,1,0,0,0,20,230.341,126.213,4027,user-5 user-4
+phone brand,correction,historical,pairs,Apple,,user-1,,0,0,0,0,32,118.358,89.477,1643,user-3 assistant-3 user-5 assistant-5
+phone brand,correction,historical,current,Apple,,user-1,,0,0,0,0,20,75.568,174.011,887,user-5 user-4
+phone brand,correction,historical,versions,Apple,,user-1,,0,0,0,0,22,149.914,176.772,4027,user-5 user-3
+phone brand,correction,historical,view,Apple,Apple,user-1,user-1,1,0,0,0,18,157.033,176.772,4027,user-1 user-2
+phone brand,correction,now,pairs,Samsung,Samsung,user-5,user-5,1,0,0,0,32,121.982,89.477,1643,user-3 assistant-3 user-5 assistant-5
+phone brand,correction,now,current,Samsung,Samsung,user-5,user-5,1,0,0,0,20,87.695,174.011,887,user-5 user-6
+phone brand,correction,now,versions,Samsung,Samsung,user-5,user-5,1,0,0,0,20,198.803,176.772,4027,user-5 user-1
+phone brand,correction,now,view,Samsung,Samsung,user-5,user-5,1,0,0,0,20,138.479,176.772,4027,user-5 user-4
+phone brand,retraction,historical,pairs,Apple,Apple,user-1,user-1,1,0,0,0,30,113.964,75.419,1646,user-1 assistant-1 user-3 assistant-3
+phone brand,retraction,historical,current,Apple,,user-1,,0,0,0,0,18,72.785,106.736,658,user-4 user-2
+phone brand,retraction,historical,versions,Apple,Apple,user-1,user-1,1,0,0,0,20,120.133,111.063,3314,user-3 user-1
+phone brand,retraction,historical,view,Apple,Apple,user-1,user-1,1,0,0,0,18,119.559,111.063,3314,user-1 user-2
+phone brand,retraction,now,pairs,,Nokia,,user-3,0,1,1,0,30,100.341,75.419,1646,user-1 assistant-1 user-3 assistant-3
+phone brand,retraction,now,current,,,,,1,0,0,0,18,75.86,106.736,658,user-6 user-4
+phone brand,retraction,now,versions,,,,user-5,1,0,0,0,21,126.132,111.063,3314,user-1 user-5
+phone brand,retraction,now,view,,,,,1,0,0,0,18,122.178,111.063,3314,user-4 user-6
+phone brand,unchanged,historical,pairs,Apple,Apple,user-1,user-1,1,0,0,0,30,126.829,68.5,1646,user-1 assistant-1 user-3 assistant-3
+phone brand,unchanged,historical,current,Apple,Apple,user-1,user-1,1,0,0,0,18,74.095,90.394,871,user-1 user-4
+phone brand,unchanged,historical,versions,Apple,Apple,user-1,user-1,1,0,0,0,18,92.519,88.835,2391,user-1 user-6
+phone brand,unchanged,historical,view,Apple,Apple,user-1,user-1,1,0,0,0,18,85.094,88.835,2391,user-1 user-2
+phone brand,unchanged,now,pairs,Apple,Apple,user-1,user-1,1,0,0,0,30,91.775,68.5,1646,user-1 assistant-1 user-3 assistant-3
+phone brand,unchanged,now,current,Apple,Apple,user-1,user-1,1,0,0,0,18,66.745,90.394,871,user-1 user-6
+phone brand,unchanged,now,versions,Apple,Apple,user-1,user-1,1,0,0,0,18,90.928,88.835,2391,user-1 user-4
+phone brand,unchanged,now,view,Apple,Apple,user-1,user-1,1,0,0,0,18,78.924,88.835,2391,user-1 user-4
+phone brand,unknown,historical,pairs,,,,,1,0,0,0,32,102.89,69.842,1660,user-1 assistant-1 user-3 assistant-3
+phone brand,unknown,historical,current,,,,,1,0,0,0,18,73.807,61.591,658,user-4 user-2
+phone brand,unknown,historical,versions,,,,,1,0,0,0,18,80.394,57.154,1798,user-6 user-4
+phone brand,unknown,historical,view,,,,,1,0,0,0,9,76.869,57.154,1798,user-2
+phone brand,unknown,now,pairs,,,,,1,0,0,0,32,89.904,69.842,1660,user-1 assistant-1 user-3 assistant-3
+phone brand,unknown,now,current,,,,,1,0,0,0,18,68.206,61.591,658,user-6 user-4
+phone brand,unknown,now,versions,,,,,1,0,0,0,18,66.434,57.154,1798,user-4 user-6
+phone brand,unknown,now,view,,,,,1,0,0,0,18,66.77,57.154,1798,user-4 user-6

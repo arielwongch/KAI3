@@ -1,0 +1,274 @@
+{
+  "studio key": {
+    "b5": {
+      "stale": 5,
+      "stale_on_day": 3,
+      "historical_hits": 16,
+      "supported": 16,
+      "service": [],
+      "base": "b5",
+      "gains": 0,
+      "losses": 0
+    },
+    "b6": {
+      "stale": 2,
+      "stale_on_day": 1,
+      "historical_hits": 11,
+      "supported": 11,
+      "service": [],
+      "base": "b5",
+      "gains": 3,
+      "losses": 8
+    },
+    "guard": {
+      "stale": 2,
+      "stale_on_day": 1,
+      "historical_hits": 19,
+      "supported": 19,
+      "service": [],
+      "base": "b5",
+      "gains": 3,
+      "losses": 0
+    },
+    "perfect_fifo": {
+      "unchanged": 0,
+      "wait": 19,
+      "delayed_fixes": 2,
+      "stale": 2,
+      "stale_on_day": 1,
+      "historical_hits": 24,
+      "supported": 21,
+      "service": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "base": "b5",
+      "gains": 5,
+      "losses": 0
+    },
+    "perfect_skip": {
+      "unchanged": 0,
+      "wait": 19,
+      "delayed_fixes": 2,
+      "stale": 2,
+      "stale_on_day": 1,
+      "historical_hits": 24,
+      "supported": 21,
+      "service": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "base": "perfect_fifo",
+      "gains": 0,
+      "losses": 0
+    },
+    "imperfect_fifo": {
+      "unchanged": 1,
+      "wait": 19,
+      "delayed_fixes": 1,
+      "stale": 2,
+      "stale_on_day": 1,
+      "historical_hits": 24,
+      "supported": 21,
+      "service": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "base": "b5",
+      "gains": 5,
+      "losses": 0
+    },
+    "imperfect_skip": {
+      "unchanged": 1,
+      "wait": 19,
+      "delayed_fixes": 1,
+      "stale": 2,
+      "stale_on_day": 1,
+      "historical_hits": 24,
+      "supported": 21,
+      "service": [
+        [
+          2,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "base": "imperfect_fifo",
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "ferry ticket": {
+    "b5": {
+      "stale": 10,
+      "stale_on_day": 3,
+      "historical_hits": 20,
+      "supported": 18,
+      "service": [],
+      "base": "b5",
+      "gains": 0,
+      "losses": 0
+    },
+    "b6": {
+      "stale": 6,
+      "stale_on_day": 1,
+      "historical_hits": 15,
+      "supported": 13,
+      "service": [],
+      "base": "b5",
+      "gains": 4,
+      "losses": 9
+    },
+    "guard": {
+      "stale": 6,
+      "stale_on_day": 1,
+      "historical_hits": 24,
+      "supported": 22,
+      "service": [],
+      "base": "b5",
+      "gains": 4,
+      "losses": 0
+    },
+    "perfect_fifo": {
+      "unchanged": 0,
+      "wait": 19,
+      "delayed_fixes": 2,
+      "stale": 6,
+      "stale_on_day": 1,
+      "historical_hits": 32,
+      "supported": 24,
+      "service": [
+        [
+          1,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "base": "b5",
+      "gains": 6,
+      "losses": 0
+    },
+    "perfect_skip": {
+      "unchanged": 0,
+      "wait": 7,
+      "delayed_fixes": 2,
+      "stale": 5,
+      "stale_on_day": 1,
+      "historical_hits": 36,
+      "supported": 27,
+      "service": [
+        [
+          1,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          17,
+          15
+        ]
+      ],
+      "base": "perfect_fifo",
+      "gains": 3,
+      "losses": 0
+    },
+    "imperfect_fifo": {
+      "unchanged": 1,
+      "wait": 19,
+      "delayed_fixes": 1,
+      "stale": 6,
+      "stale_on_day": 1,
+      "historical_hits": 32,
+      "supported": 24,
+      "service": [
+        [
+          1,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "base": "b5",
+      "gains": 6,
+      "losses": 0
+    },
+    "imperfect_skip": {
+      "unchanged": 1,
+      "wait": 7,
+      "delayed_fixes": 1,
+      "stale": 6,
+      "stale_on_day": 1,
+      "historical_hits": 30,
+      "supported": 26,
+      "service": [
+        [
+          1,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          17,
+          15
+        ]
+      ],
+      "base": "imperfect_fifo",
+      "gains": 2,
+      "losses": 0
+    }
+  }
+}

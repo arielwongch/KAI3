@@ -1,0 +1,134 @@
+[
+  {
+    "kind": "list",
+    "mode": "neutral",
+    "full": 0,
+    "total": 8,
+    "tokens": 2234,
+    "clipped": 0,
+    "final_clipped": 0,
+    "missing": 12,
+    "stale": 3,
+    "other": 3,
+    "paired": {
+      "resolve": {
+        "gains": 0,
+        "losses": 0
+      },
+      "draft": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  {
+    "kind": "list",
+    "mode": "resolve",
+    "full": 0,
+    "total": 8,
+    "tokens": 2580,
+    "clipped": 3,
+    "final_clipped": 3,
+    "missing": 12,
+    "stale": 1,
+    "other": 2,
+    "paired": {
+      "neutral": {
+        "gains": 0,
+        "losses": 0
+      },
+      "draft": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  {
+    "kind": "list",
+    "mode": "draft",
+    "full": 0,
+    "total": 8,
+    "tokens": 5199,
+    "clipped": 0,
+    "final_clipped": 0,
+    "missing": 15,
+    "stale": 4,
+    "other": 2,
+    "paired": {
+      "neutral": {
+        "gains": 0,
+        "losses": 0
+      },
+      "resolve": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  {
+    "kind": "unknown",
+    "mode": "neutral",
+    "full": 0,
+    "total": 8,
+    "tokens": 2252,
+    "clipped": 0,
+    "final_clipped": 0,
+    "missing": 0,
+    "stale": 0,
+    "other": 14,
+    "paired": {
+      "resolve": {
+        "gains": 0,
+        "losses": 0
+      },
+      "draft": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  {
+    "kind": "unknown",
+    "mode": "resolve",
+    "full": 0,
+    "total": 8,
+    "tokens": 2593,
+    "clipped": 2,
+    "final_clipped": 2,
+    "missing": 0,
+    "stale": 0,
+    "other": 14,
+    "paired": {
+      "neutral": {
+        "gains": 0,
+        "losses": 0
+      },
+      "draft": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  {
+    "kind": "unknown",
+    "mode": "draft",
+    "full": 0,
+    "total": 8,
+    "tokens": 5218,
+    "clipped": 0,
+    "final_clipped": 0,
+    "missing": 0,
+    "stale": 0,
+    "other": 13,
+    "paired": {
+      "neutral": {
+        "gains": 0,
+        "losses": 0
+      },
+      "resolve": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,3 @@
+﻿cap,mean_index_seconds,mean_vector_bytes,mean_text_bytes,mean_messages,mean_lookup_ms,median_answer_seconds
+3200,29.03,946206.72,531488.34,12.7,47.58,2.096
+6000,29.03,946206.72,531488.34,22.6,63.46,2.018

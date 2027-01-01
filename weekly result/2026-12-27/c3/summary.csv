@@ -1,0 +1,9 @@
+group,mode,n,complete,found,required,gained,lost,via_link,changed,promoted,tokens,wins,losses,ties,exact_two_sided_p
+all,unlinked,36,25,49,60,0,0,0,0,0,113573,0,0,36,1.0
+all,adjacent,36,25,49,60,0,0,0,2,83,113548,0,0,36,1.0
+temporal-reasoning,unlinked,12,4,16,24,0,0,0,0,0,37832,0,0,12,1.0
+temporal-reasoning,adjacent,12,4,16,24,0,0,0,1,31,37792,0,0,12,1.0
+single-session-user,unlinked,12,11,11,12,0,0,0,0,0,37776,0,0,12,1.0
+single-session-user,adjacent,12,11,11,12,0,0,0,1,20,37791,0,0,12,1.0
+knowledge-update,unlinked,12,10,22,24,0,0,0,0,0,37965,0,0,12,1.0
+knowledge-update,adjacent,12,10,22,24,0,0,0,0,32,37965,0,0,12,1.0

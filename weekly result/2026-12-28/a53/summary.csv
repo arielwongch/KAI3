@@ -1,0 +1,5 @@
+mode,n,required,found,complete,wins,losses,hidden,discovered,admitted,packed,extra,extra_admitted,extra_packed,available,feasible,max_marks,changed_list,changed_pack,incoming,reader,mean_key_ms,mean_score_ms
+mixed,64,173,135,45,0,0,13,0,0,0,0,0,0,50,49,147,0,0,28918,181243,0.0,0.0
+raw,64,173,138,45,0,0,13,6,3,3,256,9,4,50,49,149,6,3,28790,181284,0.492,139.568
+blend,64,173,127,39,0,6,13,6,4,4,256,163,77,47,47,145,58,44,24012,176935,0.492,139.568
+anchor,64,173,118,33,0,12,13,6,6,4,256,207,115,46,46,145,61,57,22703,174199,0.492,0.0

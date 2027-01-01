@@ -1,0 +1,4 @@
+mode,wins,losses,ties,discordant,exact_two_sided,reader_delta,incoming_delta
+blend,0,0,64,0,1.0,68,74
+pair,0,0,64,0,1.0,13,1
+guarded_blend,0,0,64,0,1.0,0,0

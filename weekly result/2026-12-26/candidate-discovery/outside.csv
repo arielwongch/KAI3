@@ -1,0 +1,5 @@
+key,pair,marks,lexical,neighbors,pool_neighbors,dense,bm25,fusion,same_session_prior
+06f04340,71,1,,,27,21,41,17,0
+d6233ab6,57,1,1,,,151,13,45,0
+d6233ab6,59,1,9,,,89,23,46,0
+a3838d2b,154,1,42,,21,54,33,30,0

@@ -1,0 +1,10 @@
+group,n,complete,ceiling,incoming,eviction,either,joint,infeasible,found,max_marks,required
+stress,30,26,26,0,0,0,0,4,26,26,30
+temporal-reasoning,20,18,18,0,0,0,0,2,37,37,39
+knowledge-update,20,20,20,0,0,0,0,0,40,40,40
+multi-session,64,45,49,2,0,0,2,15,135,147,173
+ordinary,30,29,30,0,1,0,0,0,29,30,30
+rewrite,6,6,6,0,0,0,0,0,6,6,6
+indirect_ordinary,12,12,12,0,0,0,0,0,12,12,12
+indirect_stress,12,10,10,0,0,0,0,2,10,10,12
+indirect_multi-session,12,8,9,1,0,0,0,3,22,26,31

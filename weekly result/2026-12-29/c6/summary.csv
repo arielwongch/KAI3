@@ -1,0 +1,17 @@
+group,mode,control,n,changed,complete,found,required,tokens,split,chosen,retained,calls,wins,losses,ties,exact_two_sided_p
+all,always,always,36,0,29,53,60,112524,12,0,0,36,0,0,36,1.0
+all,pack,always,36,3,28,52,60,112416,12,7,7,36,0,1,35,1.0
+all,target,always,36,3,28,52,60,112405,12,7,7,42,0,1,35,1.0
+all,target,pack,36,1,28,52,60,112405,12,7,7,42,0,0,36,1.0
+temporal-reasoning,always,always,12,0,8,20,24,37733,9,0,0,12,0,0,12,1.0
+temporal-reasoning,pack,always,12,3,7,19,24,37625,9,4,4,12,0,1,11,1.0
+temporal-reasoning,target,always,12,3,7,19,24,37614,9,4,4,17,0,1,11,1.0
+temporal-reasoning,target,pack,12,1,7,19,24,37614,9,4,4,17,0,0,12,1.0
+single-session-user,always,always,12,0,11,11,12,37339,0,0,0,12,0,0,12,1.0
+single-session-user,pack,always,12,0,11,11,12,37339,0,0,0,12,0,0,12,1.0
+single-session-user,target,always,12,0,11,11,12,37339,0,0,0,12,0,0,12,1.0
+single-session-user,target,pack,12,0,11,11,12,37339,0,0,0,12,0,0,12,1.0
+knowledge-update,always,always,12,0,10,22,24,37452,3,0,0,12,0,0,12,1.0
+knowledge-update,pack,always,12,0,10,22,24,37452,3,3,3,12,0,0,12,1.0
+knowledge-update,target,always,12,0,10,22,24,37452,3,3,3,13,0,0,12,1.0
+knowledge-update,target,pack,12,0,10,22,24,37452,3,3,3,13,0,0,12,1.0

@@ -1,0 +1,1022 @@
+{
+  "b7": {
+    "auto": {
+      "studio key": {
+        "reads": 36,
+        "guard": {
+          "stale": 2,
+          "stale_on_day": 1,
+          "historical_hits": 19,
+          "supported": 19,
+          "service": [],
+          "flags": 5
+        },
+        "corrected": {
+          "stale": 2,
+          "stale_on_day": 1,
+          "historical_hits": 24,
+          "supported": 21,
+          "service": [],
+          "flags": 5
+        },
+        "current_gains": [
+          [
+            6,
+            "studio key"
+          ],
+          [
+            7,
+            "studio key"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            3,
+            "studio key"
+          ],
+          [
+            4,
+            "studio key"
+          ],
+          [
+            5,
+            "studio key"
+          ],
+          [
+            6,
+            "studio key"
+          ],
+          [
+            7,
+            "studio key"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "ferry ticket": {
+        "reads": 36,
+        "guard": {
+          "stale": 6,
+          "stale_on_day": 1,
+          "historical_hits": 24,
+          "supported": 22,
+          "service": [],
+          "flags": 4
+        },
+        "corrected": {
+          "stale": 6,
+          "stale_on_day": 1,
+          "historical_hits": 24,
+          "supported": 22,
+          "service": [],
+          "flags": 4
+        },
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    },
+    "fifo": {
+      "studio key": {
+        "reads": 36,
+        "guard": {
+          "unchanged": 0,
+          "wait": 19,
+          "delayed_fixes": 2,
+          "stale": 2,
+          "stale_on_day": 1,
+          "historical_hits": 24,
+          "supported": 21,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 5
+        },
+        "corrected": {
+          "unchanged": 0,
+          "wait": 19,
+          "delayed_fixes": 2,
+          "stale": 2,
+          "stale_on_day": 1,
+          "historical_hits": 29,
+          "supported": 23,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 5
+        },
+        "current_gains": [
+          [
+            6,
+            "studio key"
+          ],
+          [
+            7,
+            "studio key"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            3,
+            "studio key"
+          ],
+          [
+            4,
+            "studio key"
+          ],
+          [
+            5,
+            "studio key"
+          ],
+          [
+            6,
+            "studio key"
+          ],
+          [
+            7,
+            "studio key"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "ferry ticket": {
+        "reads": 36,
+        "guard": {
+          "unchanged": 0,
+          "wait": 19,
+          "delayed_fixes": 2,
+          "stale": 6,
+          "stale_on_day": 1,
+          "historical_hits": 32,
+          "supported": 24,
+          "service": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 4
+        },
+        "corrected": {
+          "unchanged": 0,
+          "wait": 19,
+          "delayed_fixes": 2,
+          "stale": 6,
+          "stale_on_day": 1,
+          "historical_hits": 32,
+          "supported": 24,
+          "service": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 4
+        },
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    },
+    "imperfect": {
+      "studio key": {
+        "reads": 36,
+        "guard": {
+          "unchanged": 1,
+          "wait": 19,
+          "delayed_fixes": 1,
+          "stale": 2,
+          "stale_on_day": 1,
+          "historical_hits": 24,
+          "supported": 21,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 5
+        },
+        "corrected": {
+          "unchanged": 1,
+          "wait": 19,
+          "delayed_fixes": 1,
+          "stale": 2,
+          "stale_on_day": 1,
+          "historical_hits": 29,
+          "supported": 23,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 5
+        },
+        "current_gains": [
+          [
+            6,
+            "studio key"
+          ],
+          [
+            7,
+            "studio key"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            3,
+            "studio key"
+          ],
+          [
+            4,
+            "studio key"
+          ],
+          [
+            5,
+            "studio key"
+          ],
+          [
+            6,
+            "studio key"
+          ],
+          [
+            7,
+            "studio key"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "ferry ticket": {
+        "reads": 36,
+        "guard": {
+          "unchanged": 1,
+          "wait": 19,
+          "delayed_fixes": 1,
+          "stale": 6,
+          "stale_on_day": 1,
+          "historical_hits": 32,
+          "supported": 24,
+          "service": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 4
+        },
+        "corrected": {
+          "unchanged": 1,
+          "wait": 19,
+          "delayed_fixes": 1,
+          "stale": 6,
+          "stale_on_day": 1,
+          "historical_hits": 32,
+          "supported": 24,
+          "service": [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "flags": 4
+        },
+        "current_gains": [],
+        "current_losses": [],
+        "historical_gains": [],
+        "historical_losses": []
+      }
+    }
+  },
+  "probes": {
+    "auto": {
+      "locker code": {
+        "reads": 20,
+        "guard": {
+          "stale": 1,
+          "stale_on_day": 0,
+          "historical_hits": 5,
+          "supported": 6,
+          "service": [],
+          "flags": 2
+        },
+        "corrected": {
+          "historical_hits": 15,
+          "supported": 11,
+          "service": [],
+          "flags": 2
+        },
+        "current_gains": [
+          [
+            5,
+            "locker code"
+          ],
+          [
+            7,
+            "locker code"
+          ],
+          [
+            9,
+            "locker code"
+          ],
+          [
+            10,
+            "gate pass"
+          ],
+          [
+            10,
+            "locker code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            3,
+            "locker code"
+          ],
+          [
+            4,
+            "locker code"
+          ],
+          [
+            5,
+            "locker code"
+          ],
+          [
+            7,
+            "gate pass"
+          ],
+          [
+            7,
+            "locker code"
+          ],
+          [
+            8,
+            "gate pass"
+          ],
+          [
+            9,
+            "gate pass"
+          ],
+          [
+            9,
+            "locker code"
+          ],
+          [
+            10,
+            "gate pass"
+          ],
+          [
+            10,
+            "locker code"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "shed key": {
+        "reads": 20,
+        "guard": {
+          "historical_hits": 9,
+          "supported": 9,
+          "service": [],
+          "flags": 0
+        },
+        "corrected": {
+          "historical_hits": 20,
+          "supported": 20,
+          "service": [],
+          "flags": 3
+        },
+        "current_gains": [
+          [
+            3,
+            "shed key"
+          ],
+          [
+            4,
+            "shed code"
+          ],
+          [
+            4,
+            "shed key"
+          ],
+          [
+            5,
+            "shed code"
+          ],
+          [
+            5,
+            "shed key"
+          ],
+          [
+            6,
+            "shed code"
+          ],
+          [
+            6,
+            "shed key"
+          ],
+          [
+            7,
+            "shed code"
+          ],
+          [
+            7,
+            "shed key"
+          ],
+          [
+            8,
+            "shed code"
+          ],
+          [
+            10,
+            "shed code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            1,
+            "shed key"
+          ],
+          [
+            2,
+            "shed code"
+          ],
+          [
+            2,
+            "shed key"
+          ],
+          [
+            3,
+            "shed code"
+          ],
+          [
+            3,
+            "shed key"
+          ],
+          [
+            4,
+            "shed code"
+          ],
+          [
+            5,
+            "shed code"
+          ],
+          [
+            6,
+            "shed code"
+          ],
+          [
+            7,
+            "shed code"
+          ],
+          [
+            8,
+            "shed code"
+          ],
+          [
+            10,
+            "shed code"
+          ]
+        ],
+        "historical_losses": []
+      }
+    },
+    "fifo": {
+      "locker code": {
+        "reads": 20,
+        "guard": {
+          "unchanged": 0,
+          "wait": 6,
+          "delayed_fixes": 1,
+          "stale": 1,
+          "stale_on_day": 0,
+          "historical_hits": 10,
+          "supported": 14,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "flags": 2
+        },
+        "corrected": {
+          "unchanged": 0,
+          "wait": 6,
+          "delayed_fixes": 1,
+          "historical_hits": 20,
+          "supported": 19,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "flags": 2
+        },
+        "current_gains": [
+          [
+            5,
+            "locker code"
+          ],
+          [
+            7,
+            "locker code"
+          ],
+          [
+            9,
+            "locker code"
+          ],
+          [
+            10,
+            "gate pass"
+          ],
+          [
+            10,
+            "locker code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            3,
+            "locker code"
+          ],
+          [
+            4,
+            "locker code"
+          ],
+          [
+            5,
+            "locker code"
+          ],
+          [
+            7,
+            "gate pass"
+          ],
+          [
+            7,
+            "locker code"
+          ],
+          [
+            8,
+            "gate pass"
+          ],
+          [
+            9,
+            "gate pass"
+          ],
+          [
+            9,
+            "locker code"
+          ],
+          [
+            10,
+            "gate pass"
+          ],
+          [
+            10,
+            "locker code"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "shed key": {
+        "reads": 20,
+        "guard": {
+          "historical_hits": 9,
+          "supported": 9,
+          "service": [],
+          "flags": 0
+        },
+        "corrected": {
+          "unchanged": 2,
+          "wait": 5,
+          "delayed_fixes": 0,
+          "historical_hits": 20,
+          "supported": 20,
+          "service": [
+            [
+              3,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "flags": 3
+        },
+        "current_gains": [
+          [
+            3,
+            "shed key"
+          ],
+          [
+            4,
+            "shed code"
+          ],
+          [
+            4,
+            "shed key"
+          ],
+          [
+            5,
+            "shed code"
+          ],
+          [
+            5,
+            "shed key"
+          ],
+          [
+            6,
+            "shed code"
+          ],
+          [
+            6,
+            "shed key"
+          ],
+          [
+            7,
+            "shed code"
+          ],
+          [
+            7,
+            "shed key"
+          ],
+          [
+            8,
+            "shed code"
+          ],
+          [
+            10,
+            "shed code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            1,
+            "shed key"
+          ],
+          [
+            2,
+            "shed code"
+          ],
+          [
+            2,
+            "shed key"
+          ],
+          [
+            3,
+            "shed code"
+          ],
+          [
+            3,
+            "shed key"
+          ],
+          [
+            4,
+            "shed code"
+          ],
+          [
+            5,
+            "shed code"
+          ],
+          [
+            6,
+            "shed code"
+          ],
+          [
+            7,
+            "shed code"
+          ],
+          [
+            8,
+            "shed code"
+          ],
+          [
+            10,
+            "shed code"
+          ]
+        ],
+        "historical_losses": []
+      }
+    },
+    "imperfect": {
+      "locker code": {
+        "reads": 20,
+        "guard": {
+          "unchanged": 1,
+          "wait": 6,
+          "delayed_fixes": 0,
+          "stale": 1,
+          "stale_on_day": 0,
+          "historical_hits": 10,
+          "supported": 14,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "flags": 2
+        },
+        "corrected": {
+          "unchanged": 1,
+          "wait": 6,
+          "delayed_fixes": 0,
+          "historical_hits": 20,
+          "supported": 19,
+          "service": [
+            [
+              2,
+              2
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "flags": 2
+        },
+        "current_gains": [
+          [
+            5,
+            "locker code"
+          ],
+          [
+            7,
+            "locker code"
+          ],
+          [
+            9,
+            "locker code"
+          ],
+          [
+            10,
+            "gate pass"
+          ],
+          [
+            10,
+            "locker code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            3,
+            "locker code"
+          ],
+          [
+            4,
+            "locker code"
+          ],
+          [
+            5,
+            "locker code"
+          ],
+          [
+            7,
+            "gate pass"
+          ],
+          [
+            7,
+            "locker code"
+          ],
+          [
+            8,
+            "gate pass"
+          ],
+          [
+            9,
+            "gate pass"
+          ],
+          [
+            9,
+            "locker code"
+          ],
+          [
+            10,
+            "gate pass"
+          ],
+          [
+            10,
+            "locker code"
+          ]
+        ],
+        "historical_losses": []
+      },
+      "shed key": {
+        "reads": 20,
+        "guard": {
+          "historical_hits": 9,
+          "supported": 9,
+          "service": [],
+          "flags": 0
+        },
+        "corrected": {
+          "unchanged": 2,
+          "wait": 5,
+          "delayed_fixes": 0,
+          "historical_hits": 20,
+          "supported": 20,
+          "service": [
+            [
+              3,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "flags": 3
+        },
+        "current_gains": [
+          [
+            3,
+            "shed key"
+          ],
+          [
+            4,
+            "shed code"
+          ],
+          [
+            4,
+            "shed key"
+          ],
+          [
+            5,
+            "shed code"
+          ],
+          [
+            5,
+            "shed key"
+          ],
+          [
+            6,
+            "shed code"
+          ],
+          [
+            6,
+            "shed key"
+          ],
+          [
+            7,
+            "shed code"
+          ],
+          [
+            7,
+            "shed key"
+          ],
+          [
+            8,
+            "shed code"
+          ],
+          [
+            10,
+            "shed code"
+          ]
+        ],
+        "current_losses": [],
+        "historical_gains": [
+          [
+            1,
+            "shed key"
+          ],
+          [
+            2,
+            "shed code"
+          ],
+          [
+            2,
+            "shed key"
+          ],
+          [
+            3,
+            "shed code"
+          ],
+          [
+            3,
+            "shed key"
+          ],
+          [
+            4,
+            "shed code"
+          ],
+          [
+            5,
+            "shed code"
+          ],
+          [
+            6,
+            "shed code"
+          ],
+          [
+            7,
+            "shed code"
+          ],
+          [
+            8,
+            "shed code"
+          ],
+          [
+            10,
+            "shed code"
+          ]
+        ],
+        "historical_losses": []
+      }
+    }
+  }
+}

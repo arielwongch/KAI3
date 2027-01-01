@@ -1,0 +1,9 @@
+key,kind,correct,required,prior,found,outside,unselected,evicted,needed,needed_tokens,protect,pair2,oracle2,pair3,oracle3,all_pool,all_history3
+gpt4_15e38248,multi-session,0,5,1,2,0,3,0,4,518,2,3,3,4,4,5,4
+0edc2aef,single-session-preference,0,1,0,0,0,1,0,1,78,0,1,1,1,1,1,1
+06f04340,single-session-preference,0,1,0,0,1,0,0,1,85,0,0,0,0,0,0,1
+d6233ab6,single-session-preference,0,2,0,0,2,0,0,2,212,0,0,0,0,0,0,2
+ef66a6e5,multi-session,0,2,1,1,0,0,1,1,87,2,2,2,2,2,2,2
+gpt4_8279ba03,temporal-reasoning,0,1,0,0,0,1,0,1,102,0,1,1,1,1,1,1
+2c63a862,temporal-reasoning,0,2,0,0,0,2,0,2,204,0,2,2,2,2,2,2
+a3838d2b,temporal-reasoning,0,6,3,2,1,1,2,3,325,4,5,5,5,5,5,6

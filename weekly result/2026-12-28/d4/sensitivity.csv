@@ -1,0 +1,5 @@
+mode,n,phrase,both_unclipped,unclipped_mean_f1
+small,80,24,71,0.186671
+wide,80,17,71,0.155262
+rule,80,18,71,0.173953
+learned,80,20,71,0.177305

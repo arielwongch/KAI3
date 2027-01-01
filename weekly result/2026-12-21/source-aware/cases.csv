@@ -1,0 +1,1501 @@
+dataset,key,mode,required,missing,found,complete,gained,lost,tokens,incoming,added,chosen,needed_in_pool,changed,replay_ms,discovered,pool_complete,fits,all_selected
+LoCoMo,conv-26-0,mixed,2,2,0,0,0,0,3200,246,2,1/pair/1 2/pair/1,,0,224.357,0,0,0,0
+LoCoMo,conv-26-0,agreement,2,2,0,0,0,0,3200,246,2,1/pair/1 2/pair/1,,0,224.357,0,0,0,0
+LoCoMo,conv-26-0,source_only,2,2,0,0,0,0,3191,237,2,1/pair/1 4/turn/2,,1,224.357,0,0,0,0
+LoCoMo,conv-26-0,clue_only,2,2,0,0,0,0,3185,119,1,1/pair/1,,1,224.357,0,0,0,0
+LoCoMo,conv-26-0,diverse,2,2,0,0,0,0,3185,119,1,1/pair/1,,1,224.357,0,0,0,0
+LoCoMo,conv-26-0,combined,2,2,0,0,0,0,3185,119,1,1/pair/1,,1,224.357,0,0,0,0
+LoCoMo,conv-26-1,mixed,2,0,2,1,0,0,3040,209,2,1/turn/3 2/turn/3,,0,131.073,0,0,0,0
+LoCoMo,conv-26-1,agreement,2,0,2,1,0,0,3040,209,2,1/turn/3 2/turn/3,,0,131.073,0,0,0,0
+LoCoMo,conv-26-1,source_only,2,0,2,1,0,0,3128,297,2,1/turn/3 4/pair/2,,1,131.073,0,0,0,0
+LoCoMo,conv-26-1,clue_only,2,0,2,1,0,0,3128,297,2,1/turn/3 4/pair/2,,1,131.073,0,0,0,0
+LoCoMo,conv-26-1,diverse,2,0,2,1,0,0,3128,297,2,1/turn/3 4/pair/2,,1,131.073,0,0,0,0
+LoCoMo,conv-26-1,combined,2,0,2,1,0,0,3128,297,2,1/turn/3 4/pair/2,,1,131.073,0,0,0,0
+LoCoMo,conv-26-2,mixed,2,2,0,0,0,0,3146,193,2,1/pair/2 2/pair/1,,0,132.96,0,0,0,0
+LoCoMo,conv-26-2,agreement,2,2,0,0,0,0,3146,193,2,1/pair/2 2/pair/1,,0,132.96,0,0,0,0
+LoCoMo,conv-26-2,source_only,2,2,0,0,0,0,3149,196,2,1/pair/2 3/session/2,,1,132.96,0,0,0,0
+LoCoMo,conv-26-2,clue_only,2,2,0,0,0,0,3146,193,2,1/pair/2 2/pair/1,,0,132.96,0,0,0,0
+LoCoMo,conv-26-2,diverse,2,2,0,0,0,0,3188,106,1,1/pair/2,,1,132.96,0,0,0,0
+LoCoMo,conv-26-2,combined,2,2,0,0,0,0,3174,221,2,1/pair/2 12/session/3,,1,132.96,0,0,0,0
+LoCoMo,conv-26-3,mixed,0,0,0,,0,0,3173,191,2,1/pair/3 2/turn/3,,0,66.039,0,0,0,0
+LoCoMo,conv-26-3,agreement,0,0,0,,0,0,3173,191,2,1/pair/3 2/turn/3,,0,66.039,0,0,0,0
+LoCoMo,conv-26-3,source_only,0,0,0,,0,0,3173,191,2,1/pair/3 2/turn/3,,0,66.039,0,0,0,0
+LoCoMo,conv-26-3,clue_only,0,0,0,,0,0,3173,191,2,1/pair/3 2/turn/3,,0,66.039,0,0,0,0
+LoCoMo,conv-26-3,diverse,0,0,0,,0,0,3173,191,2,1/pair/3 2/turn/3,,0,66.039,0,0,0,0
+LoCoMo,conv-26-3,combined,0,0,0,,0,0,3173,191,2,1/pair/3 2/turn/3,,0,66.039,0,0,0,0
+LoCoMo,conv-26-4,mixed,1,0,1,1,0,0,3121,235,2,1/pair/3 2/pair/3,,0,125.972,0,0,0,0
+LoCoMo,conv-26-4,agreement,1,0,1,1,0,0,3121,235,2,1/pair/3 2/pair/3,,0,125.972,0,0,0,0
+LoCoMo,conv-26-4,source_only,1,0,1,1,0,0,3181,192,2,1/pair/3 4/session/1,,1,125.972,0,0,0,0
+LoCoMo,conv-26-4,clue_only,1,0,1,1,0,0,3121,235,2,1/pair/3 2/pair/3,,0,125.972,0,0,0,0
+LoCoMo,conv-26-4,diverse,1,0,1,1,0,0,3181,192,2,1/pair/3 4/session/1,,1,125.972,0,0,0,0
+LoCoMo,conv-26-4,combined,1,0,1,1,0,0,3195,205,2,1/pair/3 5/session/3,,1,125.972,0,0,0,0
+LoCoMo,conv-26-5,mixed,1,0,1,1,0,0,3170,241,2,1/session/3 2/pair/1,,0,154.781,0,0,0,0
+LoCoMo,conv-26-5,agreement,1,0,1,1,0,0,3170,241,2,1/session/3 2/pair/1,,0,154.781,0,0,0,0
+LoCoMo,conv-26-5,source_only,1,0,1,1,0,0,3170,241,2,1/session/3 2/pair/1,,0,154.781,0,0,0,0
+LoCoMo,conv-26-5,clue_only,1,0,1,1,0,0,3133,106,1,1/session/3,,1,154.781,0,0,0,0
+LoCoMo,conv-26-5,diverse,1,0,1,1,0,0,3133,106,1,1/session/3,,1,154.781,0,0,0,0
+LoCoMo,conv-26-5,combined,1,0,1,1,0,0,3118,190,2,1/session/3 8/turn/3,,1,154.781,0,0,0,0
+LoCoMo,conv-26-6,mixed,1,0,1,1,0,0,3166,231,2,1/turn/3 2/pair/2,,0,135.26,0,0,0,0
+LoCoMo,conv-26-6,agreement,1,0,1,1,0,0,3166,231,2,1/turn/3 2/pair/2,,0,135.26,0,0,0,0
+LoCoMo,conv-26-6,source_only,1,0,1,1,0,0,3166,231,2,1/turn/3 2/pair/2,,0,135.26,0,0,0,0
+LoCoMo,conv-26-6,clue_only,1,0,1,1,0,0,3137,203,2,1/turn/3 4/pair/3,,1,135.26,0,0,0,0
+LoCoMo,conv-26-6,diverse,1,0,1,1,0,0,3137,203,2,1/turn/3 4/pair/3,,1,135.26,0,0,0,0
+LoCoMo,conv-26-6,combined,1,0,1,1,0,0,3137,203,2,1/turn/3 4/pair/3,,1,135.26,0,0,0,0
+LoCoMo,conv-26-7,mixed,1,0,1,1,0,0,3124,247,2,1/pair/1 2/turn/3,,0,76.987,0,0,0,0
+LoCoMo,conv-26-7,agreement,1,0,1,1,0,0,3124,247,2,1/pair/1 2/turn/3,,0,76.987,0,0,0,0
+LoCoMo,conv-26-7,source_only,1,0,1,1,0,0,3124,247,2,1/pair/1 2/turn/3,,0,76.987,0,0,0,0
+LoCoMo,conv-26-7,clue_only,1,0,1,1,0,0,3124,247,2,1/pair/1 2/turn/3,,0,76.987,0,0,0,0
+LoCoMo,conv-26-7,diverse,1,0,1,1,0,0,3124,247,2,1/pair/1 2/turn/3,,0,76.987,0,0,0,0
+LoCoMo,conv-26-7,combined,1,0,1,1,0,0,3124,247,2,1/pair/1 2/turn/3,,0,76.987,0,0,0,0
+LoCoMo,conv-26-8,mixed,3,3,0,0,0,0,3137,223,2,1/session/2 2/pair/1,,0,123.297,0,0,0,0
+LoCoMo,conv-26-8,agreement,3,3,0,0,0,0,3137,223,2,1/session/2 2/pair/1,,0,123.297,0,0,0,0
+LoCoMo,conv-26-8,source_only,3,3,0,0,0,0,3137,223,2,1/session/2 2/pair/1,,0,123.297,0,0,0,0
+LoCoMo,conv-26-8,clue_only,3,3,0,0,0,0,3123,209,2,2/pair/1 3/session/1,,1,123.297,0,0,0,0
+LoCoMo,conv-26-8,diverse,3,3,0,0,0,0,3123,209,2,2/pair/1 3/session/1,,1,123.297,0,0,0,0
+LoCoMo,conv-26-8,combined,3,3,0,0,0,0,3122,208,2,1/session/2 35/pair/3,,1,123.297,0,0,0,0
+LoCoMo,conv-26-9,mixed,2,1,1,0,0,0,3073,260,2,1/pair/3 2/session/3,,0,95.665,0,0,0,0
+LoCoMo,conv-26-9,agreement,2,1,1,0,0,0,3073,260,2,1/pair/3 2/session/3,,0,95.665,0,0,0,0
+LoCoMo,conv-26-9,source_only,2,1,1,0,0,0,3073,260,2,1/pair/3 2/session/3,,0,95.665,0,0,0,0
+LoCoMo,conv-26-9,clue_only,2,1,1,0,0,0,3073,260,2,1/pair/3 2/session/3,,0,95.665,0,0,0,0
+LoCoMo,conv-26-9,diverse,2,1,1,0,0,0,3073,260,2,1/pair/3 2/session/3,,0,95.665,0,0,0,0
+LoCoMo,conv-26-9,combined,2,1,1,0,0,0,3073,260,2,1/pair/3 2/session/3,,0,95.665,0,0,0,0
+LoCoMo,conv-26-10,mixed,1,0,1,1,0,0,3198,207,2,1/pair/2 2/turn/3,,0,121.117,0,0,0,0
+LoCoMo,conv-26-10,agreement,1,0,1,1,0,0,3198,207,2,1/pair/2 2/turn/3,,0,121.117,0,0,0,0
+LoCoMo,conv-26-10,source_only,1,0,1,1,0,0,3198,207,2,1/pair/2 2/turn/3,,0,121.117,0,0,0,0
+LoCoMo,conv-26-10,clue_only,1,0,1,1,0,0,3118,228,2,1/pair/2 4/pair/1,,1,121.117,0,0,0,0
+LoCoMo,conv-26-10,diverse,1,0,1,1,0,0,3183,191,2,1/pair/2 5/session/3,,1,121.117,0,0,0,0
+LoCoMo,conv-26-10,combined,1,0,1,1,0,0,3183,191,2,1/pair/2 5/session/3,,1,121.117,0,0,0,0
+LoCoMo,conv-26-11,mixed,2,0,2,1,0,0,3150,231,2,1/pair/2 2/session/1,,0,169.639,0,0,0,0
+LoCoMo,conv-26-11,agreement,2,0,2,1,0,0,3181,262,2,1/pair/2 3/pair/3,,1,169.639,0,0,0,0
+LoCoMo,conv-26-11,source_only,2,0,2,1,0,0,3150,231,2,1/pair/2 2/session/1,,0,169.639,0,0,0,0
+LoCoMo,conv-26-11,clue_only,2,0,2,1,0,0,3150,231,2,1/pair/2 2/session/1,,0,169.639,0,0,0,0
+LoCoMo,conv-26-11,diverse,2,0,2,1,0,0,3150,231,2,1/pair/2 2/session/1,,0,169.639,0,0,0,0
+LoCoMo,conv-26-11,combined,2,0,2,1,0,0,3150,231,2,1/pair/2 2/session/1,,0,169.639,0,0,0,0
+LoCoMo,conv-26-12,mixed,1,0,1,1,0,0,3157,231,2,1/pair/3 2/pair/1,,0,165.404,0,0,0,0
+LoCoMo,conv-26-12,agreement,1,0,1,1,0,0,3157,231,2,1/pair/3 2/pair/1,,0,165.404,0,0,0,0
+LoCoMo,conv-26-12,source_only,1,0,1,1,0,0,3163,237,2,1/pair/3 3/turn/1,,1,165.404,0,0,0,0
+LoCoMo,conv-26-12,clue_only,1,0,1,1,0,0,3157,231,2,1/pair/3 2/pair/1,,0,165.404,0,0,0,0
+LoCoMo,conv-26-12,diverse,1,0,1,1,0,0,3153,112,1,1/pair/3,,1,165.404,0,0,0,0
+LoCoMo,conv-26-12,combined,1,0,1,1,0,0,3192,265,2,1/pair/3 14/session/3,,1,165.404,0,0,0,0
+LoCoMo,conv-26-13,mixed,1,0,1,1,0,0,3103,221,2,1/pair/3 2/pair/1,,0,226.516,0,0,0,0
+LoCoMo,conv-26-13,agreement,1,0,1,1,0,0,3103,221,2,1/pair/3 2/pair/1,,0,226.516,0,0,0,0
+LoCoMo,conv-26-13,source_only,1,0,1,1,0,0,3114,232,2,1/pair/3 4/turn/3,,1,226.516,0,0,0,0
+LoCoMo,conv-26-13,clue_only,1,0,1,1,0,0,3113,129,1,1/pair/3,,1,226.516,0,0,0,0
+LoCoMo,conv-26-13,diverse,1,0,1,1,0,0,3113,129,1,1/pair/3,,1,226.516,0,0,0,0
+LoCoMo,conv-26-13,combined,1,0,1,1,0,0,3181,299,2,1/pair/3 23/turn/3,,1,226.516,0,0,0,0
+LoCoMo,conv-26-14,mixed,1,1,0,0,0,0,3123,238,2,1/pair/2 2/pair/2,4/pair/3,0,349.858,1,1,1,0
+LoCoMo,conv-26-14,agreement,1,1,0,0,0,0,3123,238,2,1/pair/2 2/pair/2,4/pair/3,0,349.858,1,1,1,0
+LoCoMo,conv-26-14,source_only,1,1,0,0,0,0,3129,244,2,1/pair/2 5/turn/2,4/pair/3,1,349.858,1,1,1,0
+LoCoMo,conv-26-14,clue_only,1,1,0,0,0,0,3123,238,2,1/pair/2 2/pair/2,4/pair/3,0,349.858,1,1,1,0
+LoCoMo,conv-26-14,diverse,1,1,0,0,0,0,3184,156,1,1/pair/2,4/pair/3,1,349.858,1,1,1,0
+LoCoMo,conv-26-14,combined,1,1,0,0,0,0,3117,232,2,2/pair/2 7/turn/3,4/pair/3,1,349.858,1,1,1,0
+LoCoMo,conv-26-15,mixed,1,0,1,1,0,0,3139,216,2,1/pair/1 2/session/1,,0,257.985,0,0,0,0
+LoCoMo,conv-26-15,agreement,1,0,1,1,0,0,3139,216,2,1/pair/1 2/session/1,,0,257.985,0,0,0,0
+LoCoMo,conv-26-15,source_only,1,0,1,1,0,0,3139,216,2,1/pair/1 2/session/1,,0,257.985,0,0,0,0
+LoCoMo,conv-26-15,clue_only,1,0,1,1,0,0,3116,193,2,1/pair/1 3/pair/1,,1,257.985,0,0,0,0
+LoCoMo,conv-26-15,diverse,1,0,1,1,0,0,3122,199,2,2/session/1 3/pair/1,,1,257.985,0,0,0,0
+LoCoMo,conv-26-15,combined,1,0,1,1,0,0,3165,242,2,1/pair/1 17/turn/3,,1,257.985,0,0,0,0
+LoCoMo,conv-26-16,mixed,0,0,0,,0,0,3169,302,2,1/session/3 2/pair/1,,0,204.964,0,0,0,0
+LoCoMo,conv-26-16,agreement,0,0,0,,0,0,3144,278,2,1/session/3 3/turn/3,,1,204.964,0,0,0,0
+LoCoMo,conv-26-16,source_only,0,0,0,,0,0,3169,302,2,1/session/3 2/pair/1,,0,204.964,0,0,0,0
+LoCoMo,conv-26-16,clue_only,0,0,0,,0,0,3184,230,2,1/session/3 4/session/3,,1,204.964,0,0,0,0
+LoCoMo,conv-26-16,diverse,0,0,0,,0,0,3120,254,2,1/session/3 5/turn/3,,1,204.964,0,0,0,0
+LoCoMo,conv-26-16,combined,0,0,0,,0,0,3120,254,2,1/session/3 5/turn/3,,1,204.964,0,0,0,0
+LoCoMo,conv-26-17,mixed,0,0,0,,0,0,3143,319,2,1/turn/3 2/turn/3,,0,107.391,0,0,0,0
+LoCoMo,conv-26-17,agreement,0,0,0,,0,0,3143,319,2,1/turn/3 2/turn/3,,0,107.391,0,0,0,0
+LoCoMo,conv-26-17,source_only,0,0,0,,0,0,3133,309,2,1/turn/3 3/session/3,,1,107.391,0,0,0,0
+LoCoMo,conv-26-17,clue_only,0,0,0,,0,0,3143,319,2,1/turn/3 2/turn/3,,0,107.391,0,0,0,0
+LoCoMo,conv-26-17,diverse,0,0,0,,0,0,3138,313,2,1/turn/3 4/pair/3,,1,107.391,0,0,0,0
+LoCoMo,conv-26-17,combined,0,0,0,,0,0,3138,313,2,1/turn/3 4/pair/3,,1,107.391,0,0,0,0
+LoCoMo,conv-26-18,mixed,0,0,0,,0,0,3047,174,2,1/session/3 2/session/3,,0,133.607,0,0,0,0
+LoCoMo,conv-26-18,agreement,0,0,0,,0,0,3047,174,2,1/session/3 2/session/3,,0,133.607,0,0,0,0
+LoCoMo,conv-26-18,source_only,0,0,0,,0,0,3063,190,2,1/session/3 3/pair/2,,1,133.607,0,0,0,0
+LoCoMo,conv-26-18,clue_only,0,0,0,,0,0,3047,174,2,1/session/3 2/session/3,,0,133.607,0,0,0,0
+LoCoMo,conv-26-18,diverse,0,0,0,,0,0,3063,190,2,1/session/3 3/pair/2,,1,133.607,0,0,0,0
+LoCoMo,conv-26-18,combined,0,0,0,,0,0,3063,190,2,1/session/3 3/pair/2,,1,133.607,0,0,0,0
+LoCoMo,conv-26-19,mixed,0,0,0,,0,0,3045,229,2,1/pair/2 2/pair/2,,0,186.287,0,0,0,0
+LoCoMo,conv-26-19,agreement,0,0,0,,0,0,3045,229,2,1/pair/2 2/pair/2,,0,186.287,0,0,0,0
+LoCoMo,conv-26-19,source_only,0,0,0,,0,0,3057,241,2,1/pair/2 4/turn/2,,1,186.287,0,0,0,0
+LoCoMo,conv-26-19,clue_only,0,0,0,,0,0,3132,316,2,1/pair/2 6/turn/3,,1,186.287,0,0,0,0
+LoCoMo,conv-26-19,diverse,0,0,0,,0,0,3132,316,2,1/pair/2 6/turn/3,,1,186.287,0,0,0,0
+LoCoMo,conv-26-19,combined,0,0,0,,0,0,3132,316,2,1/pair/2 6/turn/3,,1,186.287,0,0,0,0
+LoCoMo,conv-30-0,mixed,1,0,1,1,0,0,3114,220,2,1/pair/3 2/pair/3,,0,194.097,0,0,0,0
+LoCoMo,conv-30-0,agreement,1,0,1,1,0,0,3114,220,2,1/pair/3 2/pair/3,,0,194.097,0,0,0,0
+LoCoMo,conv-30-0,source_only,1,0,1,1,0,0,3125,231,2,1/pair/3 6/turn/2,,1,194.097,0,0,0,0
+LoCoMo,conv-30-0,clue_only,1,0,1,1,0,0,3095,200,2,1/pair/3 3/pair/1,,1,194.097,0,0,0,0
+LoCoMo,conv-30-0,diverse,1,0,1,1,0,0,3125,231,2,1/pair/3 6/turn/2,,1,194.097,0,0,0,0
+LoCoMo,conv-30-0,combined,1,0,1,1,0,0,3125,231,2,1/pair/3 6/turn/2,,1,194.097,0,0,0,0
+LoCoMo,conv-30-1,mixed,2,1,1,0,0,0,3126,246,2,1/turn/3 2/pair/3,3/pair/3,0,108.838,1,1,1,0
+LoCoMo,conv-30-1,agreement,2,1,1,0,0,0,3126,246,2,1/turn/3 2/pair/3,3/pair/3,0,108.838,1,1,1,0
+LoCoMo,conv-30-1,source_only,2,1,1,0,0,0,3126,246,2,1/turn/3 2/pair/3,3/pair/3,0,108.838,1,1,1,0
+LoCoMo,conv-30-1,clue_only,2,1,1,0,0,0,3126,246,2,1/turn/3 2/pair/3,3/pair/3,0,108.838,1,1,1,0
+LoCoMo,conv-30-1,diverse,2,1,1,0,0,0,3126,246,2,1/turn/3 2/pair/3,3/pair/3,0,108.838,1,1,1,0
+LoCoMo,conv-30-1,combined,2,1,1,0,0,0,3126,246,2,1/turn/3 2/pair/3,3/pair/3,0,108.838,1,1,1,0
+LoCoMo,conv-30-2,mixed,2,0,2,1,0,0,3126,304,2,1/turn/3 2/pair/3,,0,97.142,0,0,0,0
+LoCoMo,conv-30-2,agreement,2,0,2,1,0,0,3126,304,2,1/turn/3 2/pair/3,,0,97.142,0,0,0,0
+LoCoMo,conv-30-2,source_only,2,0,2,1,0,0,3126,304,2,1/turn/3 2/pair/3,,0,97.142,0,0,0,0
+LoCoMo,conv-30-2,clue_only,2,0,2,1,0,0,3126,304,2,1/turn/3 2/pair/3,,0,97.142,0,0,0,0
+LoCoMo,conv-30-2,diverse,2,0,2,1,0,0,3126,304,2,1/turn/3 2/pair/3,,0,97.142,0,0,0,0
+LoCoMo,conv-30-2,combined,2,0,2,1,0,0,3126,304,2,1/turn/3 2/pair/3,,0,97.142,0,0,0,0
+LoCoMo,conv-30-3,mixed,1,0,1,1,0,0,3082,204,2,1/turn/3 2/session/3,,0,93.329,0,0,0,0
+LoCoMo,conv-30-3,agreement,1,0,1,1,0,0,3082,204,2,1/turn/3 2/session/3,,0,93.329,0,0,0,0
+LoCoMo,conv-30-3,source_only,1,0,1,1,0,0,3082,204,2,1/turn/3 2/session/3,,0,93.329,0,0,0,0
+LoCoMo,conv-30-3,clue_only,1,0,1,1,0,0,3082,204,2,1/turn/3 2/session/3,,0,93.329,0,0,0,0
+LoCoMo,conv-30-3,diverse,1,0,1,1,0,0,3082,204,2,1/turn/3 2/session/3,,0,93.329,0,0,0,0
+LoCoMo,conv-30-3,combined,1,0,1,1,0,0,3082,204,2,1/turn/3 2/session/3,,0,93.329,0,0,0,0
+LoCoMo,conv-30-4,mixed,4,3,1,0,0,0,3140,280,2,1/session/3 2/turn/2,7/session/2 14/turn/3,0,181.453,2,0,0,0
+LoCoMo,conv-30-4,agreement,4,3,1,0,0,0,3140,280,2,1/session/3 2/turn/2,7/session/2 14/turn/3,0,181.453,2,0,0,0
+LoCoMo,conv-30-4,source_only,4,3,1,0,0,0,3140,280,2,1/session/3 2/turn/2,7/session/2 14/turn/3,0,181.453,2,0,0,0
+LoCoMo,conv-30-4,clue_only,4,3,1,0,0,0,3193,171,1,1/session/3,7/session/2 14/turn/3,1,181.453,2,0,0,0
+LoCoMo,conv-30-4,diverse,4,3,1,0,0,0,3193,171,1,1/session/3,7/session/2 14/turn/3,1,181.453,2,0,0,0
+LoCoMo,conv-30-4,combined,4,3,1,0,0,0,3165,305,2,1/session/3 8/pair/2,7/session/2 14/turn/3,1,181.453,2,0,0,0
+LoCoMo,conv-30-5,mixed,3,0,2,0,0,1,3184,211,2,1/turn/3 2/session/3,,0,77.182,0,0,0,0
+LoCoMo,conv-30-5,agreement,3,0,2,0,0,1,3184,211,2,1/turn/3 2/session/3,,0,77.182,0,0,0,0
+LoCoMo,conv-30-5,source_only,3,0,2,0,0,1,3184,211,2,1/turn/3 2/session/3,,0,77.182,0,0,0,0
+LoCoMo,conv-30-5,clue_only,3,0,2,0,0,1,3184,211,2,1/turn/3 2/session/3,,0,77.182,0,0,0,0
+LoCoMo,conv-30-5,diverse,3,0,2,0,0,1,3184,211,2,1/turn/3 2/session/3,,0,77.182,0,0,0,0
+LoCoMo,conv-30-5,combined,3,0,2,0,0,1,3184,211,2,1/turn/3 2/session/3,,0,77.182,0,0,0,0
+LoCoMo,conv-30-6,mixed,1,0,1,1,0,0,3185,129,2,1/session/3 2/turn/3,,0,84.099,0,0,0,0
+LoCoMo,conv-30-6,agreement,1,0,1,1,0,0,3185,129,2,1/session/3 2/turn/3,,0,84.099,0,0,0,0
+LoCoMo,conv-30-6,source_only,1,0,1,1,0,0,3185,129,2,1/session/3 2/turn/3,,0,84.099,0,0,0,0
+LoCoMo,conv-30-6,clue_only,1,0,1,1,0,0,3166,110,2,1/session/3 3/pair/2,,1,84.099,0,0,0,0
+LoCoMo,conv-30-6,diverse,1,0,1,1,0,0,3166,110,2,1/session/3 3/pair/2,,1,84.099,0,0,0,0
+LoCoMo,conv-30-6,combined,1,0,1,1,0,0,3166,110,2,1/session/3 3/pair/2,,1,84.099,0,0,0,0
+LoCoMo,conv-30-7,mixed,2,2,0,0,0,0,3151,330,2,1/pair/3 2/session/2,,0,120.623,0,0,0,0
+LoCoMo,conv-30-7,agreement,2,2,0,0,0,0,3151,330,2,1/pair/3 2/session/2,,0,120.623,0,0,0,0
+LoCoMo,conv-30-7,source_only,2,2,0,0,0,0,3151,330,2,1/pair/3 2/session/2,,0,120.623,0,0,0,0
+LoCoMo,conv-30-7,clue_only,2,2,0,0,0,0,3107,287,2,1/pair/3 3/session/2,,1,120.623,0,0,0,0
+LoCoMo,conv-30-7,diverse,2,2,0,0,0,0,3107,287,2,1/pair/3 3/session/2,,1,120.623,0,0,0,0
+LoCoMo,conv-30-7,combined,2,2,0,0,0,0,3107,287,2,1/pair/3 3/session/2,,1,120.623,0,0,0,0
+LoCoMo,conv-30-8,mixed,1,0,1,1,0,0,3183,261,2,1/pair/1 2/turn/1,,0,73.052,0,0,0,0
+LoCoMo,conv-30-8,agreement,1,0,1,1,0,0,3198,276,2,1/pair/1 3/turn/3,,1,73.052,0,0,0,0
+LoCoMo,conv-30-8,source_only,1,0,1,1,0,0,3183,261,2,1/pair/1 2/turn/1,,0,73.052,0,0,0,0
+LoCoMo,conv-30-8,clue_only,1,0,1,1,0,0,3198,276,2,1/pair/1 3/turn/3,,1,73.052,0,0,0,0
+LoCoMo,conv-30-8,diverse,1,0,1,1,0,0,3198,276,2,1/pair/1 3/turn/3,,1,73.052,0,0,0,0
+LoCoMo,conv-30-8,combined,1,0,1,1,0,0,3198,276,2,1/pair/1 3/turn/3,,1,73.052,0,0,0,0
+LoCoMo,conv-30-9,mixed,1,0,1,1,0,0,3183,187,2,1/pair/2 2/turn/3,,0,140.29,0,0,0,0
+LoCoMo,conv-30-9,agreement,1,0,1,1,0,0,3183,187,2,1/pair/2 2/turn/3,,0,140.29,0,0,0,0
+LoCoMo,conv-30-9,source_only,1,0,1,1,0,0,3183,187,2,1/pair/2 2/turn/3,,0,140.29,0,0,0,0
+LoCoMo,conv-30-9,clue_only,1,0,1,1,0,0,3189,299,2,1/pair/2 3/pair/2,,1,140.29,0,0,0,0
+LoCoMo,conv-30-9,diverse,1,0,1,1,0,0,3085,88,1,1/pair/2,,1,140.29,0,0,0,0
+LoCoMo,conv-30-9,combined,1,0,1,1,0,0,3200,310,2,2/turn/3 3/pair/2,,1,140.29,0,0,0,0
+LoCoMo,conv-30-10,mixed,1,0,1,1,0,0,3175,193,2,1/turn/3 2/pair/3,,0,117.515,0,0,0,0
+LoCoMo,conv-30-10,agreement,1,0,1,1,0,0,3175,193,2,1/turn/3 2/pair/3,,0,117.515,0,0,0,0
+LoCoMo,conv-30-10,source_only,1,0,1,1,0,0,3175,193,2,1/turn/3 2/pair/3,,0,117.515,0,0,0,0
+LoCoMo,conv-30-10,clue_only,1,0,1,1,0,0,3088,233,2,1/turn/3 3/session/3,,1,117.515,0,0,0,0
+LoCoMo,conv-30-10,diverse,1,0,1,1,0,0,3088,233,2,1/turn/3 3/session/3,,1,117.515,0,0,0,0
+LoCoMo,conv-30-10,combined,1,0,1,1,0,0,3088,233,2,1/turn/3 3/session/3,,1,117.515,0,0,0,0
+LoCoMo,conv-30-11,mixed,1,0,1,1,0,0,3115,219,2,1/session/3 2/pair/3,,0,92.371,0,0,0,0
+LoCoMo,conv-30-11,agreement,1,0,1,1,0,0,3115,219,2,1/session/3 2/pair/3,,0,92.371,0,0,0,0
+LoCoMo,conv-30-11,source_only,1,0,1,1,0,0,3115,219,2,1/session/3 2/pair/3,,0,92.371,0,0,0,0
+LoCoMo,conv-30-11,clue_only,1,0,1,1,0,0,3115,219,2,1/session/3 2/pair/3,,0,92.371,0,0,0,0
+LoCoMo,conv-30-11,diverse,1,0,1,1,0,0,3115,219,2,1/session/3 2/pair/3,,0,92.371,0,0,0,0
+LoCoMo,conv-30-11,combined,1,0,1,1,0,0,3115,219,2,1/session/3 2/pair/3,,0,92.371,0,0,0,0
+LoCoMo,conv-30-12,mixed,1,0,1,1,0,0,3196,131,2,1/pair/2 2/session/2,,0,141.824,0,0,0,0
+LoCoMo,conv-30-12,agreement,1,0,1,1,0,0,3196,131,2,1/pair/2 2/session/2,,0,141.824,0,0,0,0
+LoCoMo,conv-30-12,source_only,1,0,1,1,0,0,3196,131,2,1/pair/2 2/session/2,,0,141.824,0,0,0,0
+LoCoMo,conv-30-12,clue_only,1,0,1,1,0,0,3118,193,2,1/pair/2 5/pair/3,,1,141.824,0,0,0,0
+LoCoMo,conv-30-12,diverse,1,0,1,1,0,0,3120,196,2,1/pair/2 7/session/3,,1,141.824,0,0,0,0
+LoCoMo,conv-30-12,combined,1,0,1,1,0,0,3120,196,2,1/pair/2 7/session/3,,1,141.824,0,0,0,0
+LoCoMo,conv-30-13,mixed,1,0,1,1,0,0,3189,174,2,1/turn/3 2/pair/2,,0,57.345,0,0,0,0
+LoCoMo,conv-30-13,agreement,1,0,1,1,0,0,3189,174,2,1/turn/3 2/pair/2,,0,57.345,0,0,0,0
+LoCoMo,conv-30-13,source_only,1,0,1,1,0,0,3189,174,2,1/turn/3 2/pair/2,,0,57.345,0,0,0,0
+LoCoMo,conv-30-13,clue_only,1,0,1,1,0,0,3189,174,2,1/turn/3 2/pair/2,,0,57.345,0,0,0,0
+LoCoMo,conv-30-13,diverse,1,0,1,1,0,0,3189,174,2,1/turn/3 2/pair/2,,0,57.345,0,0,0,0
+LoCoMo,conv-30-13,combined,1,0,1,1,0,0,3189,174,2,1/turn/3 2/pair/2,,0,57.345,0,0,0,0
+LoCoMo,conv-30-14,mixed,0,0,0,,0,0,3140,225,2,1/turn/3 2/pair/3,,0,55.871,0,0,0,0
+LoCoMo,conv-30-14,agreement,0,0,0,,0,0,3140,225,2,1/turn/3 2/pair/3,,0,55.871,0,0,0,0
+LoCoMo,conv-30-14,source_only,0,0,0,,0,0,3140,225,2,1/turn/3 2/pair/3,,0,55.871,0,0,0,0
+LoCoMo,conv-30-14,clue_only,0,0,0,,0,0,3140,225,2,1/turn/3 2/pair/3,,0,55.871,0,0,0,0
+LoCoMo,conv-30-14,diverse,0,0,0,,0,0,3140,225,2,1/turn/3 2/pair/3,,0,55.871,0,0,0,0
+LoCoMo,conv-30-14,combined,0,0,0,,0,0,3140,225,2,1/turn/3 2/pair/3,,0,55.871,0,0,0,0
+LoCoMo,conv-30-15,mixed,1,0,1,1,0,0,3140,192,2,1/session/3 2/turn/2,,0,155.547,0,0,0,0
+LoCoMo,conv-30-15,agreement,1,0,1,1,0,0,3140,192,2,1/session/3 2/turn/2,,0,155.547,0,0,0,0
+LoCoMo,conv-30-15,source_only,1,0,1,1,0,0,3140,192,2,1/session/3 2/turn/2,,0,155.547,0,0,0,0
+LoCoMo,conv-30-15,clue_only,1,0,1,1,0,0,3191,243,2,2/turn/2 3/pair/3,,1,155.547,0,0,0,0
+LoCoMo,conv-30-15,diverse,1,0,1,1,0,0,3191,243,2,2/turn/2 3/pair/3,,1,155.547,0,0,0,0
+LoCoMo,conv-30-15,combined,1,0,1,1,0,0,3191,243,2,2/turn/2 3/pair/3,,1,155.547,0,0,0,0
+LoCoMo,conv-30-16,mixed,0,0,0,,0,0,3129,210,2,1/pair/3 2/turn/3,,0,110.489,0,0,0,0
+LoCoMo,conv-30-16,agreement,0,0,0,,0,0,3129,210,2,1/pair/3 2/turn/3,,0,110.489,0,0,0,0
+LoCoMo,conv-30-16,source_only,0,0,0,,0,0,3129,210,2,1/pair/3 2/turn/3,,0,110.489,0,0,0,0
+LoCoMo,conv-30-16,clue_only,0,0,0,,0,0,3133,213,2,1/pair/3 4/pair/3,,1,110.489,0,0,0,0
+LoCoMo,conv-30-16,diverse,0,0,0,,0,0,3178,118,1,1/pair/3,,1,110.489,0,0,0,0
+LoCoMo,conv-30-16,combined,0,0,0,,0,0,3107,187,2,2/turn/3 4/pair/3,,1,110.489,0,0,0,0
+LoCoMo,conv-30-17,mixed,0,0,0,,0,0,3070,290,2,1/pair/3 2/session/3,,0,176.366,0,0,0,0
+LoCoMo,conv-30-17,agreement,0,0,0,,0,0,3070,290,2,1/pair/3 2/session/3,,0,176.366,0,0,0,0
+LoCoMo,conv-30-17,source_only,0,0,0,,0,0,3070,290,2,1/pair/3 2/session/3,,0,176.366,0,0,0,0
+LoCoMo,conv-30-17,clue_only,0,0,0,,0,0,3064,284,2,1/pair/3 3/pair/3,,1,176.366,0,0,0,0
+LoCoMo,conv-30-17,diverse,0,0,0,,0,0,3142,206,2,2/session/3 3/pair/3,,1,176.366,0,0,0,0
+LoCoMo,conv-30-17,combined,0,0,0,,0,0,3142,206,2,2/session/3 3/pair/3,,1,176.366,0,0,0,0
+LoCoMo,conv-30-18,mixed,0,0,0,,0,0,3111,202,2,1/pair/1 2/pair/3,,0,117.425,0,0,0,0
+LoCoMo,conv-30-18,agreement,0,0,0,,0,0,3111,202,2,1/pair/1 2/pair/3,,0,117.425,0,0,0,0
+LoCoMo,conv-30-18,source_only,0,0,0,,0,0,3109,200,2,1/pair/1 4/session/3,,1,117.425,0,0,0,0
+LoCoMo,conv-30-18,clue_only,0,0,0,,0,0,3175,265,2,1/pair/1 3/pair/2,,1,117.425,0,0,0,0
+LoCoMo,conv-30-18,diverse,0,0,0,,0,0,3126,94,1,1/pair/1,,1,117.425,0,0,0,0
+LoCoMo,conv-30-18,combined,0,0,0,,0,0,3122,214,2,2/pair/3 4/session/3,,1,117.425,0,0,0,0
+LoCoMo,conv-30-19,mixed,0,0,0,,0,0,3178,217,2,1/turn/3 2/pair/1,,0,85.541,0,0,0,0
+LoCoMo,conv-30-19,agreement,0,0,0,,0,0,3178,217,2,1/turn/3 2/pair/1,,0,85.541,0,0,0,0
+LoCoMo,conv-30-19,source_only,0,0,0,,0,0,3178,217,2,1/turn/3 2/pair/1,,0,85.541,0,0,0,0
+LoCoMo,conv-30-19,clue_only,0,0,0,,0,0,3156,106,1,1/turn/3,,1,85.541,0,0,0,0
+LoCoMo,conv-30-19,diverse,0,0,0,,0,0,3156,106,1,1/turn/3,,1,85.541,0,0,0,0
+LoCoMo,conv-30-19,combined,0,0,0,,0,0,3156,196,2,1/turn/3 11/session/3,,1,85.541,0,0,0,0
+LoCoMo,conv-41-0,mixed,4,2,2,0,0,0,3133,282,2,1/turn/2 2/turn/2,19/pair/1 24/turn/2,0,150.361,2,1,1,0
+LoCoMo,conv-41-0,agreement,4,2,2,0,0,0,3133,282,2,1/turn/2 2/turn/2,19/pair/1 24/turn/2,0,150.361,2,1,1,0
+LoCoMo,conv-41-0,source_only,4,2,2,0,0,0,3103,252,2,1/turn/2 3/pair/2,19/pair/1 24/turn/2,1,150.361,2,1,1,0
+LoCoMo,conv-41-0,clue_only,4,2,2,0,0,0,3133,282,2,1/turn/2 2/turn/2,19/pair/1 24/turn/2,0,150.361,2,1,1,0
+LoCoMo,conv-41-0,diverse,4,2,2,0,0,0,3103,252,2,1/turn/2 3/pair/2,19/pair/1 24/turn/2,1,150.361,2,1,1,0
+LoCoMo,conv-41-0,combined,4,2,2,0,0,0,3059,209,2,1/turn/2 4/pair/3,19/pair/1 24/turn/2,1,150.361,2,1,1,0
+LoCoMo,conv-41-1,mixed,1,0,1,1,0,0,3153,205,2,1/pair/1 2/pair/1,,0,99.578,0,0,0,0
+LoCoMo,conv-41-1,agreement,1,0,1,1,0,0,3165,217,2,1/pair/1 3/pair/3,,1,99.578,0,0,0,0
+LoCoMo,conv-41-1,source_only,1,0,1,1,0,0,3185,237,2,1/pair/1 4/session/1,,1,99.578,0,0,0,0
+LoCoMo,conv-41-1,clue_only,1,0,1,1,0,0,3185,237,2,1/pair/1 4/session/1,,1,99.578,0,0,0,0
+LoCoMo,conv-41-1,diverse,1,0,1,1,0,0,3185,237,2,1/pair/1 4/session/1,,1,99.578,0,0,0,0
+LoCoMo,conv-41-1,combined,1,0,1,1,0,0,3185,237,2,1/pair/1 4/session/1,,1,99.578,0,0,0,0
+LoCoMo,conv-41-2,mixed,4,3,1,0,0,0,3083,239,2,1/session/3 2/turn/3,12/turn/3,0,303.254,1,0,0,0
+LoCoMo,conv-41-2,agreement,4,3,1,0,0,0,3083,239,2,1/session/3 2/turn/3,12/turn/3,0,303.254,1,0,0,0
+LoCoMo,conv-41-2,source_only,4,3,1,0,0,0,3083,239,2,1/session/3 2/turn/3,12/turn/3,0,303.254,1,0,0,0
+LoCoMo,conv-41-2,clue_only,4,3,1,0,0,0,3185,222,2,1/session/3 3/turn/3,12/turn/3,1,303.254,1,0,0,0
+LoCoMo,conv-41-2,diverse,4,3,1,0,0,0,3185,222,2,1/session/3 3/turn/3,12/turn/3,1,303.254,1,0,0,0
+LoCoMo,conv-41-2,combined,4,3,1,0,0,0,3185,222,2,1/session/3 3/turn/3,12/turn/3,1,303.254,1,0,0,0
+LoCoMo,conv-41-3,mixed,1,0,1,1,0,0,3186,323,2,1/turn/2 2/pair/3,,0,83.934,0,0,0,0
+LoCoMo,conv-41-3,agreement,1,0,1,1,0,0,3186,323,2,1/turn/2 2/pair/3,,0,83.934,0,0,0,0
+LoCoMo,conv-41-3,source_only,1,0,1,1,0,0,3186,323,2,1/turn/2 2/pair/3,,0,83.934,0,0,0,0
+LoCoMo,conv-41-3,clue_only,1,0,1,1,0,0,3123,408,2,1/turn/2 4/pair/3,,1,83.934,0,0,0,0
+LoCoMo,conv-41-3,diverse,1,0,1,1,0,0,3123,408,2,1/turn/2 4/pair/3,,1,83.934,0,0,0,0
+LoCoMo,conv-41-3,combined,1,0,1,1,0,0,3123,408,2,1/turn/2 4/pair/3,,1,83.934,0,0,0,0
+LoCoMo,conv-41-4,mixed,2,1,1,0,0,0,3131,281,2,1/turn/3 2/pair/3,,0,70.38,0,0,0,0
+LoCoMo,conv-41-4,agreement,2,1,1,0,0,0,3131,281,2,1/turn/3 2/pair/3,,0,70.38,0,0,0,0
+LoCoMo,conv-41-4,source_only,2,1,1,0,0,0,3131,281,2,1/turn/3 2/pair/3,,0,70.38,0,0,0,0
+LoCoMo,conv-41-4,clue_only,2,1,1,0,0,0,3131,281,2,1/turn/3 2/pair/3,,0,70.38,0,0,0,0
+LoCoMo,conv-41-4,diverse,2,1,1,0,0,0,3131,281,2,1/turn/3 2/pair/3,,0,70.38,0,0,0,0
+LoCoMo,conv-41-4,combined,2,1,1,0,0,0,3131,281,2,1/turn/3 2/pair/3,,0,70.38,0,0,0,0
+LoCoMo,conv-41-5,mixed,1,0,1,1,0,0,3111,201,2,1/pair/1 2/pair/3,,0,196.146,0,0,0,0
+LoCoMo,conv-41-5,agreement,1,0,1,1,0,0,3111,201,2,1/pair/1 2/pair/3,,0,196.146,0,0,0,0
+LoCoMo,conv-41-5,source_only,1,0,1,1,0,0,3081,313,2,1/pair/1 4/turn/2,,1,196.146,0,0,0,0
+LoCoMo,conv-41-5,clue_only,1,0,1,1,0,0,3123,213,2,1/pair/1 3/pair/3,,1,196.146,0,0,0,0
+LoCoMo,conv-41-5,diverse,1,0,1,1,0,0,3081,313,2,1/pair/1 4/turn/2,,1,196.146,0,0,0,0
+LoCoMo,conv-41-5,combined,1,0,1,1,0,0,3145,235,2,2/pair/3 7/turn/3,,1,196.146,0,0,0,0
+LoCoMo,conv-41-6,mixed,3,1,2,0,0,0,3121,308,2,1/pair/3 2/pair/2,,0,135.527,0,0,0,0
+LoCoMo,conv-41-6,agreement,3,1,2,0,0,0,3121,308,2,1/pair/3 2/pair/2,,0,135.527,0,0,0,0
+LoCoMo,conv-41-6,source_only,3,1,2,0,0,0,3125,312,2,1/pair/3 4/turn/3,,1,135.527,0,0,0,0
+LoCoMo,conv-41-6,clue_only,3,1,2,0,0,0,3125,312,2,1/pair/3 4/turn/3,,1,135.527,0,0,0,0
+LoCoMo,conv-41-6,diverse,3,1,2,0,0,0,3125,312,2,1/pair/3 4/turn/3,,1,135.527,0,0,0,0
+LoCoMo,conv-41-6,combined,3,1,2,0,0,0,3125,312,2,1/pair/3 4/turn/3,,1,135.527,0,0,0,0
+LoCoMo,conv-41-7,mixed,4,4,0,0,0,0,3163,220,2,1/turn/3 2/session/1,17/turn/3,0,197.501,1,0,0,0
+LoCoMo,conv-41-7,agreement,4,4,0,0,0,0,3199,256,2,1/turn/3 3/session/3,17/turn/3,1,197.501,1,0,0,0
+LoCoMo,conv-41-7,source_only,4,4,0,0,0,0,3163,220,2,1/turn/3 2/session/1,17/turn/3,0,197.501,1,0,0,0
+LoCoMo,conv-41-7,clue_only,4,4,0,0,0,0,3107,267,2,1/turn/3 5/pair/2,17/turn/3,1,197.501,1,0,0,0
+LoCoMo,conv-41-7,diverse,4,4,0,0,0,0,3107,267,2,1/turn/3 5/pair/2,17/turn/3,1,197.501,1,0,0,0
+LoCoMo,conv-41-7,combined,4,4,0,0,0,0,3107,267,2,1/turn/3 5/pair/2,17/turn/3,1,197.501,1,0,0,0
+LoCoMo,conv-41-8,mixed,1,0,1,1,0,0,3127,245,2,1/pair/1 2/session/3,,0,77.627,0,0,0,0
+LoCoMo,conv-41-8,agreement,1,0,1,1,0,0,3127,245,2,1/pair/1 2/session/3,,0,77.627,0,0,0,0
+LoCoMo,conv-41-8,source_only,1,0,1,1,0,0,3127,245,2,1/pair/1 2/session/3,,0,77.627,0,0,0,0
+LoCoMo,conv-41-8,clue_only,1,0,1,1,0,0,3122,240,2,1/pair/1 5/session/3,,1,77.627,0,0,0,0
+LoCoMo,conv-41-8,diverse,1,0,1,1,0,0,3122,240,2,1/pair/1 5/session/3,,1,77.627,0,0,0,0
+LoCoMo,conv-41-8,combined,1,0,1,1,0,0,3122,240,2,1/pair/1 5/session/3,,1,77.627,0,0,0,0
+LoCoMo,conv-41-9,mixed,1,0,1,1,0,0,3116,250,2,1/session/3 2/session/3,,0,157.655,0,0,0,0
+LoCoMo,conv-41-9,agreement,1,0,1,1,0,0,3116,250,2,1/session/3 2/session/3,,0,157.655,0,0,0,0
+LoCoMo,conv-41-9,source_only,1,0,1,1,0,0,3167,204,2,1/session/3 3/turn/1,,1,157.655,0,0,0,0
+LoCoMo,conv-41-9,clue_only,1,0,1,1,0,0,3116,250,2,1/session/3 2/session/3,,0,157.655,0,0,0,0
+LoCoMo,conv-41-9,diverse,1,0,1,1,0,0,3162,199,2,1/session/3 4/pair/1,,1,157.655,0,0,0,0
+LoCoMo,conv-41-9,combined,1,0,1,1,0,0,3195,231,2,1/session/3 5/turn/2,,1,157.655,0,0,0,0
+LoCoMo,conv-41-10,mixed,4,3,1,0,0,0,3082,200,2,1/session/3 2/pair/1,,0,131.503,0,0,0,0
+LoCoMo,conv-41-10,agreement,4,3,1,0,0,0,3082,200,2,1/session/3 2/pair/1,,0,131.503,0,0,0,0
+LoCoMo,conv-41-10,source_only,4,3,1,0,0,0,3082,200,2,1/session/3 2/pair/1,,0,131.503,0,0,0,0
+LoCoMo,conv-41-10,clue_only,4,3,1,0,0,0,3106,224,2,1/session/3 5/turn/3,,1,131.503,0,0,0,0
+LoCoMo,conv-41-10,diverse,4,3,1,0,0,0,3106,224,2,1/session/3 5/turn/3,,1,131.503,0,0,0,0
+LoCoMo,conv-41-10,combined,4,3,1,0,0,0,3106,224,2,1/session/3 5/turn/3,,1,131.503,0,0,0,0
+LoCoMo,conv-41-11,mixed,1,0,1,1,0,0,3110,288,2,1/session/3 2/pair/3,,0,96.436,0,0,0,0
+LoCoMo,conv-41-11,agreement,1,0,1,1,0,0,3110,288,2,1/session/3 2/pair/3,,0,96.436,0,0,0,0
+LoCoMo,conv-41-11,source_only,1,0,1,1,0,0,3110,288,2,1/session/3 2/pair/3,,0,96.436,0,0,0,0
+LoCoMo,conv-41-11,clue_only,1,0,1,1,0,0,3110,288,2,1/session/3 2/pair/3,,0,96.436,0,0,0,0
+LoCoMo,conv-41-11,diverse,1,0,1,1,0,0,3110,288,2,1/session/3 2/pair/3,,0,96.436,0,0,0,0
+LoCoMo,conv-41-11,combined,1,0,1,1,0,0,3110,288,2,1/session/3 2/pair/3,,0,96.436,0,0,0,0
+LoCoMo,conv-41-12,mixed,1,0,1,1,0,0,3196,278,2,1/pair/3 2/session/3,,0,202.068,0,0,0,0
+LoCoMo,conv-41-12,agreement,1,0,1,1,0,0,3196,278,2,1/pair/3 2/session/3,,0,202.068,0,0,0,0
+LoCoMo,conv-41-12,source_only,1,0,1,1,0,0,3196,278,2,1/pair/3 2/session/3,,0,202.068,0,0,0,0
+LoCoMo,conv-41-12,clue_only,1,0,1,1,0,0,3178,144,1,1/pair/3,,1,202.068,0,0,0,0
+LoCoMo,conv-41-12,diverse,1,0,1,1,0,0,3178,144,1,1/pair/3,,1,202.068,0,0,0,0
+LoCoMo,conv-41-12,combined,1,0,1,1,0,0,3178,261,2,1/pair/3 19/turn/3,,1,202.068,0,0,0,0
+LoCoMo,conv-41-13,mixed,1,0,1,1,0,0,3159,276,2,1/turn/2 2/pair/2,,0,93.845,0,0,0,0
+LoCoMo,conv-41-13,agreement,1,0,1,1,0,0,3159,276,2,1/turn/2 2/pair/2,,0,93.845,0,0,0,0
+LoCoMo,conv-41-13,source_only,1,0,1,1,0,0,3159,276,2,1/turn/2 2/pair/2,,0,93.845,0,0,0,0
+LoCoMo,conv-41-13,clue_only,1,0,1,1,0,0,3144,261,2,1/turn/2 3/session/1,,1,93.845,0,0,0,0
+LoCoMo,conv-41-13,diverse,1,0,1,1,0,0,3144,261,2,1/turn/2 3/session/1,,1,93.845,0,0,0,0
+LoCoMo,conv-41-13,combined,1,0,1,1,0,0,3144,261,2,1/turn/2 3/session/1,,1,93.845,0,0,0,0
+LoCoMo,conv-41-14,mixed,1,0,1,1,0,0,3149,237,2,1/pair/2 2/pair/2,,0,86.645,0,0,0,0
+LoCoMo,conv-41-14,agreement,1,0,1,1,0,0,3149,237,2,1/pair/2 2/pair/2,,0,86.645,0,0,0,0
+LoCoMo,conv-41-14,source_only,1,0,1,1,0,0,3156,244,2,1/pair/2 3/turn/2,,1,86.645,0,0,0,0
+LoCoMo,conv-41-14,clue_only,1,0,1,1,0,0,3149,237,2,1/pair/2 2/pair/2,,0,86.645,0,0,0,0
+LoCoMo,conv-41-14,diverse,1,0,1,1,0,0,3156,244,2,1/pair/2 3/turn/2,,1,86.645,0,0,0,0
+LoCoMo,conv-41-14,combined,1,0,1,1,0,0,3156,244,2,1/pair/2 3/turn/2,,1,86.645,0,0,0,0
+LoCoMo,conv-41-15,mixed,1,0,1,1,0,0,3112,317,2,1/pair/2 2/session/2,,0,104.234,0,0,0,0
+LoCoMo,conv-41-15,agreement,1,0,1,1,0,0,3112,317,2,1/pair/2 2/session/2,,0,104.234,0,0,0,0
+LoCoMo,conv-41-15,source_only,1,0,1,1,0,0,3112,317,2,1/pair/2 2/session/2,,0,104.234,0,0,0,0
+LoCoMo,conv-41-15,clue_only,1,0,1,1,0,0,3088,169,1,1/pair/2,,1,104.234,0,0,0,0
+LoCoMo,conv-41-15,diverse,1,0,1,1,0,0,3088,169,1,1/pair/2,,1,104.234,0,0,0,0
+LoCoMo,conv-41-15,combined,1,0,1,1,0,0,3087,292,2,2/session/2 4/pair/3,,1,104.234,0,0,0,0
+LoCoMo,conv-41-16,mixed,0,0,0,,0,0,3131,251,2,1/turn/1 2/turn/3,,0,149.407,0,0,0,0
+LoCoMo,conv-41-16,agreement,0,0,0,,0,0,3131,251,2,1/turn/1 2/turn/3,,0,149.407,0,0,0,0
+LoCoMo,conv-41-16,source_only,0,0,0,,0,0,3142,262,2,1/turn/1 4/session/3,,1,149.407,0,0,0,0
+LoCoMo,conv-41-16,clue_only,0,0,0,,0,0,3131,251,2,1/turn/1 2/turn/3,,0,149.407,0,0,0,0
+LoCoMo,conv-41-16,diverse,0,0,0,,0,0,3142,262,2,1/turn/1 4/session/3,,1,149.407,0,0,0,0
+LoCoMo,conv-41-16,combined,0,0,0,,0,0,3196,229,2,2/turn/3 4/session/3,,1,149.407,0,0,0,0
+LoCoMo,conv-41-17,mixed,0,0,0,,0,0,3152,256,2,1/session/2 2/pair/3,,0,77.505,0,0,0,0
+LoCoMo,conv-41-17,agreement,0,0,0,,0,0,3152,256,2,1/session/2 2/pair/3,,0,77.505,0,0,0,0
+LoCoMo,conv-41-17,source_only,0,0,0,,0,0,3152,256,2,1/session/2 2/pair/3,,0,77.505,0,0,0,0
+LoCoMo,conv-41-17,clue_only,0,0,0,,0,0,3152,256,2,1/session/2 2/pair/3,,0,77.505,0,0,0,0
+LoCoMo,conv-41-17,diverse,0,0,0,,0,0,3152,256,2,1/session/2 2/pair/3,,0,77.505,0,0,0,0
+LoCoMo,conv-41-17,combined,0,0,0,,0,0,3152,256,2,1/session/2 2/pair/3,,0,77.505,0,0,0,0
+LoCoMo,conv-41-18,mixed,0,0,0,,0,0,3177,259,2,1/turn/2 2/turn/3,,0,133.774,0,0,0,0
+LoCoMo,conv-41-18,agreement,0,0,0,,0,0,3177,259,2,1/turn/2 2/turn/3,,0,133.774,0,0,0,0
+LoCoMo,conv-41-18,source_only,0,0,0,,0,0,3144,226,2,1/turn/2 3/pair/2,,1,133.774,0,0,0,0
+LoCoMo,conv-41-18,clue_only,0,0,0,,0,0,3144,226,2,1/turn/2 3/pair/2,,1,133.774,0,0,0,0
+LoCoMo,conv-41-18,diverse,0,0,0,,0,0,3144,226,2,1/turn/2 3/pair/2,,1,133.774,0,0,0,0
+LoCoMo,conv-41-18,combined,0,0,0,,0,0,3144,226,2,1/turn/2 3/pair/2,,1,133.774,0,0,0,0
+LoCoMo,conv-41-19,mixed,0,0,0,,0,0,3121,252,2,1/session/2 2/pair/2,,0,102.358,0,0,0,0
+LoCoMo,conv-41-19,agreement,0,0,0,,0,0,3121,252,2,1/session/2 2/pair/2,,0,102.358,0,0,0,0
+LoCoMo,conv-41-19,source_only,0,0,0,,0,0,3121,252,2,1/session/2 2/pair/2,,0,102.358,0,0,0,0
+LoCoMo,conv-41-19,clue_only,0,0,0,,0,0,3121,252,2,1/session/2 2/pair/2,,0,102.358,0,0,0,0
+LoCoMo,conv-41-19,diverse,0,0,0,,0,0,3121,252,2,1/session/2 2/pair/2,,0,102.358,0,0,0,0
+LoCoMo,conv-41-19,combined,0,0,0,,0,0,3121,252,2,1/session/2 2/pair/2,,0,102.358,0,0,0,0
+LoCoMo,conv-42-0,mixed,1,0,1,1,0,0,3125,203,2,1/turn/2 2/turn/3,,0,263.905,0,0,0,0
+LoCoMo,conv-42-0,agreement,1,0,1,1,0,0,3125,203,2,1/turn/2 2/turn/3,,0,263.905,0,0,0,0
+LoCoMo,conv-42-0,source_only,1,0,1,1,0,0,3187,186,2,1/turn/2 4/session/2,,1,263.905,0,0,0,0
+LoCoMo,conv-42-0,clue_only,1,0,1,1,0,0,3142,220,2,1/turn/2 3/turn/2,,1,263.905,0,0,0,0
+LoCoMo,conv-42-0,diverse,1,0,1,1,0,0,3196,102,1,1/turn/2,,1,263.905,0,0,0,0
+LoCoMo,conv-42-0,combined,1,0,1,1,0,0,3194,193,2,1/turn/2 14/pair/3,,1,263.905,0,0,0,0
+LoCoMo,conv-42-1,mixed,2,0,2,1,0,0,3065,283,2,1/pair/2 2/pair/2,,0,264.833,0,0,0,0
+LoCoMo,conv-42-1,agreement,2,0,2,1,0,0,3065,283,2,1/pair/2 2/pair/2,,0,264.833,0,0,0,0
+LoCoMo,conv-42-1,source_only,2,0,2,1,0,0,3174,224,2,1/pair/2 6/turn/3,,1,264.833,0,0,0,0
+LoCoMo,conv-42-1,clue_only,2,0,2,1,0,0,3065,283,2,1/pair/2 2/pair/2,,0,264.833,0,0,0,0
+LoCoMo,conv-42-1,diverse,2,0,2,1,0,0,3051,268,2,1/pair/2 5/turn/2,,1,264.833,0,0,0,0
+LoCoMo,conv-42-1,combined,2,0,2,1,0,0,3051,268,2,1/pair/2 5/turn/2,,1,264.833,0,0,0,0
+LoCoMo,conv-42-2,mixed,2,2,1,0,1,0,3056,217,2,1/pair/1 2/session/3,1/pair/1,0,118.961,1,0,0,0
+LoCoMo,conv-42-2,agreement,2,2,1,0,1,0,3056,217,2,1/pair/1 2/session/3,1/pair/1,0,118.961,1,0,0,0
+LoCoMo,conv-42-2,source_only,2,2,1,0,1,0,3056,217,2,1/pair/1 2/session/3,1/pair/1,0,118.961,1,0,0,0
+LoCoMo,conv-42-2,clue_only,2,2,1,0,1,0,3067,228,2,1/pair/1 3/turn/3,1/pair/1,1,118.961,1,0,0,0
+LoCoMo,conv-42-2,diverse,2,2,1,0,1,0,3067,228,2,1/pair/1 3/turn/3,1/pair/1,1,118.961,1,0,0,0
+LoCoMo,conv-42-2,combined,2,2,0,0,0,0,3036,197,2,2/session/3 3/turn/3,1/pair/1,1,118.961,1,0,0,0
+LoCoMo,conv-42-3,mixed,1,0,1,1,0,0,3142,190,2,1/turn/3 2/session/2,,0,101.025,0,0,0,0
+LoCoMo,conv-42-3,agreement,1,0,1,1,0,0,3142,190,2,1/turn/3 2/session/2,,0,101.025,0,0,0,0
+LoCoMo,conv-42-3,source_only,1,0,1,1,0,0,3142,190,2,1/turn/3 2/session/2,,0,101.025,0,0,0,0
+LoCoMo,conv-42-3,clue_only,1,0,1,1,0,0,3139,187,2,1/turn/3 4/pair/1,,1,101.025,0,0,0,0
+LoCoMo,conv-42-3,diverse,1,0,1,1,0,0,3139,187,2,1/turn/3 4/pair/1,,1,101.025,0,0,0,0
+LoCoMo,conv-42-3,combined,1,0,1,1,0,0,3139,187,2,1/turn/3 4/pair/1,,1,101.025,0,0,0,0
+LoCoMo,conv-42-4,mixed,1,0,1,1,0,0,3099,218,2,1/turn/1 2/session/1,,0,77.425,0,0,0,0
+LoCoMo,conv-42-4,agreement,1,0,1,1,0,0,3107,225,2,1/turn/1 3/pair/3,,1,77.425,0,0,0,0
+LoCoMo,conv-42-4,source_only,1,0,1,1,0,0,3099,218,2,1/turn/1 2/session/1,,0,77.425,0,0,0,0
+LoCoMo,conv-42-4,clue_only,1,0,1,1,0,0,3099,218,2,1/turn/1 2/session/1,,0,77.425,0,0,0,0
+LoCoMo,conv-42-4,diverse,1,0,1,1,0,0,3099,218,2,1/turn/1 2/session/1,,0,77.425,0,0,0,0
+LoCoMo,conv-42-4,combined,1,0,1,1,0,0,3107,225,2,1/turn/1 3/pair/3,,1,77.425,0,0,0,0
+LoCoMo,conv-42-5,mixed,1,0,1,1,0,0,3101,289,2,1/turn/3 2/pair/2,,0,376.781,0,0,0,0
+LoCoMo,conv-42-5,agreement,1,0,1,1,0,0,3101,289,2,1/turn/3 2/pair/2,,0,376.781,0,0,0,0
+LoCoMo,conv-42-5,source_only,1,0,1,1,0,0,3101,289,2,1/turn/3 2/pair/2,,0,376.781,0,0,0,0
+LoCoMo,conv-42-5,clue_only,1,0,1,1,0,0,3107,294,2,1/turn/3 4/turn/3,,1,376.781,0,0,0,0
+LoCoMo,conv-42-5,diverse,1,0,1,1,0,0,3110,177,1,1/turn/3,,1,376.781,0,0,0,0
+LoCoMo,conv-42-5,combined,1,0,1,1,0,0,3162,229,2,2/pair/2 4/turn/3,,1,376.781,0,0,0,0
+LoCoMo,conv-42-6,mixed,2,0,2,1,0,0,3096,128,2,1/pair/1 2/pair/1,,0,146.275,0,0,0,0
+LoCoMo,conv-42-6,agreement,2,0,2,1,0,0,3132,164,2,1/pair/1 3/turn/3,,1,146.275,0,0,0,0
+LoCoMo,conv-42-6,source_only,2,0,2,1,0,0,3132,164,2,1/pair/1 3/turn/3,,1,146.275,0,0,0,0
+LoCoMo,conv-42-6,clue_only,2,0,2,1,0,0,3096,128,2,1/pair/1 2/pair/1,,0,146.275,0,0,0,0
+LoCoMo,conv-42-6,diverse,2,0,2,1,0,0,3065,96,1,1/pair/1,,1,146.275,0,0,0,0
+LoCoMo,conv-42-6,combined,2,0,2,1,0,0,3138,170,2,3/turn/3 5/pair/3,,1,146.275,0,0,0,0
+LoCoMo,conv-42-7,mixed,4,4,0,0,0,0,3118,236,2,1/pair/2 2/session/2,,0,192.017,0,0,0,0
+LoCoMo,conv-42-7,agreement,4,4,0,0,0,0,3118,236,2,1/pair/2 2/session/2,,0,192.017,0,0,0,0
+LoCoMo,conv-42-7,source_only,4,4,0,0,0,0,3118,236,2,1/pair/2 2/session/2,,0,192.017,0,0,0,0
+LoCoMo,conv-42-7,clue_only,4,4,0,0,0,0,3124,242,2,1/pair/2 5/pair/2,,1,192.017,0,0,0,0
+LoCoMo,conv-42-7,diverse,4,4,0,0,0,0,3155,272,2,1/pair/2 6/session/2,,1,192.017,0,0,0,0
+LoCoMo,conv-42-7,combined,4,4,0,0,0,0,3138,256,2,1/pair/2 9/session/3,,1,192.017,0,0,0,0
+LoCoMo,conv-42-8,mixed,4,4,0,0,0,0,3186,230,2,1/pair/3 2/session/3,3/turn/3,0,201.129,1,0,0,0
+LoCoMo,conv-42-8,agreement,4,4,0,0,0,0,3186,230,2,1/pair/3 2/session/3,3/turn/3,0,201.129,1,0,0,0
+LoCoMo,conv-42-8,source_only,4,4,0,0,0,0,3186,230,2,1/pair/3 2/session/3,3/turn/3,0,201.129,1,0,0,0
+LoCoMo,conv-42-8,clue_only,4,4,0,0,0,0,3193,207,2,1/pair/3 5/pair/1,3/turn/3,1,201.129,1,0,0,0
+LoCoMo,conv-42-8,diverse,4,4,0,0,0,0,3183,105,1,1/pair/3,3/turn/3,1,201.129,1,0,0,0
+LoCoMo,conv-42-8,combined,4,4,0,0,0,0,3184,198,2,1/pair/3 9/turn/3,3/turn/3,1,201.129,1,0,0,0
+LoCoMo,conv-42-9,mixed,9,0,9,1,0,0,3174,214,2,1/session/3 2/pair/2,,0,74.006,0,0,0,0
+LoCoMo,conv-42-9,agreement,9,0,9,1,0,0,3174,214,2,1/session/3 2/pair/2,,0,74.006,0,0,0,0
+LoCoMo,conv-42-9,source_only,9,0,9,1,0,0,3174,214,2,1/session/3 2/pair/2,,0,74.006,0,0,0,0
+LoCoMo,conv-42-9,clue_only,9,0,9,1,0,0,3174,214,2,1/session/3 2/pair/2,,0,74.006,0,0,0,0
+LoCoMo,conv-42-9,diverse,9,0,9,1,0,0,3174,214,2,1/session/3 2/pair/2,,0,74.006,0,0,0,0
+LoCoMo,conv-42-9,combined,9,0,9,1,0,0,3174,214,2,1/session/3 2/pair/2,,0,74.006,0,0,0,0
+LoCoMo,conv-42-10,mixed,9,3,6,0,0,0,3183,239,2,1/turn/2 2/session/3,,0,84.465,0,0,0,0
+LoCoMo,conv-42-10,agreement,9,3,6,0,0,0,3183,239,2,1/turn/2 2/session/3,,0,84.465,0,0,0,0
+LoCoMo,conv-42-10,source_only,9,3,6,0,0,0,3183,239,2,1/turn/2 2/session/3,,0,84.465,0,0,0,0
+LoCoMo,conv-42-10,clue_only,9,3,6,0,0,0,3160,216,2,1/turn/2 3/pair/2,,1,84.465,0,0,0,0
+LoCoMo,conv-42-10,diverse,9,3,6,0,0,0,3160,216,2,1/turn/2 3/pair/2,,1,84.465,0,0,0,0
+LoCoMo,conv-42-10,combined,9,3,6,0,0,0,3160,216,2,1/turn/2 3/pair/2,,1,84.465,0,0,0,0
+LoCoMo,conv-42-11,mixed,1,0,1,1,0,0,3134,269,2,1/pair/3 2/pair/2,,0,175.577,0,0,0,0
+LoCoMo,conv-42-11,agreement,1,0,1,1,0,0,3134,269,2,1/pair/3 2/pair/2,,0,175.577,0,0,0,0
+LoCoMo,conv-42-11,source_only,1,0,1,1,0,0,3121,163,1,1/pair/3,,1,175.577,0,0,0,0
+LoCoMo,conv-42-11,clue_only,1,0,1,1,0,0,3187,230,2,2/pair/2 3/pair/2,,1,175.577,0,0,0,0
+LoCoMo,conv-42-11,diverse,1,0,1,1,0,0,3121,163,1,1/pair/3,,1,175.577,0,0,0,0
+LoCoMo,conv-42-11,combined,1,0,1,1,0,0,3177,311,2,1/pair/3 7/turn/3,,1,175.577,0,0,0,0
+LoCoMo,conv-42-12,mixed,1,0,1,1,0,0,3083,227,2,1/pair/3 2/pair/2,,0,107.628,0,0,0,0
+LoCoMo,conv-42-12,agreement,1,0,1,1,0,0,3083,227,2,1/pair/3 2/pair/2,,0,107.628,0,0,0,0
+LoCoMo,conv-42-12,source_only,1,0,1,1,0,0,3061,206,2,1/pair/3 3/turn/3,,1,107.628,0,0,0,0
+LoCoMo,conv-42-12,clue_only,1,0,1,1,0,0,3083,227,2,1/pair/3 2/pair/2,,0,107.628,0,0,0,0
+LoCoMo,conv-42-12,diverse,1,0,1,1,0,0,3061,206,2,1/pair/3 3/turn/3,,1,107.628,0,0,0,0
+LoCoMo,conv-42-12,combined,1,0,1,1,0,0,3061,206,2,1/pair/3 3/turn/3,,1,107.628,0,0,0,0
+LoCoMo,conv-42-13,mixed,1,0,1,1,0,0,3158,162,2,1/pair/2 2/pair/3,,0,92.954,0,0,0,0
+LoCoMo,conv-42-13,agreement,1,0,1,1,0,0,3158,162,2,1/pair/2 2/pair/3,,0,92.954,0,0,0,0
+LoCoMo,conv-42-13,source_only,1,0,1,1,0,0,3098,243,2,1/pair/2 3/turn/3,,1,92.954,0,0,0,0
+LoCoMo,conv-42-13,clue_only,1,0,1,1,0,0,3098,243,2,1/pair/2 3/turn/3,,1,92.954,0,0,0,0
+LoCoMo,conv-42-13,diverse,1,0,1,1,0,0,3098,243,2,1/pair/2 3/turn/3,,1,92.954,0,0,0,0
+LoCoMo,conv-42-13,combined,1,0,1,1,0,0,3098,243,2,1/pair/2 3/turn/3,,1,92.954,0,0,0,0
+LoCoMo,conv-42-14,mixed,1,0,1,1,0,0,3111,206,2,1/pair/2 2/turn/3,,0,121.334,0,0,0,0
+LoCoMo,conv-42-14,agreement,1,0,1,1,0,0,3111,206,2,1/pair/2 2/turn/3,,0,121.334,0,0,0,0
+LoCoMo,conv-42-14,source_only,1,0,1,1,0,0,3111,206,2,1/pair/2 2/turn/3,,0,121.334,0,0,0,0
+LoCoMo,conv-42-14,clue_only,1,0,1,1,0,0,3192,185,2,1/pair/2 4/session/1,,1,121.334,0,0,0,0
+LoCoMo,conv-42-14,diverse,1,0,1,1,0,0,3192,185,2,1/pair/2 4/session/1,,1,121.334,0,0,0,0
+LoCoMo,conv-42-14,combined,1,0,1,1,0,0,3112,207,2,1/pair/2 7/session/3,,1,121.334,0,0,0,0
+LoCoMo,conv-42-15,mixed,1,0,1,1,0,0,3088,223,2,1/turn/3 2/pair/2,,0,88.876,0,0,0,0
+LoCoMo,conv-42-15,agreement,1,0,1,1,0,0,3088,223,2,1/turn/3 2/pair/2,,0,88.876,0,0,0,0
+LoCoMo,conv-42-15,source_only,1,0,1,1,0,0,3088,223,2,1/turn/3 2/pair/2,,0,88.876,0,0,0,0
+LoCoMo,conv-42-15,clue_only,1,0,1,1,0,0,3093,228,2,1/turn/3 3/pair/2,,1,88.876,0,0,0,0
+LoCoMo,conv-42-15,diverse,1,0,1,1,0,0,3093,228,2,1/turn/3 3/pair/2,,1,88.876,0,0,0,0
+LoCoMo,conv-42-15,combined,1,0,1,1,0,0,3093,228,2,1/turn/3 3/pair/2,,1,88.876,0,0,0,0
+LoCoMo,conv-42-16,mixed,0,0,0,,0,0,3066,173,2,1/session/2 2/pair/2,,0,67.787,0,0,0,0
+LoCoMo,conv-42-16,agreement,0,0,0,,0,0,3066,173,2,1/session/2 2/pair/2,,0,67.787,0,0,0,0
+LoCoMo,conv-42-16,source_only,0,0,0,,0,0,3066,173,2,1/session/2 2/pair/2,,0,67.787,0,0,0,0
+LoCoMo,conv-42-16,clue_only,0,0,0,,0,0,3066,173,2,1/session/2 2/pair/2,,0,67.787,0,0,0,0
+LoCoMo,conv-42-16,diverse,0,0,0,,0,0,3066,173,2,1/session/2 2/pair/2,,0,67.787,0,0,0,0
+LoCoMo,conv-42-16,combined,0,0,0,,0,0,3066,173,2,1/session/2 2/pair/2,,0,67.787,0,0,0,0
+LoCoMo,conv-42-17,mixed,0,0,0,,0,0,3055,192,2,1/session/3 2/turn/3,,0,96.432,0,0,0,0
+LoCoMo,conv-42-17,agreement,0,0,0,,0,0,3055,192,2,1/session/3 2/turn/3,,0,96.432,0,0,0,0
+LoCoMo,conv-42-17,source_only,0,0,0,,0,0,3055,192,2,1/session/3 2/turn/3,,0,96.432,0,0,0,0
+LoCoMo,conv-42-17,clue_only,0,0,0,,0,0,3055,192,2,1/session/3 2/turn/3,,0,96.432,0,0,0,0
+LoCoMo,conv-42-17,diverse,0,0,0,,0,0,3055,192,2,1/session/3 2/turn/3,,0,96.432,0,0,0,0
+LoCoMo,conv-42-17,combined,0,0,0,,0,0,3055,192,2,1/session/3 2/turn/3,,0,96.432,0,0,0,0
+LoCoMo,conv-42-18,mixed,0,0,0,,0,0,3109,220,2,1/turn/3 2/turn/1,,0,73.992,0,0,0,0
+LoCoMo,conv-42-18,agreement,0,0,0,,0,0,3109,220,2,1/turn/3 2/turn/1,,0,73.992,0,0,0,0
+LoCoMo,conv-42-18,source_only,0,0,0,,0,0,3132,243,2,1/turn/3 3/pair/2,,1,73.992,0,0,0,0
+LoCoMo,conv-42-18,clue_only,0,0,0,,0,0,3132,243,2,1/turn/3 3/pair/2,,1,73.992,0,0,0,0
+LoCoMo,conv-42-18,diverse,0,0,0,,0,0,3132,243,2,1/turn/3 3/pair/2,,1,73.992,0,0,0,0
+LoCoMo,conv-42-18,combined,0,0,0,,0,0,3132,243,2,1/turn/3 3/pair/2,,1,73.992,0,0,0,0
+LoCoMo,conv-42-19,mixed,0,0,0,,0,0,3119,268,2,1/pair/1 2/pair/3,,0,208.329,0,0,0,0
+LoCoMo,conv-42-19,agreement,0,0,0,,0,0,3119,268,2,1/pair/1 2/pair/3,,0,208.329,0,0,0,0
+LoCoMo,conv-42-19,source_only,0,0,0,,0,0,3154,211,2,1/pair/1 6/session/3,,1,208.329,0,0,0,0
+LoCoMo,conv-42-19,clue_only,0,0,0,,0,0,3121,177,2,1/pair/1 3/pair/3,,1,208.329,0,0,0,0
+LoCoMo,conv-42-19,diverse,0,0,0,,0,0,3139,103,1,1/pair/1,,1,208.329,0,0,0,0
+LoCoMo,conv-42-19,combined,0,0,0,,0,0,3194,250,2,2/pair/3 7/turn/3,,1,208.329,0,0,0,0
+LoCoMo,conv-43-0,mixed,1,0,1,1,0,0,3160,166,2,1/pair/1 2/session/1,,0,148.312,0,0,0,0
+LoCoMo,conv-43-0,agreement,1,0,1,1,0,0,3127,133,2,1/pair/1 3/turn/3,,1,148.312,0,0,0,0
+LoCoMo,conv-43-0,source_only,1,0,1,1,0,0,3160,166,2,1/pair/1 2/session/1,,0,148.312,0,0,0,0
+LoCoMo,conv-43-0,clue_only,1,0,1,1,0,0,3133,139,2,1/pair/1 4/pair/2,,1,148.312,0,0,0,0
+LoCoMo,conv-43-0,diverse,1,0,1,1,0,0,3039,44,1,1/pair/1,,1,148.312,0,0,0,0
+LoCoMo,conv-43-0,combined,1,0,1,1,0,0,3178,184,2,3/turn/3 4/pair/2,,1,148.312,0,0,0,0
+LoCoMo,conv-43-1,mixed,1,0,1,1,0,0,3159,266,2,1/pair/2 2/pair/3,,0,186.141,0,0,0,0
+LoCoMo,conv-43-1,agreement,1,0,1,1,0,0,3159,266,2,1/pair/2 2/pair/3,,0,186.141,0,0,0,0
+LoCoMo,conv-43-1,source_only,1,0,1,1,0,0,3021,315,2,1/pair/2 4/session/2,,1,186.141,0,0,0,0
+LoCoMo,conv-43-1,clue_only,1,0,1,1,0,0,3134,241,2,1/pair/2 5/session/3,,1,186.141,0,0,0,0
+LoCoMo,conv-43-1,diverse,1,0,1,1,0,0,3134,241,2,1/pair/2 5/session/3,,1,186.141,0,0,0,0
+LoCoMo,conv-43-1,combined,1,0,1,1,0,0,3134,241,2,1/pair/2 5/session/3,,1,186.141,0,0,0,0
+LoCoMo,conv-43-2,mixed,1,0,1,1,0,0,3179,151,2,1/pair/2 2/turn/3,,0,83.195,0,0,0,0
+LoCoMo,conv-43-2,agreement,1,0,1,1,0,0,3179,151,2,1/pair/2 2/turn/3,,0,83.195,0,0,0,0
+LoCoMo,conv-43-2,source_only,1,0,1,1,0,0,3179,151,2,1/pair/2 2/turn/3,,0,83.195,0,0,0,0
+LoCoMo,conv-43-2,clue_only,1,0,1,1,0,0,3179,151,2,1/pair/2 2/turn/3,,0,83.195,0,0,0,0
+LoCoMo,conv-43-2,diverse,1,0,1,1,0,0,3179,151,2,1/pair/2 2/turn/3,,0,83.195,0,0,0,0
+LoCoMo,conv-43-2,combined,1,0,1,1,0,0,3179,151,2,1/pair/2 2/turn/3,,0,83.195,0,0,0,0
+LoCoMo,conv-43-3,mixed,3,3,0,0,0,0,3113,277,2,1/turn/2 2/turn/3,12/turn/3,0,242.456,1,0,0,0
+LoCoMo,conv-43-3,agreement,3,3,0,0,0,0,3113,277,2,1/turn/2 2/turn/3,12/turn/3,0,242.456,1,0,0,0
+LoCoMo,conv-43-3,source_only,3,3,0,0,0,0,3117,281,2,1/turn/2 3/pair/2,12/turn/3,1,242.456,1,0,0,0
+LoCoMo,conv-43-3,clue_only,3,3,0,0,0,0,3130,294,2,1/turn/2 5/turn/3,12/turn/3,1,242.456,1,0,0,0
+LoCoMo,conv-43-3,diverse,3,3,0,0,0,0,3188,135,1,1/turn/2,12/turn/3,1,242.456,1,0,0,0
+LoCoMo,conv-43-3,combined,3,3,0,0,0,0,3104,267,2,1/turn/2 13/pair/3,12/turn/3,1,242.456,1,0,0,0
+LoCoMo,conv-43-4,mixed,3,2,1,0,0,0,3152,241,2,1/pair/3 2/session/3,,0,151.905,0,0,0,0
+LoCoMo,conv-43-4,agreement,3,2,1,0,0,0,3152,241,2,1/pair/3 2/session/3,,0,151.905,0,0,0,0
+LoCoMo,conv-43-4,source_only,3,2,1,0,0,0,3152,241,2,1/pair/3 2/session/3,,0,151.905,0,0,0,0
+LoCoMo,conv-43-4,clue_only,3,2,1,0,0,0,3165,253,2,1/pair/3 3/pair/2,,1,151.905,0,0,0,0
+LoCoMo,conv-43-4,diverse,3,2,1,0,0,0,3142,230,2,2/session/3 3/pair/2,,1,151.905,0,0,0,0
+LoCoMo,conv-43-4,combined,3,2,1,0,0,0,3142,230,2,2/session/3 3/pair/2,,1,151.905,0,0,0,0
+LoCoMo,conv-43-5,mixed,2,0,2,1,0,0,3145,239,2,1/pair/3 2/session/3,,0,187.16,0,0,0,0
+LoCoMo,conv-43-5,agreement,2,0,2,1,0,0,3145,239,2,1/pair/3 2/session/3,,0,187.16,0,0,0,0
+LoCoMo,conv-43-5,source_only,2,0,2,1,0,0,3145,239,2,1/pair/3 2/session/3,,0,187.16,0,0,0,0
+LoCoMo,conv-43-5,clue_only,2,0,2,1,0,0,3134,228,2,2/session/3 3/turn/3,,1,187.16,0,0,0,0
+LoCoMo,conv-43-5,diverse,2,0,2,1,0,0,3134,228,2,2/session/3 3/turn/3,,1,187.16,0,0,0,0
+LoCoMo,conv-43-5,combined,2,0,2,1,0,0,3134,228,2,2/session/3 3/turn/3,,1,187.16,0,0,0,0
+LoCoMo,conv-43-6,mixed,1,0,1,1,0,0,3170,189,2,1/session/2 2/pair/3,,0,71.736,0,0,0,0
+LoCoMo,conv-43-6,agreement,1,0,1,1,0,0,3170,189,2,1/session/2 2/pair/3,,0,71.736,0,0,0,0
+LoCoMo,conv-43-6,source_only,1,0,1,1,0,0,3170,189,2,1/session/2 2/pair/3,,0,71.736,0,0,0,0
+LoCoMo,conv-43-6,clue_only,1,0,1,1,0,0,3170,189,2,1/session/2 2/pair/3,,0,71.736,0,0,0,0
+LoCoMo,conv-43-6,diverse,1,0,1,1,0,0,3170,189,2,1/session/2 2/pair/3,,0,71.736,0,0,0,0
+LoCoMo,conv-43-6,combined,1,0,1,1,0,0,3170,189,2,1/session/2 2/pair/3,,0,71.736,0,0,0,0
+LoCoMo,conv-43-7,mixed,2,0,2,1,0,0,3173,186,2,1/pair/3 2/session/3,,0,104.827,0,0,0,0
+LoCoMo,conv-43-7,agreement,2,0,2,1,0,0,3173,186,2,1/pair/3 2/session/3,,0,104.827,0,0,0,0
+LoCoMo,conv-43-7,source_only,2,0,2,1,0,0,3173,186,2,1/pair/3 2/session/3,,0,104.827,0,0,0,0
+LoCoMo,conv-43-7,clue_only,2,0,2,1,0,0,3092,104,1,1/pair/3,,1,104.827,0,0,0,0
+LoCoMo,conv-43-7,diverse,2,0,2,1,0,0,3092,104,1,1/pair/3,,1,104.827,0,0,0,0
+LoCoMo,conv-43-7,combined,2,0,2,1,0,0,3092,104,1,1/pair/3,,1,104.827,0,0,0,0
+LoCoMo,conv-43-8,mixed,2,0,2,1,0,0,3139,272,2,1/pair/2 2/turn/3,,0,187.843,0,0,0,0
+LoCoMo,conv-43-8,agreement,2,0,2,1,0,0,3139,272,2,1/pair/2 2/turn/3,,0,187.843,0,0,0,0
+LoCoMo,conv-43-8,source_only,2,0,2,1,0,0,3139,272,2,1/pair/2 2/turn/3,,0,187.843,0,0,0,0
+LoCoMo,conv-43-8,clue_only,2,0,2,1,0,0,3136,268,2,1/pair/2 3/pair/1,,1,187.843,0,0,0,0
+LoCoMo,conv-43-8,diverse,2,0,2,1,0,0,3143,276,2,2/turn/3 3/pair/1,,1,187.843,0,0,0,0
+LoCoMo,conv-43-8,combined,2,0,2,1,0,0,3143,276,2,2/turn/3 3/pair/1,,1,187.843,0,0,0,0
+LoCoMo,conv-43-9,mixed,1,0,1,1,0,0,3200,238,2,1/turn/3 2/turn/3,,0,130.978,0,0,0,0
+LoCoMo,conv-43-9,agreement,1,0,1,1,0,0,3200,238,2,1/turn/3 2/turn/3,,0,130.978,0,0,0,0
+LoCoMo,conv-43-9,source_only,1,0,1,1,0,0,3077,261,2,1/turn/3 3/session/3,,1,130.978,0,0,0,0
+LoCoMo,conv-43-9,clue_only,1,0,1,1,0,0,3077,261,2,1/turn/3 3/session/3,,1,130.978,0,0,0,0
+LoCoMo,conv-43-9,diverse,1,0,1,1,0,0,3077,261,2,1/turn/3 3/session/3,,1,130.978,0,0,0,0
+LoCoMo,conv-43-9,combined,1,0,1,1,0,0,3077,261,2,1/turn/3 3/session/3,,1,130.978,0,0,0,0
+LoCoMo,conv-43-10,mixed,4,4,0,0,0,0,3187,210,2,1/pair/2 2/pair/2,38/session/2,0,108.875,1,0,0,0
+LoCoMo,conv-43-10,agreement,4,4,0,0,0,0,3187,210,2,1/pair/2 2/pair/2,38/session/2,0,108.875,1,0,0,0
+LoCoMo,conv-43-10,source_only,4,4,0,0,0,0,3147,283,2,1/pair/2 3/turn/3,38/session/2,1,108.875,1,0,0,0
+LoCoMo,conv-43-10,clue_only,4,4,0,0,0,0,3187,210,2,1/pair/2 2/pair/2,38/session/2,0,108.875,1,0,0,0
+LoCoMo,conv-43-10,diverse,4,4,0,0,0,0,3147,283,2,1/pair/2 3/turn/3,38/session/2,1,108.875,1,0,0,0
+LoCoMo,conv-43-10,combined,4,4,0,0,0,0,3147,283,2,1/pair/2 3/turn/3,38/session/2,1,108.875,1,0,0,0
+LoCoMo,conv-43-11,mixed,3,0,3,1,0,0,3134,125,2,1/pair/2 2/turn/2,,0,114.835,0,0,0,0
+LoCoMo,conv-43-11,agreement,3,0,3,1,0,0,3134,125,2,1/pair/2 2/turn/2,,0,114.835,0,0,0,0
+LoCoMo,conv-43-11,source_only,3,0,3,1,0,0,3134,125,2,1/pair/2 2/turn/2,,0,114.835,0,0,0,0
+LoCoMo,conv-43-11,clue_only,3,0,3,1,0,0,3090,214,2,1/pair/2 3/turn/3,,1,114.835,0,0,0,0
+LoCoMo,conv-43-11,diverse,3,0,3,1,0,0,3090,214,2,1/pair/2 3/turn/3,,1,114.835,0,0,0,0
+LoCoMo,conv-43-11,combined,3,0,3,1,0,0,3090,214,2,1/pair/2 3/turn/3,,1,114.835,0,0,0,0
+LoCoMo,conv-43-12,mixed,1,0,1,1,0,0,3128,221,2,1/turn/3 2/turn/3,,0,119.921,0,0,0,0
+LoCoMo,conv-43-12,agreement,1,0,1,1,0,0,3128,221,2,1/turn/3 2/turn/3,,0,119.921,0,0,0,0
+LoCoMo,conv-43-12,source_only,1,0,1,1,0,0,3119,212,2,1/turn/3 4/session/3,,1,119.921,0,0,0,0
+LoCoMo,conv-43-12,clue_only,1,0,1,1,0,0,3140,232,2,1/turn/3 3/turn/3,,1,119.921,0,0,0,0
+LoCoMo,conv-43-12,diverse,1,0,1,1,0,0,3147,240,2,1/turn/3 5/session/3,,1,119.921,0,0,0,0
+LoCoMo,conv-43-12,combined,1,0,1,1,0,0,3147,240,2,1/turn/3 5/session/3,,1,119.921,0,0,0,0
+LoCoMo,conv-43-13,mixed,1,0,1,1,0,0,3170,267,2,1/pair/2 2/turn/2,,0,108.463,0,0,0,0
+LoCoMo,conv-43-13,agreement,1,0,1,1,0,0,3170,267,2,1/pair/2 2/turn/2,,0,108.463,0,0,0,0
+LoCoMo,conv-43-13,source_only,1,0,1,1,0,0,3170,267,2,1/pair/2 2/turn/2,,0,108.463,0,0,0,0
+LoCoMo,conv-43-13,clue_only,1,0,1,1,0,0,3092,302,2,1/pair/2 3/session/3,,1,108.463,0,0,0,0
+LoCoMo,conv-43-13,diverse,1,0,1,1,0,0,3092,302,2,1/pair/2 3/session/3,,1,108.463,0,0,0,0
+LoCoMo,conv-43-13,combined,1,0,1,1,0,0,3092,302,2,1/pair/2 3/session/3,,1,108.463,0,0,0,0
+LoCoMo,conv-43-14,mixed,1,0,1,1,0,0,3149,115,2,1/pair/1 2/session/3,,0,235.309,0,0,0,0
+LoCoMo,conv-43-14,agreement,1,0,1,1,0,0,3149,115,2,1/pair/1 2/session/3,,0,235.309,0,0,0,0
+LoCoMo,conv-43-14,source_only,1,0,1,1,0,0,3149,115,2,1/pair/1 2/session/3,,0,235.309,0,0,0,0
+LoCoMo,conv-43-14,clue_only,1,0,1,1,0,0,3111,172,2,1/pair/1 4/pair/1,,1,235.309,0,0,0,0
+LoCoMo,conv-43-14,diverse,1,0,1,1,0,0,3159,125,2,1/pair/1 7/turn/3,,1,235.309,0,0,0,0
+LoCoMo,conv-43-14,combined,1,0,1,1,0,0,3159,125,2,1/pair/1 7/turn/3,,1,235.309,0,0,0,0
+LoCoMo,conv-43-15,mixed,1,0,1,1,0,0,3198,211,2,1/pair/1 2/session/2,,0,63.116,0,0,0,0
+LoCoMo,conv-43-15,agreement,1,0,1,1,0,0,3198,211,2,1/pair/1 2/session/2,,0,63.116,0,0,0,0
+LoCoMo,conv-43-15,source_only,1,0,1,1,0,0,3198,211,2,1/pair/1 2/session/2,,0,63.116,0,0,0,0
+LoCoMo,conv-43-15,clue_only,1,0,1,1,0,0,3198,211,2,1/pair/1 2/session/2,,0,63.116,0,0,0,0
+LoCoMo,conv-43-15,diverse,1,0,1,1,0,0,3198,211,2,1/pair/1 2/session/2,,0,63.116,0,0,0,0
+LoCoMo,conv-43-15,combined,1,0,1,1,0,0,3198,211,2,1/pair/1 2/session/2,,0,63.116,0,0,0,0
+LoCoMo,conv-43-16,mixed,0,0,0,,0,0,3155,298,2,1/pair/3 2/turn/3,,0,151.634,0,0,0,0
+LoCoMo,conv-43-16,agreement,0,0,0,,0,0,3155,298,2,1/pair/3 2/turn/3,,0,151.634,0,0,0,0
+LoCoMo,conv-43-16,source_only,0,0,0,,0,0,3155,298,2,1/pair/3 2/turn/3,,0,151.634,0,0,0,0
+LoCoMo,conv-43-16,clue_only,0,0,0,,0,0,3106,248,2,1/pair/3 4/pair/3,,1,151.634,0,0,0,0
+LoCoMo,conv-43-16,diverse,0,0,0,,0,0,3138,146,1,1/pair/3,,1,151.634,0,0,0,0
+LoCoMo,conv-43-16,combined,0,0,0,,0,0,3112,254,2,2/turn/3 4/pair/3,,1,151.634,0,0,0,0
+LoCoMo,conv-43-17,mixed,0,0,0,,0,0,3113,253,2,1/turn/3 2/session/3,,0,60.661,0,0,0,0
+LoCoMo,conv-43-17,agreement,0,0,0,,0,0,3113,253,2,1/turn/3 2/session/3,,0,60.661,0,0,0,0
+LoCoMo,conv-43-17,source_only,0,0,0,,0,0,3113,253,2,1/turn/3 2/session/3,,0,60.661,0,0,0,0
+LoCoMo,conv-43-17,clue_only,0,0,0,,0,0,3113,253,2,1/turn/3 2/session/3,,0,60.661,0,0,0,0
+LoCoMo,conv-43-17,diverse,0,0,0,,0,0,3113,253,2,1/turn/3 2/session/3,,0,60.661,0,0,0,0
+LoCoMo,conv-43-17,combined,0,0,0,,0,0,3113,253,2,1/turn/3 2/session/3,,0,60.661,0,0,0,0
+LoCoMo,conv-43-18,mixed,0,0,0,,0,0,3115,292,2,1/session/3 2/turn/1,,0,102.518,0,0,0,0
+LoCoMo,conv-43-18,agreement,0,0,0,,0,0,3157,229,2,1/session/3 3/session/3,,1,102.518,0,0,0,0
+LoCoMo,conv-43-18,source_only,0,0,0,,0,0,3115,292,2,1/session/3 2/turn/1,,0,102.518,0,0,0,0
+LoCoMo,conv-43-18,clue_only,0,0,0,,0,0,3115,292,2,1/session/3 2/turn/1,,0,102.518,0,0,0,0
+LoCoMo,conv-43-18,diverse,0,0,0,,0,0,3115,292,2,1/session/3 2/turn/1,,0,102.518,0,0,0,0
+LoCoMo,conv-43-18,combined,0,0,0,,0,0,3115,292,2,1/session/3 2/turn/1,,0,102.518,0,0,0,0
+LoCoMo,conv-43-19,mixed,0,0,0,,0,0,3142,180,2,1/pair/2 2/turn/3,,0,60.076,0,0,0,0
+LoCoMo,conv-43-19,agreement,0,0,0,,0,0,3142,180,2,1/pair/2 2/turn/3,,0,60.076,0,0,0,0
+LoCoMo,conv-43-19,source_only,0,0,0,,0,0,3142,180,2,1/pair/2 2/turn/3,,0,60.076,0,0,0,0
+LoCoMo,conv-43-19,clue_only,0,0,0,,0,0,3142,180,2,1/pair/2 2/turn/3,,0,60.076,0,0,0,0
+LoCoMo,conv-43-19,diverse,0,0,0,,0,0,3142,180,2,1/pair/2 2/turn/3,,0,60.076,0,0,0,0
+LoCoMo,conv-43-19,combined,0,0,0,,0,0,3142,180,2,1/pair/2 2/turn/3,,0,60.076,0,0,0,0
+LoCoMo,conv-44-0,mixed,3,3,1,0,1,0,3171,206,2,1/turn/3 2/turn/2,1/turn/3 3/session/3 13/turn/2,0,130.559,3,1,0,0
+LoCoMo,conv-44-0,agreement,3,3,1,0,1,0,3171,206,2,1/turn/3 2/turn/2,1/turn/3 3/session/3 13/turn/2,0,130.559,3,1,0,0
+LoCoMo,conv-44-0,source_only,3,3,2,0,2,0,3172,206,2,1/turn/3 3/session/3,1/turn/3 3/session/3 13/turn/2,1,130.559,3,1,0,0
+LoCoMo,conv-44-0,clue_only,3,3,1,0,1,0,3157,192,2,1/turn/3 4/session/2,1/turn/3 3/session/3 13/turn/2,1,130.559,3,1,0,0
+LoCoMo,conv-44-0,diverse,3,3,1,0,1,0,3157,192,2,1/turn/3 4/session/2,1/turn/3 3/session/3 13/turn/2,1,130.559,3,1,0,0
+LoCoMo,conv-44-0,combined,3,3,1,0,1,0,3157,192,2,1/turn/3 4/session/2,1/turn/3 3/session/3 13/turn/2,1,130.559,3,1,0,0
+LoCoMo,conv-44-1,mixed,2,2,0,0,0,0,3069,205,2,1/turn/2 2/pair/2,,0,90.24,0,0,0,0
+LoCoMo,conv-44-1,agreement,2,2,0,0,0,0,3069,205,2,1/turn/2 2/pair/2,,0,90.24,0,0,0,0
+LoCoMo,conv-44-1,source_only,2,2,0,0,0,0,3069,205,2,1/turn/2 2/pair/2,,0,90.24,0,0,0,0
+LoCoMo,conv-44-1,clue_only,2,2,0,0,0,0,3069,205,2,1/turn/2 2/pair/2,,0,90.24,0,0,0,0
+LoCoMo,conv-44-1,diverse,2,2,0,0,0,0,3069,205,2,1/turn/2 2/pair/2,,0,90.24,0,0,0,0
+LoCoMo,conv-44-1,combined,2,2,0,0,0,0,3069,205,2,1/turn/2 2/pair/2,,0,90.24,0,0,0,0
+LoCoMo,conv-44-2,mixed,3,1,3,1,1,0,3178,253,2,1/session/2 2/turn/2,1/session/2,0,113.421,1,1,1,1
+LoCoMo,conv-44-2,agreement,3,1,3,1,1,0,3178,253,2,1/session/2 2/turn/2,1/session/2,0,113.421,1,1,1,1
+LoCoMo,conv-44-2,source_only,3,1,3,1,1,0,3178,253,2,1/session/2 2/turn/2,1/session/2,0,113.421,1,1,1,1
+LoCoMo,conv-44-2,clue_only,3,1,3,1,1,0,3178,253,2,1/session/2 2/turn/2,1/session/2,0,113.421,1,1,1,1
+LoCoMo,conv-44-2,diverse,3,1,3,1,1,0,3178,253,2,1/session/2 2/turn/2,1/session/2,0,113.421,1,1,1,1
+LoCoMo,conv-44-2,combined,3,1,3,1,1,0,3178,253,2,1/session/2 2/turn/2,1/session/2,0,113.421,1,1,1,1
+LoCoMo,conv-44-3,mixed,3,3,0,0,0,0,3045,208,2,1/pair/2 2/turn/1,20/session/3,0,178.678,1,0,0,0
+LoCoMo,conv-44-3,agreement,3,3,0,0,0,0,3045,208,2,1/pair/2 2/turn/1,20/session/3,0,178.678,1,0,0,0
+LoCoMo,conv-44-3,source_only,3,3,0,0,0,0,3045,208,2,1/pair/2 2/turn/1,20/session/3,0,178.678,1,0,0,0
+LoCoMo,conv-44-3,clue_only,3,3,0,0,0,0,3134,296,2,1/pair/2 3/pair/2,20/session/3,1,178.678,1,0,0,0
+LoCoMo,conv-44-3,diverse,3,3,0,0,0,0,3114,112,1,1/pair/2,20/session/3,1,178.678,1,0,0,0
+LoCoMo,conv-44-3,combined,3,3,0,0,0,0,3091,254,2,1/pair/2 9/turn/3,20/session/3,1,178.678,1,0,0,0
+LoCoMo,conv-44-4,mixed,1,0,1,1,0,0,3196,216,2,1/pair/3 2/pair/3,,0,195.021,0,0,0,0
+LoCoMo,conv-44-4,agreement,1,0,1,1,0,0,3196,216,2,1/pair/3 2/pair/3,,0,195.021,0,0,0,0
+LoCoMo,conv-44-4,source_only,1,0,1,1,0,0,3196,216,2,1/pair/3 5/session/3,,1,195.021,0,0,0,0
+LoCoMo,conv-44-4,clue_only,1,0,1,1,0,0,3084,103,1,1/pair/3,,1,195.021,0,0,0,0
+LoCoMo,conv-44-4,diverse,1,0,1,1,0,0,3084,103,1,1/pair/3,,1,195.021,0,0,0,0
+LoCoMo,conv-44-4,combined,1,0,1,1,0,0,3112,249,2,1/pair/3 14/session/3,,1,195.021,0,0,0,0
+LoCoMo,conv-44-5,mixed,1,0,1,1,0,0,3160,262,2,1/turn/2 2/session/3,,0,87.53,0,0,0,0
+LoCoMo,conv-44-5,agreement,1,0,1,1,0,0,3160,262,2,1/turn/2 2/session/3,,0,87.53,0,0,0,0
+LoCoMo,conv-44-5,source_only,1,0,1,1,0,0,3160,262,2,1/turn/2 2/session/3,,0,87.53,0,0,0,0
+LoCoMo,conv-44-5,clue_only,1,0,1,1,0,0,3187,289,2,1/turn/2 4/pair/3,,1,87.53,0,0,0,0
+LoCoMo,conv-44-5,diverse,1,0,1,1,0,0,3187,289,2,1/turn/2 4/pair/3,,1,87.53,0,0,0,0
+LoCoMo,conv-44-5,combined,1,0,1,1,0,0,3187,289,2,1/turn/2 4/pair/3,,1,87.53,0,0,0,0
+LoCoMo,conv-44-6,mixed,2,1,1,0,0,0,3087,214,2,1/turn/2 2/pair/2,3/session/2,0,111.864,1,1,1,0
+LoCoMo,conv-44-6,agreement,2,1,1,0,0,0,3087,214,2,1/turn/2 2/pair/2,3/session/2,0,111.864,1,1,1,0
+LoCoMo,conv-44-6,source_only,2,1,1,0,0,0,3087,214,2,1/turn/2 2/pair/2,3/session/2,0,111.864,1,1,1,0
+LoCoMo,conv-44-6,clue_only,2,1,1,0,0,0,3096,222,2,1/turn/2 4/session/3,3/session/2,1,111.864,1,1,1,0
+LoCoMo,conv-44-6,diverse,2,1,1,0,0,0,3096,222,2,1/turn/2 4/session/3,3/session/2,1,111.864,1,1,1,0
+LoCoMo,conv-44-6,combined,2,1,1,0,0,0,3096,222,2,1/turn/2 4/session/3,3/session/2,1,111.864,1,1,1,0
+LoCoMo,conv-44-7,mixed,2,1,1,0,0,0,3129,241,2,1/session/3 2/pair/2,5/pair/1,0,170.019,1,1,1,0
+LoCoMo,conv-44-7,agreement,2,1,1,0,0,0,3129,241,2,1/session/3 2/pair/2,5/pair/1,0,170.019,1,1,1,0
+LoCoMo,conv-44-7,source_only,2,1,1,0,0,0,3129,241,2,1/session/3 2/pair/2,5/pair/1,0,170.019,1,1,1,0
+LoCoMo,conv-44-7,clue_only,2,1,1,0,0,0,3189,210,2,2/pair/2 3/session/2,5/pair/1,1,170.019,1,1,1,0
+LoCoMo,conv-44-7,diverse,2,1,1,0,0,0,3189,210,2,2/pair/2 3/session/2,5/pair/1,1,170.019,1,1,1,0
+LoCoMo,conv-44-7,combined,2,1,1,0,0,0,3189,210,2,2/pair/2 3/session/2,5/pair/1,1,170.019,1,1,1,0
+LoCoMo,conv-44-8,mixed,3,1,2,0,0,0,3155,260,2,1/turn/1 2/pair/1,22/session/2,0,78.305,1,1,1,0
+LoCoMo,conv-44-8,agreement,3,1,2,0,0,0,3142,247,2,1/turn/1 3/turn/3,22/session/2,1,78.305,1,1,1,0
+LoCoMo,conv-44-8,source_only,3,1,2,0,0,0,3155,260,2,1/turn/1 2/pair/1,22/session/2,0,78.305,1,1,1,0
+LoCoMo,conv-44-8,clue_only,3,1,2,0,0,0,3155,260,2,1/turn/1 2/pair/1,22/session/2,0,78.305,1,1,1,0
+LoCoMo,conv-44-8,diverse,3,1,2,0,0,0,3155,260,2,1/turn/1 2/pair/1,22/session/2,0,78.305,1,1,1,0
+LoCoMo,conv-44-8,combined,3,1,2,0,0,0,3155,260,2,1/turn/1 2/pair/1,22/session/2,0,78.305,1,1,1,0
+LoCoMo,conv-44-9,mixed,4,3,1,0,0,0,3054,203,2,1/pair/1 2/pair/1,,0,172.393,0,0,0,0
+LoCoMo,conv-44-9,agreement,4,3,1,0,0,0,3054,203,2,1/pair/1 2/pair/1,,0,172.393,0,0,0,0
+LoCoMo,conv-44-9,source_only,4,3,1,0,0,0,3132,280,2,1/pair/1 3/turn/2,,1,172.393,0,0,0,0
+LoCoMo,conv-44-9,clue_only,4,3,1,0,0,0,3098,87,1,1/pair/1,,1,172.393,0,0,0,0
+LoCoMo,conv-44-9,diverse,4,3,1,0,0,0,3098,87,1,1/pair/1,,1,172.393,0,0,0,0
+LoCoMo,conv-44-9,combined,4,3,1,0,0,0,3087,235,2,1/pair/1 7/turn/3,,1,172.393,0,0,0,0
+LoCoMo,conv-44-10,mixed,4,4,0,0,0,0,3104,219,2,1/turn/2 2/turn/3,6/turn/1,0,121.016,1,0,0,0
+LoCoMo,conv-44-10,agreement,4,4,0,0,0,0,3104,219,2,1/turn/2 2/turn/3,6/turn/1,0,121.016,1,0,0,0
+LoCoMo,conv-44-10,source_only,4,4,0,0,0,0,3069,184,2,1/turn/2 3/session/2,6/turn/1,1,121.016,1,0,0,0
+LoCoMo,conv-44-10,clue_only,4,4,0,0,0,0,3104,219,2,1/turn/2 2/turn/3,6/turn/1,0,121.016,1,0,0,0
+LoCoMo,conv-44-10,diverse,4,4,0,0,0,0,3069,184,2,1/turn/2 3/session/2,6/turn/1,1,121.016,1,0,0,0
+LoCoMo,conv-44-10,combined,4,4,0,0,0,0,3069,184,2,1/turn/2 3/session/2,6/turn/1,1,121.016,1,0,0,0
+LoCoMo,conv-44-11,mixed,1,0,1,1,0,0,3130,338,2,1/pair/2 2/session/3,,0,56.652,0,0,0,0
+LoCoMo,conv-44-11,agreement,1,0,1,1,0,0,3130,338,2,1/pair/2 2/session/3,,0,56.652,0,0,0,0
+LoCoMo,conv-44-11,source_only,1,0,1,1,0,0,3130,338,2,1/pair/2 2/session/3,,0,56.652,0,0,0,0
+LoCoMo,conv-44-11,clue_only,1,0,1,1,0,0,3130,338,2,1/pair/2 2/session/3,,0,56.652,0,0,0,0
+LoCoMo,conv-44-11,diverse,1,0,1,1,0,0,3130,338,2,1/pair/2 2/session/3,,0,56.652,0,0,0,0
+LoCoMo,conv-44-11,combined,1,0,1,1,0,0,3130,338,2,1/pair/2 2/session/3,,0,56.652,0,0,0,0
+LoCoMo,conv-44-12,mixed,1,0,1,1,0,0,3123,219,2,1/pair/1 2/session/2,,0,90.574,0,0,0,0
+LoCoMo,conv-44-12,agreement,1,0,1,1,0,0,3123,219,2,1/pair/1 2/session/2,,0,90.574,0,0,0,0
+LoCoMo,conv-44-12,source_only,1,0,1,1,0,0,3123,219,2,1/pair/1 2/session/2,,0,90.574,0,0,0,0
+LoCoMo,conv-44-12,clue_only,1,0,1,1,0,0,3190,177,2,1/pair/1 6/turn/2,,1,90.574,0,0,0,0
+LoCoMo,conv-44-12,diverse,1,0,1,1,0,0,3190,177,2,1/pair/1 6/turn/2,,1,90.574,0,0,0,0
+LoCoMo,conv-44-12,combined,1,0,1,1,0,0,3190,177,2,1/pair/1 6/turn/2,,1,90.574,0,0,0,0
+LoCoMo,conv-44-13,mixed,1,1,1,1,1,0,3082,304,2,1/turn/3 2/pair/3,1/turn/3,0,90.701,1,1,1,1
+LoCoMo,conv-44-13,agreement,1,1,1,1,1,0,3082,304,2,1/turn/3 2/pair/3,1/turn/3,0,90.701,1,1,1,1
+LoCoMo,conv-44-13,source_only,1,1,1,1,1,0,3082,304,2,1/turn/3 2/pair/3,1/turn/3,0,90.701,1,1,1,1
+LoCoMo,conv-44-13,clue_only,1,1,1,1,1,0,3082,304,2,1/turn/3 2/pair/3,1/turn/3,0,90.701,1,1,1,1
+LoCoMo,conv-44-13,diverse,1,1,1,1,1,0,3082,304,2,1/turn/3 2/pair/3,1/turn/3,0,90.701,1,1,1,1
+LoCoMo,conv-44-13,combined,1,1,1,1,1,0,3082,304,2,1/turn/3 2/pair/3,1/turn/3,0,90.701,1,1,1,1
+LoCoMo,conv-44-14,mixed,1,0,1,1,0,0,3098,185,2,1/pair/3 2/pair/1,,0,188.184,0,0,0,0
+LoCoMo,conv-44-14,agreement,1,0,1,1,0,0,3199,173,2,1/pair/3 4/session/3,,1,188.184,0,0,0,0
+LoCoMo,conv-44-14,source_only,1,0,1,1,0,0,3097,184,2,1/pair/3 3/session/1,,1,188.184,0,0,0,0
+LoCoMo,conv-44-14,clue_only,1,0,1,1,0,0,3098,185,2,1/pair/3 2/pair/1,,0,188.184,0,0,0,0
+LoCoMo,conv-44-14,diverse,1,0,1,1,0,0,3102,189,2,1/pair/3 5/session/3,,1,188.184,0,0,0,0
+LoCoMo,conv-44-14,combined,1,0,1,1,0,0,3102,189,2,1/pair/3 5/session/3,,1,188.184,0,0,0,0
+LoCoMo,conv-44-15,mixed,1,0,1,1,0,0,3103,243,2,1/pair/1 2/pair/3,,0,177.78,0,0,0,0
+LoCoMo,conv-44-15,agreement,1,0,1,1,0,0,3103,243,2,1/pair/1 2/pair/3,,0,177.78,0,0,0,0
+LoCoMo,conv-44-15,source_only,1,0,1,1,0,0,3115,255,2,1/pair/1 3/session/1,,1,177.78,0,0,0,0
+LoCoMo,conv-44-15,clue_only,1,0,1,1,0,0,3115,255,2,1/pair/1 3/session/1,,1,177.78,0,0,0,0
+LoCoMo,conv-44-15,diverse,1,0,1,1,0,0,3115,255,2,1/pair/1 3/session/1,,1,177.78,0,0,0,0
+LoCoMo,conv-44-15,combined,1,0,1,1,0,0,3102,241,2,2/pair/3 4/session/3,,1,177.78,0,0,0,0
+LoCoMo,conv-44-16,mixed,0,0,0,,0,0,3061,236,2,1/turn/1 2/pair/2,,0,102.058,0,0,0,0
+LoCoMo,conv-44-16,agreement,0,0,0,,0,0,3061,236,2,1/turn/1 2/pair/2,,0,102.058,0,0,0,0
+LoCoMo,conv-44-16,source_only,0,0,0,,0,0,3061,236,2,1/turn/1 2/pair/2,,0,102.058,0,0,0,0
+LoCoMo,conv-44-16,clue_only,0,0,0,,0,0,3061,236,2,1/turn/1 2/pair/2,,0,102.058,0,0,0,0
+LoCoMo,conv-44-16,diverse,0,0,0,,0,0,3061,236,2,1/turn/1 2/pair/2,,0,102.058,0,0,0,0
+LoCoMo,conv-44-16,combined,0,0,0,,0,0,3061,236,2,1/turn/1 2/pair/2,,0,102.058,0,0,0,0
+LoCoMo,conv-44-17,mixed,0,0,0,,0,0,3177,115,2,1/pair/1 2/session/2,,0,76.464,0,0,0,0
+LoCoMo,conv-44-17,agreement,0,0,0,,0,0,3177,115,2,1/pair/1 2/session/2,,0,76.464,0,0,0,0
+LoCoMo,conv-44-17,source_only,0,0,0,,0,0,3177,115,2,1/pair/1 2/session/2,,0,76.464,0,0,0,0
+LoCoMo,conv-44-17,clue_only,0,0,0,,0,0,3191,41,1,1/pair/1,,1,76.464,0,0,0,0
+LoCoMo,conv-44-17,diverse,0,0,0,,0,0,3191,41,1,1/pair/1,,1,76.464,0,0,0,0
+LoCoMo,conv-44-17,combined,0,0,0,,0,0,3191,41,1,1/pair/1,,1,76.464,0,0,0,0
+LoCoMo,conv-44-18,mixed,0,0,0,,0,0,3151,195,2,1/pair/1 2/pair/1,,0,68.501,0,0,0,0
+LoCoMo,conv-44-18,agreement,0,0,0,,0,0,3198,241,2,1/pair/1 3/session/3,,1,68.501,0,0,0,0
+LoCoMo,conv-44-18,source_only,0,0,0,,0,0,3198,241,2,1/pair/1 3/session/3,,1,68.501,0,0,0,0
+LoCoMo,conv-44-18,clue_only,0,0,0,,0,0,3198,241,2,1/pair/1 3/session/3,,1,68.501,0,0,0,0
+LoCoMo,conv-44-18,diverse,0,0,0,,0,0,3198,241,2,1/pair/1 3/session/3,,1,68.501,0,0,0,0
+LoCoMo,conv-44-18,combined,0,0,0,,0,0,3198,241,2,1/pair/1 3/session/3,,1,68.501,0,0,0,0
+LoCoMo,conv-44-19,mixed,0,0,0,,0,0,3176,317,2,1/session/2 2/pair/2,,0,94.715,0,0,0,0
+LoCoMo,conv-44-19,agreement,0,0,0,,0,0,3176,317,2,1/session/2 2/pair/2,,0,94.715,0,0,0,0
+LoCoMo,conv-44-19,source_only,0,0,0,,0,0,3176,317,2,1/session/2 2/pair/2,,0,94.715,0,0,0,0
+LoCoMo,conv-44-19,clue_only,0,0,0,,0,0,3176,317,2,1/session/2 2/pair/2,,0,94.715,0,0,0,0
+LoCoMo,conv-44-19,diverse,0,0,0,,0,0,3176,317,2,1/session/2 2/pair/2,,0,94.715,0,0,0,0
+LoCoMo,conv-44-19,combined,0,0,0,,0,0,3176,317,2,1/session/2 2/pair/2,,0,94.715,0,0,0,0
+LoCoMo,conv-47-0,mixed,1,0,1,1,0,0,3178,220,2,1/session/3 2/pair/2,,0,77.913,0,0,0,0
+LoCoMo,conv-47-0,agreement,1,0,1,1,0,0,3178,220,2,1/session/3 2/pair/2,,0,77.913,0,0,0,0
+LoCoMo,conv-47-0,source_only,1,0,1,1,0,0,3178,220,2,1/session/3 2/pair/2,,0,77.913,0,0,0,0
+LoCoMo,conv-47-0,clue_only,1,0,1,1,0,0,3178,220,2,1/session/3 2/pair/2,,0,77.913,0,0,0,0
+LoCoMo,conv-47-0,diverse,1,0,1,1,0,0,3178,220,2,1/session/3 2/pair/2,,0,77.913,0,0,0,0
+LoCoMo,conv-47-0,combined,1,0,1,1,0,0,3178,220,2,1/session/3 2/pair/2,,0,77.913,0,0,0,0
+LoCoMo,conv-47-1,mixed,1,0,1,1,0,0,3200,164,2,1/session/2 2/turn/2,,0,72.116,0,0,0,0
+LoCoMo,conv-47-1,agreement,1,0,1,1,0,0,3200,164,2,1/session/2 2/turn/2,,0,72.116,0,0,0,0
+LoCoMo,conv-47-1,source_only,1,0,1,1,0,0,3200,164,2,1/session/2 2/turn/2,,0,72.116,0,0,0,0
+LoCoMo,conv-47-1,clue_only,1,0,1,1,0,0,3200,164,2,1/session/2 2/turn/2,,0,72.116,0,0,0,0
+LoCoMo,conv-47-1,diverse,1,0,1,1,0,0,3200,164,2,1/session/2 2/turn/2,,0,72.116,0,0,0,0
+LoCoMo,conv-47-1,combined,1,0,1,1,0,0,3200,164,2,1/session/2 2/turn/2,,0,72.116,0,0,0,0
+LoCoMo,conv-47-2,mixed,3,1,2,0,0,0,3149,227,2,1/pair/3 2/session/3,,0,115.804,0,0,0,0
+LoCoMo,conv-47-2,agreement,3,1,2,0,0,0,3149,227,2,1/pair/3 2/session/3,,0,115.804,0,0,0,0
+LoCoMo,conv-47-2,source_only,3,1,2,0,0,0,3149,227,2,1/pair/3 2/session/3,,0,115.804,0,0,0,0
+LoCoMo,conv-47-2,clue_only,3,1,2,0,0,0,3178,256,2,1/pair/3 5/turn/3,,1,115.804,0,0,0,0
+LoCoMo,conv-47-2,diverse,3,1,2,0,0,0,3178,256,2,1/pair/3 5/turn/3,,1,115.804,0,0,0,0
+LoCoMo,conv-47-2,combined,3,1,2,0,0,0,3178,256,2,1/pair/3 5/turn/3,,1,115.804,0,0,0,0
+LoCoMo,conv-47-3,mixed,2,0,2,1,0,0,3107,149,2,1/pair/3 2/pair/3,,0,96.067,0,0,0,0
+LoCoMo,conv-47-3,agreement,2,0,2,1,0,0,3107,149,2,1/pair/3 2/pair/3,,0,96.067,0,0,0,0
+LoCoMo,conv-47-3,source_only,2,0,2,1,0,0,3165,207,2,1/pair/3 3/turn/2,,1,96.067,0,0,0,0
+LoCoMo,conv-47-3,clue_only,2,0,2,1,0,0,3107,149,2,1/pair/3 2/pair/3,,0,96.067,0,0,0,0
+LoCoMo,conv-47-3,diverse,2,0,2,1,0,0,3165,207,2,1/pair/3 3/turn/2,,1,96.067,0,0,0,0
+LoCoMo,conv-47-3,combined,2,0,2,1,0,0,3166,208,2,1/pair/3 4/turn/3,,1,96.067,0,0,0,0
+LoCoMo,conv-47-4,mixed,4,2,2,0,0,0,3188,210,2,1/pair/3 2/session/3,3/turn/3,0,160.397,1,0,0,0
+LoCoMo,conv-47-4,agreement,4,2,2,0,0,0,3188,210,2,1/pair/3 2/session/3,3/turn/3,0,160.397,1,0,0,0
+LoCoMo,conv-47-4,source_only,4,2,2,0,0,0,3188,210,2,1/pair/3 2/session/3,3/turn/3,0,160.397,1,0,0,0
+LoCoMo,conv-47-4,clue_only,4,2,2,0,0,0,3189,211,2,1/pair/3 5/pair/1,3/turn/3,1,160.397,1,0,0,0
+LoCoMo,conv-47-4,diverse,4,2,2,0,0,0,3104,125,1,1/pair/3,3/turn/3,1,160.397,1,0,0,0
+LoCoMo,conv-47-4,combined,4,2,2,0,0,0,3104,125,1,1/pair/3,3/turn/3,1,160.397,1,0,0,0
+LoCoMo,conv-47-5,mixed,1,0,1,1,0,0,3107,187,2,1/turn/2 2/session/2,,0,244.343,0,0,0,0
+LoCoMo,conv-47-5,agreement,1,0,1,1,0,0,3107,187,2,1/turn/2 2/session/2,,0,244.343,0,0,0,0
+LoCoMo,conv-47-5,source_only,1,0,1,1,0,0,3107,187,2,1/turn/2 2/session/2,,0,244.343,0,0,0,0
+LoCoMo,conv-47-5,clue_only,1,0,1,1,0,0,3120,200,2,1/turn/2 4/pair/1,,1,244.343,0,0,0,0
+LoCoMo,conv-47-5,diverse,1,0,1,1,0,0,3120,200,2,1/turn/2 4/pair/1,,1,244.343,0,0,0,0
+LoCoMo,conv-47-5,combined,1,0,1,1,0,0,3112,192,2,1/turn/2 10/session/3,,1,244.343,0,0,0,0
+LoCoMo,conv-47-6,mixed,1,1,0,0,0,0,3043,201,2,1/pair/2 2/turn/3,,0,110.744,0,0,0,0
+LoCoMo,conv-47-6,agreement,1,1,0,0,0,0,3043,201,2,1/pair/2 2/turn/3,,0,110.744,0,0,0,0
+LoCoMo,conv-47-6,source_only,1,1,0,0,0,0,3043,201,2,1/pair/2 2/turn/3,,0,110.744,0,0,0,0
+LoCoMo,conv-47-6,clue_only,1,1,0,0,0,0,3043,201,2,1/pair/2 2/turn/3,,0,110.744,0,0,0,0
+LoCoMo,conv-47-6,diverse,1,1,0,0,0,0,3043,201,2,1/pair/2 2/turn/3,,0,110.744,0,0,0,0
+LoCoMo,conv-47-6,combined,1,1,0,0,0,0,3043,201,2,1/pair/2 2/turn/3,,0,110.744,0,0,0,0
+LoCoMo,conv-47-7,mixed,1,0,1,1,0,0,3157,119,2,1/pair/1 2/pair/1,,0,117.827,0,0,0,0
+LoCoMo,conv-47-7,agreement,1,0,1,1,0,0,3157,119,2,1/pair/1 2/pair/1,,0,117.827,0,0,0,0
+LoCoMo,conv-47-7,source_only,1,0,1,1,0,0,3140,102,2,1/pair/1 3/session/1,,1,117.827,0,0,0,0
+LoCoMo,conv-47-7,clue_only,1,0,1,1,0,0,3157,119,2,1/pair/1 4/turn/2,,1,117.827,0,0,0,0
+LoCoMo,conv-47-7,diverse,1,0,1,1,0,0,3157,119,2,1/pair/1 4/turn/2,,1,117.827,0,0,0,0
+LoCoMo,conv-47-7,combined,1,0,1,1,0,0,3157,119,2,1/pair/1 4/turn/2,,1,117.827,0,0,0,0
+LoCoMo,conv-47-8,mixed,1,0,1,1,0,0,3082,183,2,1/turn/1 2/session/2,,0,65.727,0,0,0,0
+LoCoMo,conv-47-8,agreement,1,0,1,1,0,0,3082,183,2,1/turn/1 2/session/2,,0,65.727,0,0,0,0
+LoCoMo,conv-47-8,source_only,1,0,1,1,0,0,3082,183,2,1/turn/1 2/session/2,,0,65.727,0,0,0,0
+LoCoMo,conv-47-8,clue_only,1,0,1,1,0,0,3082,183,2,1/turn/1 2/session/2,,0,65.727,0,0,0,0
+LoCoMo,conv-47-8,diverse,1,0,1,1,0,0,3082,183,2,1/turn/1 2/session/2,,0,65.727,0,0,0,0
+LoCoMo,conv-47-8,combined,1,0,1,1,0,0,3082,183,2,1/turn/1 2/session/2,,0,65.727,0,0,0,0
+LoCoMo,conv-47-9,mixed,3,0,3,1,0,0,3185,211,2,1/pair/3 2/turn/1,,0,90.53,0,0,0,0
+LoCoMo,conv-47-9,agreement,3,0,3,1,0,0,3159,186,2,1/pair/3 3/pair/3,,1,90.53,0,0,0,0
+LoCoMo,conv-47-9,source_only,3,0,3,1,0,0,3185,211,2,1/pair/3 2/turn/1,,0,90.53,0,0,0,0
+LoCoMo,conv-47-9,clue_only,3,0,3,1,0,0,3154,181,2,1/pair/3 4/turn/2,,1,90.53,0,0,0,0
+LoCoMo,conv-47-9,diverse,3,0,3,1,0,0,3154,181,2,1/pair/3 4/turn/2,,1,90.53,0,0,0,0
+LoCoMo,conv-47-9,combined,3,0,3,1,0,0,3154,181,2,1/pair/3 4/turn/2,,1,90.53,0,0,0,0
+LoCoMo,conv-47-10,mixed,3,0,3,1,0,0,3186,297,2,1/pair/3 2/turn/2,,0,95.066,0,0,0,0
+LoCoMo,conv-47-10,agreement,3,0,3,1,0,0,3186,297,2,1/pair/3 2/turn/2,,0,95.066,0,0,0,0
+LoCoMo,conv-47-10,source_only,3,0,3,1,0,0,3186,297,2,1/pair/3 2/turn/2,,0,95.066,0,0,0,0
+LoCoMo,conv-47-10,clue_only,3,0,3,1,0,0,3177,288,2,1/pair/3 3/session/3,,1,95.066,0,0,0,0
+LoCoMo,conv-47-10,diverse,3,0,3,1,0,0,3177,288,2,1/pair/3 3/session/3,,1,95.066,0,0,0,0
+LoCoMo,conv-47-10,combined,3,0,3,1,0,0,3177,288,2,1/pair/3 3/session/3,,1,95.066,0,0,0,0
+LoCoMo,conv-47-11,mixed,3,1,2,0,0,0,3072,218,2,1/pair/3 2/turn/3,3/session/3,0,106.044,1,1,1,0
+LoCoMo,conv-47-11,agreement,3,1,2,0,0,0,3072,218,2,1/pair/3 2/turn/3,3/session/3,0,106.044,1,1,1,0
+LoCoMo,conv-47-11,source_only,3,1,2,0,0,0,3072,218,2,1/pair/3 2/turn/3,3/session/3,0,106.044,1,1,1,0
+LoCoMo,conv-47-11,clue_only,3,1,2,0,0,0,3072,218,2,1/pair/3 2/turn/3,3/session/3,0,106.044,1,1,1,0
+LoCoMo,conv-47-11,diverse,3,1,2,0,0,0,3072,218,2,1/pair/3 2/turn/3,3/session/3,0,106.044,1,1,1,0
+LoCoMo,conv-47-11,combined,3,1,2,0,0,0,3072,218,2,1/pair/3 2/turn/3,3/session/3,0,106.044,1,1,1,0
+LoCoMo,conv-47-12,mixed,1,0,1,1,0,0,3143,271,2,1/pair/1 2/turn/3,,0,73.464,0,0,0,0
+LoCoMo,conv-47-12,agreement,1,0,1,1,0,0,3143,271,2,1/pair/1 2/turn/3,,0,73.464,0,0,0,0
+LoCoMo,conv-47-12,source_only,1,0,1,1,0,0,3143,271,2,1/pair/1 2/turn/3,,0,73.464,0,0,0,0
+LoCoMo,conv-47-12,clue_only,1,0,1,1,0,0,3143,271,2,1/pair/1 2/turn/3,,0,73.464,0,0,0,0
+LoCoMo,conv-47-12,diverse,1,0,1,1,0,0,3143,271,2,1/pair/1 2/turn/3,,0,73.464,0,0,0,0
+LoCoMo,conv-47-12,combined,1,0,1,1,0,0,3143,271,2,1/pair/1 2/turn/3,,0,73.464,0,0,0,0
+LoCoMo,conv-47-13,mixed,1,0,0,0,0,1,3067,205,2,1/turn/3 2/turn/2,,0,143.921,0,0,0,0
+LoCoMo,conv-47-13,agreement,1,0,0,0,0,1,3067,205,2,1/turn/3 2/turn/2,,0,143.921,0,0,0,0
+LoCoMo,conv-47-13,source_only,1,0,0,0,0,1,3125,262,2,1/turn/3 3/pair/1,,1,143.921,0,0,0,0
+LoCoMo,conv-47-13,clue_only,1,0,0,0,0,1,3067,205,2,1/turn/3 2/turn/2,,0,143.921,0,0,0,0
+LoCoMo,conv-47-13,diverse,1,0,0,0,0,1,3125,262,2,1/turn/3 3/pair/1,,1,143.921,0,0,0,0
+LoCoMo,conv-47-13,combined,1,0,0,0,0,1,3099,236,2,1/turn/3 5/pair/3,,1,143.921,0,0,0,0
+LoCoMo,conv-47-14,mixed,1,0,1,1,0,0,3100,231,2,1/pair/2 2/pair/1,,0,121.156,0,0,0,0
+LoCoMo,conv-47-14,agreement,1,0,1,1,0,0,3100,231,2,1/pair/2 2/pair/1,,0,121.156,0,0,0,0
+LoCoMo,conv-47-14,source_only,1,0,1,1,0,0,3155,180,2,1/pair/2 3/turn/1,,1,121.156,0,0,0,0
+LoCoMo,conv-47-14,clue_only,1,0,1,1,0,0,3100,231,2,1/pair/2 2/pair/1,,0,121.156,0,0,0,0
+LoCoMo,conv-47-14,diverse,1,0,1,1,0,0,3155,180,2,1/pair/2 3/turn/1,,1,121.156,0,0,0,0
+LoCoMo,conv-47-14,combined,1,0,1,1,0,0,3130,260,2,1/pair/2 4/session/3,,1,121.156,0,0,0,0
+LoCoMo,conv-47-15,mixed,1,1,0,0,0,0,3155,229,2,1/pair/3 2/session/2,3/session/3,0,104.644,1,1,1,0
+LoCoMo,conv-47-15,agreement,1,1,0,0,0,0,3155,229,2,1/pair/3 2/session/2,3/session/3,0,104.644,1,1,1,0
+LoCoMo,conv-47-15,source_only,1,1,0,0,0,0,3155,229,2,1/pair/3 2/session/2,3/session/3,0,104.644,1,1,1,0
+LoCoMo,conv-47-15,clue_only,1,1,0,0,0,0,3155,229,2,1/pair/3 2/session/2,3/session/3,0,104.644,1,1,1,0
+LoCoMo,conv-47-15,diverse,1,1,0,0,0,0,3155,229,2,1/pair/3 2/session/2,3/session/3,0,104.644,1,1,1,0
+LoCoMo,conv-47-15,combined,1,1,0,0,0,0,3155,229,2,1/pair/3 2/session/2,3/session/3,0,104.644,1,1,1,0
+LoCoMo,conv-47-16,mixed,0,0,0,,0,0,3185,280,2,1/pair/2 2/session/1,,0,120.131,0,0,0,0
+LoCoMo,conv-47-16,agreement,0,0,0,,0,0,3122,216,2,1/pair/2 4/turn/3,,1,120.131,0,0,0,0
+LoCoMo,conv-47-16,source_only,0,0,0,,0,0,3185,280,2,1/pair/2 2/session/1,,0,120.131,0,0,0,0
+LoCoMo,conv-47-16,clue_only,0,0,0,,0,0,3185,280,2,1/pair/2 2/session/1,,0,120.131,0,0,0,0
+LoCoMo,conv-47-16,diverse,0,0,0,,0,0,3185,280,2,1/pair/2 2/session/1,,0,120.131,0,0,0,0
+LoCoMo,conv-47-16,combined,0,0,0,,0,0,3185,280,2,1/pair/2 2/session/1,,0,120.131,0,0,0,0
+LoCoMo,conv-47-17,mixed,0,0,0,,0,0,3109,72,2,1/pair/1 2/pair/1,,0,96.162,0,0,0,0
+LoCoMo,conv-47-17,agreement,0,0,0,,0,0,3109,72,2,1/pair/1 2/pair/1,,0,96.162,0,0,0,0
+LoCoMo,conv-47-17,source_only,0,0,0,,0,0,3139,102,2,1/pair/1 4/session/3,,1,96.162,0,0,0,0
+LoCoMo,conv-47-17,clue_only,0,0,0,,0,0,3139,102,2,1/pair/1 4/session/3,,1,96.162,0,0,0,0
+LoCoMo,conv-47-17,diverse,0,0,0,,0,0,3139,102,2,1/pair/1 4/session/3,,1,96.162,0,0,0,0
+LoCoMo,conv-47-17,combined,0,0,0,,0,0,3139,102,2,1/pair/1 4/session/3,,1,96.162,0,0,0,0
+LoCoMo,conv-47-18,mixed,0,0,0,,0,0,3130,231,2,1/pair/1 2/pair/1,,0,102.261,0,0,0,0
+LoCoMo,conv-47-18,agreement,0,0,0,,0,0,3130,231,2,1/pair/1 2/pair/1,,0,102.261,0,0,0,0
+LoCoMo,conv-47-18,source_only,0,0,0,,0,0,3106,208,2,1/pair/1 6/session/2,,1,102.261,0,0,0,0
+LoCoMo,conv-47-18,clue_only,0,0,0,,0,0,3159,261,2,1/pair/1 4/pair/3,,1,102.261,0,0,0,0
+LoCoMo,conv-47-18,diverse,0,0,0,,0,0,3106,208,2,1/pair/1 6/session/2,,1,102.261,0,0,0,0
+LoCoMo,conv-47-18,combined,0,0,0,,0,0,3106,208,2,1/pair/1 6/session/2,,1,102.261,0,0,0,0
+LoCoMo,conv-47-19,mixed,0,0,0,,0,0,3177,305,2,1/pair/1 2/turn/3,,0,57.437,0,0,0,0
+LoCoMo,conv-47-19,agreement,0,0,0,,0,0,3177,305,2,1/pair/1 2/turn/3,,0,57.437,0,0,0,0
+LoCoMo,conv-47-19,source_only,0,0,0,,0,0,3177,305,2,1/pair/1 2/turn/3,,0,57.437,0,0,0,0
+LoCoMo,conv-47-19,clue_only,0,0,0,,0,0,3177,305,2,1/pair/1 2/turn/3,,0,57.437,0,0,0,0
+LoCoMo,conv-47-19,diverse,0,0,0,,0,0,3177,305,2,1/pair/1 2/turn/3,,0,57.437,0,0,0,0
+LoCoMo,conv-47-19,combined,0,0,0,,0,0,3177,305,2,1/pair/1 2/turn/3,,0,57.437,0,0,0,0
+LoCoMo,conv-48-0,mixed,1,1,1,1,1,0,3193,176,2,1/turn/1 2/pair/3,1/turn/1,0,221.327,1,1,1,1
+LoCoMo,conv-48-0,agreement,1,1,1,1,1,0,3193,176,2,1/turn/1 2/pair/3,1/turn/1,0,221.327,1,1,1,1
+LoCoMo,conv-48-0,source_only,1,1,1,1,1,0,3193,176,2,1/turn/1 2/pair/3,1/turn/1,0,221.327,1,1,1,1
+LoCoMo,conv-48-0,clue_only,1,1,1,1,1,0,3138,202,2,1/turn/1 7/pair/2,1/turn/1,1,221.327,1,1,1,1
+LoCoMo,conv-48-0,diverse,1,1,1,1,1,0,3138,202,2,1/turn/1 7/pair/2,1/turn/1,1,221.327,1,1,1,1
+LoCoMo,conv-48-0,combined,1,1,1,1,1,0,3138,202,2,1/turn/1 7/pair/2,1/turn/1,1,221.327,1,1,1,1
+LoCoMo,conv-48-1,mixed,2,2,0,0,0,0,3185,189,2,1/session/3 2/pair/1,3/pair/1,0,148.163,1,0,0,0
+LoCoMo,conv-48-1,agreement,2,2,0,0,0,0,3185,189,2,1/session/3 2/pair/1,3/pair/1,0,148.163,1,0,0,0
+LoCoMo,conv-48-1,source_only,2,2,0,0,0,0,3185,189,2,1/session/3 2/pair/1,3/pair/1,0,148.163,1,0,0,0
+LoCoMo,conv-48-1,clue_only,2,2,1,0,1,0,3142,238,2,1/session/3 3/pair/1,3/pair/1,1,148.163,1,0,0,0
+LoCoMo,conv-48-1,diverse,2,2,1,0,1,0,3142,238,2,1/session/3 3/pair/1,3/pair/1,1,148.163,1,0,0,0
+LoCoMo,conv-48-1,combined,2,2,1,0,1,0,3142,238,2,1/session/3 3/pair/1,3/pair/1,1,148.163,1,0,0,0
+LoCoMo,conv-48-2,mixed,1,0,1,1,0,0,3145,196,2,1/session/3 2/session/3,,0,182.205,0,0,0,0
+LoCoMo,conv-48-2,agreement,1,0,1,1,0,0,3145,196,2,1/session/3 2/session/3,,0,182.205,0,0,0,0
+LoCoMo,conv-48-2,source_only,1,0,1,1,0,0,3152,203,2,1/session/3 3/pair/1,,1,182.205,0,0,0,0
+LoCoMo,conv-48-2,clue_only,1,0,1,1,0,0,3150,201,2,1/session/3 5/pair/1,,1,182.205,0,0,0,0
+LoCoMo,conv-48-2,diverse,1,0,1,1,0,0,3150,201,2,1/session/3 5/pair/1,,1,182.205,0,0,0,0
+LoCoMo,conv-48-2,combined,1,0,1,1,0,0,3150,201,2,1/session/3 5/pair/1,,1,182.205,0,0,0,0
+LoCoMo,conv-48-3,mixed,1,0,1,1,0,0,3101,189,2,1/pair/3 2/pair/3,,0,158.646,0,0,0,0
+LoCoMo,conv-48-3,agreement,1,0,1,1,0,0,3101,189,2,1/pair/3 2/pair/3,,0,158.646,0,0,0,0
+LoCoMo,conv-48-3,source_only,1,0,1,1,0,0,3107,195,2,1/pair/3 3/turn/1,,1,158.646,0,0,0,0
+LoCoMo,conv-48-3,clue_only,1,0,1,1,0,0,3146,234,2,1/pair/3 4/turn/2,,1,158.646,0,0,0,0
+LoCoMo,conv-48-3,diverse,1,0,1,1,0,0,3146,234,2,1/pair/3 4/turn/2,,1,158.646,0,0,0,0
+LoCoMo,conv-48-3,combined,1,0,1,1,0,0,3146,234,2,1/pair/3 4/turn/2,,1,158.646,0,0,0,0
+LoCoMo,conv-48-4,mixed,1,0,1,1,0,0,3150,214,2,1/session/3 2/pair/1,,0,135.507,0,0,0,0
+LoCoMo,conv-48-4,agreement,1,0,1,1,0,0,3074,271,2,1/session/3 3/pair/3,,1,135.507,0,0,0,0
+LoCoMo,conv-48-4,source_only,1,0,1,1,0,0,3150,214,2,1/session/3 2/pair/1,,0,135.507,0,0,0,0
+LoCoMo,conv-48-4,clue_only,1,0,1,1,0,0,3074,271,2,1/session/3 3/pair/3,,1,135.507,0,0,0,0
+LoCoMo,conv-48-4,diverse,1,0,1,1,0,0,3074,271,2,1/session/3 3/pair/3,,1,135.507,0,0,0,0
+LoCoMo,conv-48-4,combined,1,0,1,1,0,0,3074,271,2,1/session/3 3/pair/3,,1,135.507,0,0,0,0
+LoCoMo,conv-48-5,mixed,4,1,2,0,0,1,3163,241,2,1/session/3 2/turn/3,,0,152.056,0,0,0,0
+LoCoMo,conv-48-5,agreement,4,1,2,0,0,1,3163,241,2,1/session/3 2/turn/3,,0,152.056,0,0,0,0
+LoCoMo,conv-48-5,source_only,4,1,2,0,0,1,3163,241,2,1/session/3 2/turn/3,,0,152.056,0,0,0,0
+LoCoMo,conv-48-5,clue_only,4,1,3,0,0,0,3172,113,1,1/session/3,,1,152.056,0,0,0,0
+LoCoMo,conv-48-5,diverse,4,1,3,0,0,0,3172,113,1,1/session/3,,1,152.056,0,0,0,0
+LoCoMo,conv-48-5,combined,4,1,1,0,0,2,3114,296,2,1/session/3 10/pair/3,,1,152.056,0,0,0,0
+LoCoMo,conv-48-6,mixed,1,0,1,1,0,0,3174,271,2,1/pair/1 2/turn/3,,0,78.122,0,0,0,0
+LoCoMo,conv-48-6,agreement,1,0,1,1,0,0,3174,271,2,1/pair/1 2/turn/3,,0,78.122,0,0,0,0
+LoCoMo,conv-48-6,source_only,1,0,1,1,0,0,3174,271,2,1/pair/1 2/turn/3,,0,78.122,0,0,0,0
+LoCoMo,conv-48-6,clue_only,1,0,1,1,0,0,3174,271,2,1/pair/1 2/turn/3,,0,78.122,0,0,0,0
+LoCoMo,conv-48-6,diverse,1,0,1,1,0,0,3174,271,2,1/pair/1 2/turn/3,,0,78.122,0,0,0,0
+LoCoMo,conv-48-6,combined,1,0,1,1,0,0,3174,271,2,1/pair/1 2/turn/3,,0,78.122,0,0,0,0
+LoCoMo,conv-48-7,mixed,1,1,0,0,0,0,3120,63,2,1/pair/3 2/pair/3,,0,133.502,0,0,0,0
+LoCoMo,conv-48-7,agreement,1,1,0,0,0,0,3120,63,2,1/pair/3 2/pair/3,,0,133.502,0,0,0,0
+LoCoMo,conv-48-7,source_only,1,1,0,0,0,0,3173,116,2,1/pair/3 5/session/2,,1,133.502,0,0,0,0
+LoCoMo,conv-48-7,clue_only,1,1,0,0,0,0,3169,112,2,1/pair/3 6/pair/3,,1,133.502,0,0,0,0
+LoCoMo,conv-48-7,diverse,1,1,0,0,0,0,3089,31,1,1/pair/3,,1,133.502,0,0,0,0
+LoCoMo,conv-48-7,combined,1,1,0,0,0,0,3188,131,2,1/pair/3 16/turn/3,,1,133.502,0,0,0,0
+LoCoMo,conv-48-8,mixed,1,0,1,1,0,0,3156,238,2,1/pair/3 2/turn/3,,0,89.798,0,0,0,0
+LoCoMo,conv-48-8,agreement,1,0,1,1,0,0,3156,238,2,1/pair/3 2/turn/3,,0,89.798,0,0,0,0
+LoCoMo,conv-48-8,source_only,1,0,1,1,0,0,3156,238,2,1/pair/3 2/turn/3,,0,89.798,0,0,0,0
+LoCoMo,conv-48-8,clue_only,1,0,1,1,0,0,3147,228,2,1/pair/3 3/pair/1,,1,89.798,0,0,0,0
+LoCoMo,conv-48-8,diverse,1,0,1,1,0,0,3132,214,2,1/pair/3 4/turn/3,,1,89.798,0,0,0,0
+LoCoMo,conv-48-8,combined,1,0,1,1,0,0,3132,214,2,1/pair/3 4/turn/3,,1,89.798,0,0,0,0
+LoCoMo,conv-48-9,mixed,1,0,1,1,0,0,3160,164,2,1/turn/3 2/session/2,,0,161.014,0,0,0,0
+LoCoMo,conv-48-9,agreement,1,0,1,1,0,0,3160,164,2,1/turn/3 2/session/2,,0,161.014,0,0,0,0
+LoCoMo,conv-48-9,source_only,1,0,1,1,0,0,3160,164,2,1/turn/3 2/session/2,,0,161.014,0,0,0,0
+LoCoMo,conv-48-9,clue_only,1,0,1,1,0,0,3107,218,2,1/turn/3 3/turn/3,,1,161.014,0,0,0,0
+LoCoMo,conv-48-9,diverse,1,0,1,1,0,0,3101,213,2,1/turn/3 4/pair/2,,1,161.014,0,0,0,0
+LoCoMo,conv-48-9,combined,1,0,1,1,0,0,3101,213,2,1/turn/3 4/pair/2,,1,161.014,0,0,0,0
+LoCoMo,conv-48-10,mixed,2,0,2,1,0,0,3144,245,2,1/pair/1 2/session/3,,0,113.553,0,0,0,0
+LoCoMo,conv-48-10,agreement,2,0,2,1,0,0,3144,245,2,1/pair/1 2/session/3,,0,113.553,0,0,0,0
+LoCoMo,conv-48-10,source_only,2,0,2,1,0,0,3144,245,2,1/pair/1 2/session/3,,0,113.553,0,0,0,0
+LoCoMo,conv-48-10,clue_only,2,0,2,1,0,0,3108,209,2,1/pair/1 3/session/3,,1,113.553,0,0,0,0
+LoCoMo,conv-48-10,diverse,2,0,2,1,0,0,3108,209,2,1/pair/1 3/session/3,,1,113.553,0,0,0,0
+LoCoMo,conv-48-10,combined,2,0,2,1,0,0,3108,209,2,1/pair/1 3/session/3,,1,113.553,0,0,0,0
+LoCoMo,conv-48-11,mixed,5,3,1,0,0,1,3134,319,2,1/turn/3 2/session/3,24/pair/1,0,79.635,1,0,0,0
+LoCoMo,conv-48-11,agreement,5,3,1,0,0,1,3134,319,2,1/turn/3 2/session/3,24/pair/1,0,79.635,1,0,0,0
+LoCoMo,conv-48-11,source_only,5,3,1,0,0,1,3134,319,2,1/turn/3 2/session/3,24/pair/1,0,79.635,1,0,0,0
+LoCoMo,conv-48-11,clue_only,5,3,1,0,0,1,3134,319,2,1/turn/3 2/session/3,24/pair/1,0,79.635,1,0,0,0
+LoCoMo,conv-48-11,diverse,5,3,1,0,0,1,3134,319,2,1/turn/3 2/session/3,24/pair/1,0,79.635,1,0,0,0
+LoCoMo,conv-48-11,combined,5,3,1,0,0,1,3134,319,2,1/turn/3 2/session/3,24/pair/1,0,79.635,1,0,0,0
+LoCoMo,conv-48-12,mixed,1,0,1,1,0,0,3093,197,2,1/pair/3 2/pair/1,,0,167.923,0,0,0,0
+LoCoMo,conv-48-12,agreement,1,0,1,1,0,0,3093,197,2,1/pair/3 2/pair/1,,0,167.923,0,0,0,0
+LoCoMo,conv-48-12,source_only,1,0,1,1,0,0,3106,210,2,1/pair/3 4/session/2,,1,167.923,0,0,0,0
+LoCoMo,conv-48-12,clue_only,1,0,1,1,0,0,3104,208,2,1/pair/3 7/pair/2,,1,167.923,0,0,0,0
+LoCoMo,conv-48-12,diverse,1,0,1,1,0,0,3138,108,1,1/pair/3,,1,167.923,0,0,0,0
+LoCoMo,conv-48-12,combined,1,0,1,1,0,0,3090,194,2,1/pair/3 8/session/3,,1,167.923,0,0,0,0
+LoCoMo,conv-48-13,mixed,1,0,1,1,0,0,3074,210,2,1/session/2 2/turn/2,,0,92.25,0,0,0,0
+LoCoMo,conv-48-13,agreement,1,0,1,1,0,0,3074,210,2,1/session/2 2/turn/2,,0,92.25,0,0,0,0
+LoCoMo,conv-48-13,source_only,1,0,1,1,0,0,3074,210,2,1/session/2 2/turn/2,,0,92.25,0,0,0,0
+LoCoMo,conv-48-13,clue_only,1,0,1,1,0,0,3115,251,2,1/session/2 3/pair/2,,1,92.25,0,0,0,0
+LoCoMo,conv-48-13,diverse,1,0,1,1,0,0,3115,251,2,1/session/2 3/pair/2,,1,92.25,0,0,0,0
+LoCoMo,conv-48-13,combined,1,0,1,1,0,0,3115,251,2,1/session/2 3/pair/2,,1,92.25,0,0,0,0
+LoCoMo,conv-48-14,mixed,1,0,1,1,0,0,3139,218,2,1/turn/3 2/pair/2,,0,158.07,0,0,0,0
+LoCoMo,conv-48-14,agreement,1,0,1,1,0,0,3139,218,2,1/turn/3 2/pair/2,,0,158.07,0,0,0,0
+LoCoMo,conv-48-14,source_only,1,0,1,1,0,0,3139,218,2,1/turn/3 2/pair/2,,0,158.07,0,0,0,0
+LoCoMo,conv-48-14,clue_only,1,0,1,1,0,0,3116,281,2,1/turn/3 5/pair/2,,1,158.07,0,0,0,0
+LoCoMo,conv-48-14,diverse,1,0,1,1,0,0,3116,281,2,1/turn/3 5/pair/2,,1,158.07,0,0,0,0
+LoCoMo,conv-48-14,combined,1,0,1,1,0,0,3116,281,2,1/turn/3 5/pair/2,,1,158.07,0,0,0,0
+LoCoMo,conv-48-15,mixed,1,0,1,1,0,0,3156,201,2,1/pair/1 2/session/2,,0,77.99,0,0,0,0
+LoCoMo,conv-48-15,agreement,1,0,1,1,0,0,3156,201,2,1/pair/1 2/session/2,,0,77.99,0,0,0,0
+LoCoMo,conv-48-15,source_only,1,0,1,1,0,0,3156,201,2,1/pair/1 2/session/2,,0,77.99,0,0,0,0
+LoCoMo,conv-48-15,clue_only,1,0,1,1,0,0,3192,115,1,1/pair/1,,1,77.99,0,0,0,0
+LoCoMo,conv-48-15,diverse,1,0,1,1,0,0,3192,115,1,1/pair/1,,1,77.99,0,0,0,0
+LoCoMo,conv-48-15,combined,1,0,1,1,0,0,3192,115,1,1/pair/1,,1,77.99,0,0,0,0
+LoCoMo,conv-48-16,mixed,0,0,0,,0,0,3172,285,2,1/session/3 2/pair/1,,0,266.119,0,0,0,0
+LoCoMo,conv-48-16,agreement,0,0,0,,0,0,3152,232,2,1/session/3 4/turn/3,,1,266.119,0,0,0,0
+LoCoMo,conv-48-16,source_only,0,0,0,,0,0,3172,285,2,1/session/3 2/pair/1,,0,266.119,0,0,0,0
+LoCoMo,conv-48-16,clue_only,0,0,0,,0,0,3200,147,1,1/session/3,,1,266.119,0,0,0,0
+LoCoMo,conv-48-16,diverse,0,0,0,,0,0,3200,147,1,1/session/3,,1,266.119,0,0,0,0
+LoCoMo,conv-48-16,combined,0,0,0,,0,0,3182,262,2,1/session/3 17/pair/3,,1,266.119,0,0,0,0
+LoCoMo,conv-48-17,mixed,0,0,0,,0,0,3191,320,2,1/pair/2 2/turn/2,,0,93.157,0,0,0,0
+LoCoMo,conv-48-17,agreement,0,0,0,,0,0,3191,320,2,1/pair/2 2/turn/2,,0,93.157,0,0,0,0
+LoCoMo,conv-48-17,source_only,0,0,0,,0,0,3191,320,2,1/pair/2 2/turn/2,,0,93.157,0,0,0,0
+LoCoMo,conv-48-17,clue_only,0,0,0,,0,0,3191,320,2,1/pair/2 2/turn/2,,0,93.157,0,0,0,0
+LoCoMo,conv-48-17,diverse,0,0,0,,0,0,3191,320,2,1/pair/2 2/turn/2,,0,93.157,0,0,0,0
+LoCoMo,conv-48-17,combined,0,0,0,,0,0,3191,320,2,1/pair/2 2/turn/2,,0,93.157,0,0,0,0
+LoCoMo,conv-48-18,mixed,0,0,0,,0,0,3169,251,2,1/session/3 2/pair/3,,0,76.987,0,0,0,0
+LoCoMo,conv-48-18,agreement,0,0,0,,0,0,3169,251,2,1/session/3 2/pair/3,,0,76.987,0,0,0,0
+LoCoMo,conv-48-18,source_only,0,0,0,,0,0,3169,251,2,1/session/3 2/pair/3,,0,76.987,0,0,0,0
+LoCoMo,conv-48-18,clue_only,0,0,0,,0,0,3169,251,2,1/session/3 2/pair/3,,0,76.987,0,0,0,0
+LoCoMo,conv-48-18,diverse,0,0,0,,0,0,3169,251,2,1/session/3 2/pair/3,,0,76.987,0,0,0,0
+LoCoMo,conv-48-18,combined,0,0,0,,0,0,3169,251,2,1/session/3 2/pair/3,,0,76.987,0,0,0,0
+LoCoMo,conv-48-19,mixed,0,0,0,,0,0,3129,288,2,1/pair/3 2/pair/3,,0,194.562,0,0,0,0
+LoCoMo,conv-48-19,agreement,0,0,0,,0,0,3129,288,2,1/pair/3 2/pair/3,,0,194.562,0,0,0,0
+LoCoMo,conv-48-19,source_only,0,0,0,,0,0,3199,231,2,1/pair/3 4/turn/1,,1,194.562,0,0,0,0
+LoCoMo,conv-48-19,clue_only,0,0,0,,0,0,3129,288,2,1/pair/3 2/pair/3,,0,194.562,0,0,0,0
+LoCoMo,conv-48-19,diverse,0,0,0,,0,0,3083,242,2,1/pair/3 5/turn/3,,1,194.562,0,0,0,0
+LoCoMo,conv-48-19,combined,0,0,0,,0,0,3083,242,2,1/pair/3 5/turn/3,,1,194.562,0,0,0,0
+LoCoMo,conv-49-0,mixed,1,0,1,1,0,0,3140,172,2,1/session/1 2/pair/1,,0,133.765,0,0,0,0
+LoCoMo,conv-49-0,agreement,1,0,1,1,0,0,3140,172,2,1/session/1 2/pair/1,,0,133.765,0,0,0,0
+LoCoMo,conv-49-0,source_only,1,0,1,1,0,0,3140,172,2,1/session/1 2/pair/1,,0,133.765,0,0,0,0
+LoCoMo,conv-49-0,clue_only,1,0,1,1,0,0,3140,172,2,1/session/1 2/pair/1,,0,133.765,0,0,0,0
+LoCoMo,conv-49-0,diverse,1,0,1,1,0,0,3140,172,2,1/session/1 2/pair/1,,0,133.765,0,0,0,0
+LoCoMo,conv-49-0,combined,1,0,1,1,0,0,3140,172,2,1/session/1 2/pair/1,,0,133.765,0,0,0,0
+LoCoMo,conv-49-1,mixed,1,0,1,1,0,0,3076,273,2,1/turn/2 2/pair/2,,0,162.627,0,0,0,0
+LoCoMo,conv-49-1,agreement,1,0,1,1,0,0,3076,273,2,1/turn/2 2/pair/2,,0,162.627,0,0,0,0
+LoCoMo,conv-49-1,source_only,1,0,1,1,0,0,3076,273,2,1/turn/2 2/pair/2,,0,162.627,0,0,0,0
+LoCoMo,conv-49-1,clue_only,1,0,1,1,0,0,3064,261,2,1/turn/2 3/pair/3,,1,162.627,0,0,0,0
+LoCoMo,conv-49-1,diverse,1,0,1,1,0,0,3064,261,2,1/turn/2 3/pair/3,,1,162.627,0,0,0,0
+LoCoMo,conv-49-1,combined,1,0,1,1,0,0,3064,261,2,1/turn/2 3/pair/3,,1,162.627,0,0,0,0
+LoCoMo,conv-49-2,mixed,2,0,2,1,0,0,3160,206,2,1/pair/1 2/pair/3,,0,122.548,0,0,0,0
+LoCoMo,conv-49-2,agreement,2,0,2,1,0,0,3160,206,2,1/pair/1 2/pair/3,,0,122.548,0,0,0,0
+LoCoMo,conv-49-2,source_only,2,0,2,1,0,0,3183,229,2,1/pair/1 3/turn/3,,1,122.548,0,0,0,0
+LoCoMo,conv-49-2,clue_only,2,0,2,1,0,0,3183,229,2,1/pair/1 3/turn/3,,1,122.548,0,0,0,0
+LoCoMo,conv-49-2,diverse,2,0,2,1,0,0,3183,229,2,1/pair/1 3/turn/3,,1,122.548,0,0,0,0
+LoCoMo,conv-49-2,combined,2,0,2,1,0,0,3179,225,2,2/pair/3 3/turn/3,,1,122.548,0,0,0,0
+LoCoMo,conv-49-3,mixed,4,3,1,0,0,0,3083,210,2,1/turn/3 2/session/2,7/turn/3 16/pair/3,0,81.774,3,1,1,0
+LoCoMo,conv-49-3,agreement,4,3,1,0,0,0,3083,210,2,1/turn/3 2/session/2,7/turn/3 16/pair/3,0,81.774,3,1,1,0
+LoCoMo,conv-49-3,source_only,4,3,1,0,0,0,3083,210,2,1/turn/3 2/session/2,7/turn/3 16/pair/3,0,81.774,3,1,1,0
+LoCoMo,conv-49-3,clue_only,4,3,1,0,0,0,3083,210,2,1/turn/3 2/session/2,7/turn/3 16/pair/3,0,81.774,3,1,1,0
+LoCoMo,conv-49-3,diverse,4,3,1,0,0,0,3083,210,2,1/turn/3 2/session/2,7/turn/3 16/pair/3,0,81.774,3,1,1,0
+LoCoMo,conv-49-3,combined,4,3,1,0,0,0,3083,210,2,1/turn/3 2/session/2,7/turn/3 16/pair/3,0,81.774,3,1,1,0
+LoCoMo,conv-49-4,mixed,4,4,1,0,1,0,3175,255,2,1/pair/2 2/pair/2,2/pair/2 15/pair/1,0,214.936,2,0,0,0
+LoCoMo,conv-49-4,agreement,4,4,1,0,1,0,3175,255,2,1/pair/2 2/pair/2,2/pair/2 15/pair/1,0,214.936,2,0,0,0
+LoCoMo,conv-49-4,source_only,4,4,0,0,0,0,3177,256,2,1/pair/2 3/turn/3,2/pair/2 15/pair/1,1,214.936,2,0,0,0
+LoCoMo,conv-49-4,clue_only,4,4,0,0,0,0,3057,284,2,1/pair/2 4/turn/2,2/pair/2 15/pair/1,1,214.936,2,0,0,0
+LoCoMo,conv-49-4,diverse,4,4,0,0,0,0,3057,284,2,1/pair/2 4/turn/2,2/pair/2 15/pair/1,1,214.936,2,0,0,0
+LoCoMo,conv-49-4,combined,4,4,1,0,1,0,3144,223,2,2/pair/2 3/turn/3,2/pair/2 15/pair/1,1,214.936,2,0,0,0
+LoCoMo,conv-49-5,mixed,8,8,0,0,0,0,3111,274,2,1/turn/3 2/pair/3,7/session/3,0,125.844,1,0,0,0
+LoCoMo,conv-49-5,agreement,8,8,0,0,0,0,3111,274,2,1/turn/3 2/pair/3,7/session/3,0,125.844,1,0,0,0
+LoCoMo,conv-49-5,source_only,8,8,0,0,0,0,3111,274,2,1/turn/3 2/pair/3,7/session/3,0,125.844,1,0,0,0
+LoCoMo,conv-49-5,clue_only,8,8,0,0,0,0,3150,313,2,1/turn/3 3/pair/1,7/session/3,1,125.844,1,0,0,0
+LoCoMo,conv-49-5,diverse,8,8,0,0,0,0,3150,313,2,1/turn/3 3/pair/1,7/session/3,1,125.844,1,0,0,0
+LoCoMo,conv-49-5,combined,8,8,0,0,0,0,3150,313,2,1/turn/3 3/pair/1,7/session/3,1,125.844,1,0,0,0
+LoCoMo,conv-49-6,mixed,2,1,2,1,1,0,3192,413,2,1/turn/3 2/session/3,2/session/3,0,72.35,1,1,1,1
+LoCoMo,conv-49-6,agreement,2,1,2,1,1,0,3192,413,2,1/turn/3 2/session/3,2/session/3,0,72.35,1,1,1,1
+LoCoMo,conv-49-6,source_only,2,1,2,1,1,0,3192,413,2,1/turn/3 2/session/3,2/session/3,0,72.35,1,1,1,1
+LoCoMo,conv-49-6,clue_only,2,1,2,1,1,0,3192,413,2,1/turn/3 2/session/3,2/session/3,0,72.35,1,1,1,1
+LoCoMo,conv-49-6,diverse,2,1,2,1,1,0,3192,413,2,1/turn/3 2/session/3,2/session/3,0,72.35,1,1,1,1
+LoCoMo,conv-49-6,combined,2,1,2,1,1,0,3192,413,2,1/turn/3 2/session/3,2/session/3,0,72.35,1,1,1,1
+LoCoMo,conv-49-7,mixed,1,1,1,1,1,0,3101,174,2,1/pair/1 2/session/2,1/pair/1,0,74.417,1,1,1,1
+LoCoMo,conv-49-7,agreement,1,1,1,1,1,0,3101,174,2,1/pair/1 2/session/2,1/pair/1,0,74.417,1,1,1,1
+LoCoMo,conv-49-7,source_only,1,1,1,1,1,0,3101,174,2,1/pair/1 2/session/2,1/pair/1,0,74.417,1,1,1,1
+LoCoMo,conv-49-7,clue_only,1,1,1,1,1,0,3101,174,2,1/pair/1 2/session/2,1/pair/1,0,74.417,1,1,1,1
+LoCoMo,conv-49-7,diverse,1,1,1,1,1,0,3101,174,2,1/pair/1 2/session/2,1/pair/1,0,74.417,1,1,1,1
+LoCoMo,conv-49-7,combined,1,1,1,1,1,0,3101,174,2,1/pair/1 2/session/2,1/pair/1,0,74.417,1,1,1,1
+LoCoMo,conv-49-8,mixed,1,1,0,0,0,0,3184,221,2,1/pair/3 2/pair/3,,0,161.494,0,0,0,0
+LoCoMo,conv-49-8,agreement,1,1,0,0,0,0,3184,221,2,1/pair/3 2/pair/3,,0,161.494,0,0,0,0
+LoCoMo,conv-49-8,source_only,1,1,0,0,0,0,3200,237,2,1/pair/3 3/turn/2,,1,161.494,0,0,0,0
+LoCoMo,conv-49-8,clue_only,1,1,0,0,0,0,3184,221,2,1/pair/3 2/pair/3,,0,161.494,0,0,0,0
+LoCoMo,conv-49-8,diverse,1,1,0,0,0,0,3173,210,2,2/pair/3 3/turn/2,,1,161.494,0,0,0,0
+LoCoMo,conv-49-8,combined,1,1,0,0,0,0,3166,203,2,1/pair/3 9/turn/3,,1,161.494,0,0,0,0
+LoCoMo,conv-49-9,mixed,4,0,4,1,0,0,3128,276,2,1/pair/3 2/pair/3,,0,238.989,0,0,0,0
+LoCoMo,conv-49-9,agreement,4,0,4,1,0,0,3128,276,2,1/pair/3 2/pair/3,,0,238.989,0,0,0,0
+LoCoMo,conv-49-9,source_only,4,0,4,1,0,0,3085,233,2,1/pair/3 3/turn/3,,1,238.989,0,0,0,0
+LoCoMo,conv-49-9,clue_only,4,0,4,1,0,0,3084,232,2,1/pair/3 5/turn/1,,1,238.989,0,0,0,0
+LoCoMo,conv-49-9,diverse,4,0,4,1,0,0,3084,232,2,1/pair/3 5/turn/1,,1,238.989,0,0,0,0
+LoCoMo,conv-49-9,combined,4,0,4,1,0,0,3108,275,2,1/pair/3 10/session/3,,1,238.989,0,0,0,0
+LoCoMo,conv-49-10,mixed,1,0,1,1,0,0,3165,120,2,1/turn/2 2/pair/2,,0,203.753,0,0,0,0
+LoCoMo,conv-49-10,agreement,1,0,1,1,0,0,3165,120,2,1/turn/2 2/pair/2,,0,203.753,0,0,0,0
+LoCoMo,conv-49-10,source_only,1,0,1,1,0,0,3165,120,2,1/turn/2 2/pair/2,,0,203.753,0,0,0,0
+LoCoMo,conv-49-10,clue_only,1,0,0,0,0,1,3057,156,2,1/turn/2 5/turn/3,,1,203.753,0,0,0,0
+LoCoMo,conv-49-10,diverse,1,0,0,0,0,1,3119,217,2,1/turn/2 6/session/2,,1,203.753,0,0,0,0
+LoCoMo,conv-49-10,combined,1,0,0,0,0,1,3071,170,2,1/turn/2 8/pair/3,,1,203.753,0,0,0,0
+LoCoMo,conv-49-11,mixed,2,1,1,0,0,0,3138,207,2,1/session/3 2/session/3,9/turn/3,0,148.523,1,1,1,0
+LoCoMo,conv-49-11,agreement,2,1,1,0,0,0,3138,207,2,1/session/3 2/session/3,9/turn/3,0,148.523,1,1,1,0
+LoCoMo,conv-49-11,source_only,2,1,1,0,0,0,3089,158,2,1/session/3 3/pair/1,9/turn/3,1,148.523,1,1,1,0
+LoCoMo,conv-49-11,clue_only,2,1,1,0,0,0,3138,207,2,1/session/3 2/session/3,9/turn/3,0,148.523,1,1,1,0
+LoCoMo,conv-49-11,diverse,2,1,1,0,0,0,3089,158,2,1/session/3 3/pair/1,9/turn/3,1,148.523,1,1,1,0
+LoCoMo,conv-49-11,combined,2,1,1,0,0,0,3089,158,2,1/session/3 3/pair/1,9/turn/3,1,148.523,1,1,1,0
+LoCoMo,conv-49-12,mixed,1,0,1,1,0,0,3125,265,2,1/pair/2 2/turn/2,,0,93.088,0,0,0,0
+LoCoMo,conv-49-12,agreement,1,0,1,1,0,0,3125,265,2,1/pair/2 2/turn/2,,0,93.088,0,0,0,0
+LoCoMo,conv-49-12,source_only,1,0,1,1,0,0,3125,265,2,1/pair/2 2/turn/2,,0,93.088,0,0,0,0
+LoCoMo,conv-49-12,clue_only,1,0,1,1,0,0,3125,265,2,1/pair/2 2/turn/2,,0,93.088,0,0,0,0
+LoCoMo,conv-49-12,diverse,1,0,1,1,0,0,3125,265,2,1/pair/2 2/turn/2,,0,93.088,0,0,0,0
+LoCoMo,conv-49-12,combined,1,0,1,1,0,0,3125,265,2,1/pair/2 2/turn/2,,0,93.088,0,0,0,0
+LoCoMo,conv-49-13,mixed,1,0,1,1,0,0,3127,261,2,1/pair/3 2/session/3,,0,100.73,0,0,0,0
+LoCoMo,conv-49-13,agreement,1,0,1,1,0,0,3127,261,2,1/pair/3 2/session/3,,0,100.73,0,0,0,0
+LoCoMo,conv-49-13,source_only,1,0,1,1,0,0,3127,261,2,1/pair/3 2/session/3,,0,100.73,0,0,0,0
+LoCoMo,conv-49-13,clue_only,1,0,1,1,0,0,3127,261,2,1/pair/3 2/session/3,,0,100.73,0,0,0,0
+LoCoMo,conv-49-13,diverse,1,0,1,1,0,0,3127,261,2,1/pair/3 2/session/3,,0,100.73,0,0,0,0
+LoCoMo,conv-49-13,combined,1,0,1,1,0,0,3127,261,2,1/pair/3 2/session/3,,0,100.73,0,0,0,0
+LoCoMo,conv-49-14,mixed,1,0,1,1,0,0,3121,243,2,1/turn/3 2/turn/3,,0,302.059,0,0,0,0
+LoCoMo,conv-49-14,agreement,1,0,1,1,0,0,3121,243,2,1/turn/3 2/turn/3,,0,302.059,0,0,0,0
+LoCoMo,conv-49-14,source_only,1,0,1,1,0,0,3106,228,2,1/turn/3 4/pair/2,,1,302.059,0,0,0,0
+LoCoMo,conv-49-14,clue_only,1,0,1,1,0,0,3121,243,2,1/turn/3 2/turn/3,,0,302.059,0,0,0,0
+LoCoMo,conv-49-14,diverse,1,0,1,1,0,0,3139,260,2,1/turn/3 5/pair/1,,1,302.059,0,0,0,0
+LoCoMo,conv-49-14,combined,1,0,1,1,0,0,3120,242,2,1/turn/3 14/session/3,,1,302.059,0,0,0,0
+LoCoMo,conv-49-15,mixed,1,0,1,1,0,0,3112,309,2,1/turn/3 2/turn/2,,0,107.345,0,0,0,0
+LoCoMo,conv-49-15,agreement,1,0,1,1,0,0,3132,228,2,1/turn/3 3/pair/3,,1,107.345,0,0,0,0
+LoCoMo,conv-49-15,source_only,1,0,1,1,0,0,3132,228,2,1/turn/3 3/pair/3,,1,107.345,0,0,0,0
+LoCoMo,conv-49-15,clue_only,1,0,1,1,0,0,3182,278,2,1/turn/3 4/session/3,,1,107.345,0,0,0,0
+LoCoMo,conv-49-15,diverse,1,0,1,1,0,0,3182,278,2,1/turn/3 4/session/3,,1,107.345,0,0,0,0
+LoCoMo,conv-49-15,combined,1,0,1,1,0,0,3182,278,2,1/turn/3 4/session/3,,1,107.345,0,0,0,0
+LoCoMo,conv-49-16,mixed,0,0,0,,0,0,3168,235,2,1/pair/1 2/pair/2,,0,109.298,0,0,0,0
+LoCoMo,conv-49-16,agreement,0,0,0,,0,0,3168,235,2,1/pair/1 2/pair/2,,0,109.298,0,0,0,0
+LoCoMo,conv-49-16,source_only,0,0,0,,0,0,3070,281,2,1/pair/1 3/turn/3,,1,109.298,0,0,0,0
+LoCoMo,conv-49-16,clue_only,0,0,0,,0,0,3168,235,2,1/pair/1 2/pair/2,,0,109.298,0,0,0,0
+LoCoMo,conv-49-16,diverse,0,0,0,,0,0,3070,281,2,1/pair/1 3/turn/3,,1,109.298,0,0,0,0
+LoCoMo,conv-49-16,combined,0,0,0,,0,0,3070,281,2,1/pair/1 3/turn/3,,1,109.298,0,0,0,0
+LoCoMo,conv-49-17,mixed,0,0,0,,0,0,3159,241,2,1/pair/2 2/turn/2,,0,88.785,0,0,0,0
+LoCoMo,conv-49-17,agreement,0,0,0,,0,0,3159,241,2,1/pair/2 2/turn/2,,0,88.785,0,0,0,0
+LoCoMo,conv-49-17,source_only,0,0,0,,0,0,3159,241,2,1/pair/2 2/turn/2,,0,88.785,0,0,0,0
+LoCoMo,conv-49-17,clue_only,0,0,0,,0,0,3159,241,2,1/pair/2 2/turn/2,,0,88.785,0,0,0,0
+LoCoMo,conv-49-17,diverse,0,0,0,,0,0,3159,241,2,1/pair/2 2/turn/2,,0,88.785,0,0,0,0
+LoCoMo,conv-49-17,combined,0,0,0,,0,0,3159,241,2,1/pair/2 2/turn/2,,0,88.785,0,0,0,0
+LoCoMo,conv-49-18,mixed,0,0,0,,0,0,3166,295,2,1/turn/3 2/turn/3,,0,168.866,0,0,0,0
+LoCoMo,conv-49-18,agreement,0,0,0,,0,0,3166,295,2,1/turn/3 2/turn/3,,0,168.866,0,0,0,0
+LoCoMo,conv-49-18,source_only,0,0,0,,0,0,3103,377,2,1/turn/3 3/pair/1,,1,168.866,0,0,0,0
+LoCoMo,conv-49-18,clue_only,0,0,0,,0,0,3166,295,2,1/turn/3 2/turn/3,,0,168.866,0,0,0,0
+LoCoMo,conv-49-18,diverse,0,0,0,,0,0,3103,377,2,1/turn/3 3/pair/1,,1,168.866,0,0,0,0
+LoCoMo,conv-49-18,combined,0,0,0,,0,0,3174,302,2,1/turn/3 6/pair/3,,1,168.866,0,0,0,0
+LoCoMo,conv-49-19,mixed,0,0,0,,0,0,3176,257,2,1/session/2 2/session/3,,0,105.672,0,0,0,0
+LoCoMo,conv-49-19,agreement,0,0,0,,0,0,3176,257,2,1/session/2 2/session/3,,0,105.672,0,0,0,0
+LoCoMo,conv-49-19,source_only,0,0,0,,0,0,3155,236,2,1/session/2 3/turn/2,,1,105.672,0,0,0,0
+LoCoMo,conv-49-19,clue_only,0,0,0,,0,0,3116,197,2,1/session/2 4/pair/1,,1,105.672,0,0,0,0
+LoCoMo,conv-49-19,diverse,0,0,0,,0,0,3116,197,2,1/session/2 4/pair/1,,1,105.672,0,0,0,0
+LoCoMo,conv-49-19,combined,0,0,0,,0,0,3116,197,2,2/session/3 3/turn/2,,1,105.672,0,0,0,0
+LoCoMo,conv-50-0,mixed,1,0,1,1,0,0,3150,311,2,1/turn/3 2/pair/2,,0,139.988,0,0,0,0
+LoCoMo,conv-50-0,agreement,1,0,1,1,0,0,3150,311,2,1/turn/3 2/pair/2,,0,139.988,0,0,0,0
+LoCoMo,conv-50-0,source_only,1,0,1,1,0,0,3150,311,2,1/turn/3 2/pair/2,,0,139.988,0,0,0,0
+LoCoMo,conv-50-0,clue_only,1,0,1,1,0,0,3128,290,2,1/turn/3 3/pair/2,,1,139.988,0,0,0,0
+LoCoMo,conv-50-0,diverse,1,0,1,1,0,0,3128,290,2,1/turn/3 3/pair/2,,1,139.988,0,0,0,0
+LoCoMo,conv-50-0,combined,1,0,1,1,0,0,3128,290,2,1/turn/3 3/pair/2,,1,139.988,0,0,0,0
+LoCoMo,conv-50-1,mixed,1,0,1,1,0,0,3075,349,2,1/pair/1 2/pair/1,,0,338.986,0,0,0,0
+LoCoMo,conv-50-1,agreement,1,0,1,1,0,0,3200,323,2,1/pair/1 3/pair/3,,1,338.986,0,0,0,0
+LoCoMo,conv-50-1,source_only,1,0,1,1,0,0,3074,196,1,1/pair/1,,1,338.986,0,0,0,0
+LoCoMo,conv-50-1,clue_only,1,0,1,1,0,0,3075,349,2,1/pair/1 2/pair/1,,0,338.986,0,0,0,0
+LoCoMo,conv-50-1,diverse,1,0,1,1,0,0,3074,196,1,1/pair/1,,1,338.986,0,0,0,0
+LoCoMo,conv-50-1,combined,1,0,1,1,0,0,3066,340,2,1/pair/1 14/session/3,,1,338.986,0,0,0,0
+LoCoMo,conv-50-2,mixed,2,1,1,0,0,0,3144,240,2,1/pair/3 2/turn/3,3/turn/3,0,111.42,1,1,1,0
+LoCoMo,conv-50-2,agreement,2,1,1,0,0,0,3144,240,2,1/pair/3 2/turn/3,3/turn/3,0,111.42,1,1,1,0
+LoCoMo,conv-50-2,source_only,2,1,1,0,0,0,3144,240,2,1/pair/3 2/turn/3,3/turn/3,0,111.42,1,1,1,0
+LoCoMo,conv-50-2,clue_only,2,1,1,0,0,0,3144,240,2,1/pair/3 2/turn/3,3/turn/3,0,111.42,1,1,1,0
+LoCoMo,conv-50-2,diverse,2,1,1,0,0,0,3144,240,2,1/pair/3 2/turn/3,3/turn/3,0,111.42,1,1,1,0
+LoCoMo,conv-50-2,combined,2,1,1,0,0,0,3144,240,2,1/pair/3 2/turn/3,3/turn/3,0,111.42,1,1,1,0
+LoCoMo,conv-50-3,mixed,3,2,2,0,1,0,3149,281,2,1/session/1 2/session/3,2/session/3,0,289.814,1,0,0,0
+LoCoMo,conv-50-3,agreement,3,2,2,0,1,0,3149,281,2,1/session/1 2/session/3,2/session/3,0,289.814,1,0,0,0
+LoCoMo,conv-50-3,source_only,3,2,1,0,0,0,3145,276,2,1/session/1 4/pair/1,2/session/3,1,289.814,1,0,0,0
+LoCoMo,conv-50-3,clue_only,3,2,1,0,0,0,3181,313,2,1/session/1 5/pair/1,2/session/3,1,289.814,1,0,0,0
+LoCoMo,conv-50-3,diverse,3,2,1,0,0,0,3181,313,2,1/session/1 5/pair/1,2/session/3,1,289.814,1,0,0,0
+LoCoMo,conv-50-3,combined,3,2,2,0,1,0,3148,279,2,2/session/3 4/pair/1,2/session/3,1,289.814,1,0,0,0
+LoCoMo,conv-50-4,mixed,3,3,0,0,0,0,3149,339,2,1/pair/2 2/turn/3,,0,100.539,0,0,0,0
+LoCoMo,conv-50-4,agreement,3,3,0,0,0,0,3149,339,2,1/pair/2 2/turn/3,,0,100.539,0,0,0,0
+LoCoMo,conv-50-4,source_only,3,3,0,0,0,0,3149,339,2,1/pair/2 2/turn/3,,0,100.539,0,0,0,0
+LoCoMo,conv-50-4,clue_only,3,3,0,0,0,0,3149,339,2,1/pair/2 2/turn/3,,0,100.539,0,0,0,0
+LoCoMo,conv-50-4,diverse,3,3,0,0,0,0,3149,339,2,1/pair/2 2/turn/3,,0,100.539,0,0,0,0
+LoCoMo,conv-50-4,combined,3,3,0,0,0,0,3149,339,2,1/pair/2 2/turn/3,,0,100.539,0,0,0,0
+LoCoMo,conv-50-5,mixed,0,0,0,,0,0,3068,246,2,1/turn/3 2/session/3,,0,115.15,0,0,0,0
+LoCoMo,conv-50-5,agreement,0,0,0,,0,0,3068,246,2,1/turn/3 2/session/3,,0,115.15,0,0,0,0
+LoCoMo,conv-50-5,source_only,0,0,0,,0,0,3068,246,2,1/turn/3 2/session/3,,0,115.15,0,0,0,0
+LoCoMo,conv-50-5,clue_only,0,0,0,,0,0,3147,324,2,1/turn/3 4/pair/1,,1,115.15,0,0,0,0
+LoCoMo,conv-50-5,diverse,0,0,0,,0,0,3147,324,2,1/turn/3 4/pair/1,,1,115.15,0,0,0,0
+LoCoMo,conv-50-5,combined,0,0,0,,0,0,3079,257,2,1/turn/3 6/session/3,,1,115.15,0,0,0,0
+LoCoMo,conv-50-6,mixed,0,0,0,,0,0,3171,294,2,1/pair/1 2/pair/3,,0,165.482,0,0,0,0
+LoCoMo,conv-50-6,agreement,0,0,0,,0,0,3171,294,2,1/pair/1 2/pair/3,,0,165.482,0,0,0,0
+LoCoMo,conv-50-6,source_only,0,0,0,,0,0,3146,269,2,1/pair/1 3/turn/1,,1,165.482,0,0,0,0
+LoCoMo,conv-50-6,clue_only,0,0,0,,0,0,3171,294,2,1/pair/1 2/pair/3,,0,165.482,0,0,0,0
+LoCoMo,conv-50-6,diverse,0,0,0,,0,0,3146,269,2,1/pair/1 3/turn/1,,1,165.482,0,0,0,0
+LoCoMo,conv-50-6,combined,0,0,0,,0,0,3141,264,2,1/pair/1 6/session/3,,1,165.482,0,0,0,0
+LoCoMo,conv-50-7,mixed,2,2,0,0,0,0,3094,316,2,1/pair/1 2/turn/2,,0,129.888,0,0,0,0
+LoCoMo,conv-50-7,agreement,2,2,0,0,0,0,3094,316,2,1/pair/1 2/turn/2,,0,129.888,0,0,0,0
+LoCoMo,conv-50-7,source_only,2,2,0,0,0,0,3094,316,2,1/pair/1 2/turn/2,,0,129.888,0,0,0,0
+LoCoMo,conv-50-7,clue_only,2,2,0,0,0,0,3094,316,2,1/pair/1 2/turn/2,,0,129.888,0,0,0,0
+LoCoMo,conv-50-7,diverse,2,2,0,0,0,0,3094,316,2,1/pair/1 2/turn/2,,0,129.888,0,0,0,0
+LoCoMo,conv-50-7,combined,2,2,0,0,0,0,3094,316,2,1/pair/1 2/turn/2,,0,129.888,0,0,0,0
+LoCoMo,conv-50-8,mixed,1,0,1,1,0,0,3046,352,2,1/pair/3 2/pair/3,,0,247.729,0,0,0,0
+LoCoMo,conv-50-8,agreement,1,0,1,1,0,0,3046,352,2,1/pair/3 2/pair/3,,0,247.729,0,0,0,0
+LoCoMo,conv-50-8,source_only,1,0,1,1,0,0,3136,278,2,1/pair/3 4/session/2,,1,247.729,0,0,0,0
+LoCoMo,conv-50-8,clue_only,1,0,1,1,0,0,3046,352,2,1/pair/3 2/pair/3,,0,247.729,0,0,0,0
+LoCoMo,conv-50-8,diverse,1,0,1,1,0,0,3136,147,1,1/pair/3,,1,247.729,0,0,0,0
+LoCoMo,conv-50-8,combined,1,0,1,1,0,0,3123,265,2,1/pair/3 15/session/3,,1,247.729,0,0,0,0
+LoCoMo,conv-50-9,mixed,4,3,1,0,0,0,3094,281,2,1/turn/3 2/turn/3,8/session/3,0,169.655,1,0,0,0
+LoCoMo,conv-50-9,agreement,4,3,1,0,0,0,3094,281,2,1/turn/3 2/turn/3,8/session/3,0,169.655,1,0,0,0
+LoCoMo,conv-50-9,source_only,4,3,1,0,0,0,3114,301,2,1/turn/3 3/session/3,8/session/3,1,169.655,1,0,0,0
+LoCoMo,conv-50-9,clue_only,4,3,1,0,0,0,3094,281,2,1/turn/3 2/turn/3,8/session/3,0,169.655,1,0,0,0
+LoCoMo,conv-50-9,diverse,4,3,1,0,0,0,3114,301,2,1/turn/3 3/session/3,8/session/3,1,169.655,1,0,0,0
+LoCoMo,conv-50-9,combined,4,3,1,0,0,0,3114,301,2,1/turn/3 3/session/3,8/session/3,1,169.655,1,0,0,0
+LoCoMo,conv-50-10,mixed,2,0,2,1,0,0,3141,359,2,1/pair/3 2/turn/3,,0,124.634,0,0,0,0
+LoCoMo,conv-50-10,agreement,2,0,2,1,0,0,3141,359,2,1/pair/3 2/turn/3,,0,124.634,0,0,0,0
+LoCoMo,conv-50-10,source_only,2,0,2,1,0,0,3141,359,2,1/pair/3 2/turn/3,,0,124.634,0,0,0,0
+LoCoMo,conv-50-10,clue_only,2,0,2,1,0,0,3141,359,2,1/pair/3 2/turn/3,,0,124.634,0,0,0,0
+LoCoMo,conv-50-10,diverse,2,0,2,1,0,0,3141,359,2,1/pair/3 2/turn/3,,0,124.634,0,0,0,0
+LoCoMo,conv-50-10,combined,2,0,2,1,0,0,3141,359,2,1/pair/3 2/turn/3,,0,124.634,0,0,0,0
+LoCoMo,conv-50-11,mixed,1,0,1,1,0,0,3197,364,2,1/session/2 2/session/2,,0,158.522,0,0,0,0
+LoCoMo,conv-50-11,agreement,1,0,1,1,0,0,3197,364,2,1/session/2 2/session/2,,0,158.522,0,0,0,0
+LoCoMo,conv-50-11,source_only,1,0,1,1,0,0,3148,315,2,1/session/2 3/pair/1,,1,158.522,0,0,0,0
+LoCoMo,conv-50-11,clue_only,1,0,1,1,0,0,3197,364,2,1/session/2 2/session/2,,0,158.522,0,0,0,0
+LoCoMo,conv-50-11,diverse,1,0,1,1,0,0,3148,315,2,1/session/2 3/pair/1,,1,158.522,0,0,0,0
+LoCoMo,conv-50-11,combined,1,0,1,1,0,0,3148,315,2,1/session/2 3/pair/1,,1,158.522,0,0,0,0
+LoCoMo,conv-50-12,mixed,1,0,1,1,0,0,3111,344,2,1/pair/3 2/pair/3,,0,204.021,0,0,0,0
+LoCoMo,conv-50-12,agreement,1,0,1,1,0,0,3111,344,2,1/pair/3 2/pair/3,,0,204.021,0,0,0,0
+LoCoMo,conv-50-12,source_only,1,0,1,1,0,0,3129,362,2,1/pair/3 3/turn/3,,1,204.021,0,0,0,0
+LoCoMo,conv-50-12,clue_only,1,0,1,1,0,0,3111,344,2,1/pair/3 2/pair/3,,0,204.021,0,0,0,0
+LoCoMo,conv-50-12,diverse,1,0,1,1,0,0,3200,338,2,1/pair/3 6/session/3,,1,204.021,0,0,0,0
+LoCoMo,conv-50-12,combined,1,0,1,1,0,0,3200,338,2,1/pair/3 6/session/3,,1,204.021,0,0,0,0
+LoCoMo,conv-50-13,mixed,1,0,1,1,0,0,3130,259,2,1/pair/3 2/session/1,,0,147.213,0,0,0,0
+LoCoMo,conv-50-13,agreement,1,0,1,1,0,0,3153,282,2,1/pair/3 3/turn/3,,1,147.213,0,0,0,0
+LoCoMo,conv-50-13,source_only,1,0,1,1,0,0,3130,259,2,1/pair/3 2/session/1,,0,147.213,0,0,0,0
+LoCoMo,conv-50-13,clue_only,1,0,1,1,0,0,3135,265,2,1/pair/3 5/pair/3,,1,147.213,0,0,0,0
+LoCoMo,conv-50-13,diverse,1,0,1,1,0,0,3189,319,2,1/pair/3 6/turn/3,,1,147.213,0,0,0,0
+LoCoMo,conv-50-13,combined,1,0,1,1,0,0,3189,319,2,1/pair/3 6/turn/3,,1,147.213,0,0,0,0
+LoCoMo,conv-50-14,mixed,1,0,1,1,0,0,3106,254,2,1/pair/1 2/turn/2,,0,83.257,0,0,0,0
+LoCoMo,conv-50-14,agreement,1,0,1,1,0,0,3106,254,2,1/pair/1 2/turn/2,,0,83.257,0,0,0,0
+LoCoMo,conv-50-14,source_only,1,0,1,1,0,0,3106,254,2,1/pair/1 2/turn/2,,0,83.257,0,0,0,0
+LoCoMo,conv-50-14,clue_only,1,0,1,1,0,0,3106,254,2,1/pair/1 2/turn/2,,0,83.257,0,0,0,0
+LoCoMo,conv-50-14,diverse,1,0,1,1,0,0,3106,254,2,1/pair/1 2/turn/2,,0,83.257,0,0,0,0
+LoCoMo,conv-50-14,combined,1,0,1,1,0,0,3106,254,2,1/pair/1 2/turn/2,,0,83.257,0,0,0,0
+LoCoMo,conv-50-15,mixed,1,0,1,1,0,0,3135,244,2,1/session/3 2/session/3,,0,122.327,0,0,0,0
+LoCoMo,conv-50-15,agreement,1,0,1,1,0,0,3135,244,2,1/session/3 2/session/3,,0,122.327,0,0,0,0
+LoCoMo,conv-50-15,source_only,1,0,1,1,0,0,3068,177,2,1/session/3 3/pair/2,,1,122.327,0,0,0,0
+LoCoMo,conv-50-15,clue_only,1,0,1,1,0,0,3137,245,2,1/session/3 4/turn/2,,1,122.327,0,0,0,0
+LoCoMo,conv-50-15,diverse,1,0,1,1,0,0,3137,245,2,1/session/3 4/turn/2,,1,122.327,0,0,0,0
+LoCoMo,conv-50-15,combined,1,0,1,1,0,0,3137,245,2,1/session/3 4/turn/2,,1,122.327,0,0,0,0
+LoCoMo,conv-50-16,mixed,0,0,0,,0,0,3099,347,2,1/pair/2 2/session/2,,0,92.833,0,0,0,0
+LoCoMo,conv-50-16,agreement,0,0,0,,0,0,3099,347,2,1/pair/2 2/session/2,,0,92.833,0,0,0,0
+LoCoMo,conv-50-16,source_only,0,0,0,,0,0,3099,347,2,1/pair/2 2/session/2,,0,92.833,0,0,0,0
+LoCoMo,conv-50-16,clue_only,0,0,0,,0,0,3099,347,2,1/pair/2 2/session/2,,0,92.833,0,0,0,0
+LoCoMo,conv-50-16,diverse,0,0,0,,0,0,3099,347,2,1/pair/2 2/session/2,,0,92.833,0,0,0,0
+LoCoMo,conv-50-16,combined,0,0,0,,0,0,3099,347,2,1/pair/2 2/session/2,,0,92.833,0,0,0,0
+LoCoMo,conv-50-17,mixed,0,0,0,,0,0,3104,304,2,1/turn/3 2/pair/3,,0,94.474,0,0,0,0
+LoCoMo,conv-50-17,agreement,0,0,0,,0,0,3104,304,2,1/turn/3 2/pair/3,,0,94.474,0,0,0,0
+LoCoMo,conv-50-17,source_only,0,0,0,,0,0,3104,304,2,1/turn/3 2/pair/3,,0,94.474,0,0,0,0
+LoCoMo,conv-50-17,clue_only,0,0,0,,0,0,3104,304,2,1/turn/3 2/pair/3,,0,94.474,0,0,0,0
+LoCoMo,conv-50-17,diverse,0,0,0,,0,0,3104,304,2,1/turn/3 2/pair/3,,0,94.474,0,0,0,0
+LoCoMo,conv-50-17,combined,0,0,0,,0,0,3104,304,2,1/turn/3 2/pair/3,,0,94.474,0,0,0,0
+LoCoMo,conv-50-18,mixed,0,0,0,,0,0,3116,176,2,1/pair/1 2/pair/1,,0,95.74,0,0,0,0
+LoCoMo,conv-50-18,agreement,0,0,0,,0,0,3155,215,2,1/pair/1 3/session/3,,1,95.74,0,0,0,0
+LoCoMo,conv-50-18,source_only,0,0,0,,0,0,3155,215,2,1/pair/1 3/session/3,,1,95.74,0,0,0,0
+LoCoMo,conv-50-18,clue_only,0,0,0,,0,0,3116,176,2,1/pair/1 2/pair/1,,0,95.74,0,0,0,0
+LoCoMo,conv-50-18,diverse,0,0,0,,0,0,3155,215,2,1/pair/1 3/session/3,,1,95.74,0,0,0,0
+LoCoMo,conv-50-18,combined,0,0,0,,0,0,3155,215,2,1/pair/1 3/session/3,,1,95.74,0,0,0,0
+LoCoMo,conv-50-19,mixed,0,0,0,,0,0,3172,220,2,1/pair/2 2/turn/1,,0,110.706,0,0,0,0
+LoCoMo,conv-50-19,agreement,0,0,0,,0,0,3081,255,2,1/pair/2 3/session/3,,1,110.706,0,0,0,0
+LoCoMo,conv-50-19,source_only,0,0,0,,0,0,3172,220,2,1/pair/2 2/turn/1,,0,110.706,0,0,0,0
+LoCoMo,conv-50-19,clue_only,0,0,0,,0,0,3081,255,2,1/pair/2 3/session/3,,1,110.706,0,0,0,0
+LoCoMo,conv-50-19,diverse,0,0,0,,0,0,3081,255,2,1/pair/2 3/session/3,,1,110.706,0,0,0,0
+LoCoMo,conv-50-19,combined,0,0,0,,0,0,3081,255,2,1/pair/2 3/session/3,,1,110.706,0,0,0,0
+LongMemEval,long-00,mixed,2,0,2,1,0,0,3197,737,2,1/pair/2 3/session/2,,0,213.331,0,0,0,0
+LongMemEval,long-00,agreement,2,0,2,1,0,0,3065,604,2,1/pair/2 4/turn/3,,1,213.331,0,0,0,0
+LongMemEval,long-00,source_only,2,0,2,1,0,0,3197,737,2,1/pair/2 3/session/2,,0,213.331,0,0,0,0
+LongMemEval,long-00,clue_only,2,0,2,1,0,0,3197,737,2,1/pair/2 3/session/2,,0,213.331,0,0,0,0
+LongMemEval,long-00,diverse,2,0,2,1,0,0,3197,737,2,1/pair/2 3/session/2,,0,213.331,0,0,0,0
+LongMemEval,long-00,combined,2,0,2,1,0,0,3197,737,2,1/pair/2 3/session/2,,0,213.331,0,0,0,0
+LongMemEval,long-01,mixed,1,0,1,1,0,0,3074,561,1,1/session/3,,0,179.678,0,0,0,0
+LongMemEval,long-01,agreement,1,0,1,1,0,0,3074,561,1,1/session/3,,0,179.678,0,0,0,0
+LongMemEval,long-01,source_only,1,0,1,1,0,0,3074,561,1,1/session/3,,0,179.678,0,0,0,0
+LongMemEval,long-01,clue_only,1,0,1,1,0,0,3074,561,1,1/session/3,,0,179.678,0,0,0,0
+LongMemEval,long-01,diverse,1,0,1,1,0,0,3074,561,1,1/session/3,,0,179.678,0,0,0,0
+LongMemEval,long-01,combined,1,0,1,1,0,0,3074,561,1,1/session/3,,0,179.678,0,0,0,0
+LongMemEval,long-02,mixed,1,1,0,0,0,0,3129,599,1,1/turn/2,,0,174.522,0,0,0,0
+LongMemEval,long-02,agreement,1,1,0,0,0,0,3129,599,1,1/turn/2,,0,174.522,0,0,0,0
+LongMemEval,long-02,source_only,1,1,0,0,0,0,3129,599,1,1/turn/2,,0,174.522,0,0,0,0
+LongMemEval,long-02,clue_only,1,1,0,0,0,0,3129,599,1,1/turn/2,,0,174.522,0,0,0,0
+LongMemEval,long-02,diverse,1,1,0,0,0,0,3129,599,1,1/turn/2,,0,174.522,0,0,0,0
+LongMemEval,long-02,combined,1,1,0,0,0,0,3129,599,1,1/turn/2,,0,174.522,0,0,0,0
+LongMemEval,long-03,mixed,1,1,0,0,0,0,2850,555,1,2/pair/2,1/turn/3,0,378.829,1,1,0,0
+LongMemEval,long-03,agreement,1,1,0,0,0,0,3089,795,2,2/pair/2 27/session/3,1/turn/3,1,378.829,1,1,0,0
+LongMemEval,long-03,source_only,1,1,0,0,0,0,2850,555,1,2/pair/2,1/turn/3,0,378.829,1,1,0,0
+LongMemEval,long-03,clue_only,1,1,0,0,0,0,2850,555,1,2/pair/2,1/turn/3,0,378.829,1,1,0,0
+LongMemEval,long-03,diverse,1,1,0,0,0,0,2850,555,1,2/pair/2,1/turn/3,0,378.829,1,1,0,0
+LongMemEval,long-03,combined,1,1,0,0,0,0,2850,555,1,2/pair/2,1/turn/3,0,378.829,1,1,0,0
+LongMemEval,long-04,mixed,1,0,1,1,0,0,2780,572,1,1/pair/3,,0,327.612,0,0,0,0
+LongMemEval,long-04,agreement,1,0,1,1,0,0,2780,572,1,1/pair/3,,0,327.612,0,0,0,0
+LongMemEval,long-04,source_only,1,0,1,1,0,0,2780,572,1,1/pair/3,,0,327.612,0,0,0,0
+LongMemEval,long-04,clue_only,1,0,1,1,0,0,2780,572,1,1/pair/3,,0,327.612,0,0,0,0
+LongMemEval,long-04,diverse,1,0,1,1,0,0,2780,572,1,1/pair/3,,0,327.612,0,0,0,0
+LongMemEval,long-04,combined,1,0,1,1,0,0,2780,572,1,1/pair/3,,0,327.612,0,0,0,0
+LongMemEval,long-05,mixed,1,0,1,1,0,0,2962,634,1,1/pair/2,,0,225.214,0,0,0,0
+LongMemEval,long-05,agreement,1,0,1,1,0,0,2962,634,1,1/pair/2,,0,225.214,0,0,0,0
+LongMemEval,long-05,source_only,1,0,1,1,0,0,2962,634,1,1/pair/2,,0,225.214,0,0,0,0
+LongMemEval,long-05,clue_only,1,0,1,1,0,0,2962,634,1,1/pair/2,,0,225.214,0,0,0,0
+LongMemEval,long-05,diverse,1,0,1,1,0,0,2962,634,1,1/pair/2,,0,225.214,0,0,0,0
+LongMemEval,long-05,combined,1,0,1,1,0,0,2962,634,1,1/pair/2,,0,225.214,0,0,0,0
+LongMemEval,long-06,mixed,1,0,1,1,0,0,2647,639,1,1/pair/2,,0,243.744,0,0,0,0
+LongMemEval,long-06,agreement,1,0,1,1,0,0,2647,639,1,1/pair/2,,0,243.744,0,0,0,0
+LongMemEval,long-06,source_only,1,0,1,1,0,0,2647,639,1,1/pair/2,,0,243.744,0,0,0,0
+LongMemEval,long-06,clue_only,1,0,1,1,0,0,2647,639,1,1/pair/2,,0,243.744,0,0,0,0
+LongMemEval,long-06,diverse,1,0,1,1,0,0,2647,639,1,1/pair/2,,0,243.744,0,0,0,0
+LongMemEval,long-06,combined,1,0,1,1,0,0,2647,639,1,1/pair/2,,0,243.744,0,0,0,0
+LongMemEval,long-07,mixed,0,0,0,,0,0,2656,743,1,1/turn/3,,0,243.629,0,0,0,0
+LongMemEval,long-07,agreement,0,0,0,,0,0,2656,743,1,1/turn/3,,0,243.629,0,0,0,0
+LongMemEval,long-07,source_only,0,0,0,,0,0,2656,743,1,1/turn/3,,0,243.629,0,0,0,0
+LongMemEval,long-07,clue_only,0,0,0,,0,0,2656,743,1,1/turn/3,,0,243.629,0,0,0,0
+LongMemEval,long-07,diverse,0,0,0,,0,0,2656,743,1,1/turn/3,,0,243.629,0,0,0,0
+LongMemEval,long-07,combined,0,0,0,,0,0,2656,743,1,1/turn/3,,0,243.629,0,0,0,0
+LongMemEval,long-08,mixed,0,0,0,,0,0,2961,764,2,2/pair/2 3/session/3,,0,447.016,0,0,0,0
+LongMemEval,long-08,agreement,0,0,0,,0,0,2961,764,2,2/pair/2 3/session/3,,0,447.016,0,0,0,0
+LongMemEval,long-08,source_only,0,0,0,,0,0,2961,764,2,2/pair/2 3/session/3,,0,447.016,0,0,0,0
+LongMemEval,long-08,clue_only,0,0,0,,0,0,2819,621,1,1/session/3,,1,447.016,0,0,0,0
+LongMemEval,long-08,diverse,0,0,0,,0,0,2819,621,1,1/session/3,,1,447.016,0,0,0,0
+LongMemEval,long-08,combined,0,0,0,,0,0,2819,621,1,1/session/3,,1,447.016,0,0,0,0
+LongMemEval,long-09,mixed,0,0,0,,0,0,2614,579,1,1/pair/2,,0,193.346,0,0,0,0
+LongMemEval,long-09,agreement,0,0,0,,0,0,2614,579,1,1/pair/2,,0,193.346,0,0,0,0
+LongMemEval,long-09,source_only,0,0,0,,0,0,2614,579,1,1/pair/2,,0,193.346,0,0,0,0
+LongMemEval,long-09,clue_only,0,0,0,,0,0,2614,579,1,1/pair/2,,0,193.346,0,0,0,0
+LongMemEval,long-09,diverse,0,0,0,,0,0,2614,579,1,1/pair/2,,0,193.346,0,0,0,0
+LongMemEval,long-09,combined,0,0,0,,0,0,2614,579,1,1/pair/2,,0,193.346,0,0,0,0
+LongMemEval,long-10,mixed,3,1,2,0,0,0,3136,727,1,1/turn/3,,0,232.177,0,0,0,0
+LongMemEval,long-10,agreement,3,1,2,0,0,0,3136,727,1,1/turn/3,,0,232.177,0,0,0,0
+LongMemEval,long-10,source_only,3,1,2,0,0,0,3136,727,1,1/turn/3,,0,232.177,0,0,0,0
+LongMemEval,long-10,clue_only,3,1,2,0,0,0,3136,727,1,1/turn/3,,0,232.177,0,0,0,0
+LongMemEval,long-10,diverse,3,1,2,0,0,0,3136,727,1,1/turn/3,,0,232.177,0,0,0,0
+LongMemEval,long-10,combined,3,1,2,0,0,0,3136,727,1,1/turn/3,,0,232.177,0,0,0,0
+LongMemEval,long-11,mixed,1,0,1,1,0,0,2979,634,1,1/pair/2,,0,252.013,0,0,0,0
+LongMemEval,long-11,agreement,1,0,1,1,0,0,2979,634,1,1/pair/2,,0,252.013,0,0,0,0
+LongMemEval,long-11,source_only,1,0,1,1,0,0,2979,634,1,1/pair/2,,0,252.013,0,0,0,0
+LongMemEval,long-11,clue_only,1,0,1,1,0,0,2979,634,1,1/pair/2,,0,252.013,0,0,0,0
+LongMemEval,long-11,diverse,1,0,1,1,0,0,2979,634,1,1/pair/2,,0,252.013,0,0,0,0
+LongMemEval,long-11,combined,1,0,1,1,0,0,2979,634,1,1/pair/2,,0,252.013,0,0,0,0
+LongMemEval,long-12,mixed,1,0,1,1,0,0,2828,302,1,1/pair/3,,0,285.57,0,0,0,0
+LongMemEval,long-12,agreement,1,0,0,0,0,1,2562,687,2,1/pair/3 8/turn/3,,1,285.57,0,0,0,0
+LongMemEval,long-12,source_only,1,0,1,1,0,0,2828,302,1,1/pair/3,,0,285.57,0,0,0,0
+LongMemEval,long-12,clue_only,1,0,1,1,0,0,2828,302,1,1/pair/3,,0,285.57,0,0,0,0
+LongMemEval,long-12,diverse,1,0,1,1,0,0,2828,302,1,1/pair/3,,0,285.57,0,0,0,0
+LongMemEval,long-12,combined,1,0,0,0,0,1,2562,687,2,1/pair/3 8/turn/3,,1,285.57,0,0,0,0
+LongMemEval,long-13,mixed,1,1,1,1,1,0,3012,564,1,1/turn/2,1/turn/2,0,234.107,1,1,1,1
+LongMemEval,long-13,agreement,1,1,1,1,1,0,3012,564,1,1/turn/2,1/turn/2,0,234.107,1,1,1,1
+LongMemEval,long-13,source_only,1,1,1,1,1,0,3012,564,1,1/turn/2,1/turn/2,0,234.107,1,1,1,1
+LongMemEval,long-13,clue_only,1,1,1,1,1,0,3012,564,1,1/turn/2,1/turn/2,0,234.107,1,1,1,1
+LongMemEval,long-13,diverse,1,1,1,1,1,0,3012,564,1,1/turn/2,1/turn/2,0,234.107,1,1,1,1
+LongMemEval,long-13,combined,1,1,1,1,1,0,3012,564,1,1/turn/2,1/turn/2,0,234.107,1,1,1,1
+LongMemEval,long-14,mixed,1,0,1,1,0,0,2998,553,1,2/turn/3,,0,236.262,0,0,0,0
+LongMemEval,long-14,agreement,1,0,1,1,0,0,2998,553,1,2/turn/3,,0,236.262,0,0,0,0
+LongMemEval,long-14,source_only,1,0,1,1,0,0,2998,553,1,2/turn/3,,0,236.262,0,0,0,0
+LongMemEval,long-14,clue_only,1,0,1,1,0,0,2998,553,1,2/turn/3,,0,236.262,0,0,0,0
+LongMemEval,long-14,diverse,1,0,1,1,0,0,2998,553,1,2/turn/3,,0,236.262,0,0,0,0
+LongMemEval,long-14,combined,1,0,1,1,0,0,2998,553,1,2/turn/3,,0,236.262,0,0,0,0
+LongMemEval,long-15,mixed,1,0,1,1,0,0,3140,646,1,1/session/3,,0,208.663,0,0,0,0
+LongMemEval,long-15,agreement,1,0,1,1,0,0,3140,646,1,1/session/3,,0,208.663,0,0,0,0
+LongMemEval,long-15,source_only,1,0,1,1,0,0,3140,646,1,1/session/3,,0,208.663,0,0,0,0
+LongMemEval,long-15,clue_only,1,0,1,1,0,0,3140,646,1,1/session/3,,0,208.663,0,0,0,0
+LongMemEval,long-15,diverse,1,0,1,1,0,0,3140,646,1,1/session/3,,0,208.663,0,0,0,0
+LongMemEval,long-15,combined,1,0,1,1,0,0,3140,646,1,1/session/3,,0,208.663,0,0,0,0
+LongMemEval,long-16,mixed,1,0,1,1,0,0,2824,323,1,1/pair/3,,0,312.923,0,0,0,0
+LongMemEval,long-16,agreement,1,0,1,1,0,0,3017,517,2,1/pair/3 29/session/3,,1,312.923,0,0,0,0
+LongMemEval,long-16,source_only,1,0,1,1,0,0,2824,323,1,1/pair/3,,0,312.923,0,0,0,0
+LongMemEval,long-16,clue_only,1,0,1,1,0,0,2824,323,1,1/pair/3,,0,312.923,0,0,0,0
+LongMemEval,long-16,diverse,1,0,1,1,0,0,2824,323,1,1/pair/3,,0,312.923,0,0,0,0
+LongMemEval,long-16,combined,1,0,1,1,0,0,2824,323,1,1/pair/3,,0,312.923,0,0,0,0
+LongMemEval,long-17,mixed,2,0,2,1,0,0,3067,635,1,1/turn/2,,0,205.236,0,0,0,0
+LongMemEval,long-17,agreement,2,0,2,1,0,0,3067,635,1,1/turn/2,,0,205.236,0,0,0,0
+LongMemEval,long-17,source_only,2,0,2,1,0,0,3067,635,1,1/turn/2,,0,205.236,0,0,0,0
+LongMemEval,long-17,clue_only,2,0,2,1,0,0,3067,635,1,1/turn/2,,0,205.236,0,0,0,0
+LongMemEval,long-17,diverse,2,0,2,1,0,0,3067,635,1,1/turn/2,,0,205.236,0,0,0,0
+LongMemEval,long-17,combined,2,0,2,1,0,0,3067,635,1,1/turn/2,,0,205.236,0,0,0,0
+LongMemEval,long-18,mixed,2,0,1,0,0,1,2932,598,1,1/turn/3,,0,191.646,0,0,0,0
+LongMemEval,long-18,agreement,2,0,1,0,0,1,2932,598,1,1/turn/3,,0,191.646,0,0,0,0
+LongMemEval,long-18,source_only,2,0,1,0,0,1,2932,598,1,1/turn/3,,0,191.646,0,0,0,0
+LongMemEval,long-18,clue_only,2,0,1,0,0,1,2932,598,1,1/turn/3,,0,191.646,0,0,0,0
+LongMemEval,long-18,diverse,2,0,1,0,0,1,2932,598,1,1/turn/3,,0,191.646,0,0,0,0
+LongMemEval,long-18,combined,2,0,1,0,0,1,2932,598,1,1/turn/3,,0,191.646,0,0,0,0
+LongMemEval,long-19,mixed,2,1,2,1,1,0,3139,678,1,1/turn/3,1/turn/3,0,193.76,1,1,1,1
+LongMemEval,long-19,agreement,2,1,2,1,1,0,3139,678,1,1/turn/3,1/turn/3,0,193.76,1,1,1,1
+LongMemEval,long-19,source_only,2,1,2,1,1,0,3139,678,1,1/turn/3,1/turn/3,0,193.76,1,1,1,1
+LongMemEval,long-19,clue_only,2,1,2,1,1,0,3139,678,1,1/turn/3,1/turn/3,0,193.76,1,1,1,1
+LongMemEval,long-19,diverse,2,1,2,1,1,0,3139,678,1,1/turn/3,1/turn/3,0,193.76,1,1,1,1
+LongMemEval,long-19,combined,2,1,2,1,1,0,3139,678,1,1/turn/3,1/turn/3,0,193.76,1,1,1,1
+LongMemEval,long-20,mixed,2,1,2,1,1,0,2667,697,1,1/session/3,1/session/3,0,178.457,1,1,1,1
+LongMemEval,long-20,agreement,2,1,2,1,1,0,2667,697,1,1/session/3,1/session/3,0,178.457,1,1,1,1
+LongMemEval,long-20,source_only,2,1,2,1,1,0,2667,697,1,1/session/3,1/session/3,0,178.457,1,1,1,1
+LongMemEval,long-20,clue_only,2,1,2,1,1,0,2667,697,1,1/session/3,1/session/3,0,178.457,1,1,1,1
+LongMemEval,long-20,diverse,2,1,2,1,1,0,2667,697,1,1/session/3,1/session/3,0,178.457,1,1,1,1
+LongMemEval,long-20,combined,2,1,2,1,1,0,2667,697,1,1/session/3,1/session/3,0,178.457,1,1,1,1
+LongMemEval,long-21,mixed,2,2,1,0,1,0,2897,682,1,1/turn/3,1/turn/3 2/pair/3,0,169.124,2,1,0,0
+LongMemEval,long-21,agreement,2,2,1,0,1,0,2897,682,1,1/turn/3,1/turn/3 2/pair/3,0,169.124,2,1,0,0
+LongMemEval,long-21,source_only,2,2,1,0,1,0,2897,682,1,1/turn/3,1/turn/3 2/pair/3,0,169.124,2,1,0,0
+LongMemEval,long-21,clue_only,2,2,1,0,1,0,2897,682,1,1/turn/3,1/turn/3 2/pair/3,0,169.124,2,1,0,0
+LongMemEval,long-21,diverse,2,2,1,0,1,0,2897,682,1,1/turn/3,1/turn/3 2/pair/3,0,169.124,2,1,0,0
+LongMemEval,long-21,combined,2,2,1,0,1,0,2897,682,1,1/turn/3,1/turn/3 2/pair/3,0,169.124,2,1,0,0
+LongMemEval,long-22,mixed,2,1,0,0,0,1,3018,694,1,1/pair/2,3/pair/2,0,184.901,1,1,1,0
+LongMemEval,long-22,agreement,2,1,0,0,0,1,3018,694,1,1/pair/2,3/pair/2,0,184.901,1,1,1,0
+LongMemEval,long-22,source_only,2,1,0,0,0,1,3018,694,1,1/pair/2,3/pair/2,0,184.901,1,1,1,0
+LongMemEval,long-22,clue_only,2,1,0,0,0,1,3018,694,1,1/pair/2,3/pair/2,0,184.901,1,1,1,0
+LongMemEval,long-22,diverse,2,1,0,0,0,1,3018,694,1,1/pair/2,3/pair/2,0,184.901,1,1,1,0
+LongMemEval,long-22,combined,2,1,0,0,0,1,3018,694,1,1/pair/2,3/pair/2,0,184.901,1,1,1,0
+LongMemEval,long-23,mixed,2,1,2,1,1,0,3027,527,1,1/turn/3,1/turn/3,0,212.907,1,1,1,1
+LongMemEval,long-23,agreement,2,1,2,1,1,0,3027,527,1,1/turn/3,1/turn/3,0,212.907,1,1,1,1
+LongMemEval,long-23,source_only,2,1,2,1,1,0,3027,527,1,1/turn/3,1/turn/3,0,212.907,1,1,1,1
+LongMemEval,long-23,clue_only,2,1,2,1,1,0,3027,527,1,1/turn/3,1/turn/3,0,212.907,1,1,1,1
+LongMemEval,long-23,diverse,2,1,2,1,1,0,3027,527,1,1/turn/3,1/turn/3,0,212.907,1,1,1,1
+LongMemEval,long-23,combined,2,1,2,1,1,0,3027,527,1,1/turn/3,1/turn/3,0,212.907,1,1,1,1
+LongMemEval,long-24,mixed,0,0,0,,0,0,3147,502,1,1/session/3,,0,214.146,0,0,0,0
+LongMemEval,long-24,agreement,0,0,0,,0,0,3147,502,1,1/session/3,,0,214.146,0,0,0,0
+LongMemEval,long-24,source_only,0,0,0,,0,0,3147,502,1,1/session/3,,0,214.146,0,0,0,0
+LongMemEval,long-24,clue_only,0,0,0,,0,0,3147,502,1,1/session/3,,0,214.146,0,0,0,0
+LongMemEval,long-24,diverse,0,0,0,,0,0,3147,502,1,1/session/3,,0,214.146,0,0,0,0
+LongMemEval,long-24,combined,0,0,0,,0,0,3147,502,1,1/session/3,,0,214.146,0,0,0,0
+LongMemEval,long-25,mixed,3,0,3,1,0,0,2991,544,1,3/turn/2,,0,256.136,0,0,0,0
+LongMemEval,long-25,agreement,3,0,3,1,0,0,2991,544,1,3/turn/2,,0,256.136,0,0,0,0
+LongMemEval,long-25,source_only,3,0,3,1,0,0,2991,544,1,3/turn/2,,0,256.136,0,0,0,0
+LongMemEval,long-25,clue_only,3,0,3,1,0,0,2991,544,1,3/turn/2,,0,256.136,0,0,0,0
+LongMemEval,long-25,diverse,3,0,3,1,0,0,2991,544,1,3/turn/2,,0,256.136,0,0,0,0
+LongMemEval,long-25,combined,3,0,3,1,0,0,2991,544,1,3/turn/2,,0,256.136,0,0,0,0
+LongMemEval,long-26,mixed,1,1,0,0,0,0,3141,682,1,2/pair/2,1/session/3,0,261.098,1,1,0,0
+LongMemEval,long-26,agreement,1,1,0,0,0,0,3141,682,1,2/pair/2,1/session/3,0,261.098,1,1,0,0
+LongMemEval,long-26,source_only,1,1,0,0,0,0,3141,682,1,2/pair/2,1/session/3,0,261.098,1,1,0,0
+LongMemEval,long-26,clue_only,1,1,0,0,0,0,3141,682,1,2/pair/2,1/session/3,0,261.098,1,1,0,0
+LongMemEval,long-26,diverse,1,1,0,0,0,0,3141,682,1,2/pair/2,1/session/3,0,261.098,1,1,0,0
+LongMemEval,long-26,combined,1,1,0,0,0,0,3141,682,1,2/pair/2,1/session/3,0,261.098,1,1,0,0
+LongMemEval,long-27,mixed,1,1,1,1,1,0,3029,717,1,1/pair/3,1/pair/3,0,246.746,1,1,1,1
+LongMemEval,long-27,agreement,1,1,1,1,1,0,3029,717,1,1/pair/3,1/pair/3,0,246.746,1,1,1,1
+LongMemEval,long-27,source_only,1,1,1,1,1,0,3029,717,1,1/pair/3,1/pair/3,0,246.746,1,1,1,1
+LongMemEval,long-27,clue_only,1,1,1,1,1,0,3029,717,1,1/pair/3,1/pair/3,0,246.746,1,1,1,1
+LongMemEval,long-27,diverse,1,1,1,1,1,0,3029,717,1,1/pair/3,1/pair/3,0,246.746,1,1,1,1
+LongMemEval,long-27,combined,1,1,1,1,1,0,3029,717,1,1/pair/3,1/pair/3,0,246.746,1,1,1,1
+LongMemEval,long-28,mixed,2,1,1,0,0,0,2523,674,1,1/pair/3,2/turn/2,0,221.846,1,1,1,0
+LongMemEval,long-28,agreement,2,1,1,0,0,0,2523,674,1,1/pair/3,2/turn/2,0,221.846,1,1,1,0
+LongMemEval,long-28,source_only,2,1,1,0,0,0,2523,674,1,1/pair/3,2/turn/2,0,221.846,1,1,1,0
+LongMemEval,long-28,clue_only,2,1,1,0,0,0,2523,674,1,1/pair/3,2/turn/2,0,221.846,1,1,1,0
+LongMemEval,long-28,diverse,2,1,1,0,0,0,2523,674,1,1/pair/3,2/turn/2,0,221.846,1,1,1,0
+LongMemEval,long-28,combined,2,1,1,0,0,0,2523,674,1,1/pair/3,2/turn/2,0,221.846,1,1,1,0
+LongMemEval,long-29,mixed,2,1,2,1,1,0,2980,632,1,1/turn/3,1/turn/3,0,241.749,1,1,1,1
+LongMemEval,long-29,agreement,2,1,2,1,1,0,2980,632,1,1/turn/3,1/turn/3,0,241.749,1,1,1,1
+LongMemEval,long-29,source_only,2,1,2,1,1,0,2980,632,1,1/turn/3,1/turn/3,0,241.749,1,1,1,1
+LongMemEval,long-29,clue_only,2,1,2,1,1,0,2980,632,1,1/turn/3,1/turn/3,0,241.749,1,1,1,1
+LongMemEval,long-29,diverse,2,1,2,1,1,0,2980,632,1,1/turn/3,1/turn/3,0,241.749,1,1,1,1
+LongMemEval,long-29,combined,2,1,2,1,1,0,2980,632,1,1/turn/3,1/turn/3,0,241.749,1,1,1,1
+LongMemEval,long-30,mixed,2,1,1,0,1,1,2643,685,1,1/pair/3,1/pair/3,0,192.295,1,1,1,1
+LongMemEval,long-30,agreement,2,1,1,0,1,1,2643,685,1,1/pair/3,1/pair/3,0,192.295,1,1,1,1
+LongMemEval,long-30,source_only,2,1,1,0,1,1,2643,685,1,1/pair/3,1/pair/3,0,192.295,1,1,1,1
+LongMemEval,long-30,clue_only,2,1,1,0,1,1,2643,685,1,1/pair/3,1/pair/3,0,192.295,1,1,1,1
+LongMemEval,long-30,diverse,2,1,1,0,1,1,2643,685,1,1/pair/3,1/pair/3,0,192.295,1,1,1,1
+LongMemEval,long-30,combined,2,1,1,0,1,1,2643,685,1,1/pair/3,1/pair/3,0,192.295,1,1,1,1
+LongMemEval,long-31,mixed,0,0,0,,0,0,3189,0,0,,,0,357.705,0,0,0,0
+LongMemEval,long-31,agreement,0,0,0,,0,0,3189,0,0,,,0,357.705,0,0,0,0
+LongMemEval,long-31,source_only,0,0,0,,0,0,3189,0,0,,,0,357.705,0,0,0,0
+LongMemEval,long-31,clue_only,0,0,0,,0,0,3189,0,0,,,0,357.705,0,0,0,0
+LongMemEval,long-31,diverse,0,0,0,,0,0,3189,0,0,,,0,357.705,0,0,0,0
+LongMemEval,long-31,combined,0,0,0,,0,0,3189,0,0,,,0,357.705,0,0,0,0
+LongMemEval,long-32,mixed,0,0,0,,0,0,3020,576,1,1/pair/3,,0,192.562,0,0,0,0
+LongMemEval,long-32,agreement,0,0,0,,0,0,3020,576,1,1/pair/3,,0,192.562,0,0,0,0
+LongMemEval,long-32,source_only,0,0,0,,0,0,3020,576,1,1/pair/3,,0,192.562,0,0,0,0
+LongMemEval,long-32,clue_only,0,0,0,,0,0,3020,576,1,1/pair/3,,0,192.562,0,0,0,0
+LongMemEval,long-32,diverse,0,0,0,,0,0,3020,576,1,1/pair/3,,0,192.562,0,0,0,0
+LongMemEval,long-32,combined,0,0,0,,0,0,3020,576,1,1/pair/3,,0,192.562,0,0,0,0
+LongMemEval,long-33,mixed,2,0,2,1,0,0,3134,688,1,2/turn/2,,0,286.395,0,0,0,0
+LongMemEval,long-33,agreement,2,0,2,1,0,0,3106,661,2,3/pair/3 31/session/3,,1,286.395,0,0,0,0
+LongMemEval,long-33,source_only,2,0,2,1,0,0,3134,688,1,2/turn/2,,0,286.395,0,0,0,0
+LongMemEval,long-33,clue_only,2,0,2,1,0,0,3134,688,1,2/turn/2,,0,286.395,0,0,0,0
+LongMemEval,long-33,diverse,2,0,2,1,0,0,3134,688,1,2/turn/2,,0,286.395,0,0,0,0
+LongMemEval,long-33,combined,2,0,2,1,0,0,2857,411,1,3/pair/3,,1,286.395,0,0,0,0
+LongMemEval,long-34,mixed,3,1,2,0,0,0,3133,467,1,1/turn/3,2/turn/1,0,282.793,1,1,1,0
+LongMemEval,long-34,agreement,3,1,2,0,0,0,3115,726,2,1/turn/3 8/session/3,2/turn/1,1,282.793,1,1,1,0
+LongMemEval,long-34,source_only,3,1,2,0,0,0,3133,467,1,1/turn/3,2/turn/1,0,282.793,1,1,1,0
+LongMemEval,long-34,clue_only,3,1,2,0,0,0,3133,467,1,1/turn/3,2/turn/1,0,282.793,1,1,1,0
+LongMemEval,long-34,diverse,3,1,2,0,0,0,3133,467,1,1/turn/3,2/turn/1,0,282.793,1,1,1,0
+LongMemEval,long-34,combined,3,1,2,0,0,0,3115,726,2,1/turn/3 8/session/3,2/turn/1,1,282.793,1,1,1,0
+LongMemEval,long-35,mixed,2,0,2,1,0,0,3052,628,1,1/pair/3,,0,199.355,0,0,0,0
+LongMemEval,long-35,agreement,2,0,2,1,0,0,3052,628,1,1/pair/3,,0,199.355,0,0,0,0
+LongMemEval,long-35,source_only,2,0,2,1,0,0,3052,628,1,1/pair/3,,0,199.355,0,0,0,0
+LongMemEval,long-35,clue_only,2,0,2,1,0,0,3052,628,1,1/pair/3,,0,199.355,0,0,0,0
+LongMemEval,long-35,diverse,2,0,2,1,0,0,3052,628,1,1/pair/3,,0,199.355,0,0,0,0
+LongMemEval,long-35,combined,2,0,2,1,0,0,3052,628,1,1/pair/3,,0,199.355,0,0,0,0
+LongMemEval,long-36,mixed,2,0,2,1,0,0,3165,709,1,1/pair/1,,0,146.479,0,0,0,0
+LongMemEval,long-36,agreement,2,0,2,1,0,0,3165,709,1,1/pair/1,,0,146.479,0,0,0,0
+LongMemEval,long-36,source_only,2,0,2,1,0,0,3165,709,1,1/pair/1,,0,146.479,0,0,0,0
+LongMemEval,long-36,clue_only,2,0,2,1,0,0,3165,709,1,1/pair/1,,0,146.479,0,0,0,0
+LongMemEval,long-36,diverse,2,0,2,1,0,0,3165,709,1,1/pair/1,,0,146.479,0,0,0,0
+LongMemEval,long-36,combined,2,0,2,1,0,0,3165,709,1,1/pair/1,,0,146.479,0,0,0,0
+LongMemEval,long-37,mixed,2,1,1,0,1,1,2651,644,1,1/turn/3,1/turn/3,0,234.285,1,1,1,1
+LongMemEval,long-37,agreement,2,1,1,0,1,1,2651,644,1,1/turn/3,1/turn/3,0,234.285,1,1,1,1
+LongMemEval,long-37,source_only,2,1,1,0,1,1,2651,644,1,1/turn/3,1/turn/3,0,234.285,1,1,1,1
+LongMemEval,long-37,clue_only,2,1,1,0,1,1,2651,644,1,1/turn/3,1/turn/3,0,234.285,1,1,1,1
+LongMemEval,long-37,diverse,2,1,1,0,1,1,2651,644,1,1/turn/3,1/turn/3,0,234.285,1,1,1,1
+LongMemEval,long-37,combined,2,1,1,0,1,1,2651,644,1,1/turn/3,1/turn/3,0,234.285,1,1,1,1
+LongMemEval,long-38,mixed,2,0,2,1,0,0,2908,759,1,1/session/3,,0,254.646,0,0,0,0
+LongMemEval,long-38,agreement,2,0,2,1,0,0,2908,759,1,1/session/3,,0,254.646,0,0,0,0
+LongMemEval,long-38,source_only,2,0,2,1,0,0,2908,759,1,1/session/3,,0,254.646,0,0,0,0
+LongMemEval,long-38,clue_only,2,0,2,1,0,0,2908,759,1,1/session/3,,0,254.646,0,0,0,0
+LongMemEval,long-38,diverse,2,0,2,1,0,0,2908,759,1,1/session/3,,0,254.646,0,0,0,0
+LongMemEval,long-38,combined,2,0,2,1,0,0,2908,759,1,1/session/3,,0,254.646,0,0,0,0
+LongMemEval,long-39,mixed,0,0,0,,0,0,3184,672,2,1/pair/3 7/turn/3,,0,275.749,0,0,0,0
+LongMemEval,long-39,agreement,0,0,0,,0,0,3184,672,2,1/pair/3 7/turn/3,,0,275.749,0,0,0,0
+LongMemEval,long-39,source_only,0,0,0,,0,0,3184,672,2,1/pair/3 7/turn/3,,0,275.749,0,0,0,0
+LongMemEval,long-39,clue_only,0,0,0,,0,0,3055,542,1,1/pair/3,,1,275.749,0,0,0,0
+LongMemEval,long-39,diverse,0,0,0,,0,0,3055,542,1,1/pair/3,,1,275.749,0,0,0,0
+LongMemEval,long-39,combined,0,0,0,,0,0,3055,542,1,1/pair/3,,1,275.749,0,0,0,0
+LongMemEval,long-40,mixed,0,0,0,,0,0,2925,536,1,1/turn/3,,0,274.352,0,0,0,0
+LongMemEval,long-40,agreement,0,0,0,,0,0,3171,783,2,1/turn/3 23/session/3,,1,274.352,0,0,0,0
+LongMemEval,long-40,source_only,0,0,0,,0,0,2925,536,1,1/turn/3,,0,274.352,0,0,0,0
+LongMemEval,long-40,clue_only,0,0,0,,0,0,2925,536,1,1/turn/3,,0,274.352,0,0,0,0
+LongMemEval,long-40,diverse,0,0,0,,0,0,2925,536,1,1/turn/3,,0,274.352,0,0,0,0
+LongMemEval,long-40,combined,0,0,0,,0,0,2925,536,1,1/turn/3,,0,274.352,0,0,0,0
+LongMemEval,long-41,mixed,1,0,1,1,0,0,2824,433,1,1/pair/1,,0,268.029,0,0,0,0
+LongMemEval,long-41,agreement,1,0,1,1,0,0,3148,758,2,1/pair/1 7/pair/2,,1,268.029,0,0,0,0
+LongMemEval,long-41,source_only,1,0,1,1,0,0,2824,433,1,1/pair/1,,0,268.029,0,0,0,0
+LongMemEval,long-41,clue_only,1,0,1,1,0,0,2824,433,1,1/pair/1,,0,268.029,0,0,0,0
+LongMemEval,long-41,diverse,1,0,1,1,0,0,2824,433,1,1/pair/1,,0,268.029,0,0,0,0
+LongMemEval,long-41,combined,1,0,1,1,0,0,3127,737,2,1/pair/1 23/session/3,,1,268.029,0,0,0,0
+LongMemEval,long-42,mixed,1,0,1,1,0,0,3193,563,2,1/pair/2 8/session/3,,0,264.687,0,0,0,0
+LongMemEval,long-42,agreement,1,0,1,1,0,0,3193,563,2,1/pair/2 8/session/3,,0,264.687,0,0,0,0
+LongMemEval,long-42,source_only,1,0,1,1,0,0,3193,563,2,1/pair/2 8/session/3,,0,264.687,0,0,0,0
+LongMemEval,long-42,clue_only,1,0,1,1,0,0,3193,563,2,1/pair/2 8/session/3,,0,264.687,0,0,0,0
+LongMemEval,long-42,diverse,1,0,1,1,0,0,3193,563,2,1/pair/2 8/session/3,,0,264.687,0,0,0,0
+LongMemEval,long-42,combined,1,0,1,1,0,0,3193,563,2,1/pair/2 8/session/3,,0,264.687,0,0,0,0
+LongMemEval,long-43,mixed,1,0,1,1,0,0,3023,590,2,2/session/3 4/pair/2,,0,271.273,0,0,0,0
+LongMemEval,long-43,agreement,1,0,1,1,0,0,2923,490,2,2/session/3 5/turn/3,,1,271.273,0,0,0,0
+LongMemEval,long-43,source_only,1,0,1,1,0,0,3023,590,2,2/session/3 4/pair/2,,0,271.273,0,0,0,0
+LongMemEval,long-43,clue_only,1,0,1,1,0,0,3023,590,2,2/session/3 4/pair/2,,0,271.273,0,0,0,0
+LongMemEval,long-43,diverse,1,0,1,1,0,0,3023,590,2,2/session/3 4/pair/2,,0,271.273,0,0,0,0
+LongMemEval,long-43,combined,1,0,1,1,0,0,2923,490,2,2/session/3 5/turn/3,,1,271.273,0,0,0,0
+LongMemEval,long-44,mixed,1,0,1,1,0,0,2610,674,1,1/turn/3,,0,317.549,0,0,0,0
+LongMemEval,long-44,agreement,1,0,1,1,0,0,2610,674,1,1/turn/3,,0,317.549,0,0,0,0
+LongMemEval,long-44,source_only,1,0,1,1,0,0,2610,674,1,1/turn/3,,0,317.549,0,0,0,0
+LongMemEval,long-44,clue_only,1,0,1,1,0,0,2610,674,1,1/turn/3,,0,317.549,0,0,0,0
+LongMemEval,long-44,diverse,1,0,1,1,0,0,2610,674,1,1/turn/3,,0,317.549,0,0,0,0
+LongMemEval,long-44,combined,1,0,1,1,0,0,2610,674,1,1/turn/3,,0,317.549,0,0,0,0
+LongMemEval,long-45,mixed,1,0,1,1,0,0,2796,500,2,1/session/3 2/turn/2,,0,265.633,0,0,0,0
+LongMemEval,long-45,agreement,1,0,1,1,0,0,2796,500,2,1/session/3 2/turn/2,,0,265.633,0,0,0,0
+LongMemEval,long-45,source_only,1,0,1,1,0,0,2796,500,2,1/session/3 2/turn/2,,0,265.633,0,0,0,0
+LongMemEval,long-45,clue_only,1,0,1,1,0,0,2796,500,2,1/session/3 2/turn/2,,0,265.633,0,0,0,0
+LongMemEval,long-45,diverse,1,0,1,1,0,0,2796,500,2,1/session/3 2/turn/2,,0,265.633,0,0,0,0
+LongMemEval,long-45,combined,1,0,1,1,0,0,2796,500,2,1/session/3 2/turn/2,,0,265.633,0,0,0,0
+LongMemEval,long-46,mixed,1,0,1,1,0,0,3091,550,1,1/pair/3,,0,506.333,0,0,0,0
+LongMemEval,long-46,agreement,1,0,1,1,0,0,2831,723,2,1/pair/3 5/session/3,,1,506.333,0,0,0,0
+LongMemEval,long-46,source_only,1,0,1,1,0,0,3091,550,1,1/pair/3,,0,506.333,0,0,0,0
+LongMemEval,long-46,clue_only,1,0,1,1,0,0,3091,550,1,1/pair/3,,0,506.333,0,0,0,0
+LongMemEval,long-46,diverse,1,0,1,1,0,0,3091,550,1,1/pair/3,,0,506.333,0,0,0,0
+LongMemEval,long-46,combined,1,0,1,1,0,0,2880,772,2,1/pair/3 10/session/3,,1,506.333,0,0,0,0
+LongMemEval,long-47,mixed,1,0,1,1,0,0,3160,587,1,1/session/3,,0,234.658,0,0,0,0
+LongMemEval,long-47,agreement,1,0,1,1,0,0,3160,587,1,1/session/3,,0,234.658,0,0,0,0
+LongMemEval,long-47,source_only,1,0,1,1,0,0,3160,587,1,1/session/3,,0,234.658,0,0,0,0
+LongMemEval,long-47,clue_only,1,0,1,1,0,0,3160,587,1,1/session/3,,0,234.658,0,0,0,0
+LongMemEval,long-47,diverse,1,0,1,1,0,0,3160,587,1,1/session/3,,0,234.658,0,0,0,0
+LongMemEval,long-47,combined,1,0,1,1,0,0,3160,587,1,1/session/3,,0,234.658,0,0,0,0
+LongMemEval,long-48,mixed,1,0,1,1,0,0,2876,477,2,2/turn/2 3/turn/3,,0,260.692,0,0,0,0
+LongMemEval,long-48,agreement,1,0,1,1,0,0,2876,477,2,2/turn/2 3/turn/3,,0,260.692,0,0,0,0
+LongMemEval,long-48,source_only,1,0,1,1,0,0,2981,581,1,1/session/3,,1,260.692,0,0,0,0
+LongMemEval,long-48,clue_only,1,0,1,1,0,0,2876,477,2,2/turn/2 3/turn/3,,0,260.692,0,0,0,0
+LongMemEval,long-48,diverse,1,0,1,1,0,0,2981,581,1,1/session/3,,1,260.692,0,0,0,0
+LongMemEval,long-48,combined,1,0,1,1,0,0,2981,581,1,1/session/3,,1,260.692,0,0,0,0
+LongMemEval,long-49,mixed,1,0,1,1,0,0,2938,519,1,2/turn/3,,0,246.597,0,0,0,0
+LongMemEval,long-49,agreement,1,0,1,1,0,0,2938,519,1,2/turn/3,,0,246.597,0,0,0,0
+LongMemEval,long-49,source_only,1,0,1,1,0,0,2938,519,1,2/turn/3,,0,246.597,0,0,0,0
+LongMemEval,long-49,clue_only,1,0,1,1,0,0,2938,519,1,2/turn/3,,0,246.597,0,0,0,0
+LongMemEval,long-49,diverse,1,0,1,1,0,0,2938,519,1,2/turn/3,,0,246.597,0,0,0,0
+LongMemEval,long-49,combined,1,0,1,1,0,0,2938,519,1,2/turn/3,,0,246.597,0,0,0,0

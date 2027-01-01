@@ -1,0 +1,146 @@
+[
+  [
+    "personal",
+    "user_first",
+    "Which brand of tea did I say I prefer?",
+    "In our previous chat about my tea preferences, remind me which brand was my favorite."
+  ],
+  [
+    "personal",
+    "user_first",
+    "Where did I park the car?",
+    "Looking back at our earlier conversation about my car, can you recall the parking location?"
+  ],
+  [
+    "personal",
+    "user_first",
+    "What was my reason for declining the offer?",
+    "What did I tell you about why I turned down the offer?"
+  ],
+  [
+    "personal",
+    "user_first",
+    "Which event did I sign up for?",
+    "Did you catch which event I registered for?"
+  ],
+  [
+    "personal",
+    "user_first",
+    "How did I like the bread I baked?",
+    "I tried your recipe. What did I say about how the bread turned out?"
+  ],
+  [
+    "personal",
+    "user_first",
+    "Which novel did I recommend to my sister?",
+    "Can you remember the title of the book I suggested to my sister?"
+  ],
+  [
+    "assistant",
+    "pair_keyword",
+    "What camera did you recommend for wildlife?",
+    "Which camera was your pick for wildlife photography?"
+  ],
+  [
+    "assistant",
+    "pair_keyword",
+    "What did you say was the last train home?",
+    "From our previous conversation, remind me of the last train home."
+  ],
+  [
+    "assistant",
+    "pair_keyword",
+    "Which flowers did you suggest planting?",
+    "Can you repeat the flower choices from your garden plan?"
+  ],
+  [
+    "assistant",
+    "pair_keyword",
+    "What database did you use in your answer?",
+    "What database was in the sample project from your last reply?"
+  ],
+  [
+    "assistant",
+    "pair_keyword",
+    "How did you explain tides to me?",
+    "Could I see the tides explanation from last time again?"
+  ],
+  [
+    "assistant",
+    "pair_keyword",
+    "What was the second tip you gave me for studying?",
+    "From our earlier chat, can you recall the second study tip?"
+  ],
+  [
+    "new_advice",
+    "user_first",
+    "Given my preferences, can you suggest a day trip?",
+    "I want your recommendations for a new day trip based on my interests."
+  ],
+  [
+    "new_advice",
+    "user_first",
+    "Use my pantry list to suggest a new dinner.",
+    "What is your advice for cooking something new using my pantry ingredients?"
+  ],
+  [
+    "new_advice",
+    "user_first",
+    "Plan a new workout for my current routine.",
+    "Could you make a fresh workout based on the routine I told you about?"
+  ],
+  [
+    "new_advice",
+    "user_first",
+    "What new project would suit my skills?",
+    "I'd like your ideas for a new project tailored to my skills."
+  ],
+  [
+    "mixed",
+    "both",
+    "What city did I pick and which hotel did you suggest?",
+    "Match my chosen city to the hotel from your last answer."
+  ],
+  [
+    "mixed",
+    "both",
+    "Compare my spending limit with the price you quoted.",
+    "How far was my budget from your estimate?"
+  ],
+  [
+    "mixed",
+    "both",
+    "What error did I report and what fix did you recommend?",
+    "Pair my original error message with your proposed solution."
+  ],
+  [
+    "mixed",
+    "both",
+    "Which book did I finish and which one did you suggest next?",
+    "Repeat both my last completed title and your next reading recommendation."
+  ],
+  [
+    "ambiguous",
+    "unknown",
+    "What was the restaurant called?",
+    "From our previous conversation, remind me of the restaurant name."
+  ],
+  [
+    "ambiguous",
+    "unknown",
+    "What time was the ferry?",
+    "Can you recall the ferry departure from our last chat?"
+  ],
+  [
+    "ambiguous",
+    "unknown",
+    "Which version was that?",
+    "What version came up last time?"
+  ],
+  [
+    "ambiguous",
+    "unknown",
+    "Can you remind me about the blue one?",
+    "What was that blue one again?"
+  ]
+]

@@ -1,0 +1,11 @@
+dataset,mode,misses,pool,shortlist,first,feasible,chosen,complete,lost_prior_mark
+LoCoMo,lexical,53,19,8,2,8,2,1,0
+LoCoMo,neighbors,53,19,11,5,11,5,3,0
+LoCoMo,rrf,53,19,16,2,16,2,1,0
+LoCoMo,semantic8,53,19,16,6,16,6,2,0
+LoCoMo,semantic,53,19,13,6,13,6,3,0
+LongMemEval,lexical,16,14,13,8,10,6,4,2
+LongMemEval,neighbors,16,14,5,0,5,0,0,0
+LongMemEval,rrf,16,14,13,4,11,3,2,1
+LongMemEval,semantic8,16,14,13,2,11,2,0,1
+LongMemEval,semantic,16,14,13,2,10,2,0,1

@@ -1,0 +1,8 @@
+key,group,pair,day,cue,lexical,combined,pair_cost,remaining,fits,completes
+8c18457d,temporal-reasoning,53,2023-03-29,spread,2,2,595,1068,1,1
+gpt4_4fc4f797,temporal-reasoning,189,2023-04-23,spread,2,3,758,1110,1,1
+gpt4_468eb064,temporal-reasoning,63,2023-04-11,recent,3,2,522,1016,1,1
+gpt4_8c8961ae,temporal-reasoning,104,2023-05-28,spread,12,12,604,1001,1,1
+9bbe84a2,knowledge-update,70,2023-09-30,spread,5,2,808,1371,1,0
+25e5aa4f,single-session-user,195,2023-05-29,none,9,9,739,997,1,1
+c7dc5443,knowledge-update,222,2023-06-30,recent,1,1,833,800,0,0

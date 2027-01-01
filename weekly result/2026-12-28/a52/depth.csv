@@ -1,0 +1,14 @@
+key,position,speaker,common_terms,unseen_rank,session_seen,closest_other_hit
+gpt4_59c863d7,451,user,0,,1,1
+gpt4_a56e767c,61,user,0,,1,
+gpt4_a56e767c,65,user,0,,1,
+gpt4_a56e767c,71,user,0,,1,
+gpt4_2f8be40d,56,user,0,,1,3
+2788b940,10,user,0,,1,1
+2788b940,431,user,0,,1,2
+9d25d4e0,332,user,0,,1,1
+gpt4_194be4b3,6,user,0,,1,
+gpt4_731e37d7,245,user,0,,1,1
+gpt4_731e37d7,257,user,0,,0,11
+bf659f65,328,user,1,7,1,1
+92a0aa75,312,user,0,,1,6

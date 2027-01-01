@@ -1,0 +1,11 @@
+dataset,key,route,reason,lexical,neighbors,semantic,exact,intent,adaptive
+LoCoMo,conv-30-1,semantic,fallback,0,0,1,1,1,1
+LoCoMo,conv-44-13,semantic,fallback,1,0,0,0,0,0
+LoCoMo,conv-47-11,lexical,quantity_time,0,1,1,1,0,0
+LoCoMo,conv-47-15,semantic,fallback,0,1,0,0,0,0
+LoCoMo,conv-48-0,semantic,fallback,0,1,0,0,0,0
+LoCoMo,conv-49-7,semantic,fallback,0,0,1,1,1,1
+LongMemEval,long-19,lexical,quantity_time,1,0,0,0,1,1
+LongMemEval,long-23,lexical,quantity_time,1,0,0,0,1,1
+LongMemEval,long-28,lexical,quantity_time,1,0,0,0,1,1
+LongMemEval,long-29,lexical,exact,1,0,0,1,1,1

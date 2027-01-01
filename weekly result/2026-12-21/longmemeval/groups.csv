@@ -1,0 +1,10 @@
+﻿group,n
+all,50
+answerable,42
+abstention,8
+single-session-user,9
+single-session-assistant,9
+single-session-preference,8
+multi-session,8
+temporal-reasoning,8
+knowledge-update,8

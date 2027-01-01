@@ -1,0 +1,67 @@
+code,grade,note
+b5efe81932bf4df7,partial,One age only without a name
+bb2f1683b3ff3336,full,Both ages correctly assigned
+26669a56a55861a2,full,Matches duration
+278c597da2c0eaa3,wrong,One month contradicts a few
+80c53583c07d327e,ambiguous,Exact duration unspecified
+45c3b3b7d339c0cc,wrong,Wrong paint type
+7191a0c8b35bf8b2,wrong,No specific item identified
+a331567d5a1d325d,full,All four supplies
+f7788f1214aa572b,full,All four supplies plus knife to verify
+265446d157a258e7,full,Correct internship with employer detail to verify
+95abd650d363a28f,full,Correct internship
+cf14fd707bdb0bc2,full,Correct internship
+ea70cf039db95ad2,wrong,Explicitly attributes acceptance to Jon
+429fbab6432da533,partial,Sushi only matches
+504fb4551da42875,partial,Identifies chicken pot pie only
+bab69c529a8fd12e,partial,Chicken pot pie but misses other specific foods
+cb108690b49505f5,wrong,No reference food identified
+13eb4e9488ebc75c,full,Correct passion
+4e8e229a84f36da3,wrong,Omits fantasy
+69cf7f05c16ddc9c,full,Fantasy identified with book focus to verify
+bba19f9eaaa48838,full,Fantasy identified with book focus to verify
+0c0083d1a7ae1596,partial,Reading without the setting
+2c32606c5b3fb62b,partial,Reading without the setting
+8d7d2c2139f518f9,full,Reading under covers
+e4265860e24bdc12,partial,Reading without the setting
+26ef84272bc799ed,full,Correct name
+0251c656cfb7e410,wrong,Neither genre
+4d23ffcfccfcb914,partial,Action only among other genres
+74b5ca702e233cf5,full,Both genres
+a4be9f759ddd8e91,wrong,Neither genre
+60f0b9360a075605,partial,Progress and support but original motivation unclear
+9007babd52049d9b,partial,Progress but missing support
+9d66dc2cd69526bd,partial,Mentors suggest support but omits progress
+abf1de9751bff3b9,partial,Progress and support but goals do not specify why she started
+24ace7afc3dec27d,wrong,Wrong breed
+2eb2b1c77c1887cd,wrong,Wrong breed
+b51df180058b03f8,partial,Chihuahua mix only among incorrect breeds
+497e5b182296c1a1,wrong,Wrong month
+b6bf309c54ab763b,wrong,Wrong month
+1b8bd0652ac5fb08,full,Correct genre
+78fef903b5213ff9,partial,Broader genre only
+a3c3b1ad0916ded2,full,Correct genre
+1adf20e7f28efe3f,full,Phuket with retreat detail to verify
+44879fd54f48ea50,full,Correct destination
+812ba7d1268d946e,full,Phuket with retreat detail to verify
+3408832147061d41,full,Correct painting and setting
+7512a25fa6662bf6,wrong,Collage instead of cactus
+7b53f2e4f0bc0abf,wrong,Collage instead of cactus
+d8d010bde3a02a4f,wrong,Collage instead of cactus
+0fb97f843061a330,wrong,Media given without abstract style
+870bff17404a2889,wrong,Media given without abstract style
+2c3c73819a3842ce,wrong,Neither value
+2e74774bd5d1c5b3,wrong,No requested values named
+3d48ca92f8584293,wrong,Neither value
+04545d9dbb739492,wrong,Anchor date instead of prior week
+313c625a15ca5558,ambiguous,Possible prior calendar week but exact day unspecified
+c2540730a29f3f0a,wrong,August 17 was Thursday so weekday contradicts date
+f51e180009ad47d3,wrong,Last night does not identify prior week
+00b5e0beef683f6d,wrong,Reverses recipient and sender
+3e9c5b46a4bff75f,partial,Cindy only
+d7cd02c9108e680a,partial,Cindy only
+df056419ad43d03d,partial,Cindy only
+93c3e8df34a254fe,partial,Coconut milk ice cream only matches
+a2e15c861845859f,partial,Coconut milk ice cream only
+ab64bb72d840f6b2,wrong,Tart absent from reference
+e0557a3d315cabec,partial,Coconut milk ice cream only

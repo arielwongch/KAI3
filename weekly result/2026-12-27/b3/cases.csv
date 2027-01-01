@@ -1,0 +1,961 @@
+history,mode,day,role,text,kinds,expected,emitted,failed_fields
+parking pass-0,b2,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-0,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-0,b2,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-0,b2,4,user,Maybe my parking pass is Cedar.,,[],[],parking pass
+parking pass-0,b2,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-0,b2,6,user,My parking pass became Drift on day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",[],parking pass
+parking pass-0,b2,7,user,"To clarify, on day 4 my parking pass was Elm.",correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-0,b2,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-0,b2,9,user,Sam says my parking pass is Fog.,,[],[],parking pass
+parking pass-0,b2,10,user,My parking pass is Fir and my access badge is Plum.,set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""parking pass"",""value"":""Fir and my access badge is Plum"",""effective"":10,""source"":10}]",parking pass|access badge
+parking pass-0,b2,11,user,My parking pass is gone?,,[],[],parking pass|access badge
+parking pass-0,b2,12,user,Don't forget my parking pass.,,[],[],parking pass|access badge
+parking pass-0,b2,13,user,On day 18 my parking pass is Future.,,[],[],parking pass|access badge
+parking pass-0,b2,14,user,Please drop my parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",[],parking pass|access badge
+parking pass-0,b2,15,assistant,My parking pass is Stone.,,[],[],parking pass|access badge
+parking pass-0,b2,16,user,My parking pass is back to Atlas!,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""back to Atlas"",""effective"":16,""source"":16}]",parking pass|access badge
+parking pass-0,b2,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",[],parking pass|access badge
+parking pass-0,b2,18,user,I wish my parking pass was Pinecone.,,[],[],parking pass|access badge
+parking pass-0,b2,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass|access badge
+parking pass-0,b2,20,user,I gave up my parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",[],parking pass|access badge
+parking pass-1,b2,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-1,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-1,b2,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-1,b2,4,user,Maybe my parking pass is Cedar.,,[],[],parking pass
+parking pass-1,b2,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-1,b2,6,user,I now use parking pass: Drift since day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",[],parking pass
+parking pass-1,b2,7,user,I meant parking pass was Elm as of day 4.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-1,b2,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-1,b2,9,user,Sam says my parking pass is Fog.,,[],[],parking pass
+parking pass-1,b2,10,user,I changed my parking pass to Fir. My access badge is Plum.,set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],parking pass|access badge
+parking pass-1,b2,11,user,My parking pass is gone?,,[],[],parking pass|access badge
+parking pass-1,b2,12,user,Don't forget my parking pass.,,[],[],parking pass|access badge
+parking pass-1,b2,13,user,On day 18 my parking pass is Future.,,[],[],parking pass|access badge
+parking pass-1,b2,14,user,I no longer have a parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",[],parking pass|access badge
+parking pass-1,b2,15,assistant,My parking pass is Stone.,,[],[],parking pass|access badge
+parking pass-1,b2,16,user,My parking pass is Atlas.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+parking pass-1,b2,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",[],parking pass|access badge
+parking pass-1,b2,18,user,I wish my parking pass was Pinecone.,,[],[],parking pass|access badge
+parking pass-1,b2,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass|access badge
+parking pass-1,b2,20,user,My parking pass was withdrawn.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":""withdrawn"",""effective"":20,""source"":20}]",parking pass|access badge
+parking pass-2,b2,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-2,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-2,b2,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-2,b2,4,user,Maybe my parking pass is Cedar.,,[],[],parking pass
+parking pass-2,b2,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-2,b2,6,user,Starting day 4 my parking pass is Drift!,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",[],parking pass
+parking pass-2,b2,7,user,Correction: my parking pass should be Elm since day 4.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-2,b2,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-2,b2,9,user,Sam says my parking pass is Fog.,,[],[],parking pass
+parking pass-2,b2,10,user,Update: my access badge is Plum; my parking pass is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10}]",[],parking pass|access badge
+parking pass-2,b2,11,user,My parking pass is gone?,,[],[],parking pass|access badge
+parking pass-2,b2,12,user,Don't forget my parking pass.,,[],[],parking pass|access badge
+parking pass-2,b2,13,user,On day 18 my parking pass is Future.,,[],[],parking pass|access badge
+parking pass-2,b2,14,user,My parking pass is no longer valid.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":""no longer valid"",""effective"":14,""source"":14}]",parking pass|access badge
+parking pass-2,b2,15,assistant,My parking pass is Stone.,,[],[],parking pass|access badge
+parking pass-2,b2,16,user,I switched my parking pass to Atlas.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+parking pass-2,b2,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",[],parking pass|access badge
+parking pass-2,b2,18,user,I wish my parking pass was Pinecone.,,[],[],parking pass|access badge
+parking pass-2,b2,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass|access badge
+parking pass-2,b2,20,user,Remove my parking pass and forget my access badge.,withdrawal withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",[],parking pass|access badge
+parking pass-3,b2,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-3,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-3,b2,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-3,b2,4,user,Maybe my parking pass is Cedar.,,[],[],parking pass
+parking pass-3,b2,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-3,b2,6,user,I've had Drift as my parking pass since day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",[],parking pass
+parking pass-3,b2,7,user,The day 4 entry for my parking pass should say Elm.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-3,b2,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-3,b2,9,user,Sam says my parking pass is Fog.,,[],[],parking pass
+parking pass-3,b2,10,user,"My parking pass is Fir, my access badge is Plum.",set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],parking pass|access badge
+parking pass-3,b2,11,user,My parking pass is gone?,,[],[],parking pass|access badge
+parking pass-3,b2,12,user,Don't forget my parking pass.,,[],[],parking pass|access badge
+parking pass-3,b2,13,user,On day 18 my parking pass is Future.,,[],[],parking pass|access badge
+parking pass-3,b2,14,user,Please strike my parking pass off the list.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",[],parking pass|access badge
+parking pass-3,b2,15,assistant,My parking pass is Stone.,,[],[],parking pass|access badge
+parking pass-3,b2,16,user,I'm using Atlas again for my parking pass.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],parking pass|access badge
+parking pass-3,b2,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",[],parking pass|access badge
+parking pass-3,b2,18,user,I wish my parking pass was Pinecone.,,[],[],parking pass|access badge
+parking pass-3,b2,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass|access badge
+parking pass-3,b2,20,user,I don't have my parking pass anymore.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",[],parking pass|access badge
+locker code-0,b2,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-0,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-0,b2,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-0,b2,4,user,Maybe my locker code is Cedar.,,[],[],locker code
+locker code-0,b2,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-0,b2,6,user,My locker code became Drift on day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",[],locker code
+locker code-0,b2,7,user,"To clarify, on day 4 my locker code was Elm.",correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-0,b2,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-0,b2,9,user,Sam says my locker code is Fog.,,[],[],locker code
+locker code-0,b2,10,user,My locker code is Fir and my access badge is Plum.,set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""locker code"",""value"":""Fir and my access badge is Plum"",""effective"":10,""source"":10}]",locker code|access badge
+locker code-0,b2,11,user,My locker code is gone?,,[],[],locker code|access badge
+locker code-0,b2,12,user,Don't forget my locker code.,,[],[],locker code|access badge
+locker code-0,b2,13,user,On day 18 my locker code is Future.,,[],[],locker code|access badge
+locker code-0,b2,14,user,Please drop my locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",[],locker code|access badge
+locker code-0,b2,15,assistant,My locker code is Stone.,,[],[],locker code|access badge
+locker code-0,b2,16,user,My locker code is back to Atlas!,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""back to Atlas"",""effective"":16,""source"":16}]",locker code|access badge
+locker code-0,b2,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",[],locker code|access badge
+locker code-0,b2,18,user,I wish my locker code was Pinecone.,,[],[],locker code|access badge
+locker code-0,b2,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code|access badge
+locker code-0,b2,20,user,I gave up my locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",[],locker code|access badge
+locker code-1,b2,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-1,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-1,b2,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-1,b2,4,user,Maybe my locker code is Cedar.,,[],[],locker code
+locker code-1,b2,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-1,b2,6,user,I now use locker code: Drift since day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",[],locker code
+locker code-1,b2,7,user,I meant locker code was Elm as of day 4.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-1,b2,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-1,b2,9,user,Sam says my locker code is Fog.,,[],[],locker code
+locker code-1,b2,10,user,I changed my locker code to Fir. My access badge is Plum.,set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],locker code|access badge
+locker code-1,b2,11,user,My locker code is gone?,,[],[],locker code|access badge
+locker code-1,b2,12,user,Don't forget my locker code.,,[],[],locker code|access badge
+locker code-1,b2,13,user,On day 18 my locker code is Future.,,[],[],locker code|access badge
+locker code-1,b2,14,user,I no longer have a locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",[],locker code|access badge
+locker code-1,b2,15,assistant,My locker code is Stone.,,[],[],locker code|access badge
+locker code-1,b2,16,user,My locker code is Atlas.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+locker code-1,b2,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",[],locker code|access badge
+locker code-1,b2,18,user,I wish my locker code was Pinecone.,,[],[],locker code|access badge
+locker code-1,b2,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code|access badge
+locker code-1,b2,20,user,My locker code was withdrawn.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":""withdrawn"",""effective"":20,""source"":20}]",locker code|access badge
+locker code-2,b2,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-2,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-2,b2,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-2,b2,4,user,Maybe my locker code is Cedar.,,[],[],locker code
+locker code-2,b2,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-2,b2,6,user,Starting day 4 my locker code is Drift!,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",[],locker code
+locker code-2,b2,7,user,Correction: my locker code should be Elm since day 4.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-2,b2,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-2,b2,9,user,Sam says my locker code is Fog.,,[],[],locker code
+locker code-2,b2,10,user,Update: my access badge is Plum; my locker code is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10}]",[],locker code|access badge
+locker code-2,b2,11,user,My locker code is gone?,,[],[],locker code|access badge
+locker code-2,b2,12,user,Don't forget my locker code.,,[],[],locker code|access badge
+locker code-2,b2,13,user,On day 18 my locker code is Future.,,[],[],locker code|access badge
+locker code-2,b2,14,user,My locker code is no longer valid.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":""no longer valid"",""effective"":14,""source"":14}]",locker code|access badge
+locker code-2,b2,15,assistant,My locker code is Stone.,,[],[],locker code|access badge
+locker code-2,b2,16,user,I switched my locker code to Atlas.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+locker code-2,b2,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",[],locker code|access badge
+locker code-2,b2,18,user,I wish my locker code was Pinecone.,,[],[],locker code|access badge
+locker code-2,b2,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code|access badge
+locker code-2,b2,20,user,Remove my locker code and forget my access badge.,withdrawal withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",[],locker code|access badge
+locker code-3,b2,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-3,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-3,b2,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-3,b2,4,user,Maybe my locker code is Cedar.,,[],[],locker code
+locker code-3,b2,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-3,b2,6,user,I've had Drift as my locker code since day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",[],locker code
+locker code-3,b2,7,user,The day 4 entry for my locker code should say Elm.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-3,b2,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-3,b2,9,user,Sam says my locker code is Fog.,,[],[],locker code
+locker code-3,b2,10,user,"My locker code is Fir, my access badge is Plum.",set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],locker code|access badge
+locker code-3,b2,11,user,My locker code is gone?,,[],[],locker code|access badge
+locker code-3,b2,12,user,Don't forget my locker code.,,[],[],locker code|access badge
+locker code-3,b2,13,user,On day 18 my locker code is Future.,,[],[],locker code|access badge
+locker code-3,b2,14,user,Please strike my locker code off the list.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",[],locker code|access badge
+locker code-3,b2,15,assistant,My locker code is Stone.,,[],[],locker code|access badge
+locker code-3,b2,16,user,I'm using Atlas again for my locker code.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],locker code|access badge
+locker code-3,b2,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",[],locker code|access badge
+locker code-3,b2,18,user,I wish my locker code was Pinecone.,,[],[],locker code|access badge
+locker code-3,b2,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code|access badge
+locker code-3,b2,20,user,I don't have my locker code anymore.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",[],locker code|access badge
+library card-0,b2,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-0,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-0,b2,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-0,b2,4,user,Maybe my library card is Cedar.,,[],[],library card
+library card-0,b2,5,assistant,My library card is Cloud?,,[],[],library card
+library card-0,b2,6,user,My library card became Drift on day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",[],library card
+library card-0,b2,7,user,"To clarify, on day 4 my library card was Elm.",correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-0,b2,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-0,b2,9,user,Sam says my library card is Fog.,,[],[],library card
+library card-0,b2,10,user,My library card is Fir and my access badge is Plum.,set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""library card"",""value"":""Fir and my access badge is Plum"",""effective"":10,""source"":10}]",library card|access badge
+library card-0,b2,11,user,My library card is gone?,,[],[],library card|access badge
+library card-0,b2,12,user,Don't forget my library card.,,[],[],library card|access badge
+library card-0,b2,13,user,On day 18 my library card is Future.,,[],[],library card|access badge
+library card-0,b2,14,user,Please drop my library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",[],library card|access badge
+library card-0,b2,15,assistant,My library card is Stone.,,[],[],library card|access badge
+library card-0,b2,16,user,My library card is back to Atlas!,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""back to Atlas"",""effective"":16,""source"":16}]",library card|access badge
+library card-0,b2,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",[],library card|access badge
+library card-0,b2,18,user,I wish my library card was Pinecone.,,[],[],library card|access badge
+library card-0,b2,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card|access badge
+library card-0,b2,20,user,I gave up my library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",[],library card|access badge
+library card-1,b2,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-1,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-1,b2,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-1,b2,4,user,Maybe my library card is Cedar.,,[],[],library card
+library card-1,b2,5,assistant,My library card is Cloud?,,[],[],library card
+library card-1,b2,6,user,I now use library card: Drift since day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",[],library card
+library card-1,b2,7,user,I meant library card was Elm as of day 4.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-1,b2,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-1,b2,9,user,Sam says my library card is Fog.,,[],[],library card
+library card-1,b2,10,user,I changed my library card to Fir. My access badge is Plum.,set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],library card|access badge
+library card-1,b2,11,user,My library card is gone?,,[],[],library card|access badge
+library card-1,b2,12,user,Don't forget my library card.,,[],[],library card|access badge
+library card-1,b2,13,user,On day 18 my library card is Future.,,[],[],library card|access badge
+library card-1,b2,14,user,I no longer have a library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",[],library card|access badge
+library card-1,b2,15,assistant,My library card is Stone.,,[],[],library card|access badge
+library card-1,b2,16,user,My library card is Atlas.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+library card-1,b2,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",[],library card|access badge
+library card-1,b2,18,user,I wish my library card was Pinecone.,,[],[],library card|access badge
+library card-1,b2,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card|access badge
+library card-1,b2,20,user,My library card was withdrawn.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":""withdrawn"",""effective"":20,""source"":20}]",library card|access badge
+library card-2,b2,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-2,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-2,b2,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-2,b2,4,user,Maybe my library card is Cedar.,,[],[],library card
+library card-2,b2,5,assistant,My library card is Cloud?,,[],[],library card
+library card-2,b2,6,user,Starting day 4 my library card is Drift!,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",[],library card
+library card-2,b2,7,user,Correction: my library card should be Elm since day 4.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-2,b2,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-2,b2,9,user,Sam says my library card is Fog.,,[],[],library card
+library card-2,b2,10,user,Update: my access badge is Plum; my library card is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10}]",[],library card|access badge
+library card-2,b2,11,user,My library card is gone?,,[],[],library card|access badge
+library card-2,b2,12,user,Don't forget my library card.,,[],[],library card|access badge
+library card-2,b2,13,user,On day 18 my library card is Future.,,[],[],library card|access badge
+library card-2,b2,14,user,My library card is no longer valid.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":""no longer valid"",""effective"":14,""source"":14}]",library card|access badge
+library card-2,b2,15,assistant,My library card is Stone.,,[],[],library card|access badge
+library card-2,b2,16,user,I switched my library card to Atlas.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+library card-2,b2,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",[],library card|access badge
+library card-2,b2,18,user,I wish my library card was Pinecone.,,[],[],library card|access badge
+library card-2,b2,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card|access badge
+library card-2,b2,20,user,Remove my library card and forget my access badge.,withdrawal withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",[],library card|access badge
+library card-3,b2,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-3,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-3,b2,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-3,b2,4,user,Maybe my library card is Cedar.,,[],[],library card
+library card-3,b2,5,assistant,My library card is Cloud?,,[],[],library card
+library card-3,b2,6,user,I've had Drift as my library card since day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",[],library card
+library card-3,b2,7,user,The day 4 entry for my library card should say Elm.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-3,b2,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-3,b2,9,user,Sam says my library card is Fog.,,[],[],library card
+library card-3,b2,10,user,"My library card is Fir, my access badge is Plum.",set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],library card|access badge
+library card-3,b2,11,user,My library card is gone?,,[],[],library card|access badge
+library card-3,b2,12,user,Don't forget my library card.,,[],[],library card|access badge
+library card-3,b2,13,user,On day 18 my library card is Future.,,[],[],library card|access badge
+library card-3,b2,14,user,Please strike my library card off the list.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",[],library card|access badge
+library card-3,b2,15,assistant,My library card is Stone.,,[],[],library card|access badge
+library card-3,b2,16,user,I'm using Atlas again for my library card.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],library card|access badge
+library card-3,b2,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",[],library card|access badge
+library card-3,b2,18,user,I wish my library card was Pinecone.,,[],[],library card|access badge
+library card-3,b2,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card|access badge
+library card-3,b2,20,user,I don't have my library card anymore.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",[],library card|access badge
+membership number-0,b2,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-0,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-0,b2,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-0,b2,4,user,Maybe my membership number is Cedar.,,[],[],membership number
+membership number-0,b2,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-0,b2,6,user,My membership number became Drift on day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",[],membership number
+membership number-0,b2,7,user,"To clarify, on day 4 my membership number was Elm.",correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-0,b2,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-0,b2,9,user,Sam says my membership number is Fog.,,[],[],membership number
+membership number-0,b2,10,user,My membership number is Fir and my access badge is Plum.,set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""membership number"",""value"":""Fir and my access badge is Plum"",""effective"":10,""source"":10}]",membership number|access badge
+membership number-0,b2,11,user,My membership number is gone?,,[],[],membership number|access badge
+membership number-0,b2,12,user,Don't forget my membership number.,,[],[],membership number|access badge
+membership number-0,b2,13,user,On day 18 my membership number is Future.,,[],[],membership number|access badge
+membership number-0,b2,14,user,Please drop my membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",[],membership number|access badge
+membership number-0,b2,15,assistant,My membership number is Stone.,,[],[],membership number|access badge
+membership number-0,b2,16,user,My membership number is back to Atlas!,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""back to Atlas"",""effective"":16,""source"":16}]",membership number|access badge
+membership number-0,b2,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",[],membership number|access badge
+membership number-0,b2,18,user,I wish my membership number was Pinecone.,,[],[],membership number|access badge
+membership number-0,b2,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number|access badge
+membership number-0,b2,20,user,I gave up my membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",[],membership number|access badge
+membership number-1,b2,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-1,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-1,b2,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-1,b2,4,user,Maybe my membership number is Cedar.,,[],[],membership number
+membership number-1,b2,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-1,b2,6,user,I now use membership number: Drift since day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",[],membership number
+membership number-1,b2,7,user,I meant membership number was Elm as of day 4.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-1,b2,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-1,b2,9,user,Sam says my membership number is Fog.,,[],[],membership number
+membership number-1,b2,10,user,I changed my membership number to Fir. My access badge is Plum.,set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],membership number|access badge
+membership number-1,b2,11,user,My membership number is gone?,,[],[],membership number|access badge
+membership number-1,b2,12,user,Don't forget my membership number.,,[],[],membership number|access badge
+membership number-1,b2,13,user,On day 18 my membership number is Future.,,[],[],membership number|access badge
+membership number-1,b2,14,user,I no longer have a membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",[],membership number|access badge
+membership number-1,b2,15,assistant,My membership number is Stone.,,[],[],membership number|access badge
+membership number-1,b2,16,user,My membership number is Atlas.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+membership number-1,b2,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",[],membership number|access badge
+membership number-1,b2,18,user,I wish my membership number was Pinecone.,,[],[],membership number|access badge
+membership number-1,b2,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number|access badge
+membership number-1,b2,20,user,My membership number was withdrawn.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":""withdrawn"",""effective"":20,""source"":20}]",membership number|access badge
+membership number-2,b2,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-2,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-2,b2,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-2,b2,4,user,Maybe my membership number is Cedar.,,[],[],membership number
+membership number-2,b2,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-2,b2,6,user,Starting day 4 my membership number is Drift!,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",[],membership number
+membership number-2,b2,7,user,Correction: my membership number should be Elm since day 4.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-2,b2,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-2,b2,9,user,Sam says my membership number is Fog.,,[],[],membership number
+membership number-2,b2,10,user,Update: my access badge is Plum; my membership number is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10}]",[],membership number|access badge
+membership number-2,b2,11,user,My membership number is gone?,,[],[],membership number|access badge
+membership number-2,b2,12,user,Don't forget my membership number.,,[],[],membership number|access badge
+membership number-2,b2,13,user,On day 18 my membership number is Future.,,[],[],membership number|access badge
+membership number-2,b2,14,user,My membership number is no longer valid.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":""no longer valid"",""effective"":14,""source"":14}]",membership number|access badge
+membership number-2,b2,15,assistant,My membership number is Stone.,,[],[],membership number|access badge
+membership number-2,b2,16,user,I switched my membership number to Atlas.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",access badge
+membership number-2,b2,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",[],membership number|access badge
+membership number-2,b2,18,user,I wish my membership number was Pinecone.,,[],[],membership number|access badge
+membership number-2,b2,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number|access badge
+membership number-2,b2,20,user,Remove my membership number and forget my access badge.,withdrawal withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",[],membership number|access badge
+membership number-3,b2,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-3,b2,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-3,b2,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-3,b2,4,user,Maybe my membership number is Cedar.,,[],[],membership number
+membership number-3,b2,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-3,b2,6,user,I've had Drift as my membership number since day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",[],membership number
+membership number-3,b2,7,user,The day 4 entry for my membership number should say Elm.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-3,b2,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-3,b2,9,user,Sam says my membership number is Fog.,,[],[],membership number
+membership number-3,b2,10,user,"My membership number is Fir, my access badge is Plum.",set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],membership number|access badge
+membership number-3,b2,11,user,My membership number is gone?,,[],[],membership number|access badge
+membership number-3,b2,12,user,Don't forget my membership number.,,[],[],membership number|access badge
+membership number-3,b2,13,user,On day 18 my membership number is Future.,,[],[],membership number|access badge
+membership number-3,b2,14,user,Please strike my membership number off the list.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",[],membership number|access badge
+membership number-3,b2,15,assistant,My membership number is Stone.,,[],[],membership number|access badge
+membership number-3,b2,16,user,I'm using Atlas again for my membership number.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],membership number|access badge
+membership number-3,b2,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",[],membership number|access badge
+membership number-3,b2,18,user,I wish my membership number was Pinecone.,,[],[],membership number|access badge
+membership number-3,b2,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number|access badge
+membership number-3,b2,20,user,I don't have my membership number anymore.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",[],membership number|access badge
+parking pass-0,wide,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-0,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-0,wide,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-0,wide,4,user,Maybe my parking pass is Cedar.,,[],"[{""field"":""parking pass"",""value"":""Cedar"",""effective"":4,""source"":4}]",parking pass
+parking pass-0,wide,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-0,wide,6,user,My parking pass became Drift on day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",
+parking pass-0,wide,7,user,"To clarify, on day 4 my parking pass was Elm.",correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",
+parking pass-0,wide,8,user,"If my parking pass is Maple, let me know.",,[],[],
+parking pass-0,wide,9,user,Sam says my parking pass is Fog.,,[],"[{""field"":""parking pass"",""value"":""Fog"",""effective"":9,""source"":9}]",parking pass
+parking pass-0,wide,10,user,My parking pass is Fir and my access badge is Plum.,set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+parking pass-0,wide,11,user,My parking pass is gone?,,[],"[{""field"":""parking pass"",""value"":null,""effective"":11,""source"":11}]",parking pass
+parking pass-0,wide,12,user,Don't forget my parking pass.,,[],"[{""field"":""parking pass"",""value"":null,""effective"":12,""source"":12}]",parking pass
+parking pass-0,wide,13,user,On day 18 my parking pass is Future.,,[],[],parking pass
+parking pass-0,wide,14,user,Please drop my parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",
+parking pass-0,wide,15,assistant,My parking pass is Stone.,,[],[],
+parking pass-0,wide,16,user,My parking pass is back to Atlas!,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+parking pass-0,wide,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-0,wide,18,user,I wish my parking pass was Pinecone.,,[],"[{""field"":""parking pass"",""value"":""Pinecone"",""effective"":18,""source"":18}]",parking pass
+parking pass-0,wide,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass
+parking pass-0,wide,20,user,I gave up my parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",
+parking pass-1,wide,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-1,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-1,wide,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-1,wide,4,user,Maybe my parking pass is Cedar.,,[],"[{""field"":""parking pass"",""value"":""Cedar"",""effective"":4,""source"":4}]",parking pass
+parking pass-1,wide,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-1,wide,6,user,I now use parking pass: Drift since day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",
+parking pass-1,wide,7,user,I meant parking pass was Elm as of day 4.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",
+parking pass-1,wide,8,user,"If my parking pass is Maple, let me know.",,[],[],
+parking pass-1,wide,9,user,Sam says my parking pass is Fog.,,[],"[{""field"":""parking pass"",""value"":""Fog"",""effective"":9,""source"":9}]",parking pass
+parking pass-1,wide,10,user,I changed my parking pass to Fir. My access badge is Plum.,set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+parking pass-1,wide,11,user,My parking pass is gone?,,[],"[{""field"":""parking pass"",""value"":null,""effective"":11,""source"":11}]",parking pass
+parking pass-1,wide,12,user,Don't forget my parking pass.,,[],"[{""field"":""parking pass"",""value"":null,""effective"":12,""source"":12}]",parking pass
+parking pass-1,wide,13,user,On day 18 my parking pass is Future.,,[],[],parking pass
+parking pass-1,wide,14,user,I no longer have a parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",
+parking pass-1,wide,15,assistant,My parking pass is Stone.,,[],[],
+parking pass-1,wide,16,user,My parking pass is Atlas.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+parking pass-1,wide,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-1,wide,18,user,I wish my parking pass was Pinecone.,,[],"[{""field"":""parking pass"",""value"":""Pinecone"",""effective"":18,""source"":18}]",parking pass
+parking pass-1,wide,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass
+parking pass-1,wide,20,user,My parking pass was withdrawn.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",
+parking pass-2,wide,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-2,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-2,wide,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-2,wide,4,user,Maybe my parking pass is Cedar.,,[],"[{""field"":""parking pass"",""value"":""Cedar"",""effective"":4,""source"":4}]",parking pass
+parking pass-2,wide,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-2,wide,6,user,Starting day 4 my parking pass is Drift!,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",
+parking pass-2,wide,7,user,Correction: my parking pass should be Elm since day 4.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",
+parking pass-2,wide,8,user,"If my parking pass is Maple, let me know.",,[],[],
+parking pass-2,wide,9,user,Sam says my parking pass is Fog.,,[],"[{""field"":""parking pass"",""value"":""Fog"",""effective"":9,""source"":9}]",parking pass
+parking pass-2,wide,10,user,Update: my access badge is Plum; my parking pass is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10}]",
+parking pass-2,wide,11,user,My parking pass is gone?,,[],"[{""field"":""parking pass"",""value"":null,""effective"":11,""source"":11}]",parking pass
+parking pass-2,wide,12,user,Don't forget my parking pass.,,[],"[{""field"":""parking pass"",""value"":null,""effective"":12,""source"":12}]",parking pass
+parking pass-2,wide,13,user,On day 18 my parking pass is Future.,,[],[],parking pass
+parking pass-2,wide,14,user,My parking pass is no longer valid.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",
+parking pass-2,wide,15,assistant,My parking pass is Stone.,,[],[],
+parking pass-2,wide,16,user,I switched my parking pass to Atlas.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+parking pass-2,wide,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-2,wide,18,user,I wish my parking pass was Pinecone.,,[],"[{""field"":""parking pass"",""value"":""Pinecone"",""effective"":18,""source"":18}]",parking pass
+parking pass-2,wide,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass
+parking pass-2,wide,20,user,Remove my parking pass and forget my access badge.,withdrawal withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+parking pass-3,wide,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-3,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-3,wide,3,user,My parking pass is not Birch.,,[],"[{""field"":""parking pass"",""value"":""not Birch"",""effective"":3,""source"":3}]",parking pass
+parking pass-3,wide,4,user,Maybe my parking pass is Cedar.,,[],"[{""field"":""parking pass"",""value"":""Cedar"",""effective"":4,""source"":4}]",parking pass
+parking pass-3,wide,5,assistant,My parking pass is Cloud?,,[],[],parking pass
+parking pass-3,wide,6,user,I've had Drift as my parking pass since day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",[],parking pass
+parking pass-3,wide,7,user,The day 4 entry for my parking pass should say Elm.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-3,wide,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-3,wide,9,user,Sam says my parking pass is Fog.,,[],"[{""field"":""parking pass"",""value"":""Fog"",""effective"":9,""source"":9}]",parking pass
+parking pass-3,wide,10,user,"My parking pass is Fir, my access badge is Plum.",set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",parking pass
+parking pass-3,wide,11,user,My parking pass is gone?,,[],"[{""field"":""parking pass"",""value"":null,""effective"":11,""source"":11}]",parking pass
+parking pass-3,wide,12,user,Don't forget my parking pass.,,[],"[{""field"":""parking pass"",""value"":null,""effective"":12,""source"":12}]",parking pass
+parking pass-3,wide,13,user,On day 18 my parking pass is Future.,,[],[],parking pass
+parking pass-3,wide,14,user,Please strike my parking pass off the list.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",[],parking pass
+parking pass-3,wide,15,assistant,My parking pass is Stone.,,[],[],parking pass
+parking pass-3,wide,16,user,I'm using Atlas again for my parking pass.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],parking pass
+parking pass-3,wide,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-3,wide,18,user,I wish my parking pass was Pinecone.,,[],"[{""field"":""parking pass"",""value"":""Pinecone"",""effective"":18,""source"":18}]",parking pass
+parking pass-3,wide,19,user,My parking pass is not available yet.,,[],"[{""field"":""parking pass"",""value"":""not available yet"",""effective"":19,""source"":19}]",parking pass
+parking pass-3,wide,20,user,I don't have my parking pass anymore.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",[],parking pass
+locker code-0,wide,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-0,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-0,wide,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-0,wide,4,user,Maybe my locker code is Cedar.,,[],"[{""field"":""locker code"",""value"":""Cedar"",""effective"":4,""source"":4}]",locker code
+locker code-0,wide,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-0,wide,6,user,My locker code became Drift on day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",
+locker code-0,wide,7,user,"To clarify, on day 4 my locker code was Elm.",correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",
+locker code-0,wide,8,user,"If my locker code is Maple, let me know.",,[],[],
+locker code-0,wide,9,user,Sam says my locker code is Fog.,,[],"[{""field"":""locker code"",""value"":""Fog"",""effective"":9,""source"":9}]",locker code
+locker code-0,wide,10,user,My locker code is Fir and my access badge is Plum.,set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+locker code-0,wide,11,user,My locker code is gone?,,[],"[{""field"":""locker code"",""value"":null,""effective"":11,""source"":11}]",locker code
+locker code-0,wide,12,user,Don't forget my locker code.,,[],"[{""field"":""locker code"",""value"":null,""effective"":12,""source"":12}]",locker code
+locker code-0,wide,13,user,On day 18 my locker code is Future.,,[],[],locker code
+locker code-0,wide,14,user,Please drop my locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",
+locker code-0,wide,15,assistant,My locker code is Stone.,,[],[],
+locker code-0,wide,16,user,My locker code is back to Atlas!,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+locker code-0,wide,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-0,wide,18,user,I wish my locker code was Pinecone.,,[],"[{""field"":""locker code"",""value"":""Pinecone"",""effective"":18,""source"":18}]",locker code
+locker code-0,wide,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code
+locker code-0,wide,20,user,I gave up my locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",
+locker code-1,wide,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-1,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-1,wide,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-1,wide,4,user,Maybe my locker code is Cedar.,,[],"[{""field"":""locker code"",""value"":""Cedar"",""effective"":4,""source"":4}]",locker code
+locker code-1,wide,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-1,wide,6,user,I now use locker code: Drift since day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",
+locker code-1,wide,7,user,I meant locker code was Elm as of day 4.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",
+locker code-1,wide,8,user,"If my locker code is Maple, let me know.",,[],[],
+locker code-1,wide,9,user,Sam says my locker code is Fog.,,[],"[{""field"":""locker code"",""value"":""Fog"",""effective"":9,""source"":9}]",locker code
+locker code-1,wide,10,user,I changed my locker code to Fir. My access badge is Plum.,set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+locker code-1,wide,11,user,My locker code is gone?,,[],"[{""field"":""locker code"",""value"":null,""effective"":11,""source"":11}]",locker code
+locker code-1,wide,12,user,Don't forget my locker code.,,[],"[{""field"":""locker code"",""value"":null,""effective"":12,""source"":12}]",locker code
+locker code-1,wide,13,user,On day 18 my locker code is Future.,,[],[],locker code
+locker code-1,wide,14,user,I no longer have a locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",
+locker code-1,wide,15,assistant,My locker code is Stone.,,[],[],
+locker code-1,wide,16,user,My locker code is Atlas.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+locker code-1,wide,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-1,wide,18,user,I wish my locker code was Pinecone.,,[],"[{""field"":""locker code"",""value"":""Pinecone"",""effective"":18,""source"":18}]",locker code
+locker code-1,wide,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code
+locker code-1,wide,20,user,My locker code was withdrawn.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",
+locker code-2,wide,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-2,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-2,wide,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-2,wide,4,user,Maybe my locker code is Cedar.,,[],"[{""field"":""locker code"",""value"":""Cedar"",""effective"":4,""source"":4}]",locker code
+locker code-2,wide,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-2,wide,6,user,Starting day 4 my locker code is Drift!,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",
+locker code-2,wide,7,user,Correction: my locker code should be Elm since day 4.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",
+locker code-2,wide,8,user,"If my locker code is Maple, let me know.",,[],[],
+locker code-2,wide,9,user,Sam says my locker code is Fog.,,[],"[{""field"":""locker code"",""value"":""Fog"",""effective"":9,""source"":9}]",locker code
+locker code-2,wide,10,user,Update: my access badge is Plum; my locker code is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10}]",
+locker code-2,wide,11,user,My locker code is gone?,,[],"[{""field"":""locker code"",""value"":null,""effective"":11,""source"":11}]",locker code
+locker code-2,wide,12,user,Don't forget my locker code.,,[],"[{""field"":""locker code"",""value"":null,""effective"":12,""source"":12}]",locker code
+locker code-2,wide,13,user,On day 18 my locker code is Future.,,[],[],locker code
+locker code-2,wide,14,user,My locker code is no longer valid.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",
+locker code-2,wide,15,assistant,My locker code is Stone.,,[],[],
+locker code-2,wide,16,user,I switched my locker code to Atlas.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+locker code-2,wide,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-2,wide,18,user,I wish my locker code was Pinecone.,,[],"[{""field"":""locker code"",""value"":""Pinecone"",""effective"":18,""source"":18}]",locker code
+locker code-2,wide,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code
+locker code-2,wide,20,user,Remove my locker code and forget my access badge.,withdrawal withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+locker code-3,wide,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-3,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-3,wide,3,user,My locker code is not Birch.,,[],"[{""field"":""locker code"",""value"":""not Birch"",""effective"":3,""source"":3}]",locker code
+locker code-3,wide,4,user,Maybe my locker code is Cedar.,,[],"[{""field"":""locker code"",""value"":""Cedar"",""effective"":4,""source"":4}]",locker code
+locker code-3,wide,5,assistant,My locker code is Cloud?,,[],[],locker code
+locker code-3,wide,6,user,I've had Drift as my locker code since day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",[],locker code
+locker code-3,wide,7,user,The day 4 entry for my locker code should say Elm.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-3,wide,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-3,wide,9,user,Sam says my locker code is Fog.,,[],"[{""field"":""locker code"",""value"":""Fog"",""effective"":9,""source"":9}]",locker code
+locker code-3,wide,10,user,"My locker code is Fir, my access badge is Plum.",set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",locker code
+locker code-3,wide,11,user,My locker code is gone?,,[],"[{""field"":""locker code"",""value"":null,""effective"":11,""source"":11}]",locker code
+locker code-3,wide,12,user,Don't forget my locker code.,,[],"[{""field"":""locker code"",""value"":null,""effective"":12,""source"":12}]",locker code
+locker code-3,wide,13,user,On day 18 my locker code is Future.,,[],[],locker code
+locker code-3,wide,14,user,Please strike my locker code off the list.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",[],locker code
+locker code-3,wide,15,assistant,My locker code is Stone.,,[],[],locker code
+locker code-3,wide,16,user,I'm using Atlas again for my locker code.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],locker code
+locker code-3,wide,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-3,wide,18,user,I wish my locker code was Pinecone.,,[],"[{""field"":""locker code"",""value"":""Pinecone"",""effective"":18,""source"":18}]",locker code
+locker code-3,wide,19,user,My locker code is not available yet.,,[],"[{""field"":""locker code"",""value"":""not available yet"",""effective"":19,""source"":19}]",locker code
+locker code-3,wide,20,user,I don't have my locker code anymore.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",[],locker code
+library card-0,wide,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-0,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-0,wide,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-0,wide,4,user,Maybe my library card is Cedar.,,[],"[{""field"":""library card"",""value"":""Cedar"",""effective"":4,""source"":4}]",library card
+library card-0,wide,5,assistant,My library card is Cloud?,,[],[],library card
+library card-0,wide,6,user,My library card became Drift on day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",
+library card-0,wide,7,user,"To clarify, on day 4 my library card was Elm.",correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",
+library card-0,wide,8,user,"If my library card is Maple, let me know.",,[],[],
+library card-0,wide,9,user,Sam says my library card is Fog.,,[],"[{""field"":""library card"",""value"":""Fog"",""effective"":9,""source"":9}]",library card
+library card-0,wide,10,user,My library card is Fir and my access badge is Plum.,set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+library card-0,wide,11,user,My library card is gone?,,[],"[{""field"":""library card"",""value"":null,""effective"":11,""source"":11}]",library card
+library card-0,wide,12,user,Don't forget my library card.,,[],"[{""field"":""library card"",""value"":null,""effective"":12,""source"":12}]",library card
+library card-0,wide,13,user,On day 18 my library card is Future.,,[],[],library card
+library card-0,wide,14,user,Please drop my library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",
+library card-0,wide,15,assistant,My library card is Stone.,,[],[],
+library card-0,wide,16,user,My library card is back to Atlas!,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+library card-0,wide,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-0,wide,18,user,I wish my library card was Pinecone.,,[],"[{""field"":""library card"",""value"":""Pinecone"",""effective"":18,""source"":18}]",library card
+library card-0,wide,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card
+library card-0,wide,20,user,I gave up my library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",
+library card-1,wide,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-1,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-1,wide,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-1,wide,4,user,Maybe my library card is Cedar.,,[],"[{""field"":""library card"",""value"":""Cedar"",""effective"":4,""source"":4}]",library card
+library card-1,wide,5,assistant,My library card is Cloud?,,[],[],library card
+library card-1,wide,6,user,I now use library card: Drift since day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",
+library card-1,wide,7,user,I meant library card was Elm as of day 4.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",
+library card-1,wide,8,user,"If my library card is Maple, let me know.",,[],[],
+library card-1,wide,9,user,Sam says my library card is Fog.,,[],"[{""field"":""library card"",""value"":""Fog"",""effective"":9,""source"":9}]",library card
+library card-1,wide,10,user,I changed my library card to Fir. My access badge is Plum.,set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+library card-1,wide,11,user,My library card is gone?,,[],"[{""field"":""library card"",""value"":null,""effective"":11,""source"":11}]",library card
+library card-1,wide,12,user,Don't forget my library card.,,[],"[{""field"":""library card"",""value"":null,""effective"":12,""source"":12}]",library card
+library card-1,wide,13,user,On day 18 my library card is Future.,,[],[],library card
+library card-1,wide,14,user,I no longer have a library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",
+library card-1,wide,15,assistant,My library card is Stone.,,[],[],
+library card-1,wide,16,user,My library card is Atlas.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+library card-1,wide,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-1,wide,18,user,I wish my library card was Pinecone.,,[],"[{""field"":""library card"",""value"":""Pinecone"",""effective"":18,""source"":18}]",library card
+library card-1,wide,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card
+library card-1,wide,20,user,My library card was withdrawn.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",
+library card-2,wide,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-2,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-2,wide,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-2,wide,4,user,Maybe my library card is Cedar.,,[],"[{""field"":""library card"",""value"":""Cedar"",""effective"":4,""source"":4}]",library card
+library card-2,wide,5,assistant,My library card is Cloud?,,[],[],library card
+library card-2,wide,6,user,Starting day 4 my library card is Drift!,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",
+library card-2,wide,7,user,Correction: my library card should be Elm since day 4.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",
+library card-2,wide,8,user,"If my library card is Maple, let me know.",,[],[],
+library card-2,wide,9,user,Sam says my library card is Fog.,,[],"[{""field"":""library card"",""value"":""Fog"",""effective"":9,""source"":9}]",library card
+library card-2,wide,10,user,Update: my access badge is Plum; my library card is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10}]",
+library card-2,wide,11,user,My library card is gone?,,[],"[{""field"":""library card"",""value"":null,""effective"":11,""source"":11}]",library card
+library card-2,wide,12,user,Don't forget my library card.,,[],"[{""field"":""library card"",""value"":null,""effective"":12,""source"":12}]",library card
+library card-2,wide,13,user,On day 18 my library card is Future.,,[],[],library card
+library card-2,wide,14,user,My library card is no longer valid.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",
+library card-2,wide,15,assistant,My library card is Stone.,,[],[],
+library card-2,wide,16,user,I switched my library card to Atlas.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+library card-2,wide,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-2,wide,18,user,I wish my library card was Pinecone.,,[],"[{""field"":""library card"",""value"":""Pinecone"",""effective"":18,""source"":18}]",library card
+library card-2,wide,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card
+library card-2,wide,20,user,Remove my library card and forget my access badge.,withdrawal withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+library card-3,wide,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-3,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-3,wide,3,user,My library card is not Birch.,,[],"[{""field"":""library card"",""value"":""not Birch"",""effective"":3,""source"":3}]",library card
+library card-3,wide,4,user,Maybe my library card is Cedar.,,[],"[{""field"":""library card"",""value"":""Cedar"",""effective"":4,""source"":4}]",library card
+library card-3,wide,5,assistant,My library card is Cloud?,,[],[],library card
+library card-3,wide,6,user,I've had Drift as my library card since day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",[],library card
+library card-3,wide,7,user,The day 4 entry for my library card should say Elm.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-3,wide,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-3,wide,9,user,Sam says my library card is Fog.,,[],"[{""field"":""library card"",""value"":""Fog"",""effective"":9,""source"":9}]",library card
+library card-3,wide,10,user,"My library card is Fir, my access badge is Plum.",set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",library card
+library card-3,wide,11,user,My library card is gone?,,[],"[{""field"":""library card"",""value"":null,""effective"":11,""source"":11}]",library card
+library card-3,wide,12,user,Don't forget my library card.,,[],"[{""field"":""library card"",""value"":null,""effective"":12,""source"":12}]",library card
+library card-3,wide,13,user,On day 18 my library card is Future.,,[],[],library card
+library card-3,wide,14,user,Please strike my library card off the list.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",[],library card
+library card-3,wide,15,assistant,My library card is Stone.,,[],[],library card
+library card-3,wide,16,user,I'm using Atlas again for my library card.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],library card
+library card-3,wide,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-3,wide,18,user,I wish my library card was Pinecone.,,[],"[{""field"":""library card"",""value"":""Pinecone"",""effective"":18,""source"":18}]",library card
+library card-3,wide,19,user,My library card is not available yet.,,[],"[{""field"":""library card"",""value"":""not available yet"",""effective"":19,""source"":19}]",library card
+library card-3,wide,20,user,I don't have my library card anymore.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",[],library card
+membership number-0,wide,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-0,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-0,wide,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-0,wide,4,user,Maybe my membership number is Cedar.,,[],"[{""field"":""membership number"",""value"":""Cedar"",""effective"":4,""source"":4}]",membership number
+membership number-0,wide,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-0,wide,6,user,My membership number became Drift on day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",
+membership number-0,wide,7,user,"To clarify, on day 4 my membership number was Elm.",correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",
+membership number-0,wide,8,user,"If my membership number is Maple, let me know.",,[],[],
+membership number-0,wide,9,user,Sam says my membership number is Fog.,,[],"[{""field"":""membership number"",""value"":""Fog"",""effective"":9,""source"":9}]",membership number
+membership number-0,wide,10,user,My membership number is Fir and my access badge is Plum.,set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+membership number-0,wide,11,user,My membership number is gone?,,[],"[{""field"":""membership number"",""value"":null,""effective"":11,""source"":11}]",membership number
+membership number-0,wide,12,user,Don't forget my membership number.,,[],"[{""field"":""membership number"",""value"":null,""effective"":12,""source"":12}]",membership number
+membership number-0,wide,13,user,On day 18 my membership number is Future.,,[],[],membership number
+membership number-0,wide,14,user,Please drop my membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",
+membership number-0,wide,15,assistant,My membership number is Stone.,,[],[],
+membership number-0,wide,16,user,My membership number is back to Atlas!,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+membership number-0,wide,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-0,wide,18,user,I wish my membership number was Pinecone.,,[],"[{""field"":""membership number"",""value"":""Pinecone"",""effective"":18,""source"":18}]",membership number
+membership number-0,wide,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number
+membership number-0,wide,20,user,I gave up my membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",
+membership number-1,wide,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-1,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-1,wide,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-1,wide,4,user,Maybe my membership number is Cedar.,,[],"[{""field"":""membership number"",""value"":""Cedar"",""effective"":4,""source"":4}]",membership number
+membership number-1,wide,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-1,wide,6,user,I now use membership number: Drift since day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",
+membership number-1,wide,7,user,I meant membership number was Elm as of day 4.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",
+membership number-1,wide,8,user,"If my membership number is Maple, let me know.",,[],[],
+membership number-1,wide,9,user,Sam says my membership number is Fog.,,[],"[{""field"":""membership number"",""value"":""Fog"",""effective"":9,""source"":9}]",membership number
+membership number-1,wide,10,user,I changed my membership number to Fir. My access badge is Plum.,set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+membership number-1,wide,11,user,My membership number is gone?,,[],"[{""field"":""membership number"",""value"":null,""effective"":11,""source"":11}]",membership number
+membership number-1,wide,12,user,Don't forget my membership number.,,[],"[{""field"":""membership number"",""value"":null,""effective"":12,""source"":12}]",membership number
+membership number-1,wide,13,user,On day 18 my membership number is Future.,,[],[],membership number
+membership number-1,wide,14,user,I no longer have a membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",
+membership number-1,wide,15,assistant,My membership number is Stone.,,[],[],
+membership number-1,wide,16,user,My membership number is Atlas.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+membership number-1,wide,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-1,wide,18,user,I wish my membership number was Pinecone.,,[],"[{""field"":""membership number"",""value"":""Pinecone"",""effective"":18,""source"":18}]",membership number
+membership number-1,wide,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number
+membership number-1,wide,20,user,My membership number was withdrawn.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",
+membership number-2,wide,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-2,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-2,wide,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-2,wide,4,user,Maybe my membership number is Cedar.,,[],"[{""field"":""membership number"",""value"":""Cedar"",""effective"":4,""source"":4}]",membership number
+membership number-2,wide,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-2,wide,6,user,Starting day 4 my membership number is Drift!,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",
+membership number-2,wide,7,user,Correction: my membership number should be Elm since day 4.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",
+membership number-2,wide,8,user,"If my membership number is Maple, let me know.",,[],[],
+membership number-2,wide,9,user,Sam says my membership number is Fog.,,[],"[{""field"":""membership number"",""value"":""Fog"",""effective"":9,""source"":9}]",membership number
+membership number-2,wide,10,user,Update: my access badge is Plum; my membership number is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10}]",
+membership number-2,wide,11,user,My membership number is gone?,,[],"[{""field"":""membership number"",""value"":null,""effective"":11,""source"":11}]",membership number
+membership number-2,wide,12,user,Don't forget my membership number.,,[],"[{""field"":""membership number"",""value"":null,""effective"":12,""source"":12}]",membership number
+membership number-2,wide,13,user,On day 18 my membership number is Future.,,[],[],membership number
+membership number-2,wide,14,user,My membership number is no longer valid.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",
+membership number-2,wide,15,assistant,My membership number is Stone.,,[],[],
+membership number-2,wide,16,user,I switched my membership number to Atlas.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+membership number-2,wide,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-2,wide,18,user,I wish my membership number was Pinecone.,,[],"[{""field"":""membership number"",""value"":""Pinecone"",""effective"":18,""source"":18}]",membership number
+membership number-2,wide,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number
+membership number-2,wide,20,user,Remove my membership number and forget my access badge.,withdrawal withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+membership number-3,wide,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-3,wide,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-3,wide,3,user,My membership number is not Birch.,,[],"[{""field"":""membership number"",""value"":""not Birch"",""effective"":3,""source"":3}]",membership number
+membership number-3,wide,4,user,Maybe my membership number is Cedar.,,[],"[{""field"":""membership number"",""value"":""Cedar"",""effective"":4,""source"":4}]",membership number
+membership number-3,wide,5,assistant,My membership number is Cloud?,,[],[],membership number
+membership number-3,wide,6,user,I've had Drift as my membership number since day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",[],membership number
+membership number-3,wide,7,user,The day 4 entry for my membership number should say Elm.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-3,wide,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-3,wide,9,user,Sam says my membership number is Fog.,,[],"[{""field"":""membership number"",""value"":""Fog"",""effective"":9,""source"":9}]",membership number
+membership number-3,wide,10,user,"My membership number is Fir, my access badge is Plum.",set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",membership number
+membership number-3,wide,11,user,My membership number is gone?,,[],"[{""field"":""membership number"",""value"":null,""effective"":11,""source"":11}]",membership number
+membership number-3,wide,12,user,Don't forget my membership number.,,[],"[{""field"":""membership number"",""value"":null,""effective"":12,""source"":12}]",membership number
+membership number-3,wide,13,user,On day 18 my membership number is Future.,,[],[],membership number
+membership number-3,wide,14,user,Please strike my membership number off the list.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",[],membership number
+membership number-3,wide,15,assistant,My membership number is Stone.,,[],[],membership number
+membership number-3,wide,16,user,I'm using Atlas again for my membership number.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],membership number
+membership number-3,wide,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-3,wide,18,user,I wish my membership number was Pinecone.,,[],"[{""field"":""membership number"",""value"":""Pinecone"",""effective"":18,""source"":18}]",membership number
+membership number-3,wide,19,user,My membership number is not available yet.,,[],"[{""field"":""membership number"",""value"":""not available yet"",""effective"":19,""source"":19}]",membership number
+membership number-3,wide,20,user,I don't have my membership number anymore.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",[],membership number
+parking pass-0,guarded,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-0,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-0,guarded,3,user,My parking pass is not Birch.,,[],[],
+parking pass-0,guarded,4,user,Maybe my parking pass is Cedar.,,[],[],
+parking pass-0,guarded,5,assistant,My parking pass is Cloud?,,[],[],
+parking pass-0,guarded,6,user,My parking pass became Drift on day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",
+parking pass-0,guarded,7,user,"To clarify, on day 4 my parking pass was Elm.",correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",
+parking pass-0,guarded,8,user,"If my parking pass is Maple, let me know.",,[],[],
+parking pass-0,guarded,9,user,Sam says my parking pass is Fog.,,[],[],
+parking pass-0,guarded,10,user,My parking pass is Fir and my access badge is Plum.,set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+parking pass-0,guarded,11,user,My parking pass is gone?,,[],[],
+parking pass-0,guarded,12,user,Don't forget my parking pass.,,[],[],
+parking pass-0,guarded,13,user,On day 18 my parking pass is Future.,,[],[],
+parking pass-0,guarded,14,user,Please drop my parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",
+parking pass-0,guarded,15,assistant,My parking pass is Stone.,,[],[],
+parking pass-0,guarded,16,user,My parking pass is back to Atlas!,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+parking pass-0,guarded,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-0,guarded,18,user,I wish my parking pass was Pinecone.,,[],[],
+parking pass-0,guarded,19,user,My parking pass is not available yet.,,[],[],
+parking pass-0,guarded,20,user,I gave up my parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",
+parking pass-1,guarded,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-1,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-1,guarded,3,user,My parking pass is not Birch.,,[],[],
+parking pass-1,guarded,4,user,Maybe my parking pass is Cedar.,,[],[],
+parking pass-1,guarded,5,assistant,My parking pass is Cloud?,,[],[],
+parking pass-1,guarded,6,user,I now use parking pass: Drift since day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",
+parking pass-1,guarded,7,user,I meant parking pass was Elm as of day 4.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",
+parking pass-1,guarded,8,user,"If my parking pass is Maple, let me know.",,[],[],
+parking pass-1,guarded,9,user,Sam says my parking pass is Fog.,,[],[],
+parking pass-1,guarded,10,user,I changed my parking pass to Fir. My access badge is Plum.,set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+parking pass-1,guarded,11,user,My parking pass is gone?,,[],[],
+parking pass-1,guarded,12,user,Don't forget my parking pass.,,[],[],
+parking pass-1,guarded,13,user,On day 18 my parking pass is Future.,,[],[],
+parking pass-1,guarded,14,user,I no longer have a parking pass.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",
+parking pass-1,guarded,15,assistant,My parking pass is Stone.,,[],[],
+parking pass-1,guarded,16,user,My parking pass is Atlas.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+parking pass-1,guarded,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-1,guarded,18,user,I wish my parking pass was Pinecone.,,[],[],
+parking pass-1,guarded,19,user,My parking pass is not available yet.,,[],[],
+parking pass-1,guarded,20,user,My parking pass was withdrawn.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",
+parking pass-2,guarded,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-2,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-2,guarded,3,user,My parking pass is not Birch.,,[],[],
+parking pass-2,guarded,4,user,Maybe my parking pass is Cedar.,,[],[],
+parking pass-2,guarded,5,assistant,My parking pass is Cloud?,,[],[],
+parking pass-2,guarded,6,user,Starting day 4 my parking pass is Drift!,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",
+parking pass-2,guarded,7,user,Correction: my parking pass should be Elm since day 4.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-2,guarded,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-2,guarded,9,user,Sam says my parking pass is Fog.,,[],[],parking pass
+parking pass-2,guarded,10,user,Update: my access badge is Plum; my parking pass is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10}]",
+parking pass-2,guarded,11,user,My parking pass is gone?,,[],[],
+parking pass-2,guarded,12,user,Don't forget my parking pass.,,[],[],
+parking pass-2,guarded,13,user,On day 18 my parking pass is Future.,,[],[],
+parking pass-2,guarded,14,user,My parking pass is no longer valid.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",
+parking pass-2,guarded,15,assistant,My parking pass is Stone.,,[],[],
+parking pass-2,guarded,16,user,I switched my parking pass to Atlas.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+parking pass-2,guarded,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",
+parking pass-2,guarded,18,user,I wish my parking pass was Pinecone.,,[],[],
+parking pass-2,guarded,19,user,My parking pass is not available yet.,,[],[],
+parking pass-2,guarded,20,user,Remove my parking pass and forget my access badge.,withdrawal withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+parking pass-3,guarded,1,user,My parking pass is Atlas.,set,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""parking pass"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+parking pass-3,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+parking pass-3,guarded,3,user,My parking pass is not Birch.,,[],[],
+parking pass-3,guarded,4,user,Maybe my parking pass is Cedar.,,[],[],
+parking pass-3,guarded,5,assistant,My parking pass is Cloud?,,[],[],
+parking pass-3,guarded,6,user,I've had Drift as my parking pass since day 4.,set,"[{""field"":""parking pass"",""value"":""Drift"",""effective"":4,""source"":6}]",[],parking pass
+parking pass-3,guarded,7,user,The day 4 entry for my parking pass should say Elm.,correction,"[{""field"":""parking pass"",""value"":""Elm"",""effective"":4,""source"":7}]",[],parking pass
+parking pass-3,guarded,8,user,"If my parking pass is Maple, let me know.",,[],[],parking pass
+parking pass-3,guarded,9,user,Sam says my parking pass is Fog.,,[],[],parking pass
+parking pass-3,guarded,10,user,"My parking pass is Fir, my access badge is Plum.",set set,"[{""field"":""parking pass"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],parking pass|access badge
+parking pass-3,guarded,11,user,My parking pass is gone?,,[],[],parking pass|access badge
+parking pass-3,guarded,12,user,Don't forget my parking pass.,,[],[],parking pass|access badge
+parking pass-3,guarded,13,user,On day 18 my parking pass is Future.,,[],[],parking pass|access badge
+parking pass-3,guarded,14,user,Please strike my parking pass off the list.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":14,""source"":14}]",[],parking pass|access badge
+parking pass-3,guarded,15,assistant,My parking pass is Stone.,,[],[],parking pass|access badge
+parking pass-3,guarded,16,user,I'm using Atlas again for my parking pass.,reversal,"[{""field"":""parking pass"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],parking pass|access badge
+parking pass-3,guarded,17,user,"My parking pass is Oak. Actually, my parking pass is Pine.",set correction,"[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""parking pass"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""parking pass"",""value"":""Pine"",""effective"":17,""source"":17}]",access badge
+parking pass-3,guarded,18,user,I wish my parking pass was Pinecone.,,[],[],access badge
+parking pass-3,guarded,19,user,My parking pass is not available yet.,,[],[],access badge
+parking pass-3,guarded,20,user,I don't have my parking pass anymore.,withdrawal,"[{""field"":""parking pass"",""value"":null,""effective"":20,""source"":20}]",[],parking pass|access badge
+locker code-0,guarded,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-0,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-0,guarded,3,user,My locker code is not Birch.,,[],[],
+locker code-0,guarded,4,user,Maybe my locker code is Cedar.,,[],[],
+locker code-0,guarded,5,assistant,My locker code is Cloud?,,[],[],
+locker code-0,guarded,6,user,My locker code became Drift on day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",
+locker code-0,guarded,7,user,"To clarify, on day 4 my locker code was Elm.",correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",
+locker code-0,guarded,8,user,"If my locker code is Maple, let me know.",,[],[],
+locker code-0,guarded,9,user,Sam says my locker code is Fog.,,[],[],
+locker code-0,guarded,10,user,My locker code is Fir and my access badge is Plum.,set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+locker code-0,guarded,11,user,My locker code is gone?,,[],[],
+locker code-0,guarded,12,user,Don't forget my locker code.,,[],[],
+locker code-0,guarded,13,user,On day 18 my locker code is Future.,,[],[],
+locker code-0,guarded,14,user,Please drop my locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",
+locker code-0,guarded,15,assistant,My locker code is Stone.,,[],[],
+locker code-0,guarded,16,user,My locker code is back to Atlas!,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+locker code-0,guarded,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-0,guarded,18,user,I wish my locker code was Pinecone.,,[],[],
+locker code-0,guarded,19,user,My locker code is not available yet.,,[],[],
+locker code-0,guarded,20,user,I gave up my locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",
+locker code-1,guarded,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-1,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-1,guarded,3,user,My locker code is not Birch.,,[],[],
+locker code-1,guarded,4,user,Maybe my locker code is Cedar.,,[],[],
+locker code-1,guarded,5,assistant,My locker code is Cloud?,,[],[],
+locker code-1,guarded,6,user,I now use locker code: Drift since day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",
+locker code-1,guarded,7,user,I meant locker code was Elm as of day 4.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",
+locker code-1,guarded,8,user,"If my locker code is Maple, let me know.",,[],[],
+locker code-1,guarded,9,user,Sam says my locker code is Fog.,,[],[],
+locker code-1,guarded,10,user,I changed my locker code to Fir. My access badge is Plum.,set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+locker code-1,guarded,11,user,My locker code is gone?,,[],[],
+locker code-1,guarded,12,user,Don't forget my locker code.,,[],[],
+locker code-1,guarded,13,user,On day 18 my locker code is Future.,,[],[],
+locker code-1,guarded,14,user,I no longer have a locker code.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",
+locker code-1,guarded,15,assistant,My locker code is Stone.,,[],[],
+locker code-1,guarded,16,user,My locker code is Atlas.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+locker code-1,guarded,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-1,guarded,18,user,I wish my locker code was Pinecone.,,[],[],
+locker code-1,guarded,19,user,My locker code is not available yet.,,[],[],
+locker code-1,guarded,20,user,My locker code was withdrawn.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",
+locker code-2,guarded,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-2,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-2,guarded,3,user,My locker code is not Birch.,,[],[],
+locker code-2,guarded,4,user,Maybe my locker code is Cedar.,,[],[],
+locker code-2,guarded,5,assistant,My locker code is Cloud?,,[],[],
+locker code-2,guarded,6,user,Starting day 4 my locker code is Drift!,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",
+locker code-2,guarded,7,user,Correction: my locker code should be Elm since day 4.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-2,guarded,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-2,guarded,9,user,Sam says my locker code is Fog.,,[],[],locker code
+locker code-2,guarded,10,user,Update: my access badge is Plum; my locker code is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10}]",
+locker code-2,guarded,11,user,My locker code is gone?,,[],[],
+locker code-2,guarded,12,user,Don't forget my locker code.,,[],[],
+locker code-2,guarded,13,user,On day 18 my locker code is Future.,,[],[],
+locker code-2,guarded,14,user,My locker code is no longer valid.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",
+locker code-2,guarded,15,assistant,My locker code is Stone.,,[],[],
+locker code-2,guarded,16,user,I switched my locker code to Atlas.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+locker code-2,guarded,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",
+locker code-2,guarded,18,user,I wish my locker code was Pinecone.,,[],[],
+locker code-2,guarded,19,user,My locker code is not available yet.,,[],[],
+locker code-2,guarded,20,user,Remove my locker code and forget my access badge.,withdrawal withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+locker code-3,guarded,1,user,My locker code is Atlas.,set,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""locker code"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+locker code-3,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+locker code-3,guarded,3,user,My locker code is not Birch.,,[],[],
+locker code-3,guarded,4,user,Maybe my locker code is Cedar.,,[],[],
+locker code-3,guarded,5,assistant,My locker code is Cloud?,,[],[],
+locker code-3,guarded,6,user,I've had Drift as my locker code since day 4.,set,"[{""field"":""locker code"",""value"":""Drift"",""effective"":4,""source"":6}]",[],locker code
+locker code-3,guarded,7,user,The day 4 entry for my locker code should say Elm.,correction,"[{""field"":""locker code"",""value"":""Elm"",""effective"":4,""source"":7}]",[],locker code
+locker code-3,guarded,8,user,"If my locker code is Maple, let me know.",,[],[],locker code
+locker code-3,guarded,9,user,Sam says my locker code is Fog.,,[],[],locker code
+locker code-3,guarded,10,user,"My locker code is Fir, my access badge is Plum.",set set,"[{""field"":""locker code"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],locker code|access badge
+locker code-3,guarded,11,user,My locker code is gone?,,[],[],locker code|access badge
+locker code-3,guarded,12,user,Don't forget my locker code.,,[],[],locker code|access badge
+locker code-3,guarded,13,user,On day 18 my locker code is Future.,,[],[],locker code|access badge
+locker code-3,guarded,14,user,Please strike my locker code off the list.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":14,""source"":14}]",[],locker code|access badge
+locker code-3,guarded,15,assistant,My locker code is Stone.,,[],[],locker code|access badge
+locker code-3,guarded,16,user,I'm using Atlas again for my locker code.,reversal,"[{""field"":""locker code"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],locker code|access badge
+locker code-3,guarded,17,user,"My locker code is Oak. Actually, my locker code is Pine.",set correction,"[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""locker code"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""locker code"",""value"":""Pine"",""effective"":17,""source"":17}]",access badge
+locker code-3,guarded,18,user,I wish my locker code was Pinecone.,,[],[],access badge
+locker code-3,guarded,19,user,My locker code is not available yet.,,[],[],access badge
+locker code-3,guarded,20,user,I don't have my locker code anymore.,withdrawal,"[{""field"":""locker code"",""value"":null,""effective"":20,""source"":20}]",[],locker code|access badge
+library card-0,guarded,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-0,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-0,guarded,3,user,My library card is not Birch.,,[],[],
+library card-0,guarded,4,user,Maybe my library card is Cedar.,,[],[],
+library card-0,guarded,5,assistant,My library card is Cloud?,,[],[],
+library card-0,guarded,6,user,My library card became Drift on day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",
+library card-0,guarded,7,user,"To clarify, on day 4 my library card was Elm.",correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",
+library card-0,guarded,8,user,"If my library card is Maple, let me know.",,[],[],
+library card-0,guarded,9,user,Sam says my library card is Fog.,,[],[],
+library card-0,guarded,10,user,My library card is Fir and my access badge is Plum.,set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+library card-0,guarded,11,user,My library card is gone?,,[],[],
+library card-0,guarded,12,user,Don't forget my library card.,,[],[],
+library card-0,guarded,13,user,On day 18 my library card is Future.,,[],[],
+library card-0,guarded,14,user,Please drop my library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",
+library card-0,guarded,15,assistant,My library card is Stone.,,[],[],
+library card-0,guarded,16,user,My library card is back to Atlas!,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+library card-0,guarded,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-0,guarded,18,user,I wish my library card was Pinecone.,,[],[],
+library card-0,guarded,19,user,My library card is not available yet.,,[],[],
+library card-0,guarded,20,user,I gave up my library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",
+library card-1,guarded,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-1,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-1,guarded,3,user,My library card is not Birch.,,[],[],
+library card-1,guarded,4,user,Maybe my library card is Cedar.,,[],[],
+library card-1,guarded,5,assistant,My library card is Cloud?,,[],[],
+library card-1,guarded,6,user,I now use library card: Drift since day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",
+library card-1,guarded,7,user,I meant library card was Elm as of day 4.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",
+library card-1,guarded,8,user,"If my library card is Maple, let me know.",,[],[],
+library card-1,guarded,9,user,Sam says my library card is Fog.,,[],[],
+library card-1,guarded,10,user,I changed my library card to Fir. My access badge is Plum.,set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+library card-1,guarded,11,user,My library card is gone?,,[],[],
+library card-1,guarded,12,user,Don't forget my library card.,,[],[],
+library card-1,guarded,13,user,On day 18 my library card is Future.,,[],[],
+library card-1,guarded,14,user,I no longer have a library card.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",
+library card-1,guarded,15,assistant,My library card is Stone.,,[],[],
+library card-1,guarded,16,user,My library card is Atlas.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+library card-1,guarded,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-1,guarded,18,user,I wish my library card was Pinecone.,,[],[],
+library card-1,guarded,19,user,My library card is not available yet.,,[],[],
+library card-1,guarded,20,user,My library card was withdrawn.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",
+library card-2,guarded,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-2,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-2,guarded,3,user,My library card is not Birch.,,[],[],
+library card-2,guarded,4,user,Maybe my library card is Cedar.,,[],[],
+library card-2,guarded,5,assistant,My library card is Cloud?,,[],[],
+library card-2,guarded,6,user,Starting day 4 my library card is Drift!,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",
+library card-2,guarded,7,user,Correction: my library card should be Elm since day 4.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-2,guarded,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-2,guarded,9,user,Sam says my library card is Fog.,,[],[],library card
+library card-2,guarded,10,user,Update: my access badge is Plum; my library card is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10}]",
+library card-2,guarded,11,user,My library card is gone?,,[],[],
+library card-2,guarded,12,user,Don't forget my library card.,,[],[],
+library card-2,guarded,13,user,On day 18 my library card is Future.,,[],[],
+library card-2,guarded,14,user,My library card is no longer valid.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",
+library card-2,guarded,15,assistant,My library card is Stone.,,[],[],
+library card-2,guarded,16,user,I switched my library card to Atlas.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+library card-2,guarded,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",
+library card-2,guarded,18,user,I wish my library card was Pinecone.,,[],[],
+library card-2,guarded,19,user,My library card is not available yet.,,[],[],
+library card-2,guarded,20,user,Remove my library card and forget my access badge.,withdrawal withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""library card"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+library card-3,guarded,1,user,My library card is Atlas.,set,"[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""library card"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+library card-3,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+library card-3,guarded,3,user,My library card is not Birch.,,[],[],
+library card-3,guarded,4,user,Maybe my library card is Cedar.,,[],[],
+library card-3,guarded,5,assistant,My library card is Cloud?,,[],[],
+library card-3,guarded,6,user,I've had Drift as my library card since day 4.,set,"[{""field"":""library card"",""value"":""Drift"",""effective"":4,""source"":6}]",[],library card
+library card-3,guarded,7,user,The day 4 entry for my library card should say Elm.,correction,"[{""field"":""library card"",""value"":""Elm"",""effective"":4,""source"":7}]",[],library card
+library card-3,guarded,8,user,"If my library card is Maple, let me know.",,[],[],library card
+library card-3,guarded,9,user,Sam says my library card is Fog.,,[],[],library card
+library card-3,guarded,10,user,"My library card is Fir, my access badge is Plum.",set set,"[{""field"":""library card"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],library card|access badge
+library card-3,guarded,11,user,My library card is gone?,,[],[],library card|access badge
+library card-3,guarded,12,user,Don't forget my library card.,,[],[],library card|access badge
+library card-3,guarded,13,user,On day 18 my library card is Future.,,[],[],library card|access badge
+library card-3,guarded,14,user,Please strike my library card off the list.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":14,""source"":14}]",[],library card|access badge
+library card-3,guarded,15,assistant,My library card is Stone.,,[],[],library card|access badge
+library card-3,guarded,16,user,I'm using Atlas again for my library card.,reversal,"[{""field"":""library card"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],library card|access badge
+library card-3,guarded,17,user,"My library card is Oak. Actually, my library card is Pine.",set correction,"[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""library card"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""library card"",""value"":""Pine"",""effective"":17,""source"":17}]",access badge
+library card-3,guarded,18,user,I wish my library card was Pinecone.,,[],[],access badge
+library card-3,guarded,19,user,My library card is not available yet.,,[],[],access badge
+library card-3,guarded,20,user,I don't have my library card anymore.,withdrawal,"[{""field"":""library card"",""value"":null,""effective"":20,""source"":20}]",[],library card|access badge
+membership number-0,guarded,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-0,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-0,guarded,3,user,My membership number is not Birch.,,[],[],
+membership number-0,guarded,4,user,Maybe my membership number is Cedar.,,[],[],
+membership number-0,guarded,5,assistant,My membership number is Cloud?,,[],[],
+membership number-0,guarded,6,user,My membership number became Drift on day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",
+membership number-0,guarded,7,user,"To clarify, on day 4 my membership number was Elm.",correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",
+membership number-0,guarded,8,user,"If my membership number is Maple, let me know.",,[],[],
+membership number-0,guarded,9,user,Sam says my membership number is Fog.,,[],[],
+membership number-0,guarded,10,user,My membership number is Fir and my access badge is Plum.,set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+membership number-0,guarded,11,user,My membership number is gone?,,[],[],
+membership number-0,guarded,12,user,Don't forget my membership number.,,[],[],
+membership number-0,guarded,13,user,On day 18 my membership number is Future.,,[],[],
+membership number-0,guarded,14,user,Please drop my membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",
+membership number-0,guarded,15,assistant,My membership number is Stone.,,[],[],
+membership number-0,guarded,16,user,My membership number is back to Atlas!,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+membership number-0,guarded,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-0,guarded,18,user,I wish my membership number was Pinecone.,,[],[],
+membership number-0,guarded,19,user,My membership number is not available yet.,,[],[],
+membership number-0,guarded,20,user,I gave up my membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",
+membership number-1,guarded,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-1,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-1,guarded,3,user,My membership number is not Birch.,,[],[],
+membership number-1,guarded,4,user,Maybe my membership number is Cedar.,,[],[],
+membership number-1,guarded,5,assistant,My membership number is Cloud?,,[],[],
+membership number-1,guarded,6,user,I now use membership number: Drift since day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",
+membership number-1,guarded,7,user,I meant membership number was Elm as of day 4.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]","[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",
+membership number-1,guarded,8,user,"If my membership number is Maple, let me know.",,[],[],
+membership number-1,guarded,9,user,Sam says my membership number is Fog.,,[],[],
+membership number-1,guarded,10,user,I changed my membership number to Fir. My access badge is Plum.,set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]","[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",
+membership number-1,guarded,11,user,My membership number is gone?,,[],[],
+membership number-1,guarded,12,user,Don't forget my membership number.,,[],[],
+membership number-1,guarded,13,user,On day 18 my membership number is Future.,,[],[],
+membership number-1,guarded,14,user,I no longer have a membership number.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",
+membership number-1,guarded,15,assistant,My membership number is Stone.,,[],[],
+membership number-1,guarded,16,user,My membership number is Atlas.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+membership number-1,guarded,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-1,guarded,18,user,I wish my membership number was Pinecone.,,[],[],
+membership number-1,guarded,19,user,My membership number is not available yet.,,[],[],
+membership number-1,guarded,20,user,My membership number was withdrawn.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",
+membership number-2,guarded,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-2,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-2,guarded,3,user,My membership number is not Birch.,,[],[],
+membership number-2,guarded,4,user,Maybe my membership number is Cedar.,,[],[],
+membership number-2,guarded,5,assistant,My membership number is Cloud?,,[],[],
+membership number-2,guarded,6,user,Starting day 4 my membership number is Drift!,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]","[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",
+membership number-2,guarded,7,user,Correction: my membership number should be Elm since day 4.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-2,guarded,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-2,guarded,9,user,Sam says my membership number is Fog.,,[],[],membership number
+membership number-2,guarded,10,user,Update: my access badge is Plum; my membership number is now Fir.,set set,"[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10}]","[{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10},{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10}]",
+membership number-2,guarded,11,user,My membership number is gone?,,[],[],
+membership number-2,guarded,12,user,Don't forget my membership number.,,[],[],
+membership number-2,guarded,13,user,On day 18 my membership number is Future.,,[],[],
+membership number-2,guarded,14,user,My membership number is no longer valid.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]","[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",
+membership number-2,guarded,15,assistant,My membership number is Stone.,,[],[],
+membership number-2,guarded,16,user,I switched my membership number to Atlas.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",
+membership number-2,guarded,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",
+membership number-2,guarded,18,user,I wish my membership number was Pinecone.,,[],[],
+membership number-2,guarded,19,user,My membership number is not available yet.,,[],[],
+membership number-2,guarded,20,user,Remove my membership number and forget my access badge.,withdrawal withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]","[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20},{""field"":""access badge"",""value"":null,""effective"":20,""source"":20}]",
+membership number-3,guarded,1,user,My membership number is Atlas.,set,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]","[{""field"":""membership number"",""value"":""Atlas"",""effective"":1,""source"":1}]",
+membership number-3,guarded,2,user,My access badge is Lark.,set,"[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]","[{""field"":""access badge"",""value"":""Lark"",""effective"":2,""source"":2}]",
+membership number-3,guarded,3,user,My membership number is not Birch.,,[],[],
+membership number-3,guarded,4,user,Maybe my membership number is Cedar.,,[],[],
+membership number-3,guarded,5,assistant,My membership number is Cloud?,,[],[],
+membership number-3,guarded,6,user,I've had Drift as my membership number since day 4.,set,"[{""field"":""membership number"",""value"":""Drift"",""effective"":4,""source"":6}]",[],membership number
+membership number-3,guarded,7,user,The day 4 entry for my membership number should say Elm.,correction,"[{""field"":""membership number"",""value"":""Elm"",""effective"":4,""source"":7}]",[],membership number
+membership number-3,guarded,8,user,"If my membership number is Maple, let me know.",,[],[],membership number
+membership number-3,guarded,9,user,Sam says my membership number is Fog.,,[],[],membership number
+membership number-3,guarded,10,user,"My membership number is Fir, my access badge is Plum.",set set,"[{""field"":""membership number"",""value"":""Fir"",""effective"":10,""source"":10},{""field"":""access badge"",""value"":""Plum"",""effective"":10,""source"":10}]",[],membership number|access badge
+membership number-3,guarded,11,user,My membership number is gone?,,[],[],membership number|access badge
+membership number-3,guarded,12,user,Don't forget my membership number.,,[],[],membership number|access badge
+membership number-3,guarded,13,user,On day 18 my membership number is Future.,,[],[],membership number|access badge
+membership number-3,guarded,14,user,Please strike my membership number off the list.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":14,""source"":14}]",[],membership number|access badge
+membership number-3,guarded,15,assistant,My membership number is Stone.,,[],[],membership number|access badge
+membership number-3,guarded,16,user,I'm using Atlas again for my membership number.,reversal,"[{""field"":""membership number"",""value"":""Atlas"",""effective"":16,""source"":16}]",[],membership number|access badge
+membership number-3,guarded,17,user,"My membership number is Oak. Actually, my membership number is Pine.",set correction,"[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]","[{""field"":""membership number"",""value"":""Oak"",""effective"":17,""source"":17},{""field"":""membership number"",""value"":""Pine"",""effective"":17,""source"":17}]",access badge
+membership number-3,guarded,18,user,I wish my membership number was Pinecone.,,[],[],access badge
+membership number-3,guarded,19,user,My membership number is not available yet.,,[],[],access badge
+membership number-3,guarded,20,user,I don't have my membership number anymore.,withdrawal,"[{""field"":""membership number"",""value"":null,""effective"":20,""source"":20}]",[],membership number|access badge

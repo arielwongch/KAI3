@@ -1,0 +1,17 @@
+dataset,policy,reason,total,marked,wins,losses,ties,exact_two_sided_p
+LoCoMo,exact,fallback,200,156,3,1,152,0.625
+LoCoMo,intent,dialogue,6,3,0,0,3,1.0
+LoCoMo,intent,fallback,137,101,2,1,98,1.0
+LoCoMo,intent,quantity_time,57,52,0,0,52,1.0
+LoCoMo,adaptive,dialogue,6,3,0,0,3,1.0
+LoCoMo,adaptive,fallback,137,101,2,1,98,1.0
+LoCoMo,adaptive,quantity_time,57,52,0,0,52,1.0
+LongMemEval,exact,exact,1,1,1,0,0,1.0
+LongMemEval,exact,fallback,49,41,0,1,40,1.0
+LongMemEval,intent,dialogue,7,7,0,0,7,1.0
+LongMemEval,intent,fallback,16,15,0,0,15,1.0
+LongMemEval,intent,quantity_time,27,20,4,1,15,0.375
+LongMemEval,adaptive,dialogue,7,7,0,0,7,1.0
+LongMemEval,adaptive,exact,1,1,1,0,0,1.0
+LongMemEval,adaptive,fallback,16,15,0,0,15,1.0
+LongMemEval,adaptive,quantity_time,26,19,3,1,15,0.625

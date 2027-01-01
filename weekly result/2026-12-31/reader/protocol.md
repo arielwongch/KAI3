@@ -1,0 +1,5 @@
+# Concise reader | December 31
+
+Hold all 80 D4 fixed 3,200 contexts, model digest, local generation options and output allowance constant. Use the original cached control. Change only the system prompt to emphasize answering with a value, separating speakers and checking the requested time. Generate once per question. No tuning. Report output length, total usage, F1, exact matches and clipping. Treat token overlap as a diagnostic sensitive to verbosity.
+
+Use the 20 D6 sample questions as a separate development check. Grade distinct answers in hidden method order against the reference before checking cited input evidence. Full requires the requested facts without material error. Partial covers a correct subset or incomplete date. Wrong includes missing the requested type, incorrect answers and unwarranted abstention. Preserve ambiguous cases. Check full answers against visible dialogue, including speaker and time. Only consider fresh confirmation if supported full answers increase without losing any previously supported full answer, and mean output length falls. These are exploratory assistant grades on known histories.

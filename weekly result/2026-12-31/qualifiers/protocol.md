@@ -1,0 +1,7 @@
+# Round 8 | Adjacent qualifiers
+
+Use all 80 D4 development questions and verify the corresponding D5 bindings. Replay fixed 3,200 from each unchanged D4 pair ranking. For the treatment, reserve up to two otherwise absent predecessor pairs after the first eight ranked pairs, then continue the original ranking, skipping duplicates. Inspect only boundaries immediately before a top-eight pair in the same session with a change of speaker. Prefer a preceding utterance with a temporal cue (relative time, life stage, weekday, month or year), then one containing a question mark. Break ties by the target pair's rank. Exclude captions and metadata from cue matching. Both arms use the archive's whole-pair budget and exact chronological recount.
+
+Primary outcome is all annotated turns retained. Count paired gains, losses and displaced annotated turns. Also count adjacent cue and reply boundaries retained across all eligible top-eight targets, including those already covered. Report temporal cues separately. Assess D7a small-arm grades, support decisions and citation survival after packing. Score previously reviewed answers only on unchanged inputs. Changed inputs have no reader output or support judgment. Never supply annotations, answers or judgments to selection.
+
+Keep fixed unless complete sets increase without new losses and qualifiers improve. Even then require a fresh history and reader evaluation before promotion. Reused histories and earlier known examples preclude confirmatory inference.
